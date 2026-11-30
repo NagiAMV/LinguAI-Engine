@@ -1,0 +1,1572 @@
+{
+  "test": "practice-listening-14",
+  "part": 2,
+  "audioSha256": "290891a94c9de57d5375e7c47eaa4cb0ac14d961df6e9e5c2c13e8b9c7dac7c4",
+  "scope": {
+    "start": 415.57,
+    "end": 734.94
+  },
+  "sourceScope": "All 14 published paragraphs checked throughout in 39 bounded acoustic windows against independent Geoffrey and Carlos reference clips. Four paragraph-prefix windows extended and rechecked after recovering untimed words. All 59 previously untimed spoken source tokens recovered as 39 added word/phrase spans; two existing adjacent boundaries corrected and one anchor removed for a phrase merge. Expanded contractions such as I would, you are and We would use the full duration of the recognized contraction, without inventing individual word timing. Source for all of differs from recognized all for and is retained as a phrase with that duration; source wording is not certified verbatim. Geoffrey retains spelling against Jeffrey, singular rate against rates and its against recognized is. Compounds self-defense, farfetched, nonstudents and coworker retain source text. Does, a and Alright are recovered with isolated recognition, and adjacent anyone and while endpoints adjusted to prevent overlap. We find uses conservative shared phrase timing because We has zero duration in cached recognition and the crop omits both words. Source Q11-Q20 annotations, role labels and two editorial dashes remain untimed. All text, annotation structure and other parts retained. No human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": true,
+  "wordClocksUnchanged": false,
+  "oldTranscriptEndSeconds": 734.94,
+  "removedClocksForPhraseMerges": [
+    {
+      "index": 377,
+      "text": "find",
+      "start": "582.96",
+      "end": "583.24"
+    }
+  ],
+  "tailVoiceComparison": [],
+  "localRecognition": [
+    {
+      "start": 428,
+      "end": 447.5,
+      "words": [
+        {
+          "word": "Thank",
+          "start": 428,
+          "end": 428.4
+        },
+        {
+          "word": "you,",
+          "start": 428.4,
+          "end": 429.38
+        },
+        {
+          "word": "Jeffrey,",
+          "start": 429.5,
+          "end": 429.56
+        },
+        {
+          "word": "and",
+          "start": 429.82,
+          "end": 430.16
+        },
+        {
+          "word": "thank",
+          "start": 430.16,
+          "end": 430.46
+        },
+        {
+          "word": "you",
+          "start": 430.46,
+          "end": 430.72
+        },
+        {
+          "word": "all",
+          "start": 430.72,
+          "end": 431
+        },
+        {
+          "word": "for",
+          "start": 431,
+          "end": 431.26
+        },
+        {
+          "word": "your",
+          "start": 431.26,
+          "end": 431.52
+        },
+        {
+          "word": "attendance",
+          "start": 431.52,
+          "end": 432.08
+        },
+        {
+          "word": "today.",
+          "start": 432.08,
+          "end": 432.62
+        },
+        {
+          "word": "Also,",
+          "start": 433.18,
+          "end": 433.18
+        },
+        {
+          "word": "I'd",
+          "start": 433.38,
+          "end": 433.56
+        },
+        {
+          "word": "like",
+          "start": 433.56,
+          "end": 433.7
+        },
+        {
+          "word": "to",
+          "start": 433.7,
+          "end": 433.94
+        },
+        {
+          "word": "thank",
+          "start": 433.94,
+          "end": 434.16
+        },
+        {
+          "word": "the",
+          "start": 434.16,
+          "end": 434.38
+        },
+        {
+          "word": "Student",
+          "start": 434.38,
+          "end": 434.76
+        },
+        {
+          "word": "Union",
+          "start": 434.76,
+          "end": 435.16
+        },
+        {
+          "word": "here",
+          "start": 435.16,
+          "end": 435.52
+        },
+        {
+          "word": "at",
+          "start": 435.52,
+          "end": 435.7
+        },
+        {
+          "word": "the",
+          "start": 435.7,
+          "end": 435.8
+        },
+        {
+          "word": "University",
+          "start": 435.8,
+          "end": 436.26
+        },
+        {
+          "word": "for",
+          "start": 436.26,
+          "end": 436.84
+        },
+        {
+          "word": "organizing",
+          "start": 436.84,
+          "end": 437.44
+        },
+        {
+          "word": "this",
+          "start": 437.44,
+          "end": 437.92
+        },
+        {
+          "word": "lecture.",
+          "start": 437.92,
+          "end": 438.42
+        },
+        {
+          "word": "Well,",
+          "start": 439.6,
+          "end": 439.74
+        },
+        {
+          "word": "I've",
+          "start": 440.1,
+          "end": 440.26
+        },
+        {
+          "word": "been",
+          "start": 440.26,
+          "end": 440.36
+        },
+        {
+          "word": "serving",
+          "start": 440.36,
+          "end": 440.7
+        },
+        {
+          "word": "and",
+          "start": 440.7,
+          "end": 440.96
+        },
+        {
+          "word": "protecting",
+          "start": 440.96,
+          "end": 441.36
+        },
+        {
+          "word": "the",
+          "start": 441.36,
+          "end": 441.56
+        },
+        {
+          "word": "city",
+          "start": 441.56,
+          "end": 441.76
+        },
+        {
+          "word": "of",
+          "start": 441.76,
+          "end": 441.98
+        },
+        {
+          "word": "Nottingham",
+          "start": 441.98,
+          "end": 442.36
+        },
+        {
+          "word": "for",
+          "start": 442.36,
+          "end": 442.66
+        },
+        {
+          "word": "over",
+          "start": 442.66,
+          "end": 442.9
+        },
+        {
+          "word": "20",
+          "start": 442.9,
+          "end": 443.24
+        },
+        {
+          "word": "years",
+          "start": 443.24,
+          "end": 443.6
+        },
+        {
+          "word": "now,",
+          "start": 443.6,
+          "end": 443.92
+        },
+        {
+          "word": "as",
+          "start": 444.2,
+          "end": 444.38
+        },
+        {
+          "word": "a",
+          "start": 444.38,
+          "end": 444.5
+        },
+        {
+          "word": "member",
+          "start": 444.5,
+          "end": 444.7
+        },
+        {
+          "word": "of",
+          "start": 444.7,
+          "end": 444.92
+        },
+        {
+          "word": "the",
+          "start": 444.92,
+          "end": 445
+        },
+        {
+          "word": "Police",
+          "start": 445,
+          "end": 445.22
+        },
+        {
+          "word": "Department.",
+          "start": 445.22,
+          "end": 445.78
+        },
+        {
+          "word": "Does",
+          "start": 446.26,
+          "end": 446.34
+        },
+        {
+          "word": "anyone",
+          "start": 446.34,
+          "end": 446.54
+        },
+        {
+          "word": "know",
+          "start": 446.54,
+          "end": 446.9
+        },
+        {
+          "word": "what",
+          "start": 446.9,
+          "end": 447.1
+        },
+        {
+          "word": "type...",
+          "start": 447.1,
+          "end": 447.48
+        }
+      ]
+    },
+    {
+      "start": 580.8,
+      "end": 584,
+      "words": [
+        {
+          "word": "prepared",
+          "start": 580.8,
+          "end": 581.22
+        },
+        {
+          "word": "should",
+          "start": 581.22,
+          "end": 581.64
+        },
+        {
+          "word": "it",
+          "start": 581.64,
+          "end": 581.78
+        },
+        {
+          "word": "ever",
+          "start": 581.78,
+          "end": 582.02
+        },
+        {
+          "word": "happen.",
+          "start": 582.02,
+          "end": 582.48
+        }
+      ]
+    },
+    {
+      "start": 729,
+      "end": 735,
+      "words": [
+        {
+          "word": "small",
+          "start": 729,
+          "end": 729.36
+        },
+        {
+          "word": "crimes",
+          "start": 729.36,
+          "end": 729.9
+        },
+        {
+          "word": "once",
+          "start": 729.9,
+          "end": 730.28
+        },
+        {
+          "word": "in",
+          "start": 730.28,
+          "end": 730.52
+        },
+        {
+          "word": "a",
+          "start": 730.52,
+          "end": 730.54
+        },
+        {
+          "word": "while.",
+          "start": 730.54,
+          "end": 730.86
+        },
+        {
+          "word": "Alright,",
+          "start": 731.82,
+          "end": 732.22
+        },
+        {
+          "word": "that's",
+          "start": 732.68,
+          "end": 732.86
+        },
+        {
+          "word": "all",
+          "start": 732.86,
+          "end": 732.98
+        },
+        {
+          "word": "I",
+          "start": 732.98,
+          "end": 733.1
+        },
+        {
+          "word": "have",
+          "start": 733.1,
+          "end": 733.24
+        },
+        {
+          "word": "to",
+          "start": 733.24,
+          "end": 733.38
+        },
+        {
+          "word": "say",
+          "start": 733.38,
+          "end": 733.56
+        },
+        {
+          "word": "for",
+          "start": 733.56,
+          "end": 733.72
+        },
+        {
+          "word": "today.",
+          "start": 733.72,
+          "end": 734.04
+        },
+        {
+          "word": "Stay",
+          "start": 734.5,
+          "end": 734.62
+        },
+        {
+          "word": "safe.",
+          "start": 734.62,
+          "end": 734.86
+        }
+      ]
+    }
+  ],
+  "correctedWordClocks": [
+    {
+      "index": 89,
+      "text": "anyone",
+      "old": [
+        "446.32",
+        "446.54"
+      ],
+      "new": [
+        446.34,
+        446.54
+      ]
+    },
+    {
+      "index": 784,
+      "text": "while.",
+      "old": [
+        "730.52",
+        "730.82"
+      ],
+      "new": [
+        730.54,
+        730.82
+      ]
+    }
+  ],
+  "addedClocks": [
+    {
+      "index": 4,
+      "text": "Geoffrey",
+      "start": 416.79,
+      "end": 417.09,
+      "granularity": "source-token"
+    },
+    {
+      "index": 37,
+      "text": "Geoffrey.",
+      "start": 429.47,
+      "end": 429.59,
+      "granularity": "source-token"
+    },
+    {
+      "index": 41,
+      "text": "for all of",
+      "start": 430.71,
+      "end": 431.25,
+      "granularity": "phrase"
+    },
+    {
+      "index": 48,
+      "text": "I would",
+      "start": 433.35,
+      "end": 433.55,
+      "granularity": "phrase"
+    },
+    {
+      "index": 61,
+      "text": "organising",
+      "start": 436.83,
+      "end": 437.43,
+      "granularity": "source-token"
+    },
+    {
+      "index": 65,
+      "text": "Well,",
+      "start": 439.55,
+      "end": 439.75,
+      "granularity": "source-token"
+    },
+    {
+      "index": 66,
+      "text": "I have",
+      "start": 439.96,
+      "end": 440.24,
+      "granularity": "phrase"
+    },
+    {
+      "index": 88,
+      "text": "Does",
+      "start": 446.26,
+      "end": 446.34,
+      "granularity": "source-token"
+    },
+    {
+      "index": 157,
+      "text": "We would",
+      "start": 471.7,
+      "end": 471.84,
+      "granularity": "phrase"
+    },
+    {
+      "index": 163,
+      "text": "rate",
+      "start": 472.5,
+      "end": 472.7,
+      "granularity": "source-token"
+    },
+    {
+      "index": 204,
+      "text": "you have",
+      "start": 486.81,
+      "end": 487.07,
+      "granularity": "phrase"
+    },
+    {
+      "index": 240,
+      "text": "farfetched,",
+      "start": 499.94,
+      "end": 500.66,
+      "granularity": "source-token"
+    },
+    {
+      "index": 246,
+      "text": "they are",
+      "start": 502.02,
+      "end": 502.32,
+      "granularity": "phrase"
+    },
+    {
+      "index": 251,
+      "text": "We would",
+      "start": 503.8,
+      "end": 503.98,
+      "granularity": "phrase"
+    },
+    {
+      "index": 278,
+      "text": "OK,",
+      "start": 546.51,
+      "end": 546.79,
+      "granularity": "source-token"
+    },
+    {
+      "index": 376,
+      "text": "We find",
+      "start": 582.96,
+      "end": 583.24,
+      "granularity": "phrase"
+    },
+    {
+      "index": 429,
+      "text": "It is",
+      "start": 601.95,
+      "end": 602.19,
+      "granularity": "phrase"
+    },
+    {
+      "index": 450,
+      "text": "you are",
+      "start": 608.81,
+      "end": 609.17,
+      "granularity": "phrase"
+    },
+    {
+      "index": 455,
+      "text": "smart phone",
+      "start": 609.93,
+      "end": 610.61,
+      "granularity": "phrase"
+    },
+    {
+      "index": 461,
+      "text": "you are",
+      "start": 612.09,
+      "end": 612.23,
+      "granularity": "phrase"
+    },
+    {
+      "index": 487,
+      "text": "10 p.m.",
+      "start": 619.17,
+      "end": 619.73,
+      "granularity": "phrase"
+    },
+    {
+      "index": 517,
+      "text": "there is",
+      "start": 631.63,
+      "end": 631.85,
+      "granularity": "phrase"
+    },
+    {
+      "index": 539,
+      "text": "coworker.",
+      "start": 637.79,
+      "end": 638.37,
+      "granularity": "source-token"
+    },
+    {
+      "index": 550,
+      "text": "that is",
+      "start": 641.79,
+      "end": 642.15,
+      "granularity": "phrase"
+    },
+    {
+      "index": 557,
+      "text": "it is",
+      "start": 643.89,
+      "end": 644.33,
+      "granularity": "phrase"
+    },
+    {
+      "index": 581,
+      "text": "self-defense,",
+      "start": 652.9,
+      "end": 653.68,
+      "granularity": "source-token"
+    },
+    {
+      "index": 587,
+      "text": "it's",
+      "start": 657.3,
+      "end": 657.56,
+      "granularity": "source-token"
+    },
+    {
+      "index": 623,
+      "text": "you are",
+      "start": 672.41,
+      "end": 672.73,
+      "granularity": "phrase"
+    },
+    {
+      "index": 642,
+      "text": "self-defense",
+      "start": 679.17,
+      "end": 679.83,
+      "granularity": "source-token"
+    },
+    {
+      "index": 654,
+      "text": "self-defense",
+      "start": 685.07,
+      "end": 686.19,
+      "granularity": "source-token"
+    },
+    {
+      "index": 677,
+      "text": "self-defense",
+      "start": 694.47,
+      "end": 695.05,
+      "granularity": "source-token"
+    },
+    {
+      "index": 678,
+      "text": "class,",
+      "start": 695.05,
+      "end": 695.53,
+      "granularity": "source-token"
+    },
+    {
+      "index": 679,
+      "text": "you will",
+      "start": 695.75,
+      "end": 695.99,
+      "granularity": "phrase"
+    },
+    {
+      "index": 748,
+      "text": "nonstudents",
+      "start": 717.9,
+      "end": 718.78,
+      "granularity": "source-token"
+    },
+    {
+      "index": 749,
+      "text": "out.",
+      "start": 718.78,
+      "end": 719.16,
+      "granularity": "source-token"
+    },
+    {
+      "index": 750,
+      "text": "There is",
+      "start": 719.56,
+      "end": 719.7,
+      "granularity": "phrase"
+    },
+    {
+      "index": 774,
+      "text": "it is",
+      "start": 727.96,
+      "end": 728.18,
+      "granularity": "phrase"
+    },
+    {
+      "index": 783,
+      "text": "a",
+      "start": 730.52,
+      "end": 730.54,
+      "granularity": "source-token"
+    },
+    {
+      "index": 785,
+      "text": "Alright.",
+      "start": 731.82,
+      "end": 732.22,
+      "granularity": "source-token"
+    }
+  ],
+  "annotationsUnchanged": true,
+  "wordClockCount": 761,
+  "wordClocksSha256": "e87106fdf7d238c6ebb1aa73070f11d3f7b8b3b21948e5d6036f4143d3418028",
+  "tokenCount": 796,
+  "tokensSha256": "3fadf6bf1444107524062d6da9976dc98890419338aca21c657e69d0581eba46",
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Geoffrey": [
+        [
+          415.57,
+          419.05
+        ],
+        [
+          419.05,
+          423
+        ],
+        [
+          423,
+          428.55
+        ]
+      ],
+      "Carlos": [
+        [
+          440.24,
+          445.8
+        ],
+        [
+          546.97,
+          553.5
+        ],
+        [
+          700.58,
+          709
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Geoffrey",
+        "window": [
+          415.57,
+          419.05
+        ],
+        "scores": {
+          "Geoffrey": 0.8108,
+          "Carlos": 0.0536
+        },
+        "chosen": "Geoffrey"
+      },
+      {
+        "label": "Geoffrey",
+        "window": [
+          419.05,
+          423
+        ],
+        "scores": {
+          "Geoffrey": 0.7692,
+          "Carlos": 0.1047
+        },
+        "chosen": "Geoffrey"
+      },
+      {
+        "label": "Geoffrey",
+        "window": [
+          423,
+          428.55
+        ],
+        "scores": {
+          "Geoffrey": 0.8014,
+          "Carlos": 0.1333
+        },
+        "chosen": "Geoffrey"
+      },
+      {
+        "label": "Carlos",
+        "window": [
+          440.24,
+          445.8
+        ],
+        "scores": {
+          "Geoffrey": 0.1081,
+          "Carlos": 0.8951
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "label": "Carlos",
+        "window": [
+          546.97,
+          553.5
+        ],
+        "scores": {
+          "Geoffrey": 0.1324,
+          "Carlos": 0.8796
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "label": "Carlos",
+        "window": [
+          700.58,
+          709
+        ],
+        "scores": {
+          "Geoffrey": 0.0644,
+          "Carlos": 0.8907
+        },
+        "chosen": "Carlos"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Geoffrey",
+        "start": 415.57,
+        "end": 423.35,
+        "voiceWindow": [
+          415.57,
+          423.35
+        ],
+        "scores": {
+          "Geoffrey": 0.9758,
+          "Carlos": 0.0967
+        },
+        "chosen": "Geoffrey"
+      },
+      {
+        "paragraph": 0,
+        "index": 20,
+        "speaker": "Geoffrey",
+        "start": 423.35,
+        "end": 428.55,
+        "voiceWindow": [
+          423.35,
+          428.55
+        ],
+        "scores": {
+          "Geoffrey": 0.9017,
+          "Carlos": 0.1415
+        },
+        "chosen": "Geoffrey"
+      },
+      {
+        "paragraph": 1,
+        "index": 34,
+        "speaker": "Carlos",
+        "start": 429.07,
+        "end": 438.41,
+        "voiceWindow": [
+          429.07,
+          438.41
+        ],
+        "scores": {
+          "Geoffrey": 0.1365,
+          "Carlos": 0.9294
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 2,
+        "index": 65,
+        "speaker": "Carlos",
+        "start": 439.55,
+        "end": 448.16,
+        "voiceWindow": [
+          439.55,
+          448.16
+        ],
+        "scores": {
+          "Geoffrey": 0.1193,
+          "Carlos": 0.9494
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 2,
+        "index": 96,
+        "speaker": "Carlos",
+        "start": 448.16,
+        "end": 456.5,
+        "voiceWindow": [
+          448.16,
+          456.5
+        ],
+        "scores": {
+          "Geoffrey": 0.1405,
+          "Carlos": 0.9049
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 3,
+        "index": 119,
+        "speaker": "Carlos",
+        "start": 456.92,
+        "end": 464.78,
+        "voiceWindow": [
+          456.92,
+          464.78
+        ],
+        "scores": {
+          "Geoffrey": 0.1276,
+          "Carlos": 0.9278
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 3,
+        "index": 143,
+        "speaker": "Carlos",
+        "start": 464.78,
+        "end": 465.94,
+        "voiceWindow": [
+          464.78,
+          465.94
+        ],
+        "scores": {
+          "Geoffrey": 0.1872,
+          "Carlos": 0.6439
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 4,
+        "index": 146,
+        "speaker": "Carlos",
+        "start": 467.24,
+        "end": 475.16,
+        "voiceWindow": [
+          467.24,
+          475.16
+        ],
+        "scores": {
+          "Geoffrey": 0.1075,
+          "Carlos": 0.9192
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 4,
+        "index": 172,
+        "speaker": "Carlos",
+        "start": 475.16,
+        "end": 482.98,
+        "voiceWindow": [
+          475.16,
+          482.98
+        ],
+        "scores": {
+          "Geoffrey": 0.1759,
+          "Carlos": 0.8777
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 4,
+        "index": 194,
+        "speaker": "Carlos",
+        "start": 482.98,
+        "end": 490.67,
+        "voiceWindow": [
+          482.98,
+          490.67
+        ],
+        "scores": {
+          "Geoffrey": 0.0147,
+          "Carlos": 0.8374
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 4,
+        "index": 215,
+        "speaker": "Carlos",
+        "start": 490.67,
+        "end": 495.53,
+        "voiceWindow": [
+          490.67,
+          495.53
+        ],
+        "scores": {
+          "Geoffrey": 0.1548,
+          "Carlos": 0.8582
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 5,
+        "index": 229,
+        "speaker": "Carlos",
+        "start": 496.66,
+        "end": 504.58,
+        "voiceWindow": [
+          496.66,
+          504.58
+        ],
+        "scores": {
+          "Geoffrey": 0.1217,
+          "Carlos": 0.9114
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 5,
+        "index": 256,
+        "speaker": "Carlos",
+        "start": 504.58,
+        "end": 511.2,
+        "voiceWindow": [
+          504.58,
+          511.2
+        ],
+        "scores": {
+          "Geoffrey": 0.0926,
+          "Carlos": 0.8299
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 6,
+        "index": 278,
+        "speaker": "Carlos",
+        "start": 546.51,
+        "end": 554.82,
+        "voiceWindow": [
+          546.51,
+          554.82
+        ],
+        "scores": {
+          "Geoffrey": 0.1228,
+          "Carlos": 0.9509
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 6,
+        "index": 306,
+        "speaker": "Carlos",
+        "start": 554.82,
+        "end": 562.72,
+        "voiceWindow": [
+          554.82,
+          562.72
+        ],
+        "scores": {
+          "Geoffrey": 0.0274,
+          "Carlos": 0.886
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 6,
+        "index": 324,
+        "speaker": "Carlos",
+        "start": 562.72,
+        "end": 570.54,
+        "voiceWindow": [
+          562.72,
+          570.54
+        ],
+        "scores": {
+          "Geoffrey": 0.1242,
+          "Carlos": 0.8673
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 6,
+        "index": 342,
+        "speaker": "Carlos",
+        "start": 570.54,
+        "end": 572.74,
+        "voiceWindow": [
+          570.54,
+          572.74
+        ],
+        "scores": {
+          "Geoffrey": 0.0516,
+          "Carlos": 0.809
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 7,
+        "index": 349,
+        "speaker": "Carlos",
+        "start": 573.5,
+        "end": 581.3,
+        "voiceWindow": [
+          573.5,
+          581.3
+        ],
+        "scores": {
+          "Geoffrey": 0.1199,
+          "Carlos": 0.916
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 7,
+        "index": 372,
+        "speaker": "Carlos",
+        "start": 581.3,
+        "end": 589.04,
+        "voiceWindow": [
+          581.3,
+          589.04
+        ],
+        "scores": {
+          "Geoffrey": 0.0992,
+          "Carlos": 0.901
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 7,
+        "index": 395,
+        "speaker": "Carlos",
+        "start": 589.04,
+        "end": 596.56,
+        "voiceWindow": [
+          589.04,
+          596.56
+        ],
+        "scores": {
+          "Geoffrey": 0.1224,
+          "Carlos": 0.9312
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 7,
+        "index": 418,
+        "speaker": "Carlos",
+        "start": 597.08,
+        "end": 599.92,
+        "voiceWindow": [
+          597.08,
+          599.92
+        ],
+        "scores": {
+          "Geoffrey": 0.1341,
+          "Carlos": 0.8526
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 8,
+        "index": 429,
+        "speaker": "Carlos",
+        "start": 601.95,
+        "end": 609.93,
+        "voiceWindow": [
+          601.95,
+          609.93
+        ],
+        "scores": {
+          "Geoffrey": 0.0866,
+          "Carlos": 0.903
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 8,
+        "index": 457,
+        "speaker": "Carlos",
+        "start": 610.61,
+        "end": 618.59,
+        "voiceWindow": [
+          610.61,
+          618.59
+        ],
+        "scores": {
+          "Geoffrey": 0.1285,
+          "Carlos": 0.9154
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 8,
+        "index": 486,
+        "speaker": "Carlos",
+        "start": 618.59,
+        "end": 626.56,
+        "voiceWindow": [
+          618.59,
+          626.56
+        ],
+        "scores": {
+          "Geoffrey": 0.1302,
+          "Carlos": 0.8323
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 8,
+        "index": 506,
+        "speaker": "Carlos",
+        "start": 626.56,
+        "end": 629.46,
+        "voiceWindow": [
+          626.56,
+          629.46
+        ],
+        "scores": {
+          "Geoffrey": 0.1001,
+          "Carlos": 0.829
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 9,
+        "index": 513,
+        "speaker": "Carlos",
+        "start": 630.53,
+        "end": 637.79,
+        "voiceWindow": [
+          630.53,
+          637.79
+        ],
+        "scores": {
+          "Geoffrey": 0.0966,
+          "Carlos": 0.8849
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 9,
+        "index": 540,
+        "speaker": "Carlos",
+        "start": 638.91,
+        "end": 647.15,
+        "voiceWindow": [
+          638.91,
+          647.15
+        ],
+        "scores": {
+          "Geoffrey": 0.0953,
+          "Carlos": 0.8383
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 10,
+        "index": 567,
+        "speaker": "Carlos",
+        "start": 648.54,
+        "end": 655.74,
+        "voiceWindow": [
+          648.54,
+          655.74
+        ],
+        "scores": {
+          "Geoffrey": 0.0771,
+          "Carlos": 0.8834
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 10,
+        "index": 586,
+        "speaker": "Carlos",
+        "start": 656.82,
+        "end": 664.35,
+        "voiceWindow": [
+          656.82,
+          664.35
+        ],
+        "scores": {
+          "Geoffrey": 0.0685,
+          "Carlos": 0.8745
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 10,
+        "index": 604,
+        "speaker": "Carlos",
+        "start": 664.35,
+        "end": 672.09,
+        "voiceWindow": [
+          664.35,
+          672.09
+        ],
+        "scores": {
+          "Geoffrey": 0.0775,
+          "Carlos": 0.9322
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 10,
+        "index": 622,
+        "speaker": "Carlos",
+        "start": 672.09,
+        "end": 675.11,
+        "voiceWindow": [
+          672.09,
+          675.11
+        ],
+        "scores": {
+          "Geoffrey": 0.0821,
+          "Carlos": 0.8225
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 11,
+        "index": 632,
+        "speaker": "Carlos",
+        "start": 675.65,
+        "end": 683.23,
+        "voiceWindow": [
+          675.65,
+          683.23
+        ],
+        "scores": {
+          "Geoffrey": 0.1058,
+          "Carlos": 0.833
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 11,
+        "index": 651,
+        "speaker": "Carlos",
+        "start": 683.23,
+        "end": 691.17,
+        "voiceWindow": [
+          683.23,
+          691.17
+        ],
+        "scores": {
+          "Geoffrey": 0.0601,
+          "Carlos": 0.8603
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 11,
+        "index": 668,
+        "speaker": "Carlos",
+        "start": 691.59,
+        "end": 700.06,
+        "voiceWindow": [
+          691.59,
+          700.06
+        ],
+        "scores": {
+          "Geoffrey": 0.0382,
+          "Carlos": 0.9341
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 12,
+        "index": 695,
+        "speaker": "Carlos",
+        "start": 700.58,
+        "end": 708.38,
+        "voiceWindow": [
+          700.58,
+          708.38
+        ],
+        "scores": {
+          "Geoffrey": 0.0628,
+          "Carlos": 0.9467
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 12,
+        "index": 719,
+        "speaker": "Carlos",
+        "start": 708.38,
+        "end": 716.36,
+        "voiceWindow": [
+          708.38,
+          716.36
+        ],
+        "scores": {
+          "Geoffrey": 0.0795,
+          "Carlos": 0.9102
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 12,
+        "index": 743,
+        "speaker": "Carlos",
+        "start": 716.36,
+        "end": 723.92,
+        "voiceWindow": [
+          716.36,
+          723.92
+        ],
+        "scores": {
+          "Geoffrey": 0.1429,
+          "Carlos": 0.9319
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 12,
+        "index": 766,
+        "speaker": "Carlos",
+        "start": 724.9,
+        "end": 730.82,
+        "voiceWindow": [
+          724.9,
+          730.82
+        ],
+        "scores": {
+          "Geoffrey": 0.0808,
+          "Carlos": 0.893
+        },
+        "chosen": "Carlos"
+      },
+      {
+        "paragraph": 13,
+        "index": 785,
+        "speaker": "Carlos",
+        "start": 731.82,
+        "end": 734.94,
+        "voiceWindow": [
+          731.82,
+          734.94
+        ],
+        "scores": {
+          "Geoffrey": 0.1655,
+          "Carlos": 0.8124
+        },
+        "chosen": "Carlos"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": [],
+    "prefixExtensions": [
+      {
+        "paragraph": 2,
+        "index": 65,
+        "speaker": "Carlos",
+        "start": 439.55,
+        "end": 448.16
+      },
+      {
+        "paragraph": 6,
+        "index": 278,
+        "speaker": "Carlos",
+        "start": 546.51,
+        "end": 554.82
+      },
+      {
+        "paragraph": 8,
+        "index": 429,
+        "speaker": "Carlos",
+        "start": 601.95,
+        "end": 609.93
+      },
+      {
+        "paragraph": 13,
+        "index": 785,
+        "speaker": "Carlos",
+        "start": 731.82,
+        "end": 734.94
+      }
+    ]
+  },
+  "renderedGroups": [
+    {
+      "paragraph": 0,
+      "speaker": "Geoffrey",
+      "text": "GEOFFREY: Good evening, I'm Geoffrey Miller, from the University of Nottingham Student Union. And in this week's free class, Carlos Garcia is going to tell us about safety around campus. Over to you, Carlos."
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Carlos",
+      "text": "CARLOS: Thank you, Geoffrey. And thank you for all of your attendance today. Also, I would like to thank the student union here at the university for organising this lecture (Q11)."
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Carlos",
+      "text": "Well, I have been serving and protecting the city of Nottingham for over 20 years now as a member of the police department. Does anyone know what type of crime is the most prevalent on campus? I heard someone say drugs and alcohol – that actually isn't too much of an issue. Violence? Nope."
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Carlos",
+      "text": "Actually, the biggest thing we worry about here is theft (Q12). The nature of crime on Nottingham's campus is quite different from that of the surrounding areas."
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Carlos",
+      "text": "Crime rates across the East Midlands are very difficult to control. We would like to see the rate stay the same for this calendar year, but it has been increasing steadily over the past three years. On campus, however, I'm happy to say that the overall crime rate has fallen this year (Q13). You wouldn't think so if you have seen the extremely exaggerated stories in the media. The media has done nothing but cause more concern about crime in our area (Q14)."
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Carlos",
+      "text": "Even the crime shows you see today are a little bit farfetched, but at least viewers know they are not real events. We would really like to see more factual news articles out there so the public can have a rational sense of the safety level of our society."
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Carlos",
+      "text": "OK, let's move on to what to do when you see a crime. Do not get involved if at all possible, and do not draw too much attention to yourself by running away in a conspicuous manner. Though most likely (and hopefully) you will not have to experience this situation, if you are being mugged please do not try to resist. Instead, be compliant and, seek help after the incident (Q15)."
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Carlos",
+      "text": "Like I said, though, it is highly unlikely that you will find yourself amidst a crime, but it is important to be prepared should it ever happen. We find that educating students and staff on the correct precautions to take is the best way to increase your safety (Q16). Just remember to be smart when you're out late at night, and avoid any area or person that looks suspicious. I know it sounds obvious, but I cannot stress this enough."
+    },
+    {
+      "paragraph": 8,
+      "speaker": "Carlos",
+      "text": "It is also not a bad idea to have your mobile phone with you at all times, but be careful. If you are chatting on your smart phone on your way home, you are a prime target for thieves. I'd like to see a show of hands – how many people have left work or the library after 10 p.m. to go home before? A lot of you, right? If you do have to go home late at night, please don't walk home alone."
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Carlos",
+      "text": "More often than not there is someone there that will be walking the same direction as you at some point. Walk home with a friend or coworker. Even if you must use your phone to call someone that is nearby to walk with you, it is always safer to walk home with someone (Q17)."
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Carlos",
+      "text": "So when you're walking home, you may feel more comfortable with some sort of self-defense, such as pepper spray. Now, it's your call whether you want to carry something like this or not. However, I absolutely advise against carrying a knife or any other offensive weapon. All too often they can be used against you if you are disarmed, putting yourself in more danger (Q18)."
+    },
+    {
+      "paragraph": 11,
+      "speaker": "Carlos",
+      "text": "For all those interested, the recreation centre offers a free self-defense class to all students every Thursday evening. While obviously an introductory self-defense class may not equip you to fight off villains like a regular superhero, it does come in handy sometimes. After taking a self-defense class, you will surely be more aware of possible dangers (Q19) and how to deal with them."
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Carlos",
+      "text": "So hopefully now you have a more complete understanding of the nature of crimes committed on your campus, and how to avoid being a victim. I know most students at the University of Nottingham are not the criminal types, but remember that there is no barrier like a wall (Q20) or something keeping nonstudents out. There is no army force securing the borders, and I doubt anyone wants it that way. The campus is generally a safe place, but it is not immune to small crimes once in a while."
+    },
+    {
+      "paragraph": 13,
+      "speaker": "Carlos",
+      "text": "Alright. That's all I have to say for today. Stay safe!"
+    }
+  ],
+  "annotations": [],
+  "otherPartsSha256": "8160505da6f8292211696b98e06b0a829553321c89ed1a24c5ab2f37fc0bd8f6"
+}
