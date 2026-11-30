@@ -39,7 +39,7 @@ export default function ExamResults({ test, answerKey, explanations, questions, 
   if (review) return <ExamPassageReview explanations={explanations} test={test} answers={answers} rows={rows} initialRow={review.row} highlights={session.highlights || []} errorTags={session.errorTags || {}} onToggleErrorTag={onToggleErrorTag} onBack={() => setReview(null)} />;
   return <section className="exam-results" aria-labelledby="results-heading">
     <div className="results-sheet">
-      <p className="results-account-status">{user ? syncMessage || 'Result added to your account history.' : 'Guest result saved on this device.'} <a href="/?view=profile">{user ? 'My profile →' : 'Sign in to save future progress →'}</a></p>
+      <p className="results-account-status">{user ? syncMessage || 'Result added to your account history.' : 'Guest result saved on this device.'} <a href="/?view=profile">{user ? 'My profile →' : 'Sign in to save future progress →'}</a> · <a href="/?view=mistakes">Mistake tracker →</a></p>
       <header className="results-heading"><span className="results-seal" aria-hidden="true">✓</span><p className="section-kicker">Attempt submitted</p><h2 id="results-heading">Your answers, at a glance.</h2><p>{test.title} · {test.resource === 'reading' ? 'Reading' : 'Listening'}</p></header>
       <section className={`results-score${isSingleListening ? ' results-score-single' : ''}`} aria-label="Test score">
         <div><span>Correct answers</span><strong data-testid="correct-score">{score.correct}<small> / {score.total}</small></strong><span>{score.pending ? `${score.pending} not checked` : `${Math.round(score.correct / score.total * 100)}% correct`}</span></div>

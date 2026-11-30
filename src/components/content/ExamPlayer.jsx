@@ -1,6 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
+import { exitExamFullscreen } from './exam-fullscreen.mjs';
 import { restoreSession, transition, remaining, countdown } from "./exam-session.mjs";
 import { useEffect, useMemo, useRef, useState } from "react";
 import "./practice-exam.css";
@@ -117,6 +118,7 @@ function AccountExamPlayer({ test, answerKey, explanations, owner }) {
   const [fullscreen, setFullscreen] = useState(false);
   const [fullscreenMessage, setFullscreenMessage] = useState("");
   const shell = useRef(null);
+  const leavingTest = useRef(false);
   const storageKey = owner ? `linguai-cd-account:${owner}:${test.id}` : `linguai-cd-${test.id}`;
   const [session, setSession] = useState(null);
   const [questions, setQuestions] = useState([]);
@@ -217,10 +219,23 @@ function AccountExamPlayer({ test, answerKey, explanations, owner }) {
     if (!modal) dialog.current?.close();
   }, [modal]);
   useEffect(() => {
-    const changed = () => setFullscreen(Boolean(document.fullscreenElement));
+    const element=shell.current;
+    const ownsFullscreen=()=>Boolean(element&&document.fullscreenElement&&(document.fullscreenElement===element||element.contains(document.fullscreenElement)));
+    let wasFullscreen=ownsFullscreen();
+    const changed = () => {
+      const active=ownsFullscreen(),exited=wasFullscreen&&!active;
+      wasFullscreen=active;setFullscreen(active);
+      if(exited&&!leavingTest.current){leavingTest.current=true;router.push(backUrl);}
+    };
     document.addEventListener("fullscreenchange", changed);
-    return () => document.removeEventListener("fullscreenchange", changed);
-  }, []);
+    return () => {document.removeEventListener("fullscreenchange", changed);void exitExamFullscreen(document,element);};
+  }, [Boolean(session),router,backUrl]);
+  async function leaveTest() {
+    if(leavingTest.current)return;
+    leavingTest.current=true;
+    await exitExamFullscreen(document,shell.current);
+    router.push(backUrl);
+  }
   async function toggleFullscreen() {
     try {
       if (document.fullscreenElement) await document.exitFullscreen();
@@ -333,7 +348,7 @@ function AccountExamPlayer({ test, answerKey, explanations, owner }) {
   const fieldProps = { activeNumber:active?.number, activeName:active?.name, partQuestions:questions.filter(q=>q.partIndex===partIndex), onStepQuestion:stepQuestion, listeningGroups:answerKey?.parts?.[part.id]?.groups || [], reading:test.resource === "reading", answers, locked, highlights, part:part.id, onAnswer: (name, value) => update({ answers: { ...current.current.answers, [name]: value } }), onFocusQuestion: focusQuestion };
   return <main ref={shell} translate="no" data-theme={theme} data-night-light={nightLight?'on':'off'} onPointerUp={captureSelection} onKeyUp={captureSelection} style={{ "--exam-font-size": `${fontSize}px`, "--exam-split": `${split}%` }} className={`practice-exam notranslate ${highlightMode && !locked ? "highlight-mode" : ""} ${test.id.startsWith("single-listening-") ? "single-listening-exam" : ""} ${test.id.startsWith("single-reading-") ? "single-passage-exam" : ""} ${test.resource === 'listening' ? 'imported-listening' : ''} ${finishedAt ? "exam-finished" : ""}`}>
     <header className="exam-header">
-      <button className="exam-utility exam-back" title="Back to collection" aria-label="Back to collection" onClick={() => session.phase === "running" ? setModal("exit") : router.push(backUrl)}>←</button>
+      <button className="exam-utility exam-back" title="Back to collection" aria-label="Back to collection" onClick={() => session.phase === "running" ? setModal("exit") : leaveTest()}>←</button>
       <div className="exam-identity"><h1>{test.title}</h1><p>{label} · {finishedAt ? "Results" : `Part ${part.id}`}</p></div><span className="exam-saved" title={`${answered} of ${questions.length} answered · Saved on this device`} aria-label={`${answered} of ${questions.length} answered · Saved on this device`}>●</span>
       <ExamToolsMenu>
       {!finishedAt && <HighlightTools enabled={highlightMode} locked={locked} color={highlightColor} fontSize={fontSize} eraseMode={eraseMode} onEraseMode={setEraseMode} onToggle={()=>{setHighlightMode(value=>!value);setEraseMode(false);setSelection(null);window.getSelection()?.removeAllRanges();}} onColor={color=>{displayPreference(theme,color);setEraseMode(false);}} onFontSize={setFontSize}/>}<button className="exam-utility exam-notes-toggle" aria-label="Open notes" aria-pressed={notesOpen} onClick={()=>setNotesOpen(!notesOpen)}>Notes{notes.length>0?` ${notes.length}`:""}</button><button className="exam-utility exam-fullscreen" title={fullscreen ? "Exit fullscreen" : "Enter fullscreen"} aria-label={fullscreen ? "Exit fullscreen" : "Enter fullscreen"} onClick={toggleFullscreen}>⛶</button>
@@ -371,7 +386,7 @@ function AccountExamPlayer({ test, answerKey, explanations, owner }) {
     <dialog ref={dialog} className="exam-dialog" aria-labelledby="finish-title" onCancel={(event) => { if (modal === "expired") event.preventDefault(); else setModal(null); }}>
       <h2 id="finish-title">{modal === "expired" ? "Time is up" : modal === "exit" ? "Leave this test?" : modal === "new" ? "Start a new attempt?" : "Submit your answers?"}</h2>
       <p>{modal === "exit" ? "Your answers are saved. The timer will keep running while you are away." : modal === "new" ? `This attempt will be archived with its answers. A new ${test.durationMinutes || 60}-minute attempt will begin when you press Start.` : modal === "expired" ? "Your answers are saved. Editing and audio playback are locked. Submit to review your answers." : (questions.length - answered) + " questions are unanswered. Submission is final; this attempt will become read-only. Review will show your answers alongside available answer keys."}</p>
-      <div>{modal !== "expired" && <button className="button cd-secondary" autoFocus onClick={() => setModal(null)}>Cancel</button>}<button className="button" onClick={() => { if (modal === "exit") router.push(backUrl); else if (modal === "new") newAttempt(); else { dispatch({ type: "submit" }); setModal(null); } }}>{modal === "exit" ? "Save and leave" : modal === "new" ? "Archive and create" : "Submit and review"}</button></div>
+      <div>{modal !== "expired" && <button className="button cd-secondary" autoFocus onClick={() => setModal(null)}>Cancel</button>}<button className="button" onClick={() => { if (modal === "exit") void leaveTest(); else if (modal === "new") newAttempt(); else { dispatch({ type: "submit" }); setModal(null); } }}>{modal === "exit" ? "Save and leave" : modal === "new" ? "Archive and create" : "Submit and review"}</button></div>
     </dialog>
   </main>;
 }

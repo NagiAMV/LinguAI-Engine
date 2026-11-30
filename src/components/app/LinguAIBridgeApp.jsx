@@ -15,6 +15,7 @@ import {recordActivity} from '@/lib/study-dashboard.mjs';
 
 const WritingStudio = dynamic(() => import("@/components/writing/WritingStudio"));
 const SpeakingHub = dynamic(() => import("@/components/speaking-hub"));
+const MistakeTracker = dynamic(() => import('@/components/account/MistakeTracker'));
 
 const navigation = [
   { id: "overview", label: "Overview", icon: "⌂" },
@@ -22,6 +23,7 @@ const navigation = [
   { id: "reading", label: "Reading", icon: "▤" },
   { id: "writing", label: "Writing", icon: "✎" },
   { id: "speaking", label: "Speaking", icon: "◎" },
+  { id: "mistakes", label: "Mistake tracker", icon: "↺" },
   { id: "profile", label: "Profile", icon: "○" },
 ];
 
@@ -60,6 +62,7 @@ const STUDIO_CONFIG = {
 
 function AppIcon({ name, size = 20 }) {
   const paths = {
+    mistakes: <><path d="M3 11a9 9 0 1 1 3 7M3 4v7h7"/><path d="m10 13 2 2 4-5"/></>,
     profile: <><circle cx="12" cy="8" r="4" /><path d="M4 22v-2a8 8 0 0 1 16 0v2" /></>,
     overview: (
       <>
@@ -1115,6 +1118,7 @@ export default function LinguAIBridgeApp() {
       <div className="app-main">
         <Topbar activeView={activeView} onNavigate={setActiveView} />
         {activeView === 'profile' && <ProfileView />}
+        {activeView === 'mistakes' && <MistakeTracker />}
         {activeView === "overview" && <Overview onNavigate={setActiveView} />}
         {activeView === "listening" && <ListeningWorkspace />}
         {activeView === "reading" && <ReadingWorkspace />}

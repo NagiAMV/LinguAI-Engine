@@ -1,0 +1,2381 @@
+{
+  "test": "practice-listening-13",
+  "part": 2,
+  "audioSha256": "0eecf43e87a949b50b37287943742a1601fe00cb1107604e8bb7a93f92b0dc08",
+  "scope": {
+    "start": 422.58,
+    "end": 690.4
+  },
+  "sourceScope": "All 24 published paragraphs checked against independent narrator and hotel-recording voice references, with five additional long-paragraph tail checks. Previously wholly untimed paragraphs and prefix fragments recovered using isolated recognition: introductory greeting and group description, transition into short breaks, second greeting, package options and initial two-day pricing, weekend description and three-day prefix. All 111 previously untimed spoken source tokens now have positive word clocks; visible Speaker labels and editorial dash remain untimed. Compound words, number-day packages, four-course and full-day, and currency symbols are aligned to combined recognized token durations. The transition sentence is at 612.5, following the narrator instructions, rather than in the earlier 571-582 crop. Existing timed source tokens, transcript wording and all other parts retained. No human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": true,
+  "wordClocksUnchanged": false,
+  "oldTranscriptEndSeconds": 690.4,
+  "removedClocksForPhraseMerges": [],
+  "tailVoiceComparison": [
+    {
+      "paragraph": 2,
+      "index": 21,
+      "speaker": "Hotel recording",
+      "start": 479.02,
+      "end": 490.7,
+      "voiceWindow": [
+        482.7,
+        490.7
+      ],
+      "scores": {
+        "Narrator": 0.24,
+        "Hotel recording": 0.7595
+      },
+      "chosen": "Hotel recording"
+    },
+    {
+      "paragraph": 4,
+      "index": 68,
+      "speaker": "Hotel recording",
+      "start": 497.65,
+      "end": 508.07,
+      "voiceWindow": [
+        500.07,
+        508.07
+      ],
+      "scores": {
+        "Narrator": 0.2236,
+        "Hotel recording": 0.8562
+      },
+      "chosen": "Hotel recording"
+    },
+    {
+      "paragraph": 10,
+      "index": 175,
+      "speaker": "Hotel recording",
+      "start": 541.04,
+      "end": 551.2,
+      "voiceWindow": [
+        543.2,
+        551.2
+      ],
+      "scores": {
+        "Narrator": 0.2822,
+        "Hotel recording": 0.8561
+      },
+      "chosen": "Hotel recording"
+    },
+    {
+      "paragraph": 12,
+      "index": 221,
+      "speaker": "Hotel recording",
+      "start": 560.6,
+      "end": 570.9,
+      "voiceWindow": [
+        562.9,
+        570.9
+      ],
+      "scores": {
+        "Narrator": 0.2305,
+        "Hotel recording": 0.8055
+      },
+      "chosen": "Hotel recording"
+    },
+    {
+      "paragraph": 20,
+      "index": 336,
+      "speaker": "Hotel recording",
+      "start": 656.88,
+      "end": 669.36,
+      "voiceWindow": [
+        661.36,
+        669.36
+      ],
+      "scores": {
+        "Narrator": 0.071,
+        "Hotel recording": 0.567
+      },
+      "chosen": "Hotel recording"
+    }
+  ],
+  "localRecognition": [
+    {
+      "start": 473,
+      "end": 497,
+      "words": [
+        {
+          "word": "Welcome",
+          "start": 474.96,
+          "end": 475.64
+        },
+        {
+          "word": "to",
+          "start": 475.64,
+          "end": 476.12
+        },
+        {
+          "word": "the",
+          "start": 476.12,
+          "end": 476.26
+        },
+        {
+          "word": "Bridge",
+          "start": 476.26,
+          "end": 476.5
+        },
+        {
+          "word": "Hotel",
+          "start": 476.5,
+          "end": 476.92
+        },
+        {
+          "word": "information",
+          "start": 476.92,
+          "end": 477.48
+        },
+        {
+          "word": "line.",
+          "start": 477.48,
+          "end": 478.06
+        },
+        {
+          "word": "The",
+          "start": 479.02,
+          "end": 479.16
+        },
+        {
+          "word": "Bridge",
+          "start": 479.16,
+          "end": 479.38
+        },
+        {
+          "word": "Hotel",
+          "start": 479.38,
+          "end": 479.8
+        },
+        {
+          "word": "is",
+          "start": 479.8,
+          "end": 480.14
+        },
+        {
+          "word": "part",
+          "start": 480.14,
+          "end": 480.38
+        },
+        {
+          "word": "of",
+          "start": 480.38,
+          "end": 480.56
+        },
+        {
+          "word": "the",
+          "start": 480.56,
+          "end": 480.7
+        },
+        {
+          "word": "Compact",
+          "start": 480.7,
+          "end": 481.1
+        },
+        {
+          "word": "Group,",
+          "start": 481.1,
+          "end": 481.56
+        },
+        {
+          "word": "which",
+          "start": 481.92,
+          "end": 482.26
+        },
+        {
+          "word": "is",
+          "start": 482.26,
+          "end": 482.4
+        },
+        {
+          "word": "a",
+          "start": 482.4,
+          "end": 482.54
+        },
+        {
+          "word": "large",
+          "start": 482.54,
+          "end": 482.82
+        },
+        {
+          "word": "association",
+          "start": 482.82,
+          "end": 483.4
+        },
+        {
+          "word": "of",
+          "start": 483.4,
+          "end": 483.84
+        },
+        {
+          "word": "family",
+          "start": 483.84,
+          "end": 484.2
+        },
+        {
+          "word": "-owned",
+          "start": 484.2,
+          "end": 484.48
+        },
+        {
+          "word": "hotels,",
+          "start": 484.48,
+          "end": 485
+        },
+        {
+          "word": "offering",
+          "start": 485.4,
+          "end": 485.74
+        },
+        {
+          "word": "a",
+          "start": 485.74,
+          "end": 485.98
+        },
+        {
+          "word": "warm,",
+          "start": 485.98,
+          "end": 486.32
+        },
+        {
+          "word": "friendly",
+          "start": 486.48,
+          "end": 486.8
+        },
+        {
+          "word": "atmosphere",
+          "start": 486.8,
+          "end": 487.3
+        },
+        {
+          "word": "and",
+          "start": 487.3,
+          "end": 487.96
+        },
+        {
+          "word": "high",
+          "start": 487.96,
+          "end": 488.26
+        },
+        {
+          "word": "-quality",
+          "start": 488.26,
+          "end": 488.62
+        },
+        {
+          "word": "service",
+          "start": 488.62,
+          "end": 489.14
+        },
+        {
+          "word": "at",
+          "start": 489.14,
+          "end": 489.56
+        },
+        {
+          "word": "competitive",
+          "start": 489.56,
+          "end": 490.06
+        },
+        {
+          "word": "prices.",
+          "start": 490.06,
+          "end": 490.7
+        },
+        {
+          "word": "All",
+          "start": 491.56,
+          "end": 491.84
+        },
+        {
+          "word": "of",
+          "start": 491.84,
+          "end": 491.96
+        },
+        {
+          "word": "them",
+          "start": 491.96,
+          "end": 492.12
+        },
+        {
+          "word": "cater",
+          "start": 492.12,
+          "end": 492.36
+        },
+        {
+          "word": "for",
+          "start": 492.36,
+          "end": 492.76
+        },
+        {
+          "word": "a",
+          "start": 492.76,
+          "end": 492.92
+        },
+        {
+          "word": "wide",
+          "start": 492.92,
+          "end": 493.26
+        },
+        {
+          "word": "range",
+          "start": 493.26,
+          "end": 493.6
+        },
+        {
+          "word": "of",
+          "start": 493.6,
+          "end": 493.86
+        },
+        {
+          "word": "people,",
+          "start": 493.86,
+          "end": 494.22
+        },
+        {
+          "word": "from",
+          "start": 494.22,
+          "end": 494.9
+        },
+        {
+          "word": "business",
+          "start": 494.9,
+          "end": 495.3
+        },
+        {
+          "word": "to",
+          "start": 495.3,
+          "end": 495.66
+        },
+        {
+          "word": "leisure",
+          "start": 495.66,
+          "end": 495.9
+        },
+        {
+          "word": "clients.",
+          "start": 495.9,
+          "end": 496.36
+        }
+      ]
+    },
+    {
+      "start": 571,
+      "end": 582,
+      "words": [
+        {
+          "word": "Before",
+          "start": 574.44,
+          "end": 574.96
+        },
+        {
+          "word": "you",
+          "start": 574.96,
+          "end": 575.14
+        },
+        {
+          "word": "hear",
+          "start": 575.14,
+          "end": 575.4
+        },
+        {
+          "word": "the",
+          "start": 575.4,
+          "end": 575.56
+        },
+        {
+          "word": "rest",
+          "start": 575.56,
+          "end": 575.72
+        },
+        {
+          "word": "of",
+          "start": 575.72,
+          "end": 575.9
+        },
+        {
+          "word": "the",
+          "start": 575.9,
+          "end": 576
+        },
+        {
+          "word": "message,",
+          "start": 576,
+          "end": 576.4
+        },
+        {
+          "word": "you",
+          "start": 576.82,
+          "end": 576.84
+        },
+        {
+          "word": "have",
+          "start": 576.84,
+          "end": 577
+        },
+        {
+          "word": "some",
+          "start": 577,
+          "end": 577.22
+        },
+        {
+          "word": "time",
+          "start": 577.22,
+          "end": 577.54
+        },
+        {
+          "word": "to",
+          "start": 577.54,
+          "end": 577.76
+        },
+        {
+          "word": "look",
+          "start": 577.76,
+          "end": 577.86
+        },
+        {
+          "word": "at",
+          "start": 577.86,
+          "end": 578.48
+        },
+        {
+          "word": "questions",
+          "start": 578.48,
+          "end": 578.48
+        },
+        {
+          "word": "16",
+          "start": 578.48,
+          "end": 579.1
+        },
+        {
+          "word": "-20",
+          "start": 579.1,
+          "end": 579.76
+        },
+        {
+          "word": "on",
+          "start": 579.76,
+          "end": 580.3
+        },
+        {
+          "word": "page",
+          "start": 580.3,
+          "end": 580.56
+        },
+        {
+          "word": "5.",
+          "start": 580.56,
+          "end": 581.1
+        }
+      ]
+    },
+    {
+      "start": 611,
+      "end": 644,
+      "words": [
+        {
+          "word": "There",
+          "start": 612.5,
+          "end": 613.18
+        },
+        {
+          "word": "now",
+          "start": 613.18,
+          "end": 613.4
+        },
+        {
+          "word": "follows",
+          "start": 613.4,
+          "end": 613.8
+        },
+        {
+          "word": "information",
+          "start": 613.8,
+          "end": 614.42
+        },
+        {
+          "word": "about",
+          "start": 614.42,
+          "end": 615.3
+        },
+        {
+          "word": "short",
+          "start": 615.3,
+          "end": 615.78
+        },
+        {
+          "word": "break",
+          "start": 615.78,
+          "end": 616.12
+        },
+        {
+          "word": "packages.",
+          "start": 616.12,
+          "end": 616.8
+        },
+        {
+          "word": "Welcome",
+          "start": 620.3,
+          "end": 620.38
+        },
+        {
+          "word": "to",
+          "start": 620.38,
+          "end": 620.74
+        },
+        {
+          "word": "the",
+          "start": 620.74,
+          "end": 620.84
+        },
+        {
+          "word": "Bridge",
+          "start": 620.84,
+          "end": 621.04
+        },
+        {
+          "word": "Hotel",
+          "start": 621.04,
+          "end": 621.44
+        },
+        {
+          "word": "Short",
+          "start": 621.44,
+          "end": 621.88
+        },
+        {
+          "word": "Breaks",
+          "start": 621.88,
+          "end": 622.34
+        },
+        {
+          "word": "information",
+          "start": 622.34,
+          "end": 622.68
+        },
+        {
+          "word": "line.",
+          "start": 622.68,
+          "end": 623.22
+        },
+        {
+          "word": "We",
+          "start": 624.14,
+          "end": 624.38
+        },
+        {
+          "word": "offer",
+          "start": 624.38,
+          "end": 624.56
+        },
+        {
+          "word": "three",
+          "start": 624.56,
+          "end": 624.88
+        },
+        {
+          "word": "packages,",
+          "start": 624.88,
+          "end": 625.4
+        },
+        {
+          "word": "two",
+          "start": 626.08,
+          "end": 626.26
+        },
+        {
+          "word": "day,",
+          "start": 626.26,
+          "end": 626.54
+        },
+        {
+          "word": "three",
+          "start": 626.92,
+          "end": 627.18
+        },
+        {
+          "word": "day",
+          "start": 627.18,
+          "end": 627.46
+        },
+        {
+          "word": "and",
+          "start": 627.46,
+          "end": 627.74
+        },
+        {
+          "word": "five",
+          "start": 627.74,
+          "end": 628.02
+        },
+        {
+          "word": "day.",
+          "start": 628.02,
+          "end": 628.36
+        },
+        {
+          "word": "The",
+          "start": 629.98,
+          "end": 630.22
+        },
+        {
+          "word": "two",
+          "start": 630.22,
+          "end": 630.42
+        },
+        {
+          "word": "day",
+          "start": 630.42,
+          "end": 630.68
+        },
+        {
+          "word": "costs",
+          "start": 630.68,
+          "end": 630.98
+        },
+        {
+          "word": "£75",
+          "start": 630.98,
+          "end": 631.74
+        },
+        {
+          "word": "per",
+          "start": 631.74,
+          "end": 632.42
+        },
+        {
+          "word": "person",
+          "start": 632.42,
+          "end": 632.88
+        },
+        {
+          "word": "per",
+          "start": 632.88,
+          "end": 633.22
+        },
+        {
+          "word": "night",
+          "start": 633.22,
+          "end": 633.5
+        },
+        {
+          "word": "and",
+          "start": 633.5,
+          "end": 634.36
+        },
+        {
+          "word": "includes",
+          "start": 634.36,
+          "end": 634.7
+        },
+        {
+          "word": "full",
+          "start": 634.7,
+          "end": 635.08
+        },
+        {
+          "word": "cooked",
+          "start": 635.08,
+          "end": 635.42
+        },
+        {
+          "word": "breakfast",
+          "start": 635.42,
+          "end": 635.84
+        },
+        {
+          "word": "and",
+          "start": 635.84,
+          "end": 636.4
+        },
+        {
+          "word": "evening",
+          "start": 636.4,
+          "end": 636.7
+        },
+        {
+          "word": "entertainment.",
+          "start": 636.7,
+          "end": 637.2
+        },
+        {
+          "word": "Very",
+          "start": 638.12,
+          "end": 638.3
+        },
+        {
+          "word": "popular",
+          "start": 638.3,
+          "end": 638.64
+        },
+        {
+          "word": "for",
+          "start": 638.64,
+          "end": 638.92
+        },
+        {
+          "word": "weekend",
+          "start": 638.92,
+          "end": 639.26
+        },
+        {
+          "word": "getaways.",
+          "start": 639.26,
+          "end": 639.76
+        },
+        {
+          "word": "The",
+          "start": 641.68,
+          "end": 642.08
+        },
+        {
+          "word": "three",
+          "start": 642.08,
+          "end": 642.3
+        },
+        {
+          "word": "day",
+          "start": 642.3,
+          "end": 642.48
+        },
+        {
+          "word": "break",
+          "start": 642.48,
+          "end": 642.88
+        },
+        {
+          "word": "costs",
+          "start": 642.88,
+          "end": 643.34
+        },
+        {
+          "word": "£60",
+          "start": 643.34,
+          "end": 643.74
+        },
+        {
+          "word": "per",
+          "start": 643.74,
+          "end": 643.98
+        },
+        {
+          "word": "person.",
+          "start": 643.98,
+          "end": 643.98
+        }
+      ]
+    }
+  ],
+  "correctedWordClocks": [],
+  "addedClocks": [
+    {
+      "index": 14,
+      "text": "Welcome",
+      "start": 474.96,
+      "end": 475.64,
+      "granularity": "source-token"
+    },
+    {
+      "index": 15,
+      "text": "to",
+      "start": 475.64,
+      "end": 476.12,
+      "granularity": "source-token"
+    },
+    {
+      "index": 16,
+      "text": "the",
+      "start": 476.12,
+      "end": 476.26,
+      "granularity": "source-token"
+    },
+    {
+      "index": 17,
+      "text": "Bridge",
+      "start": 476.26,
+      "end": 476.5,
+      "granularity": "source-token"
+    },
+    {
+      "index": 18,
+      "text": "Hotel",
+      "start": 476.5,
+      "end": 476.92,
+      "granularity": "source-token"
+    },
+    {
+      "index": 19,
+      "text": "Information",
+      "start": 476.92,
+      "end": 477.48,
+      "granularity": "source-token"
+    },
+    {
+      "index": 20,
+      "text": "Line.",
+      "start": 477.48,
+      "end": 478.06,
+      "granularity": "source-token"
+    },
+    {
+      "index": 22,
+      "text": "The",
+      "start": 479.02,
+      "end": 479.16,
+      "granularity": "source-token"
+    },
+    {
+      "index": 23,
+      "text": "Bridge",
+      "start": 479.16,
+      "end": 479.38,
+      "granularity": "source-token"
+    },
+    {
+      "index": 24,
+      "text": "Hotel",
+      "start": 479.38,
+      "end": 479.8,
+      "granularity": "source-token"
+    },
+    {
+      "index": 25,
+      "text": "is",
+      "start": 479.8,
+      "end": 480.14,
+      "granularity": "source-token"
+    },
+    {
+      "index": 26,
+      "text": "part",
+      "start": 480.14,
+      "end": 480.38,
+      "granularity": "source-token"
+    },
+    {
+      "index": 27,
+      "text": "of",
+      "start": 480.38,
+      "end": 480.56,
+      "granularity": "source-token"
+    },
+    {
+      "index": 28,
+      "text": "the",
+      "start": 480.56,
+      "end": 480.7,
+      "granularity": "source-token"
+    },
+    {
+      "index": 29,
+      "text": "Compact",
+      "start": 480.7,
+      "end": 481.1,
+      "granularity": "source-token"
+    },
+    {
+      "index": 30,
+      "text": "Group,",
+      "start": 481.1,
+      "end": 481.56,
+      "granularity": "source-token"
+    },
+    {
+      "index": 31,
+      "text": "which",
+      "start": 481.92,
+      "end": 482.26,
+      "granularity": "source-token"
+    },
+    {
+      "index": 32,
+      "text": "is",
+      "start": 482.26,
+      "end": 482.4,
+      "granularity": "source-token"
+    },
+    {
+      "index": 33,
+      "text": "a",
+      "start": 482.4,
+      "end": 482.54,
+      "granularity": "source-token"
+    },
+    {
+      "index": 34,
+      "text": "large",
+      "start": 482.54,
+      "end": 482.82,
+      "granularity": "source-token"
+    },
+    {
+      "index": 35,
+      "text": "association",
+      "start": 482.82,
+      "end": 483.4,
+      "granularity": "source-token"
+    },
+    {
+      "index": 36,
+      "text": "of",
+      "start": 483.4,
+      "end": 483.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 37,
+      "text": "family-owned",
+      "start": 483.84,
+      "end": 484.48,
+      "granularity": "source-token"
+    },
+    {
+      "index": 38,
+      "text": "hotels",
+      "start": 484.48,
+      "end": 485,
+      "granularity": "source-token"
+    },
+    {
+      "index": 39,
+      "text": "offering",
+      "start": 485.4,
+      "end": 485.74,
+      "granularity": "source-token"
+    },
+    {
+      "index": 40,
+      "text": "a",
+      "start": 485.74,
+      "end": 485.98,
+      "granularity": "source-token"
+    },
+    {
+      "index": 41,
+      "text": "warm",
+      "start": 485.98,
+      "end": 486.32,
+      "granularity": "source-token"
+    },
+    {
+      "index": 42,
+      "text": "friendly",
+      "start": 486.48,
+      "end": 486.8,
+      "granularity": "source-token"
+    },
+    {
+      "index": 43,
+      "text": "atmosphere",
+      "start": 486.8,
+      "end": 487.3,
+      "granularity": "source-token"
+    },
+    {
+      "index": 44,
+      "text": "and",
+      "start": 487.3,
+      "end": 487.96,
+      "granularity": "source-token"
+    },
+    {
+      "index": 45,
+      "text": "high",
+      "start": 487.96,
+      "end": 488.26,
+      "granularity": "source-token"
+    },
+    {
+      "index": 46,
+      "text": "quality",
+      "start": 488.26,
+      "end": 488.62,
+      "granularity": "source-token"
+    },
+    {
+      "index": 47,
+      "text": "service",
+      "start": 488.62,
+      "end": 489.14,
+      "granularity": "source-token"
+    },
+    {
+      "index": 48,
+      "text": "at",
+      "start": 489.14,
+      "end": 489.56,
+      "granularity": "source-token"
+    },
+    {
+      "index": 49,
+      "text": "competitive",
+      "start": 489.56,
+      "end": 490.06,
+      "granularity": "source-token"
+    },
+    {
+      "index": 50,
+      "text": "prices.",
+      "start": 490.06,
+      "end": 490.7,
+      "granularity": "source-token"
+    },
+    {
+      "index": 52,
+      "text": "All",
+      "start": 491.56,
+      "end": 491.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 53,
+      "text": "of",
+      "start": 491.84,
+      "end": 491.96,
+      "granularity": "source-token"
+    },
+    {
+      "index": 54,
+      "text": "them",
+      "start": 491.96,
+      "end": 492.12,
+      "granularity": "source-token"
+    },
+    {
+      "index": 55,
+      "text": "cater",
+      "start": 492.12,
+      "end": 492.36,
+      "granularity": "source-token"
+    },
+    {
+      "index": 56,
+      "text": "for",
+      "start": 492.36,
+      "end": 492.76,
+      "granularity": "source-token"
+    },
+    {
+      "index": 57,
+      "text": "a",
+      "start": 492.76,
+      "end": 492.92,
+      "granularity": "source-token"
+    },
+    {
+      "index": 58,
+      "text": "wide",
+      "start": 492.92,
+      "end": 493.26,
+      "granularity": "source-token"
+    },
+    {
+      "index": 59,
+      "text": "range",
+      "start": 493.26,
+      "end": 493.6,
+      "granularity": "source-token"
+    },
+    {
+      "index": 60,
+      "text": "of",
+      "start": 493.6,
+      "end": 493.86,
+      "granularity": "source-token"
+    },
+    {
+      "index": 61,
+      "text": "people",
+      "start": 493.86,
+      "end": 494.22,
+      "granularity": "source-token"
+    },
+    {
+      "index": 63,
+      "text": "from",
+      "start": 494.22,
+      "end": 494.9,
+      "granularity": "source-token"
+    },
+    {
+      "index": 64,
+      "text": "business",
+      "start": 494.9,
+      "end": 495.3,
+      "granularity": "source-token"
+    },
+    {
+      "index": 65,
+      "text": "to",
+      "start": 495.3,
+      "end": 495.66,
+      "granularity": "source-token"
+    },
+    {
+      "index": 66,
+      "text": "leisure",
+      "start": 495.66,
+      "end": 495.9,
+      "granularity": "source-token"
+    },
+    {
+      "index": 67,
+      "text": "clients.",
+      "start": 495.9,
+      "end": 496.36,
+      "granularity": "source-token"
+    },
+    {
+      "index": 123,
+      "text": "tea-making",
+      "start": 520.58,
+      "end": 521.08,
+      "granularity": "source-token"
+    },
+    {
+      "index": 141,
+      "text": "open-air",
+      "start": 527.37,
+      "end": 527.85,
+      "granularity": "source-token"
+    },
+    {
+      "index": 171,
+      "text": "Non-resident",
+      "start": 538.03,
+      "end": 538.41,
+      "granularity": "source-token"
+    },
+    {
+      "index": 185,
+      "text": "non-residents,",
+      "start": 544.34,
+      "end": 545.04,
+      "granularity": "source-token"
+    },
+    {
+      "index": 251,
+      "text": "There",
+      "start": 612.5,
+      "end": 613.18,
+      "granularity": "source-token"
+    },
+    {
+      "index": 252,
+      "text": "now",
+      "start": 613.18,
+      "end": 613.4,
+      "granularity": "source-token"
+    },
+    {
+      "index": 253,
+      "text": "follows",
+      "start": 613.4,
+      "end": 613.8,
+      "granularity": "source-token"
+    },
+    {
+      "index": 254,
+      "text": "information",
+      "start": 613.8,
+      "end": 614.42,
+      "granularity": "source-token"
+    },
+    {
+      "index": 255,
+      "text": "about",
+      "start": 614.42,
+      "end": 615.3,
+      "granularity": "source-token"
+    },
+    {
+      "index": 256,
+      "text": "short",
+      "start": 615.3,
+      "end": 615.78,
+      "granularity": "source-token"
+    },
+    {
+      "index": 257,
+      "text": "break",
+      "start": 615.78,
+      "end": 616.12,
+      "granularity": "source-token"
+    },
+    {
+      "index": 258,
+      "text": "packages.",
+      "start": 616.12,
+      "end": 616.8,
+      "granularity": "source-token"
+    },
+    {
+      "index": 260,
+      "text": "Welcome",
+      "start": 620.3,
+      "end": 620.38,
+      "granularity": "source-token"
+    },
+    {
+      "index": 261,
+      "text": "to",
+      "start": 620.38,
+      "end": 620.74,
+      "granularity": "source-token"
+    },
+    {
+      "index": 262,
+      "text": "the",
+      "start": 620.74,
+      "end": 620.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 263,
+      "text": "Bridge",
+      "start": 620.84,
+      "end": 621.04,
+      "granularity": "source-token"
+    },
+    {
+      "index": 264,
+      "text": "Hotel",
+      "start": 621.04,
+      "end": 621.44,
+      "granularity": "source-token"
+    },
+    {
+      "index": 265,
+      "text": "Short",
+      "start": 621.44,
+      "end": 621.88,
+      "granularity": "source-token"
+    },
+    {
+      "index": 266,
+      "text": "Breaks",
+      "start": 621.88,
+      "end": 622.34,
+      "granularity": "source-token"
+    },
+    {
+      "index": 267,
+      "text": "Information",
+      "start": 622.34,
+      "end": 622.68,
+      "granularity": "source-token"
+    },
+    {
+      "index": 268,
+      "text": "Line.",
+      "start": 622.68,
+      "end": 623.22,
+      "granularity": "source-token"
+    },
+    {
+      "index": 270,
+      "text": "We",
+      "start": 624.14,
+      "end": 624.38,
+      "granularity": "source-token"
+    },
+    {
+      "index": 271,
+      "text": "offer",
+      "start": 624.38,
+      "end": 624.56,
+      "granularity": "source-token"
+    },
+    {
+      "index": 272,
+      "text": "three",
+      "start": 624.56,
+      "end": 624.88,
+      "granularity": "source-token"
+    },
+    {
+      "index": 273,
+      "text": "packages:",
+      "start": 624.88,
+      "end": 625.4,
+      "granularity": "source-token"
+    },
+    {
+      "index": 274,
+      "text": "2-day,",
+      "start": 626.08,
+      "end": 626.54,
+      "granularity": "source-token"
+    },
+    {
+      "index": 275,
+      "text": "3-day",
+      "start": 626.92,
+      "end": 627.46,
+      "granularity": "source-token"
+    },
+    {
+      "index": 276,
+      "text": "and",
+      "start": 627.46,
+      "end": 627.74,
+      "granularity": "source-token"
+    },
+    {
+      "index": 277,
+      "text": "5-day.",
+      "start": 627.74,
+      "end": 628.36,
+      "granularity": "source-token"
+    },
+    {
+      "index": 279,
+      "text": "The",
+      "start": 629.98,
+      "end": 630.22,
+      "granularity": "source-token"
+    },
+    {
+      "index": 280,
+      "text": "2-day",
+      "start": 630.22,
+      "end": 630.68,
+      "granularity": "source-token"
+    },
+    {
+      "index": 281,
+      "text": "costs",
+      "start": 630.68,
+      "end": 630.98,
+      "granularity": "source-token"
+    },
+    {
+      "index": 282,
+      "text": "£75",
+      "start": 630.98,
+      "end": 631.74,
+      "granularity": "source-token"
+    },
+    {
+      "index": 283,
+      "text": "per",
+      "start": 631.74,
+      "end": 632.42,
+      "granularity": "source-token"
+    },
+    {
+      "index": 284,
+      "text": "person",
+      "start": 632.42,
+      "end": 632.88,
+      "granularity": "source-token"
+    },
+    {
+      "index": 285,
+      "text": "per",
+      "start": 632.88,
+      "end": 633.22,
+      "granularity": "source-token"
+    },
+    {
+      "index": 286,
+      "text": "night",
+      "start": 633.22,
+      "end": 633.5,
+      "granularity": "source-token"
+    },
+    {
+      "index": 287,
+      "text": "and",
+      "start": 633.5,
+      "end": 634.36,
+      "granularity": "source-token"
+    },
+    {
+      "index": 288,
+      "text": "includes",
+      "start": 634.36,
+      "end": 634.7,
+      "granularity": "source-token"
+    },
+    {
+      "index": 289,
+      "text": "full",
+      "start": 634.7,
+      "end": 635.08,
+      "granularity": "source-token"
+    },
+    {
+      "index": 290,
+      "text": "cooked",
+      "start": 635.08,
+      "end": 635.42,
+      "granularity": "source-token"
+    },
+    {
+      "index": 291,
+      "text": "breakfast",
+      "start": 635.42,
+      "end": 635.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 292,
+      "text": "and",
+      "start": 635.84,
+      "end": 636.4,
+      "granularity": "source-token"
+    },
+    {
+      "index": 293,
+      "text": "evening",
+      "start": 636.4,
+      "end": 636.7,
+      "granularity": "source-token"
+    },
+    {
+      "index": 294,
+      "text": "entertainment.",
+      "start": 636.7,
+      "end": 637.2,
+      "granularity": "source-token"
+    },
+    {
+      "index": 296,
+      "text": "Very",
+      "start": 638.12,
+      "end": 638.3,
+      "granularity": "source-token"
+    },
+    {
+      "index": 297,
+      "text": "popular",
+      "start": 638.3,
+      "end": 638.64,
+      "granularity": "source-token"
+    },
+    {
+      "index": 298,
+      "text": "for",
+      "start": 638.64,
+      "end": 638.92,
+      "granularity": "source-token"
+    },
+    {
+      "index": 299,
+      "text": "weekend",
+      "start": 638.92,
+      "end": 639.26,
+      "granularity": "source-token"
+    },
+    {
+      "index": 300,
+      "text": "getaways.",
+      "start": 639.26,
+      "end": 639.76,
+      "granularity": "source-token"
+    },
+    {
+      "index": 302,
+      "text": "The",
+      "start": 641.68,
+      "end": 642.08,
+      "granularity": "source-token"
+    },
+    {
+      "index": 303,
+      "text": "3-day",
+      "start": 642.08,
+      "end": 642.48,
+      "granularity": "source-token"
+    },
+    {
+      "index": 304,
+      "text": "break",
+      "start": 642.48,
+      "end": 642.88,
+      "granularity": "source-token"
+    },
+    {
+      "index": 318,
+      "text": "2-day",
+      "start": 647.19,
+      "end": 647.53,
+      "granularity": "source-token"
+    },
+    {
+      "index": 322,
+      "text": "4-course",
+      "start": 649.07,
+      "end": 649.73,
+      "granularity": "source-token"
+    },
+    {
+      "index": 338,
+      "text": "5-day",
+      "start": 657.14,
+      "end": 657.54,
+      "granularity": "source-token"
+    },
+    {
+      "index": 353,
+      "text": "2-",
+      "start": 662.68,
+      "end": 662.96,
+      "granularity": "source-token"
+    },
+    {
+      "index": 354,
+      "text": "and",
+      "start": 662.96,
+      "end": 663.24,
+      "granularity": "source-token"
+    },
+    {
+      "index": 355,
+      "text": "3-day",
+      "start": 663.24,
+      "end": 663.7,
+      "granularity": "source-token"
+    },
+    {
+      "index": 366,
+      "text": "full-day",
+      "start": 667.74,
+      "end": 668.18,
+      "granularity": "source-token"
+    }
+  ],
+  "annotationsUnchanged": true,
+  "wordClockCount": 394,
+  "wordClocksSha256": "3bca37a18434d52173be14c138b6ffe74aa882268435ce6df9c2f27fb39db040",
+  "tokenCount": 419,
+  "tokensSha256": "cb614734683858e15e37392b1e7e0a5c30f07e743695051f67be2132f8b3f04a",
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          422.58,
+          426.52
+        ],
+        [
+          467.85,
+          471.79
+        ],
+        [
+          606.16,
+          609.64
+        ]
+      ],
+      "Hotel recording": [
+        [
+          497.65,
+          508.07
+        ],
+        [
+          541.04,
+          551.2
+        ],
+        [
+          677.09,
+          685.69
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          422.58,
+          426.52
+        ],
+        "scores": {
+          "Narrator": 0.7837,
+          "Hotel recording": 0.2334
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          467.85,
+          471.79
+        ],
+        "scores": {
+          "Narrator": 0.8859,
+          "Hotel recording": 0.2161
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          606.16,
+          609.64
+        ],
+        "scores": {
+          "Narrator": 0.8503,
+          "Hotel recording": 0.2503
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Hotel recording",
+        "window": [
+          497.65,
+          508.07
+        ],
+        "scores": {
+          "Narrator": 0.229,
+          "Hotel recording": 0.671
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "label": "Hotel recording",
+        "window": [
+          541.04,
+          551.2
+        ],
+        "scores": {
+          "Narrator": 0.278,
+          "Hotel recording": 0.6596
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "label": "Hotel recording",
+        "window": [
+          677.09,
+          685.69
+        ],
+        "scores": {
+          "Narrator": 0.0914,
+          "Hotel recording": 0.294
+        },
+        "chosen": "Hotel recording"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 422.58,
+        "end": 426.52,
+        "voiceWindow": [
+          422.58,
+          426.52
+        ],
+        "scores": {
+          "Narrator": 0.9024,
+          "Hotel recording": 0.2334
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 13,
+        "speaker": "Hotel recording",
+        "start": 474.96,
+        "end": 478.06,
+        "voiceWindow": [
+          474.96,
+          478.06
+        ],
+        "scores": {
+          "Narrator": 0.2349,
+          "Hotel recording": 0.5525
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 2,
+        "index": 21,
+        "speaker": "Hotel recording",
+        "start": 479.02,
+        "end": 490.7,
+        "voiceWindow": [
+          479.02,
+          489.02
+        ],
+        "scores": {
+          "Narrator": 0.265,
+          "Hotel recording": 0.7662
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 3,
+        "index": 51,
+        "speaker": "Hotel recording",
+        "start": 491.56,
+        "end": 496.36,
+        "voiceWindow": [
+          491.56,
+          496.36
+        ],
+        "scores": {
+          "Narrator": 0.3676,
+          "Hotel recording": 0.7068
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 4,
+        "index": 68,
+        "speaker": "Hotel recording",
+        "start": 497.65,
+        "end": 508.07,
+        "voiceWindow": [
+          497.65,
+          507.65
+        ],
+        "scores": {
+          "Narrator": 0.2336,
+          "Hotel recording": 0.8642
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 5,
+        "index": 97,
+        "speaker": "Hotel recording",
+        "start": 509.1,
+        "end": 515.74,
+        "voiceWindow": [
+          509.1,
+          515.74
+        ],
+        "scores": {
+          "Narrator": 0.2562,
+          "Hotel recording": 0.808
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 6,
+        "index": 112,
+        "speaker": "Hotel recording",
+        "start": 516.66,
+        "end": 521.62,
+        "voiceWindow": [
+          516.66,
+          521.62
+        ],
+        "scores": {
+          "Narrator": 0.2307,
+          "Hotel recording": 0.7157
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 7,
+        "index": 125,
+        "speaker": "Hotel recording",
+        "start": 522.67,
+        "end": 530.01,
+        "voiceWindow": [
+          522.67,
+          530.01
+        ],
+        "scores": {
+          "Narrator": 0.2911,
+          "Hotel recording": 0.8348
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 8,
+        "index": 148,
+        "speaker": "Hotel recording",
+        "start": 530.87,
+        "end": 537.09,
+        "voiceWindow": [
+          530.87,
+          537.09
+        ],
+        "scores": {
+          "Narrator": 0.2415,
+          "Hotel recording": 0.8335
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 9,
+        "index": 170,
+        "speaker": "Hotel recording",
+        "start": 538.03,
+        "end": 539.53,
+        "voiceWindow": [
+          538.03,
+          539.53
+        ],
+        "scores": {
+          "Narrator": 0.2578,
+          "Hotel recording": 0.6064
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 10,
+        "index": 175,
+        "speaker": "Hotel recording",
+        "start": 541.04,
+        "end": 551.2,
+        "voiceWindow": [
+          541.04,
+          551.04
+        ],
+        "scores": {
+          "Narrator": 0.2745,
+          "Hotel recording": 0.8626
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 11,
+        "index": 203,
+        "speaker": "Hotel recording",
+        "start": 552.17,
+        "end": 559.65,
+        "voiceWindow": [
+          552.17,
+          559.65
+        ],
+        "scores": {
+          "Narrator": 0.2389,
+          "Hotel recording": 0.7789
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 12,
+        "index": 221,
+        "speaker": "Hotel recording",
+        "start": 560.6,
+        "end": 570.9,
+        "voiceWindow": [
+          560.6,
+          570.6
+        ],
+        "scores": {
+          "Narrator": 0.2158,
+          "Hotel recording": 0.8174
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 13,
+        "index": 250,
+        "speaker": "Hotel recording",
+        "start": 612.5,
+        "end": 616.8,
+        "voiceWindow": [
+          612.5,
+          616.8
+        ],
+        "scores": {
+          "Narrator": 0.1393,
+          "Hotel recording": 0.7635
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 14,
+        "index": 259,
+        "speaker": "Hotel recording",
+        "start": 620.3,
+        "end": 623.22,
+        "voiceWindow": [
+          620.3,
+          623.22
+        ],
+        "scores": {
+          "Narrator": 0.0333,
+          "Hotel recording": 0.5785
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 15,
+        "index": 269,
+        "speaker": "Hotel recording",
+        "start": 624.14,
+        "end": 628.36,
+        "voiceWindow": [
+          624.14,
+          628.36
+        ],
+        "scores": {
+          "Narrator": 0.0918,
+          "Hotel recording": 0.4846
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 16,
+        "index": 278,
+        "speaker": "Hotel recording",
+        "start": 629.98,
+        "end": 637.2,
+        "voiceWindow": [
+          629.98,
+          637.2
+        ],
+        "scores": {
+          "Narrator": 0.1284,
+          "Hotel recording": 0.5362
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 17,
+        "index": 295,
+        "speaker": "Hotel recording",
+        "start": 638.12,
+        "end": 639.76,
+        "voiceWindow": [
+          638.12,
+          639.76
+        ],
+        "scores": {
+          "Narrator": 0.0675,
+          "Hotel recording": 0.3656
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 18,
+        "index": 301,
+        "speaker": "Hotel recording",
+        "start": 641.68,
+        "end": 650.07,
+        "voiceWindow": [
+          641.68,
+          650.07
+        ],
+        "scores": {
+          "Narrator": 0.0674,
+          "Hotel recording": 0.5889
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 19,
+        "index": 324,
+        "speaker": "Hotel recording",
+        "start": 651.1,
+        "end": 654.52,
+        "voiceWindow": [
+          651.1,
+          654.52
+        ],
+        "scores": {
+          "Narrator": 0.0608,
+          "Hotel recording": 0.4391
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 20,
+        "index": 336,
+        "speaker": "Hotel recording",
+        "start": 656.88,
+        "end": 669.36,
+        "voiceWindow": [
+          656.88,
+          666.88
+        ],
+        "scores": {
+          "Narrator": 0.0712,
+          "Hotel recording": 0.5462
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 21,
+        "index": 372,
+        "speaker": "Hotel recording",
+        "start": 670.41,
+        "end": 674.99,
+        "voiceWindow": [
+          670.41,
+          674.99
+        ],
+        "scores": {
+          "Narrator": 0.0881,
+          "Hotel recording": 0.6123
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 22,
+        "index": 386,
+        "speaker": "Hotel recording",
+        "start": 677.09,
+        "end": 685.69,
+        "voiceWindow": [
+          677.09,
+          685.69
+        ],
+        "scores": {
+          "Narrator": 0.0914,
+          "Hotel recording": 0.6526
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 23,
+        "index": 409,
+        "speaker": "Hotel recording",
+        "start": 687.82,
+        "end": 690.4,
+        "voiceWindow": [
+          687.82,
+          690.4
+        ],
+        "scores": {
+          "Narrator": -0.0133,
+          "Hotel recording": 0.5673
+        },
+        "chosen": "Hotel recording"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": [
+      {
+        "paragraph": 2,
+        "index": 21,
+        "speaker": "Hotel recording",
+        "start": 479.02,
+        "end": 490.7,
+        "voiceWindow": [
+          482.7,
+          490.7
+        ],
+        "scores": {
+          "Narrator": 0.24,
+          "Hotel recording": 0.7595
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 4,
+        "index": 68,
+        "speaker": "Hotel recording",
+        "start": 497.65,
+        "end": 508.07,
+        "voiceWindow": [
+          500.07,
+          508.07
+        ],
+        "scores": {
+          "Narrator": 0.2236,
+          "Hotel recording": 0.8562
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 10,
+        "index": 175,
+        "speaker": "Hotel recording",
+        "start": 541.04,
+        "end": 551.2,
+        "voiceWindow": [
+          543.2,
+          551.2
+        ],
+        "scores": {
+          "Narrator": 0.2822,
+          "Hotel recording": 0.8561
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 12,
+        "index": 221,
+        "speaker": "Hotel recording",
+        "start": 560.6,
+        "end": 570.9,
+        "voiceWindow": [
+          562.9,
+          570.9
+        ],
+        "scores": {
+          "Narrator": 0.2305,
+          "Hotel recording": 0.8055
+        },
+        "chosen": "Hotel recording"
+      },
+      {
+        "paragraph": 20,
+        "index": 336,
+        "speaker": "Hotel recording",
+        "start": 656.88,
+        "end": 669.36,
+        "voiceWindow": [
+          661.36,
+          669.36
+        ],
+        "scores": {
+          "Narrator": 0.071,
+          "Hotel recording": 0.567
+        },
+        "chosen": "Hotel recording"
+      }
+    ]
+  },
+  "renderedGroups": [
+    {
+      "paragraph": 0,
+      "speaker": "Narrator",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 0,
+      "speaker": "Narrator",
+      "text": " You will hear a recorded message giving information about an English hotel."
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Hotel recording",
+      "text": " Welcome to the Bridge Hotel Information Line."
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Hotel recording",
+      "text": " The Bridge Hotel is part of the Compact Group, which is a large association of family-owned hotels offering a warm friendly atmosphere and high quality service at competitive prices."
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Hotel recording",
+      "text": " All of them cater for a wide range of people – from business to leisure clients."
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Hotel recording",
+      "text": " Set in a quiet residential area on the attractive outskirts of Belford, about three miles from the city centre, the Bridge Hotel is a popular choice for conferences."
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Hotel recording",
+      "text": " After recent refurbishment and expansion, it now has 25 double rooms and 20 singles."
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Hotel recording",
+      "text": " All 45 are en suite with TV and coffee- and tea-making facilities."
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Hotel recording",
+      "text": " The Bridge Hotel is set in three and a half hectares of grounds with an open-air swimming pool and four tennis courts."
+    },
+    {
+      "paragraph": 8,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 8,
+      "speaker": "Hotel recording",
+      "text": " There is also a newly opened gym with fitness suite, which is considered one of the best equipped in the area."
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Hotel recording",
+      "text": " Non-resident membership is available."
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Hotel recording",
+      "text": " We have a fully licensed restaurant for residents and non-residents, which provides a wide range of dishes with a particular focus on dishes from around the world."
+    },
+    {
+      "paragraph": 11,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 11,
+      "speaker": "Hotel recording",
+      "text": " For the discerning business customer, we have designated business rooms with phone links allowing full internet access."
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Hotel recording",
+      "text": " Our conference facilities cater for up to 200 delegates and we are able to offer transport to guests to and from Birmingham Airport at a small extra cost."
+    },
+    {
+      "paragraph": 13,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 13,
+      "speaker": "Hotel recording",
+      "text": " There now follows information about short break packages."
+    },
+    {
+      "paragraph": 14,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 14,
+      "speaker": "Hotel recording",
+      "text": " Welcome to the Bridge Hotel Short Breaks Information Line."
+    },
+    {
+      "paragraph": 15,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 15,
+      "speaker": "Hotel recording",
+      "text": " We offer three packages: 2-day, 3-day and 5-day."
+    },
+    {
+      "paragraph": 16,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 16,
+      "speaker": "Hotel recording",
+      "text": " The 2-day costs £75 per person per night and includes full cooked breakfast and evening entertainment."
+    },
+    {
+      "paragraph": 17,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 17,
+      "speaker": "Hotel recording",
+      "text": " Very popular for weekend getaways."
+    },
+    {
+      "paragraph": 18,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 18,
+      "speaker": "Hotel recording",
+      "text": " The 3-day break costs £60 per person per night and in addition to offers for the 2-day break, includes one 4-course dinner."
+    },
+    {
+      "paragraph": 19,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 19,
+      "speaker": "Hotel recording",
+      "text": " This allows guests to enjoy the full range of hotel facilities."
+    },
+    {
+      "paragraph": 20,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 20,
+      "speaker": "Hotel recording",
+      "text": " The 5-day break costs £52 per person per night and, in addition to offers from the 2- and 3-day breaks, includes free beauty therapy on two days and a full-day pass to a golf club."
+    },
+    {
+      "paragraph": 21,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 21,
+      "speaker": "Hotel recording",
+      "text": " This package is particularly popular with couples who want a completely relaxing break."
+    },
+    {
+      "paragraph": 22,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 22,
+      "speaker": "Hotel recording",
+      "text": " If you would like more information about these special packages, call extension 3469 to speak to our Customer Service Manager, John Martin."
+    },
+    {
+      "paragraph": 23,
+      "speaker": "Hotel recording",
+      "text": "Speaker:"
+    },
+    {
+      "paragraph": 23,
+      "speaker": "Hotel recording",
+      "text": " Thank you for calling the Bridge Hotel Information Line."
+    }
+  ],
+  "annotations": [],
+  "otherPartsSha256": "e94c734f13993fa5059e37d69e92cd17c3867d666d83f5ff5e30995b0b6fac03"
+}
