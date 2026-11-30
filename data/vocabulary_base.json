@@ -6938,5 +6938,56 @@
     "translationSources": {
       "ru": "MyMemory"
     }
+  },
+  {
+    "word": "discreet",
+    "translations": {
+      "ru": "ненавязчивой."
+    },
+    "status": "learning",
+    "translationSources": {
+      "ru": "MyMemory"
+    },
+    "definition": "Respectful of privacy or secrecy; exercising caution in order to avoid causing embarrassment; quiet; diplomatic.",
+    "transcription": "/dɪˈskɹiːt/",
+    "grammar": {
+      "part_of_speech": "adjective"
+    },
+    "meanings": [
+      {
+        "partOfSpeech": "adjective",
+        "definitions": [
+          {
+            "definition": "Respectful of privacy or secrecy; exercising caution in order to avoid causing embarrassment; quiet; diplomatic.",
+            "example": "John just doesn't understand that laughing at Mary all day is not very discreet."
+          },
+          {
+            "definition": "Not drawing attention, anger or challenge; inconspicuous.",
+            "example": ""
+          }
+        ]
+      }
+    ],
+    "examples": ["John just doesn't understand that laughing at Mary all day is not very discreet."],
+    "synonyms": [],
+    "antonyms": [],
+    "dictionarySource": {
+      "provider": "Free Dictionary API",
+      "urls": ["https://en.wiktionary.org/wiki/discreet"],
+      "license": {
+        "name": "CC BY-SA 3.0",
+        "url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    }
+  },
+  {
+    "word": "century",
+    "translations": {
+      "ru": "век"
+    },
+    "status": "learning",
+    "translationSources": {
+      "ru": "MyMemory"
+    }
   }
 ]

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from 'react';
+import { observeAudioPosition } from './audio-position.mjs';
 
 function clock(time) { const seconds=Math.max(0,Math.floor(time||0));return `${Math.floor(seconds/60)}:${String(seconds%60).padStart(2,'0')}`; }
 export default function AudioRecording({ part, position=0, onPosition, sourceUrl, locked=false, fullTest=false, precise=false, seekRequest=null, examMode=false }) {
@@ -16,9 +17,7 @@ export default function AudioRecording({ part, position=0, onPosition, sourceUrl
  },[seekRequest,sourceIndex,locked,onPosition,examMode]);
  useEffect(()=>{
   const player=audio.current;if(!precise||!player||!onPosition)return;
-  let timer;const stop=()=>clearInterval(timer),start=()=>{stop();timer=setInterval(()=>onPosition(player.currentTime),80);};
-  player.addEventListener('playing',start);player.addEventListener('pause',stop);player.addEventListener('ended',stop);
-  return()=>{stop();player.removeEventListener('playing',start);player.removeEventListener('pause',stop);player.removeEventListener('ended',stop);};
+  return observeAudioPosition(player,onPosition,{requestFrame:callback=>requestAnimationFrame(callback),cancelFrame:id=>cancelAnimationFrame(id)});
  },[precise,onPosition,sourceIndex]);
  useEffect(()=>{if(locked)audio.current?.pause();},[locked]);
  if(!urls.length)return <p className="exam-audio-state" role="status">No recording was supplied for this test yet.</p>;
