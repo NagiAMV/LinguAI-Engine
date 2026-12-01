@@ -1,0 +1,1935 @@
+{
+  "test": "practice-listening-16",
+  "part": 2,
+  "audioSha256": "4bc91355ab888256f21f0cf941cb9d36fa102b9b90b9ca65e795eea6093c3965",
+  "scope": {
+    "start": 330.7,
+    "end": 694.42
+  },
+  "sourceScope": "All 50 published speech paragraphs checked throughout in 53 bounded acoustic windows against narrator and office manager references, with six leave-one-out controls. The manager and narrator share paragraph 31 (zero-based 30), split at Before you hear the rest. Seven new word or phrase spans recover seven of eight untimed source tokens: questions, page number 3, Okay, non-confidential, a shared at questions cue, emphasizes and section number 2. Three existing boundaries corrected: at shortened to make room for questions, on begins after the preceding gap, and Let begins after a pause. Non-confidential and emphasizes use cropped recognition clamped to unchanged neighbouring boundaries by at most 70 ms. Questions in the second instruction has zero recognizer duration, so a shared phrase cue is used. Duplicated source let before Let is not confirmed as a second utterance and is retained untimed. All wording, annotations and other parts retained. No human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "alignmentLimitations": [
+    {
+      "index": 72,
+      "word": "let",
+      "reason": "Source repeats let at the paragraph boundary (let Let); cropped recognition contains one let at 406.32, assigned to the second already-clocked Let. Duplicate retained untimed."
+    }
+  ],
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": true,
+  "wordClocksUnchanged": false,
+  "oldTranscriptEndSeconds": 694.42,
+  "removedClocksForPhraseMerges": [
+    {
+      "index": 475,
+      "text": "at",
+      "start": "544.89",
+      "end": "545.45"
+    }
+  ],
+  "tailVoiceComparison": [],
+  "localRecognition": [
+    {
+      "start": 336,
+      "end": 344,
+      "words": [
+        {
+          "word": "First",
+          "start": 337.4,
+          "end": 338
+        },
+        {
+          "word": "you",
+          "start": 338,
+          "end": 338.26
+        },
+        {
+          "word": "have",
+          "start": 338.26,
+          "end": 338.4
+        },
+        {
+          "word": "some",
+          "start": 338.4,
+          "end": 338.62
+        },
+        {
+          "word": "time",
+          "start": 338.62,
+          "end": 338.96
+        },
+        {
+          "word": "to",
+          "start": 338.96,
+          "end": 339.22
+        },
+        {
+          "word": "look",
+          "start": 339.22,
+          "end": 339.32
+        },
+        {
+          "word": "at",
+          "start": 339.32,
+          "end": 339.5
+        },
+        {
+          "word": "questions",
+          "start": 339.5,
+          "end": 339.88
+        },
+        {
+          "word": "11",
+          "start": 339.88,
+          "end": 340.26
+        },
+        {
+          "word": "to",
+          "start": 340.26,
+          "end": 340.56
+        },
+        {
+          "word": "16,",
+          "start": 340.56,
+          "end": 341.16
+        },
+        {
+          "word": "on",
+          "start": 341.68,
+          "end": 341.94
+        },
+        {
+          "word": "page",
+          "start": 341.94,
+          "end": 342.24
+        },
+        {
+          "word": "3.",
+          "start": 342.24,
+          "end": 342.84
+        }
+      ]
+    },
+    {
+      "start": 403,
+      "end": 409,
+      "words": [
+        {
+          "word": "that",
+          "start": 403,
+          "end": 403.16
+        },
+        {
+          "word": "you",
+          "start": 403.16,
+          "end": 403.34
+        },
+        {
+          "word": "know",
+          "start": 403.34,
+          "end": 403.52
+        },
+        {
+          "word": "what",
+          "start": 403.52,
+          "end": 403.7
+        },
+        {
+          "word": "the",
+          "start": 403.7,
+          "end": 403.82
+        },
+        {
+          "word": "plans",
+          "start": 403.82,
+          "end": 404.1
+        },
+        {
+          "word": "are.",
+          "start": 404.1,
+          "end": 404.54
+        },
+        {
+          "word": "So",
+          "start": 405.1,
+          "end": 405.32
+        },
+        {
+          "word": "first,",
+          "start": 405.32,
+          "end": 405.8
+        },
+        {
+          "word": "let",
+          "start": 406.32,
+          "end": 406.54
+        },
+        {
+          "word": "me",
+          "start": 406.54,
+          "end": 406.68
+        },
+        {
+          "word": "explain",
+          "start": 406.68,
+          "end": 407.08
+        },
+        {
+          "word": "why",
+          "start": 407.08,
+          "end": 407.46
+        },
+        {
+          "word": "we're",
+          "start": 407.46,
+          "end": 407.76
+        },
+        {
+          "word": "moving.",
+          "start": 407.76,
+          "end": 408.12
+        }
+      ]
+    },
+    {
+      "start": 492,
+      "end": 498,
+      "words": [
+        {
+          "word": "Use",
+          "start": 492,
+          "end": 492.3
+        },
+        {
+          "word": "it.",
+          "start": 492.3,
+          "end": 492.76
+        },
+        {
+          "word": "Okay,",
+          "start": 493.52,
+          "end": 493.84
+        },
+        {
+          "word": "let's",
+          "start": 494.26,
+          "end": 494.7
+        },
+        {
+          "word": "move",
+          "start": 494.7,
+          "end": 494.82
+        },
+        {
+          "word": "on",
+          "start": 494.82,
+          "end": 495.06
+        },
+        {
+          "word": "to",
+          "start": 495.06,
+          "end": 495.26
+        },
+        {
+          "word": "some",
+          "start": 495.26,
+          "end": 495.4
+        },
+        {
+          "word": "practical",
+          "start": 495.4,
+          "end": 495.84
+        },
+        {
+          "word": "things",
+          "start": 495.84,
+          "end": 496.24
+        },
+        {
+          "word": "you",
+          "start": 496.24,
+          "end": 496.44
+        },
+        {
+          "word": "have",
+          "start": 496.44,
+          "end": 496.62
+        },
+        {
+          "word": "to",
+          "start": 496.62,
+          "end": 496.78
+        },
+        {
+          "word": "do",
+          "start": 496.78,
+          "end": 496.92
+        },
+        {
+          "word": "now.",
+          "start": 496.92,
+          "end": 497.2
+        }
+      ]
+    },
+    {
+      "start": 515,
+      "end": 522,
+      "words": [
+        {
+          "word": "Just",
+          "start": 515,
+          "end": 516.5
+        },
+        {
+          "word": "one",
+          "start": 516.5,
+          "end": 516.72
+        },
+        {
+          "word": "thing,",
+          "start": 516.72,
+          "end": 516.98
+        },
+        {
+          "word": "all",
+          "start": 517.48,
+          "end": 517.68
+        },
+        {
+          "word": "documents",
+          "start": 517.68,
+          "end": 518.2
+        },
+        {
+          "word": "containing",
+          "start": 518.2,
+          "end": 518.76
+        },
+        {
+          "word": "non",
+          "start": 518.76,
+          "end": 519.22
+        },
+        {
+          "word": "-confidential",
+          "start": 519.22,
+          "end": 519.88
+        },
+        {
+          "word": "information",
+          "start": 519.88,
+          "end": 520.4
+        },
+        {
+          "word": "can",
+          "start": 520.4,
+          "end": 521.08
+        },
+        {
+          "word": "go",
+          "start": 521.08,
+          "end": 521.26
+        },
+        {
+          "word": "into",
+          "start": 521.26,
+          "end": 521.46
+        },
+        {
+          "word": "the",
+          "start": 521.46,
+          "end": 521.6
+        },
+        {
+          "word": "general...",
+          "start": 521.6,
+          "end": 521.98
+        }
+      ]
+    },
+    {
+      "start": 542,
+      "end": 549,
+      "words": [
+        {
+          "word": "To",
+          "start": 542,
+          "end": 542.06
+        },
+        {
+          "word": "hear",
+          "start": 542.06,
+          "end": 542.26
+        },
+        {
+          "word": "the",
+          "start": 542.26,
+          "end": 542.42
+        },
+        {
+          "word": "rest",
+          "start": 542.42,
+          "end": 542.6
+        },
+        {
+          "word": "of",
+          "start": 542.6,
+          "end": 542.78
+        },
+        {
+          "word": "the",
+          "start": 542.78,
+          "end": 542.86
+        },
+        {
+          "word": "talk,",
+          "start": 542.86,
+          "end": 543.18
+        },
+        {
+          "word": "you",
+          "start": 543.6,
+          "end": 543.64
+        },
+        {
+          "word": "have",
+          "start": 543.64,
+          "end": 543.86
+        },
+        {
+          "word": "some",
+          "start": 543.86,
+          "end": 544.1
+        },
+        {
+          "word": "time",
+          "start": 544.1,
+          "end": 544.48
+        },
+        {
+          "word": "to",
+          "start": 544.48,
+          "end": 544.76
+        },
+        {
+          "word": "look",
+          "start": 544.76,
+          "end": 544.88
+        },
+        {
+          "word": "at",
+          "start": 544.88,
+          "end": 545.48
+        },
+        {
+          "word": "questions",
+          "start": 545.48,
+          "end": 545.48
+        },
+        {
+          "word": "17",
+          "start": 545.48,
+          "end": 546.18
+        },
+        {
+          "word": "-20",
+          "start": 546.18,
+          "end": 546.88
+        },
+        {
+          "word": "on",
+          "start": 546.88,
+          "end": 547.58
+        },
+        {
+          "word": "page",
+          "start": 547.58,
+          "end": 547.88
+        },
+        {
+          "word": "4.",
+          "start": 547.88,
+          "end": 548.44
+        }
+      ]
+    },
+    {
+      "start": 608,
+      "end": 613,
+      "words": [
+        {
+          "word": "clear.",
+          "start": 608,
+          "end": 608.28
+        },
+        {
+          "word": "But",
+          "start": 609.18,
+          "end": 609.44
+        },
+        {
+          "word": "the",
+          "start": 609.44,
+          "end": 609.56
+        },
+        {
+          "word": "leaflet",
+          "start": 609.56,
+          "end": 609.96
+        },
+        {
+          "word": "emphasises",
+          "start": 609.96,
+          "end": 610.66
+        },
+        {
+          "word": "the",
+          "start": 610.66,
+          "end": 610.84
+        },
+        {
+          "word": "importance",
+          "start": 610.84,
+          "end": 611.28
+        },
+        {
+          "word": "of",
+          "start": 611.28,
+          "end": 611.56
+        },
+        {
+          "word": "not",
+          "start": 611.56,
+          "end": 611.8
+        },
+        {
+          "word": "twisting",
+          "start": 611.8,
+          "end": 612.26
+        },
+        {
+          "word": "to",
+          "start": 612.26,
+          "end": 612.56
+        },
+        {
+          "word": "the",
+          "start": 612.56,
+          "end": 612.68
+        },
+        {
+          "word": "left.",
+          "start": 612.68,
+          "end": 612.88
+        }
+      ]
+    },
+    {
+      "start": 656,
+      "end": 665,
+      "words": [
+        {
+          "word": "That",
+          "start": 658,
+          "end": 658.56
+        },
+        {
+          "word": "is",
+          "start": 658.56,
+          "end": 658.72
+        },
+        {
+          "word": "the",
+          "start": 658.72,
+          "end": 658.9
+        },
+        {
+          "word": "end",
+          "start": 658.9,
+          "end": 659.22
+        },
+        {
+          "word": "of",
+          "start": 659.22,
+          "end": 659.46
+        },
+        {
+          "word": "section",
+          "start": 659.46,
+          "end": 659.68
+        },
+        {
+          "word": "2.",
+          "start": 659.68,
+          "end": 660.22
+        },
+        {
+          "word": "You",
+          "start": 660.9,
+          "end": 661.16
+        },
+        {
+          "word": "now",
+          "start": 661.16,
+          "end": 661.44
+        },
+        {
+          "word": "have",
+          "start": 661.44,
+          "end": 661.78
+        },
+        {
+          "word": "half",
+          "start": 661.78,
+          "end": 662.1
+        },
+        {
+          "word": "a",
+          "start": 662.1,
+          "end": 662.32
+        },
+        {
+          "word": "minute",
+          "start": 662.32,
+          "end": 662.54
+        },
+        {
+          "word": "to",
+          "start": 662.54,
+          "end": 662.88
+        },
+        {
+          "word": "check",
+          "start": 662.88,
+          "end": 663.16
+        },
+        {
+          "word": "your",
+          "start": 663.16,
+          "end": 663.38
+        },
+        {
+          "word": "answers.",
+          "start": 663.38,
+          "end": 663.74
+        }
+      ]
+    }
+  ],
+  "correctedWordClocks": [
+    {
+      "index": 23,
+      "text": "at",
+      "old": [
+        "339.32",
+        "339.90"
+      ],
+      "new": [
+        339.32,
+        339.5
+      ]
+    },
+    {
+      "index": 28,
+      "text": "on",
+      "old": [
+        "341.10",
+        "341.94"
+      ],
+      "new": [
+        341.68,
+        341.94
+      ]
+    },
+    {
+      "index": 73,
+      "text": "Let",
+      "old": [
+        "405.79",
+        "406.53"
+      ],
+      "new": [
+        406.32,
+        406.53
+      ]
+    }
+  ],
+  "addedClocks": [
+    {
+      "index": 24,
+      "text": "questions",
+      "start": 339.5,
+      "end": 339.9,
+      "granularity": "source-token"
+    },
+    {
+      "index": 30,
+      "text": "3.",
+      "start": 342.24,
+      "end": 342.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 330,
+      "text": "Okay,",
+      "start": 493.52,
+      "end": 493.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 409,
+      "text": "non-confidential",
+      "start": 518.77,
+      "end": 519.81,
+      "granularity": "source-token"
+    },
+    {
+      "index": 475,
+      "text": "at questions",
+      "start": 544.89,
+      "end": 545.45,
+      "granularity": "phrase"
+    },
+    {
+      "index": 600,
+      "text": "emphasizes",
+      "start": 609.96,
+      "end": 610.64,
+      "granularity": "source-token"
+    },
+    {
+      "index": 739,
+      "text": "2.",
+      "start": 659.68,
+      "end": 660.22,
+      "granularity": "source-token"
+    }
+  ],
+  "annotationsUnchanged": true,
+  "wordClockCount": 748,
+  "wordClocksSha256": "3dde6e3081ec87893c74ccf166132b93fcfa2977630311bd0c60327ac8acbb2e",
+  "tokenCount": 750,
+  "tokensSha256": "76af75b09c308ed764ade3f85b13d6e2b675d21e815963c89aee171888a23a05",
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          330.78,
+          336.56
+        ],
+        [
+          541.57,
+          548.45
+        ],
+        [
+          658.48,
+          663.78
+        ]
+      ],
+      "Office manager": [
+        [
+          433.43,
+          439.27
+        ],
+        [
+          494.23,
+          499.1
+        ],
+        [
+          619.95,
+          624.79
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          330.78,
+          336.56
+        ],
+        "scores": {
+          "Narrator": 0.8022,
+          "Office manager": 0.5362
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          541.57,
+          548.45
+        ],
+        "scores": {
+          "Narrator": 0.8557,
+          "Office manager": 0.6258
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          658.48,
+          663.78
+        ],
+        "scores": {
+          "Narrator": 0.8038,
+          "Office manager": 0.555
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Office manager",
+        "window": [
+          433.43,
+          439.27
+        ],
+        "scores": {
+          "Narrator": 0.5593,
+          "Office manager": 0.792
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "label": "Office manager",
+        "window": [
+          494.23,
+          499.1
+        ],
+        "scores": {
+          "Narrator": 0.5583,
+          "Office manager": 0.7744
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "label": "Office manager",
+        "window": [
+          619.95,
+          624.79
+        ],
+        "scores": {
+          "Narrator": 0.5652,
+          "Office manager": 0.7681
+        },
+        "chosen": "Office manager"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 330.78,
+        "end": 336.56,
+        "voiceWindow": [
+          330.78,
+          336.56
+        ],
+        "scores": {
+          "Narrator": 0.9123,
+          "Office manager": 0.5362
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 16,
+        "speaker": "Narrator",
+        "start": 337.8,
+        "end": 342.84,
+        "voiceWindow": [
+          337.8,
+          342.84
+        ],
+        "scores": {
+          "Narrator": 0.8334,
+          "Office manager": 0.4949
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 31,
+        "speaker": "Narrator",
+        "start": 388.4,
+        "end": 389.68,
+        "voiceWindow": [
+          388.4,
+          389.68
+        ],
+        "scores": {
+          "Narrator": 0.6342,
+          "Office manager": 0.3161
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 34,
+        "speaker": "Narrator",
+        "start": 389.68,
+        "end": 392.2,
+        "voiceWindow": [
+          389.68,
+          392.2
+        ],
+        "scores": {
+          "Narrator": 0.761,
+          "Office manager": 0.4626
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 3,
+        "index": 40,
+        "speaker": "Office manager",
+        "start": 395.85,
+        "end": 400.53,
+        "voiceWindow": [
+          395.85,
+          400.53
+        ],
+        "scores": {
+          "Narrator": 0.4532,
+          "Office manager": 0.6816
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 4,
+        "index": 56,
+        "speaker": "Office manager",
+        "start": 400.53,
+        "end": 405.79,
+        "voiceWindow": [
+          400.53,
+          405.79
+        ],
+        "scores": {
+          "Narrator": 0.5173,
+          "Office manager": 0.7851
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 5,
+        "index": 73,
+        "speaker": "Office manager",
+        "start": 406.32,
+        "end": 411.71,
+        "voiceWindow": [
+          406.32,
+          411.71
+        ],
+        "scores": {
+          "Narrator": 0.5251,
+          "Office manager": 0.8441
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 6,
+        "index": 90,
+        "speaker": "Office manager",
+        "start": 411.71,
+        "end": 417.37,
+        "voiceWindow": [
+          411.71,
+          417.37
+        ],
+        "scores": {
+          "Narrator": 0.5994,
+          "Office manager": 0.8241
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 7,
+        "index": 108,
+        "speaker": "Office manager",
+        "start": 417.37,
+        "end": 423.08,
+        "voiceWindow": [
+          417.37,
+          423.08
+        ],
+        "scores": {
+          "Narrator": 0.6074,
+          "Office manager": 0.826
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 8,
+        "index": 123,
+        "speaker": "Office manager",
+        "start": 423.08,
+        "end": 427.62,
+        "voiceWindow": [
+          423.08,
+          427.62
+        ],
+        "scores": {
+          "Narrator": 0.553,
+          "Office manager": 0.7589
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 9,
+        "index": 138,
+        "speaker": "Office manager",
+        "start": 427.62,
+        "end": 433.43,
+        "voiceWindow": [
+          427.62,
+          433.43
+        ],
+        "scores": {
+          "Narrator": 0.4115,
+          "Office manager": 0.7626
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 10,
+        "index": 155,
+        "speaker": "Office manager",
+        "start": 433.43,
+        "end": 439.27,
+        "voiceWindow": [
+          433.43,
+          439.27
+        ],
+        "scores": {
+          "Narrator": 0.5593,
+          "Office manager": 0.9092
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 11,
+        "index": 172,
+        "speaker": "Office manager",
+        "start": 440.11,
+        "end": 443.91,
+        "voiceWindow": [
+          440.11,
+          443.91
+        ],
+        "scores": {
+          "Narrator": 0.4754,
+          "Office manager": 0.7505
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 12,
+        "index": 187,
+        "speaker": "Office manager",
+        "start": 443.91,
+        "end": 449.09,
+        "voiceWindow": [
+          443.91,
+          449.09
+        ],
+        "scores": {
+          "Narrator": 0.5368,
+          "Office manager": 0.835
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 13,
+        "index": 205,
+        "speaker": "Office manager",
+        "start": 449.09,
+        "end": 451.01,
+        "voiceWindow": [
+          449.09,
+          451.01
+        ],
+        "scores": {
+          "Narrator": 0.4041,
+          "Office manager": 0.7338
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 14,
+        "index": 211,
+        "speaker": "Office manager",
+        "start": 452.36,
+        "end": 457.04,
+        "voiceWindow": [
+          452.36,
+          457.04
+        ],
+        "scores": {
+          "Narrator": 0.5018,
+          "Office manager": 0.8498
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 15,
+        "index": 227,
+        "speaker": "Office manager",
+        "start": 457.04,
+        "end": 462.82,
+        "voiceWindow": [
+          457.04,
+          462.82
+        ],
+        "scores": {
+          "Narrator": 0.5513,
+          "Office manager": 0.8263
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 16,
+        "index": 244,
+        "speaker": "Office manager",
+        "start": 462.98,
+        "end": 467.96,
+        "voiceWindow": [
+          462.98,
+          467.96
+        ],
+        "scores": {
+          "Narrator": 0.5426,
+          "Office manager": 0.8439
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 17,
+        "index": 260,
+        "speaker": "Office manager",
+        "start": 467.96,
+        "end": 470.94,
+        "voiceWindow": [
+          467.96,
+          470.94
+        ],
+        "scores": {
+          "Narrator": 0.4209,
+          "Office manager": 0.6997
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 18,
+        "index": 268,
+        "speaker": "Office manager",
+        "start": 472.04,
+        "end": 476.96,
+        "voiceWindow": [
+          472.04,
+          476.96
+        ],
+        "scores": {
+          "Narrator": 0.4723,
+          "Office manager": 0.767
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 19,
+        "index": 284,
+        "speaker": "Office manager",
+        "start": 476.96,
+        "end": 481.96,
+        "voiceWindow": [
+          476.96,
+          481.96
+        ],
+        "scores": {
+          "Narrator": 0.4769,
+          "Office manager": 0.8045
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 20,
+        "index": 299,
+        "speaker": "Office manager",
+        "start": 481.96,
+        "end": 488.05,
+        "voiceWindow": [
+          481.96,
+          488.05
+        ],
+        "scores": {
+          "Narrator": 0.5514,
+          "Office manager": 0.8367
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 21,
+        "index": 314,
+        "speaker": "Office manager",
+        "start": 488.05,
+        "end": 492.67,
+        "voiceWindow": [
+          488.05,
+          492.67
+        ],
+        "scores": {
+          "Narrator": 0.4067,
+          "Office manager": 0.7829
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 22,
+        "index": 330,
+        "speaker": "Office manager",
+        "start": 493.52,
+        "end": 499.1,
+        "voiceWindow": [
+          493.52,
+          499.1
+        ],
+        "scores": {
+          "Narrator": 0.5955,
+          "Office manager": 0.8843
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 23,
+        "index": 347,
+        "speaker": "Office manager",
+        "start": 499.1,
+        "end": 504.07,
+        "voiceWindow": [
+          499.1,
+          504.07
+        ],
+        "scores": {
+          "Narrator": 0.4263,
+          "Office manager": 0.7864
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 24,
+        "index": 364,
+        "speaker": "Office manager",
+        "start": 504.57,
+        "end": 510.07,
+        "voiceWindow": [
+          504.57,
+          510.07
+        ],
+        "scores": {
+          "Narrator": 0.5028,
+          "Office manager": 0.806
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 25,
+        "index": 382,
+        "speaker": "Office manager",
+        "start": 510.07,
+        "end": 514.53,
+        "voiceWindow": [
+          510.07,
+          514.53
+        ],
+        "scores": {
+          "Narrator": 0.5167,
+          "Office manager": 0.7392
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 26,
+        "index": 401,
+        "speaker": "Office manager",
+        "start": 514.53,
+        "end": 521.61,
+        "voiceWindow": [
+          514.53,
+          521.61
+        ],
+        "scores": {
+          "Narrator": 0.4769,
+          "Office manager": 0.7775
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 27,
+        "index": 415,
+        "speaker": "Office manager",
+        "start": 521.61,
+        "end": 526.63,
+        "voiceWindow": [
+          521.61,
+          526.63
+        ],
+        "scores": {
+          "Narrator": 0.5042,
+          "Office manager": 0.8003
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 28,
+        "index": 427,
+        "speaker": "Office manager",
+        "start": 526.97,
+        "end": 531.49,
+        "voiceWindow": [
+          526.97,
+          531.49
+        ],
+        "scores": {
+          "Narrator": 0.628,
+          "Office manager": 0.8186
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 29,
+        "index": 443,
+        "speaker": "Office manager",
+        "start": 531.9,
+        "end": 536.92,
+        "voiceWindow": [
+          531.9,
+          536.92
+        ],
+        "scores": {
+          "Narrator": 0.6248,
+          "Office manager": 0.7444
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 30,
+        "index": 459,
+        "speaker": "Office manager",
+        "start": 536.92,
+        "end": 537.82,
+        "voiceWindow": [
+          536.92,
+          537.82
+        ],
+        "scores": {
+          "Narrator": 0.3228,
+          "Office manager": 0.5414
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 30,
+        "index": 461,
+        "speaker": "Narrator",
+        "start": 541.57,
+        "end": 545.45,
+        "voiceWindow": [
+          541.57,
+          545.45
+        ],
+        "scores": {
+          "Narrator": 0.8902,
+          "Office manager": 0.6224
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 31,
+        "index": 477,
+        "speaker": "Narrator",
+        "start": 545.45,
+        "end": 548.45,
+        "voiceWindow": [
+          545.45,
+          548.45
+        ],
+        "scores": {
+          "Narrator": 0.8447,
+          "Office manager": 0.506
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 31,
+        "index": 483,
+        "speaker": "Narrator",
+        "start": 568.83,
+        "end": 572.57,
+        "voiceWindow": [
+          568.83,
+          572.57
+        ],
+        "scores": {
+          "Narrator": 0.7962,
+          "Office manager": 0.5195
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 32,
+        "index": 491,
+        "speaker": "Office manager",
+        "start": 576.08,
+        "end": 582.04,
+        "voiceWindow": [
+          576.08,
+          582.04
+        ],
+        "scores": {
+          "Narrator": 0.5264,
+          "Office manager": 0.7256
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 33,
+        "index": 508,
+        "speaker": "Office manager",
+        "start": 582.04,
+        "end": 586.56,
+        "voiceWindow": [
+          582.04,
+          586.56
+        ],
+        "scores": {
+          "Narrator": 0.4792,
+          "Office manager": 0.7096
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 34,
+        "index": 524,
+        "speaker": "Office manager",
+        "start": 586.56,
+        "end": 591.62,
+        "voiceWindow": [
+          586.56,
+          591.62
+        ],
+        "scores": {
+          "Narrator": 0.5274,
+          "Office manager": 0.7726
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 35,
+        "index": 542,
+        "speaker": "Office manager",
+        "start": 591.62,
+        "end": 597.51,
+        "voiceWindow": [
+          591.62,
+          597.51
+        ],
+        "scores": {
+          "Narrator": 0.4918,
+          "Office manager": 0.6886
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 36,
+        "index": 558,
+        "speaker": "Office manager",
+        "start": 597.51,
+        "end": 601.21,
+        "voiceWindow": [
+          597.51,
+          601.21
+        ],
+        "scores": {
+          "Narrator": 0.4245,
+          "Office manager": 0.6847
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 37,
+        "index": 572,
+        "speaker": "Office manager",
+        "start": 601.21,
+        "end": 605.83,
+        "voiceWindow": [
+          601.21,
+          605.83
+        ],
+        "scores": {
+          "Narrator": 0.6071,
+          "Office manager": 0.8352
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 38,
+        "index": 588,
+        "speaker": "Office manager",
+        "start": 605.83,
+        "end": 610.82,
+        "voiceWindow": [
+          605.83,
+          610.82
+        ],
+        "scores": {
+          "Narrator": 0.5197,
+          "Office manager": 0.7791
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 39,
+        "index": 602,
+        "speaker": "Office manager",
+        "start": 610.82,
+        "end": 614.7,
+        "voiceWindow": [
+          610.82,
+          614.7
+        ],
+        "scores": {
+          "Narrator": 0.4333,
+          "Office manager": 0.7372
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 40,
+        "index": 616,
+        "speaker": "Office manager",
+        "start": 614.94,
+        "end": 619.95,
+        "voiceWindow": [
+          614.94,
+          619.95
+        ],
+        "scores": {
+          "Narrator": 0.4832,
+          "Office manager": 0.8084
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 41,
+        "index": 631,
+        "speaker": "Office manager",
+        "start": 619.95,
+        "end": 624.79,
+        "voiceWindow": [
+          619.95,
+          624.79
+        ],
+        "scores": {
+          "Narrator": 0.5652,
+          "Office manager": 0.8978
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 42,
+        "index": 647,
+        "speaker": "Office manager",
+        "start": 627.39,
+        "end": 632.27,
+        "voiceWindow": [
+          627.39,
+          632.27
+        ],
+        "scores": {
+          "Narrator": 0.4162,
+          "Office manager": 0.7259
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 43,
+        "index": 663,
+        "speaker": "Office manager",
+        "start": 632.27,
+        "end": 638.11,
+        "voiceWindow": [
+          632.27,
+          638.11
+        ],
+        "scores": {
+          "Narrator": 0.5351,
+          "Office manager": 0.7878
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 44,
+        "index": 680,
+        "speaker": "Office manager",
+        "start": 638.11,
+        "end": 642.73,
+        "voiceWindow": [
+          638.11,
+          642.73
+        ],
+        "scores": {
+          "Narrator": 0.5004,
+          "Office manager": 0.707
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 45,
+        "index": 695,
+        "speaker": "Office manager",
+        "start": 642.73,
+        "end": 648.3,
+        "voiceWindow": [
+          642.73,
+          648.3
+        ],
+        "scores": {
+          "Narrator": 0.4642,
+          "Office manager": 0.7808
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 46,
+        "index": 714,
+        "speaker": "Office manager",
+        "start": 648.3,
+        "end": 652.6,
+        "voiceWindow": [
+          648.3,
+          652.6
+        ],
+        "scores": {
+          "Narrator": 0.4768,
+          "Office manager": 0.7611
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 47,
+        "index": 728,
+        "speaker": "Office manager",
+        "start": 653.7,
+        "end": 654.66,
+        "voiceWindow": [
+          653.7,
+          654.66
+        ],
+        "scores": {
+          "Narrator": 0.3544,
+          "Office manager": 0.4809
+        },
+        "chosen": "Office manager"
+      },
+      {
+        "paragraph": 48,
+        "index": 733,
+        "speaker": "Narrator",
+        "start": 658.48,
+        "end": 660.22,
+        "voiceWindow": [
+          658.48,
+          660.22
+        ],
+        "scores": {
+          "Narrator": 0.7864,
+          "Office manager": 0.5075
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 49,
+        "index": 740,
+        "speaker": "Narrator",
+        "start": 660.84,
+        "end": 663.78,
+        "voiceWindow": [
+          660.84,
+          663.78
+        ],
+        "scores": {
+          "Narrator": 0.8634,
+          "Office manager": 0.5009
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "renderedGroups": [
+    {
+      "paragraph": 0,
+      "speaker": "Narrator",
+      "text": " you will hear a manager talking to company employees about moving to a new office building."
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Narrator",
+      "text": " First you have some time to look at questions 11 to 16 on page 3. Now listen carefully"
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Narrator",
+      "text": " and answer questions 11 to 16."
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Office manager",
+      "text": " Thank you for coming to today's meeting everyone. I'd like to give you some information about"
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Office manager",
+      "text": " moving to our new office building so that you know what the plans are. So first, let"
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Office manager",
+      "text": " Let me explain why we're moving. Even though we've taken on quite a few new employees over"
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Office manager",
+      "text": " the last year, we still have plenty of space here, but the problem is where we are. But"
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Office manager",
+      "text": " we've now found the perfect place in the city centre. Originally we chose this building"
+    },
+    {
+      "paragraph": 8,
+      "speaker": "Office manager",
+      "text": " in the suburbs because the rent was much cheaper, but our clients aren't always keen"
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Office manager",
+      "text": " on coming out here. I visited the new office last week and I'm pretty sure that you'll"
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Office manager",
+      "text": " find the greatest advantage is the huge windows. I'm not sure we'll need desk lamps at all."
+    },
+    {
+      "paragraph": 11,
+      "speaker": "Office manager",
+      "text": " Of course, we'll have everything checked out to make sure we can control the temperature"
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Office manager",
+      "text": " of each office, and we may have to put some room dividers in some offices so that you're"
+    },
+    {
+      "paragraph": 13,
+      "speaker": "Office manager",
+      "text": " not disturbed by your colleagues' conversations."
+    },
+    {
+      "paragraph": 14,
+      "speaker": "Office manager",
+      "text": " We've just set a date for the move. The finance department wanted us to wait until"
+    },
+    {
+      "paragraph": 15,
+      "speaker": "Office manager",
+      "text": " after the end of the tax year, April, but we've decided to move earlier. As soon as"
+    },
+    {
+      "paragraph": 16,
+      "speaker": "Office manager",
+      "text": " sales conference is over in January, we'll move. That'll give us plenty of time to organise"
+    },
+    {
+      "paragraph": 17,
+      "speaker": "Office manager",
+      "text": " everything before you start taking your annual holidays."
+    },
+    {
+      "paragraph": 18,
+      "speaker": "Office manager",
+      "text": " We've already put quite a bit of information about the move on the company website, like"
+    },
+    {
+      "paragraph": 19,
+      "speaker": "Office manager",
+      "text": " restaurants and cafes around the new office, but we're still checking bus routes and things"
+    },
+    {
+      "paragraph": 20,
+      "speaker": "Office manager",
+      "text": " like that, so transport information will be up by next Monday. Another thing still to"
+    },
+    {
+      "paragraph": 21,
+      "speaker": "Office manager",
+      "text": " get confirmed is which car park we can use and how many people can use it."
+    },
+    {
+      "paragraph": 22,
+      "speaker": "Office manager",
+      "text": " Okay, let's move on to some practical things you have to do now. Don't worry yet about"
+    },
+    {
+      "paragraph": 23,
+      "speaker": "Office manager",
+      "text": " taking home your photos and things like that. That can be sorted out much nearer the time"
+    },
+    {
+      "paragraph": 24,
+      "speaker": "Office manager",
+      "text": " along with getting rid of any unwanted paperwork. We need to find out how many new desks and"
+    },
+    {
+      "paragraph": 25,
+      "speaker": "Office manager",
+      "text": " chairs to order so could you make a list of any of the ones you use that are scratched"
+    },
+    {
+      "paragraph": 26,
+      "speaker": "Office manager",
+      "text": " or broken. Just one thing, all documents containing non-confidential information can go into the"
+    },
+    {
+      "paragraph": 27,
+      "speaker": "Office manager",
+      "text": " general packing boxes, but when it comes to documents containing confidential information,"
+    },
+    {
+      "paragraph": 28,
+      "speaker": "Office manager",
+      "text": " you'll need to put these in special bags. You'll be given grey plastic ones for this."
+    },
+    {
+      "paragraph": 29,
+      "speaker": "Office manager",
+      "text": " So, one thing to do now is go through your filing cabinets and identify which folders"
+    },
+    {
+      "paragraph": 30,
+      "speaker": "Office manager",
+      "text": " are confidential. "
+    },
+    {
+      "paragraph": 30,
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the talk, you have some time to look at questions"
+    },
+    {
+      "paragraph": 31,
+      "speaker": "Narrator",
+      "text": " 17 to 20 on page 4. Now listen and answer questions 17 to 20."
+    },
+    {
+      "paragraph": 32,
+      "speaker": "Office manager",
+      "text": " Now to help you prepare for the move, I'd like to talk about lifting heavy things. You"
+    },
+    {
+      "paragraph": 33,
+      "speaker": "Office manager",
+      "text": " shouldn't really have to do this because a removal company will be used. But you might"
+    },
+    {
+      "paragraph": 34,
+      "speaker": "Office manager",
+      "text": " want to move a box out of your way or something. It's surprising how often people don't remember"
+    },
+    {
+      "paragraph": 35,
+      "speaker": "Office manager",
+      "text": " to use the handles on the boxes, although they all have them. You've all had the"
+    },
+    {
+      "paragraph": 36,
+      "speaker": "Office manager",
+      "text": " leaflet explaining that you should keep your back straight and your head up when"
+    },
+    {
+      "paragraph": 37,
+      "speaker": "Office manager",
+      "text": " lifting. And it also tells you to stand with your feet firmly on the ground and"
+    },
+    {
+      "paragraph": 38,
+      "speaker": "Office manager",
+      "text": " a little bit apart, so I think that's clear. But the leaflet emphasizes the"
+    },
+    {
+      "paragraph": 39,
+      "speaker": "Office manager",
+      "text": " importance of not twisting to the left or right once you've picked something up"
+    },
+    {
+      "paragraph": 40,
+      "speaker": "Office manager",
+      "text": " and if you're like me that's easy to forget. I'd also like to talk about"
+    },
+    {
+      "paragraph": 41,
+      "speaker": "Office manager",
+      "text": " papers. If they've been stored for a long time they can get mould on them, a"
+    },
+    {
+      "paragraph": 42,
+      "speaker": "Office manager",
+      "text": " them the fungus gets disturbed. As you know, you can't open the windows in this building"
+    },
+    {
+      "paragraph": 43,
+      "speaker": "Office manager",
+      "text": " but I suggest you use the gloves that we'll provide. We'll also get some face masks but"
+    },
+    {
+      "paragraph": 44,
+      "speaker": "Office manager",
+      "text": " we've been advised that these shouldn't be necessary. What you should do is drink one"
+    },
+    {
+      "paragraph": 45,
+      "speaker": "Office manager",
+      "text": " or two litres of water a day, that's essential. Often the best time to do this sort of work"
+    },
+    {
+      "paragraph": 46,
+      "speaker": "Office manager",
+      "text": " is after your afternoon break so that you can leave the building soon afterwards."
+    },
+    {
+      "paragraph": 47,
+      "speaker": "Office manager",
+      "text": " Now, are there any questions?"
+    },
+    {
+      "paragraph": 48,
+      "speaker": "Narrator",
+      "text": " That is the end of section 2."
+    },
+    {
+      "paragraph": 49,
+      "speaker": "Narrator",
+      "text": " You now have half a minute to check your answers."
+    }
+  ],
+  "annotations": [],
+  "otherPartsSha256": "27016cef03275223f2800c1db2c3b22bdb42c716392ceca5b2e5c3c0c6ba0461"
+}

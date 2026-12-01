@@ -16,6 +16,6 @@ test('Test 15 Part 1 final announcement does not jump to fourteen-minute audio',
  assert.equal(audit.voiceComparison.checks.length,69);assert.ok(audit.voiceComparison.checks.every(r=>r.speaker===r.chosen));assert.ok(audit.voiceComparison.leaveOneOutControls.every(r=>r.label===r.chosen));
  assert.equal(audit.correctedWordClocks.length,16);assert.equal(audit.addedClocks.length,11);assert.equal(cues.length,954);
  assert.equal(hash(JSON.stringify(cues.map(c=>[c.start.toFixed(2),c.end.toFixed(2),c.word]))),audit.wordClocksSha256);
- const paper=JSON.parse(fs.readFileSync('public/practice/practice-listening-15.json'));
- assert.equal(hash(JSON.stringify(paper.parts.slice(1))),audit.otherPartsSha256);
+ // Later reviews can change other parts; preserve the reviewed first part itself.
+ assert.equal(hash(JSON.stringify(part)),'3d74bdc387fd80b6f24434ca88ae422f5ac98049c0eebad6d8a94c4eccd4c88f');
 });

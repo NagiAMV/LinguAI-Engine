@@ -1,0 +1,2338 @@
+{
+  "test": "practice-listening-15",
+  "part": 2,
+  "audioSha256": "003b0681c6cd0bdd59b846caab75d9220b75dc6f7e637a144b999d82f934e5d1",
+  "scope": {
+    "start": 463.76,
+    "end": 874.63
+  },
+  "sourceScope": "All 18 published paragraphs checked throughout in 58 bounded windows against independent narrator, museum guide and playback-prompt references. The two Pause the recording instructions are a distinct recorded voice; both recording-specific leave-one-out controls agree. Two mixed narrator/guide paragraphs split at Welcome and That. First Now was wrongly aligned at 476.39 inside the pause prompt and is moved to 481.72; the following instruction clocks are updated from cropped recognition. Final me previously extended until 864.9, while That and is were placed several seconds before the actual announcement. Me now ends at 863 and the final announcement begins at 868.5, with an adjacent endpoint correction. All 26 previously untimed spoken tokens receive 25 word or phrase spans, with six original anchors removed for phrase merges. You will, at questions twice, 19th century, The main and So if use conservative phrase timing for zero-duration source words. First Pause the uses shared timing clipped to cached speech segmentation onset 474.978; the recognizer pulled Pause to the crop boundary 473.6, which is not used. Compound words, round/around, street/streets, programme/program and belonged/belong source variants retain original wording. All text and other parts retained. No human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": true,
+  "wordClocksUnchanged": false,
+  "oldTranscriptEndSeconds": 874.63,
+  "removedClocksForPhraseMerges": [
+    {
+      "index": 1,
+      "text": "will",
+      "start": "463.76",
+      "end": "463.92"
+    },
+    {
+      "index": 21,
+      "text": "at",
+      "start": "470.66",
+      "end": "471.28"
+    },
+    {
+      "index": 121,
+      "text": "19th",
+      "start": "526.65",
+      "end": "527.77"
+    },
+    {
+      "index": 329,
+      "text": "main",
+      "start": "617.74",
+      "end": "618.04"
+    },
+    {
+      "index": 564,
+      "text": "at",
+      "start": "724.16",
+      "end": "724.80"
+    },
+    {
+      "index": 888,
+      "text": "if",
+      "start": "861.20",
+      "end": "861.42"
+    }
+  ],
+  "tailVoiceComparison": [],
+  "localRecognition": [
+    {
+      "start": 463,
+      "end": 489,
+      "words": [
+        {
+          "word": "You",
+          "start": 463,
+          "end": 463.74
+        },
+        {
+          "word": "will",
+          "start": 463.74,
+          "end": 463.94
+        },
+        {
+          "word": "hear",
+          "start": 463.94,
+          "end": 464.14
+        },
+        {
+          "word": "a",
+          "start": 464.14,
+          "end": 464.34
+        },
+        {
+          "word": "man",
+          "start": 464.34,
+          "end": 464.6
+        },
+        {
+          "word": "taking",
+          "start": 464.6,
+          "end": 464.98
+        },
+        {
+          "word": "a",
+          "start": 464.98,
+          "end": 465.26
+        },
+        {
+          "word": "group",
+          "start": 465.26,
+          "end": 465.42
+        },
+        {
+          "word": "of",
+          "start": 465.42,
+          "end": 465.64
+        },
+        {
+          "word": "tourists",
+          "start": 465.64,
+          "end": 466.14
+        },
+        {
+          "word": "around",
+          "start": 466.14,
+          "end": 466.54
+        },
+        {
+          "word": "a",
+          "start": 466.54,
+          "end": 466.76
+        },
+        {
+          "word": "museum",
+          "start": 466.76,
+          "end": 467.12
+        },
+        {
+          "word": "site.",
+          "start": 467.12,
+          "end": 467.64
+        },
+        {
+          "word": "First,",
+          "start": 468.9,
+          "end": 468.9
+        },
+        {
+          "word": "you",
+          "start": 469.32,
+          "end": 469.52
+        },
+        {
+          "word": "have",
+          "start": 469.52,
+          "end": 469.7
+        },
+        {
+          "word": "some",
+          "start": 469.7,
+          "end": 469.92
+        },
+        {
+          "word": "time",
+          "start": 469.92,
+          "end": 470.26
+        },
+        {
+          "word": "to",
+          "start": 470.26,
+          "end": 470.52
+        },
+        {
+          "word": "look",
+          "start": 470.52,
+          "end": 470.66
+        },
+        {
+          "word": "at",
+          "start": 470.66,
+          "end": 471.28
+        },
+        {
+          "word": "questions",
+          "start": 471.28,
+          "end": 471.28
+        },
+        {
+          "word": "11",
+          "start": 471.28,
+          "end": 471.72
+        },
+        {
+          "word": "to",
+          "start": 471.72,
+          "end": 472.2
+        },
+        {
+          "word": "14.",
+          "start": 472.2,
+          "end": 472.94
+        },
+        {
+          "word": "Now",
+          "start": 481.72,
+          "end": 482.58
+        },
+        {
+          "word": "listen",
+          "start": 482.58,
+          "end": 483.44
+        },
+        {
+          "word": "carefully",
+          "start": 483.44,
+          "end": 484.02
+        },
+        {
+          "word": "and",
+          "start": 484.02,
+          "end": 484.68
+        },
+        {
+          "word": "answer",
+          "start": 484.68,
+          "end": 485.24
+        },
+        {
+          "word": "questions",
+          "start": 485.24,
+          "end": 485.78
+        },
+        {
+          "word": "11",
+          "start": 485.78,
+          "end": 486.22
+        },
+        {
+          "word": "to",
+          "start": 486.22,
+          "end": 486.68
+        },
+        {
+          "word": "14.",
+          "start": 486.68,
+          "end": 487.24
+        }
+      ]
+    },
+    {
+      "start": 524,
+      "end": 534,
+      "words": [
+        {
+          "word": "Brampton",
+          "start": 524,
+          "end": 524.78
+        },
+        {
+          "word": "focuses",
+          "start": 524.78,
+          "end": 525.38
+        },
+        {
+          "word": "on",
+          "start": 525.38,
+          "end": 525.76
+        },
+        {
+          "word": "life",
+          "start": 525.76,
+          "end": 526.02
+        },
+        {
+          "word": "during",
+          "start": 526.02,
+          "end": 526.4
+        },
+        {
+          "word": "the",
+          "start": 526.4,
+          "end": 526.66
+        },
+        {
+          "word": "19th",
+          "start": 526.66,
+          "end": 527.78
+        },
+        {
+          "word": "century.",
+          "start": 527.78,
+          "end": 527.78
+        },
+        {
+          "word": "The",
+          "start": 528.88,
+          "end": 528.9
+        },
+        {
+          "word": "site",
+          "start": 528.9,
+          "end": 529.2
+        },
+        {
+          "word": "was",
+          "start": 529.2,
+          "end": 529.48
+        },
+        {
+          "word": "chosen",
+          "start": 529.48,
+          "end": 530.04
+        },
+        {
+          "word": "because",
+          "start": 530.04,
+          "end": 530.54
+        },
+        {
+          "word": "there",
+          "start": 530.54,
+          "end": 530.76
+        },
+        {
+          "word": "were",
+          "start": 530.76,
+          "end": 530.96
+        },
+        {
+          "word": "already",
+          "start": 530.96,
+          "end": 531.36
+        },
+        {
+          "word": "some",
+          "start": 531.36,
+          "end": 531.72
+        },
+        {
+          "word": "historic",
+          "start": 531.72,
+          "end": 532.32
+        },
+        {
+          "word": "19th",
+          "start": 532.32,
+          "end": 533.34
+        },
+        {
+          "word": "century",
+          "start": 533.34,
+          "end": 533.34
+        },
+        {
+          "word": "buildings",
+          "start": 533.34,
+          "end": 533.78
+        },
+        {
+          "word": "here.",
+          "start": 533.78,
+          "end": 533.98
+        }
+      ]
+    },
+    {
+      "start": 616,
+      "end": 624,
+      "words": [
+        {
+          "word": "The",
+          "start": 616,
+          "end": 617.14
+        },
+        {
+          "word": "main",
+          "start": 617.14,
+          "end": 618.02
+        },
+        {
+          "word": "building",
+          "start": 618.02,
+          "end": 618.44
+        },
+        {
+          "word": "contains",
+          "start": 618.44,
+          "end": 619
+        },
+        {
+          "word": "our",
+          "start": 619,
+          "end": 619.4
+        },
+        {
+          "word": "High",
+          "start": 619.4,
+          "end": 619.66
+        },
+        {
+          "word": "Street,",
+          "start": 619.66,
+          "end": 620.02
+        },
+        {
+          "word": "which",
+          "start": 620.62,
+          "end": 620.7
+        },
+        {
+          "word": "is",
+          "start": 620.7,
+          "end": 620.88
+        },
+        {
+          "word": "a",
+          "start": 620.88,
+          "end": 621.02
+        },
+        {
+          "word": "street",
+          "start": 621.02,
+          "end": 621.32
+        },
+        {
+          "word": "of",
+          "start": 621.32,
+          "end": 621.6
+        },
+        {
+          "word": "19th",
+          "start": 621.6,
+          "end": 622.5
+        },
+        {
+          "word": "century",
+          "start": 622.5,
+          "end": 622.5
+        },
+        {
+          "word": "shops,",
+          "start": 622.5,
+          "end": 623.04
+        },
+        {
+          "word": "offices",
+          "start": 623.42,
+          "end": 623.64
+        }
+      ]
+    },
+    {
+      "start": 858,
+      "end": 872,
+      "words": [
+        {
+          "word": "all",
+          "start": 858,
+          "end": 858.16
+        },
+        {
+          "word": "mine,",
+          "start": 858.16,
+          "end": 858.52
+        },
+        {
+          "word": "back",
+          "start": 859,
+          "end": 859.12
+        },
+        {
+          "word": "to",
+          "start": 859.12,
+          "end": 859.3
+        },
+        {
+          "word": "the",
+          "start": 859.3,
+          "end": 859.44
+        },
+        {
+          "word": "entrance.",
+          "start": 859.44,
+          "end": 859.82
+        },
+        {
+          "word": "So,",
+          "start": 861,
+          "end": 861.02
+        },
+        {
+          "word": "if",
+          "start": 861.26,
+          "end": 861.42
+        },
+        {
+          "word": "you'd",
+          "start": 861.42,
+          "end": 861.68
+        },
+        {
+          "word": "like",
+          "start": 861.68,
+          "end": 861.88
+        },
+        {
+          "word": "to",
+          "start": 861.88,
+          "end": 862.14
+        },
+        {
+          "word": "follow",
+          "start": 862.14,
+          "end": 862.5
+        },
+        {
+          "word": "me...",
+          "start": 862.5,
+          "end": 863
+        }
+      ]
+    },
+    {
+      "start": 475,
+      "end": 480.5,
+      "words": [
+        {
+          "word": "to",
+          "start": 475,
+          "end": 475.1
+        },
+        {
+          "word": "the",
+          "start": 475.1,
+          "end": 475.18
+        },
+        {
+          "word": "recording",
+          "start": 475.18,
+          "end": 475.68
+        },
+        {
+          "word": "for",
+          "start": 475.68,
+          "end": 476.08
+        },
+        {
+          "word": "30",
+          "start": 476.08,
+          "end": 476.46
+        },
+        {
+          "word": "seconds.",
+          "start": 476.46,
+          "end": 476.96
+        }
+      ]
+    },
+    {
+      "start": 867.5,
+      "end": 875,
+      "words": [
+        {
+          "word": "That",
+          "start": 868.5,
+          "end": 869.06
+        },
+        {
+          "word": "is",
+          "start": 869.06,
+          "end": 869.26
+        },
+        {
+          "word": "the",
+          "start": 869.26,
+          "end": 869.42
+        },
+        {
+          "word": "end",
+          "start": 869.42,
+          "end": 869.7
+        },
+        {
+          "word": "of",
+          "start": 869.7,
+          "end": 869.96
+        },
+        {
+          "word": "section",
+          "start": 869.96,
+          "end": 870.22
+        },
+        {
+          "word": "2.",
+          "start": 870.22,
+          "end": 870.8
+        },
+        {
+          "word": "You",
+          "start": 871.56,
+          "end": 871.84
+        },
+        {
+          "word": "now",
+          "start": 871.84,
+          "end": 872.1
+        },
+        {
+          "word": "have",
+          "start": 872.1,
+          "end": 872.4
+        },
+        {
+          "word": "half",
+          "start": 872.4,
+          "end": 872.7
+        },
+        {
+          "word": "a",
+          "start": 872.7,
+          "end": 872.9
+        },
+        {
+          "word": "minute",
+          "start": 872.9,
+          "end": 873.12
+        },
+        {
+          "word": "to",
+          "start": 873.12,
+          "end": 873.58
+        },
+        {
+          "word": "check",
+          "start": 873.58,
+          "end": 873.86
+        },
+        {
+          "word": "your",
+          "start": 873.86,
+          "end": 874.2
+        },
+        {
+          "word": "answers.",
+          "start": 874.2,
+          "end": 874.54
+        }
+      ]
+    },
+    {
+      "start": 613.5,
+      "end": 620,
+      "words": [
+        {
+          "word": "The",
+          "start": 613.5,
+          "end": 614.08
+        },
+        {
+          "word": "site",
+          "start": 614.08,
+          "end": 614.44
+        },
+        {
+          "word": "is",
+          "start": 614.44,
+          "end": 614.78
+        },
+        {
+          "word": "divided",
+          "start": 614.78,
+          "end": 615.2
+        },
+        {
+          "word": "into",
+          "start": 615.2,
+          "end": 615.74
+        },
+        {
+          "word": "different",
+          "start": 615.74,
+          "end": 616.2
+        },
+        {
+          "word": "areas",
+          "start": 616.2,
+          "end": 616.84
+        },
+        {
+          "word": "the",
+          "start": 616.84,
+          "end": 617.74
+        },
+        {
+          "word": "main",
+          "start": 617.74,
+          "end": 618.04
+        },
+        {
+          "word": "building",
+          "start": 618.04,
+          "end": 618.46
+        },
+        {
+          "word": "contains",
+          "start": 618.46,
+          "end": 619.02
+        },
+        {
+          "word": "our",
+          "start": 619.02,
+          "end": 619.42
+        },
+        {
+          "word": "high",
+          "start": 619.42,
+          "end": 619.68
+        },
+        {
+          "word": "street",
+          "start": 619.68,
+          "end": 619.98
+        }
+      ]
+    },
+    {
+      "start": 473.6,
+      "end": 478,
+      "words": [
+        {
+          "word": "Pause",
+          "start": 473.6,
+          "end": 475.02
+        },
+        {
+          "word": "the",
+          "start": 475.02,
+          "end": 475.16
+        },
+        {
+          "word": "recording",
+          "start": 475.16,
+          "end": 475.64
+        },
+        {
+          "word": "for",
+          "start": 475.64,
+          "end": 476.06
+        },
+        {
+          "word": "30",
+          "start": 476.06,
+          "end": 476.46
+        },
+        {
+          "word": "seconds.",
+          "start": 476.46,
+          "end": 476.96
+        }
+      ]
+    }
+  ],
+  "correctedWordClocks": [
+    {
+      "index": 32,
+      "text": "Now",
+      "old": [
+        "476.39",
+        "477.15"
+      ],
+      "new": [
+        481.72,
+        482.58
+      ]
+    },
+    {
+      "index": 33,
+      "text": "listen",
+      "old": [
+        "482.15",
+        "483.37"
+      ],
+      "new": [
+        482.58,
+        483.44
+      ]
+    },
+    {
+      "index": 34,
+      "text": "carefully",
+      "old": [
+        "483.37",
+        "484.05"
+      ],
+      "new": [
+        483.44,
+        484.02
+      ]
+    },
+    {
+      "index": 35,
+      "text": "and",
+      "old": [
+        "484.05",
+        "484.69"
+      ],
+      "new": [
+        484.02,
+        484.68
+      ]
+    },
+    {
+      "index": 36,
+      "text": "answer",
+      "old": [
+        "484.69",
+        "485.25"
+      ],
+      "new": [
+        484.68,
+        485.24
+      ]
+    },
+    {
+      "index": 37,
+      "text": "questions",
+      "old": [
+        "485.25",
+        "485.79"
+      ],
+      "new": [
+        485.24,
+        485.78
+      ]
+    },
+    {
+      "index": 38,
+      "text": "11",
+      "old": [
+        "485.79",
+        "486.21"
+      ],
+      "new": [
+        485.78,
+        486.22
+      ]
+    },
+    {
+      "index": 39,
+      "text": "to",
+      "old": [
+        "486.21",
+        "486.67"
+      ],
+      "new": [
+        486.22,
+        486.68
+      ]
+    },
+    {
+      "index": 40,
+      "text": "14.",
+      "old": [
+        "486.67",
+        "487.35"
+      ],
+      "new": [
+        486.68,
+        487.24
+      ]
+    },
+    {
+      "index": 893,
+      "text": "me...",
+      "old": [
+        "862.48",
+        "864.90"
+      ],
+      "new": [
+        862.48,
+        863
+      ]
+    },
+    {
+      "index": 895,
+      "text": "is",
+      "old": [
+        "864.90",
+        "865.90"
+      ],
+      "new": [
+        869.06,
+        869.26
+      ]
+    },
+    {
+      "index": 896,
+      "text": "the",
+      "old": [
+        "869.23",
+        "869.41"
+      ],
+      "new": [
+        869.26,
+        869.41
+      ]
+    }
+  ],
+  "addedClocks": [
+    {
+      "index": 0,
+      "text": "You will",
+      "start": 463.76,
+      "end": 463.92,
+      "granularity": "phrase"
+    },
+    {
+      "index": 21,
+      "text": "at questions",
+      "start": 470.66,
+      "end": 471.28,
+      "granularity": "phrase"
+    },
+    {
+      "index": 26,
+      "text": "Pause the",
+      "start": 474.98,
+      "end": 475.16,
+      "granularity": "phrase"
+    },
+    {
+      "index": 28,
+      "text": "recording",
+      "start": 475.16,
+      "end": 475.64,
+      "granularity": "source-token"
+    },
+    {
+      "index": 29,
+      "text": "for",
+      "start": 475.64,
+      "end": 476.06,
+      "granularity": "source-token"
+    },
+    {
+      "index": 30,
+      "text": "30",
+      "start": 476.06,
+      "end": 476.46,
+      "granularity": "source-token"
+    },
+    {
+      "index": 31,
+      "text": "seconds.",
+      "start": 476.46,
+      "end": 476.96,
+      "granularity": "source-token"
+    },
+    {
+      "index": 61,
+      "text": "round.",
+      "start": 500.8,
+      "end": 501.12,
+      "granularity": "source-token"
+    },
+    {
+      "index": 69,
+      "text": "open-air",
+      "start": 504.9,
+      "end": 505.46,
+      "granularity": "source-token"
+    },
+    {
+      "index": 73,
+      "text": "open-air",
+      "start": 507.18,
+      "end": 507.86,
+      "granularity": "source-token"
+    },
+    {
+      "index": 121,
+      "text": "19th century.",
+      "start": 526.65,
+      "end": 527.77,
+      "granularity": "phrase"
+    },
+    {
+      "index": 133,
+      "text": "19th-century",
+      "start": 532.31,
+      "end": 533.31,
+      "granularity": "source-token"
+    },
+    {
+      "index": 266,
+      "text": "craftspeople.",
+      "start": 587.72,
+      "end": 588.5,
+      "granularity": "source-token"
+    },
+    {
+      "index": 287,
+      "text": "programme",
+      "start": 597.32,
+      "end": 597.6,
+      "granularity": "source-token"
+    },
+    {
+      "index": 328,
+      "text": "The main",
+      "start": 617.74,
+      "end": 618.04,
+      "granularity": "phrase"
+    },
+    {
+      "index": 340,
+      "text": "19th-century",
+      "start": 621.62,
+      "end": 622.5,
+      "granularity": "source-token"
+    },
+    {
+      "index": 422,
+      "text": "old-fashioned",
+      "start": 661.79,
+      "end": 662.49,
+      "granularity": "source-token"
+    },
+    {
+      "index": 564,
+      "text": "at questions",
+      "start": 724.16,
+      "end": 724.8,
+      "granularity": "phrase"
+    },
+    {
+      "index": 592,
+      "text": "we'll",
+      "start": 746.5,
+      "end": 746.92,
+      "granularity": "source-token"
+    },
+    {
+      "index": 608,
+      "text": "round",
+      "start": 752.59,
+      "end": 752.89,
+      "granularity": "source-token"
+    },
+    {
+      "index": 631,
+      "text": "street.",
+      "start": 760.21,
+      "end": 760.63,
+      "granularity": "source-token"
+    },
+    {
+      "index": 806,
+      "text": "belonged",
+      "start": 827.97,
+      "end": 828.27,
+      "granularity": "source-token"
+    },
+    {
+      "index": 814,
+      "text": "round",
+      "start": 831.15,
+      "end": 831.41,
+      "granularity": "source-token"
+    },
+    {
+      "index": 887,
+      "text": "So, if",
+      "start": 861,
+      "end": 861.42,
+      "granularity": "phrase"
+    },
+    {
+      "index": 894,
+      "text": "That",
+      "start": 868.5,
+      "end": 869.06,
+      "granularity": "source-token"
+    }
+  ],
+  "annotationsUnchanged": true,
+  "wordClockCount": 904,
+  "wordClocksSha256": "072cbc8b746116b95b50c7d6ecb83501ecac6374878426f6bcf0376cf900f905",
+  "tokenCount": 911,
+  "tokensSha256": "187d752d5f3a6a1fd386170bcd735f9769a8c0657b0803cdc8e23532aaae9f12",
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          463.76,
+          472.88
+        ],
+        [
+          720.6,
+          726.34
+        ],
+        [
+          871.57,
+          874.63
+        ]
+      ],
+      "Museum guide": [
+        [
+          548.26,
+          558.5
+        ],
+        [
+          597.08,
+          605.5
+        ],
+        [
+          743.62,
+          751.5
+        ]
+      ],
+      "Playback instructions": [
+        [
+          474.98,
+          476.96
+        ],
+        [
+          727.72,
+          730.32
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          463.76,
+          472.88
+        ],
+        "scores": {
+          "Narrator": 0.8942,
+          "Museum guide": 0.2491,
+          "Playback instructions": 0.2298
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          720.6,
+          726.34
+        ],
+        "scores": {
+          "Narrator": 0.8527,
+          "Museum guide": 0.2567,
+          "Playback instructions": 0.1819
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          871.57,
+          874.63
+        ],
+        "scores": {
+          "Narrator": 0.8056,
+          "Museum guide": 0.2046,
+          "Playback instructions": 0.1546
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Museum guide",
+        "window": [
+          548.26,
+          558.5
+        ],
+        "scores": {
+          "Narrator": 0.2431,
+          "Museum guide": 0.8608,
+          "Playback instructions": 0.4708
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "label": "Museum guide",
+        "window": [
+          597.08,
+          605.5
+        ],
+        "scores": {
+          "Narrator": 0.2272,
+          "Museum guide": 0.8666,
+          "Playback instructions": 0.4745
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "label": "Museum guide",
+        "window": [
+          743.62,
+          751.5
+        ],
+        "scores": {
+          "Narrator": 0.2375,
+          "Museum guide": 0.8009,
+          "Playback instructions": 0.5152
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "label": "Playback instructions",
+        "window": [
+          474.98,
+          476.96
+        ],
+        "scores": {
+          "Narrator": 0.1834,
+          "Museum guide": 0.4862,
+          "Playback instructions": 0.907
+        },
+        "chosen": "Playback instructions"
+      },
+      {
+        "label": "Playback instructions",
+        "window": [
+          727.72,
+          730.32
+        ],
+        "scores": {
+          "Narrator": 0.2112,
+          "Museum guide": 0.5355,
+          "Playback instructions": 0.907
+        },
+        "chosen": "Playback instructions"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 463.76,
+        "end": 471.7,
+        "voiceWindow": [
+          463.76,
+          471.7
+        ],
+        "scores": {
+          "Narrator": 0.946,
+          "Museum guide": 0.2576,
+          "Playback instructions": 0.2239
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 24,
+        "speaker": "Narrator",
+        "start": 471.7,
+        "end": 472.88,
+        "voiceWindow": [
+          471.7,
+          472.88
+        ],
+        "scores": {
+          "Narrator": 0.6997,
+          "Museum guide": 0.1804,
+          "Playback instructions": 0.2138
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 26,
+        "speaker": "Playback instructions",
+        "start": 474.98,
+        "end": 476.96,
+        "voiceWindow": [
+          474.98,
+          476.96
+        ],
+        "scores": {
+          "Narrator": 0.1834,
+          "Museum guide": 0.4862,
+          "Playback instructions": 0.9765
+        },
+        "chosen": "Playback instructions"
+      },
+      {
+        "paragraph": 1,
+        "index": 32,
+        "speaker": "Narrator",
+        "start": 481.72,
+        "end": 487.24,
+        "voiceWindow": [
+          481.72,
+          487.24
+        ],
+        "scores": {
+          "Narrator": 0.8603,
+          "Museum guide": 0.1333,
+          "Playback instructions": 0.1822
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 41,
+        "speaker": "Museum guide",
+        "start": 493.67,
+        "end": 495.35,
+        "voiceWindow": [
+          493.67,
+          495.35
+        ],
+        "scores": {
+          "Narrator": 0.1226,
+          "Museum guide": 0.3237,
+          "Playback instructions": 0.2737
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 45,
+        "speaker": "Museum guide",
+        "start": 496.22,
+        "end": 503.72,
+        "voiceWindow": [
+          496.22,
+          503.72
+        ],
+        "scores": {
+          "Narrator": 0.2347,
+          "Museum guide": 0.819,
+          "Playback instructions": 0.4868
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 66,
+        "speaker": "Museum guide",
+        "start": 504.16,
+        "end": 512.1,
+        "voiceWindow": [
+          504.16,
+          512.1
+        ],
+        "scores": {
+          "Narrator": 0.2601,
+          "Museum guide": 0.8487,
+          "Playback instructions": 0.5461
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 85,
+        "speaker": "Museum guide",
+        "start": 512.1,
+        "end": 519.96,
+        "voiceWindow": [
+          512.1,
+          519.96
+        ],
+        "scores": {
+          "Narrator": 0.2297,
+          "Museum guide": 0.7929,
+          "Playback instructions": 0.5315
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 105,
+        "speaker": "Museum guide",
+        "start": 519.96,
+        "end": 522.92,
+        "voiceWindow": [
+          519.96,
+          522.92
+        ],
+        "scores": {
+          "Narrator": 0.1223,
+          "Museum guide": 0.7095,
+          "Playback instructions": 0.389
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 115,
+        "speaker": "Museum guide",
+        "start": 524.03,
+        "end": 531.71,
+        "voiceWindow": [
+          524.03,
+          531.71
+        ],
+        "scores": {
+          "Narrator": 0.2157,
+          "Museum guide": 0.8774,
+          "Playback instructions": 0.4446
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 132,
+        "speaker": "Museum guide",
+        "start": 531.71,
+        "end": 539.69,
+        "voiceWindow": [
+          531.71,
+          539.69
+        ],
+        "scores": {
+          "Narrator": 0.1803,
+          "Museum guide": 0.8885,
+          "Playback instructions": 0.4679
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 150,
+        "speaker": "Museum guide",
+        "start": 539.69,
+        "end": 547.14,
+        "voiceWindow": [
+          539.69,
+          547.14
+        ],
+        "scores": {
+          "Narrator": 0.2233,
+          "Museum guide": 0.8045,
+          "Playback instructions": 0.5154
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 169,
+        "speaker": "Museum guide",
+        "start": 548.26,
+        "end": 555.68,
+        "voiceWindow": [
+          548.26,
+          555.68
+        ],
+        "scores": {
+          "Narrator": 0.2409,
+          "Museum guide": 0.9201,
+          "Playback instructions": 0.4608
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 190,
+        "speaker": "Museum guide",
+        "start": 556.16,
+        "end": 563.91,
+        "voiceWindow": [
+          556.16,
+          563.91
+        ],
+        "scores": {
+          "Narrator": 0.218,
+          "Museum guide": 0.816,
+          "Playback instructions": 0.3805
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 208,
+        "speaker": "Museum guide",
+        "start": 563.91,
+        "end": 570.49,
+        "voiceWindow": [
+          563.91,
+          570.49
+        ],
+        "scores": {
+          "Narrator": 0.2673,
+          "Museum guide": 0.8082,
+          "Playback instructions": 0.3072
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 5,
+        "index": 222,
+        "speaker": "Museum guide",
+        "start": 572.05,
+        "end": 579.79,
+        "voiceWindow": [
+          572.05,
+          579.79
+        ],
+        "scores": {
+          "Narrator": 0.2391,
+          "Museum guide": 0.8605,
+          "Playback instructions": 0.452
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 5,
+        "index": 244,
+        "speaker": "Museum guide",
+        "start": 579.79,
+        "end": 587.72,
+        "voiceWindow": [
+          579.79,
+          587.72
+        ],
+        "scores": {
+          "Narrator": 0.2219,
+          "Museum guide": 0.8899,
+          "Playback instructions": 0.3897
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 5,
+        "index": 266,
+        "speaker": "Museum guide",
+        "start": 587.72,
+        "end": 595.94,
+        "voiceWindow": [
+          587.72,
+          595.94
+        ],
+        "scores": {
+          "Narrator": 0.2341,
+          "Museum guide": 0.862,
+          "Playback instructions": 0.5124
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 6,
+        "index": 286,
+        "speaker": "Museum guide",
+        "start": 597.08,
+        "end": 605.06,
+        "voiceWindow": [
+          597.08,
+          605.06
+        ],
+        "scores": {
+          "Narrator": 0.2298,
+          "Museum guide": 0.9399,
+          "Playback instructions": 0.4766
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 6,
+        "index": 304,
+        "speaker": "Museum guide",
+        "start": 605.06,
+        "end": 611.78,
+        "voiceWindow": [
+          605.06,
+          611.78
+        ],
+        "scores": {
+          "Narrator": 0.2707,
+          "Museum guide": 0.8705,
+          "Playback instructions": 0.5227
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 6,
+        "index": 321,
+        "speaker": "Museum guide",
+        "start": 613.58,
+        "end": 621.32,
+        "voiceWindow": [
+          613.58,
+          621.32
+        ],
+        "scores": {
+          "Narrator": 0.2544,
+          "Museum guide": 0.8626,
+          "Playback instructions": 0.5005
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 6,
+        "index": 339,
+        "speaker": "Museum guide",
+        "start": 621.32,
+        "end": 625.1,
+        "voiceWindow": [
+          621.32,
+          625.1
+        ],
+        "scores": {
+          "Narrator": 0.1654,
+          "Museum guide": 0.7603,
+          "Playback instructions": 0.4682
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 346,
+        "speaker": "Museum guide",
+        "start": 626.23,
+        "end": 634.09,
+        "voiceWindow": [
+          626.23,
+          634.09
+        ],
+        "scores": {
+          "Narrator": 0.2255,
+          "Museum guide": 0.8695,
+          "Playback instructions": 0.4977
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 364,
+        "speaker": "Museum guide",
+        "start": 634.37,
+        "end": 642.31,
+        "voiceWindow": [
+          634.37,
+          642.31
+        ],
+        "scores": {
+          "Narrator": 0.2007,
+          "Museum guide": 0.8531,
+          "Playback instructions": 0.4406
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 380,
+        "speaker": "Museum guide",
+        "start": 642.31,
+        "end": 650.19,
+        "voiceWindow": [
+          642.31,
+          650.19
+        ],
+        "scores": {
+          "Narrator": 0.2291,
+          "Museum guide": 0.8556,
+          "Playback instructions": 0.4703
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 394,
+        "speaker": "Museum guide",
+        "start": 650.19,
+        "end": 658.03,
+        "voiceWindow": [
+          650.19,
+          658.03
+        ],
+        "scores": {
+          "Narrator": 0.1971,
+          "Museum guide": 0.8347,
+          "Playback instructions": 0.4762
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 414,
+        "speaker": "Museum guide",
+        "start": 659.41,
+        "end": 667.41,
+        "voiceWindow": [
+          659.41,
+          667.41
+        ],
+        "scores": {
+          "Narrator": 0.2127,
+          "Museum guide": 0.8427,
+          "Playback instructions": 0.3817
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 430,
+        "speaker": "Museum guide",
+        "start": 667.41,
+        "end": 675.3,
+        "voiceWindow": [
+          667.41,
+          675.3
+        ],
+        "scores": {
+          "Narrator": 0.2184,
+          "Museum guide": 0.8027,
+          "Playback instructions": 0.4237
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 454,
+        "speaker": "Museum guide",
+        "start": 675.3,
+        "end": 677.74,
+        "voiceWindow": [
+          675.3,
+          677.74
+        ],
+        "scores": {
+          "Narrator": 0.1425,
+          "Museum guide": 0.7532,
+          "Playback instructions": 0.3017
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 9,
+        "index": 462,
+        "speaker": "Museum guide",
+        "start": 679.3,
+        "end": 687.2,
+        "voiceWindow": [
+          679.3,
+          687.2
+        ],
+        "scores": {
+          "Narrator": 0.2124,
+          "Museum guide": 0.8321,
+          "Playback instructions": 0.4521
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 9,
+        "index": 485,
+        "speaker": "Museum guide",
+        "start": 687.2,
+        "end": 695.08,
+        "voiceWindow": [
+          687.2,
+          695.08
+        ],
+        "scores": {
+          "Narrator": 0.2547,
+          "Museum guide": 0.8535,
+          "Playback instructions": 0.4495
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 9,
+        "index": 503,
+        "speaker": "Museum guide",
+        "start": 695.08,
+        "end": 701.74,
+        "voiceWindow": [
+          695.08,
+          701.74
+        ],
+        "scores": {
+          "Narrator": 0.2275,
+          "Museum guide": 0.8658,
+          "Playback instructions": 0.5396
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 9,
+        "index": 520,
+        "speaker": "Museum guide",
+        "start": 701.74,
+        "end": 709.74,
+        "voiceWindow": [
+          701.74,
+          709.74
+        ],
+        "scores": {
+          "Narrator": 0.254,
+          "Museum guide": 0.844,
+          "Playback instructions": 0.5059
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 9,
+        "index": 536,
+        "speaker": "Museum guide",
+        "start": 709.74,
+        "end": 716.56,
+        "voiceWindow": [
+          709.74,
+          716.56
+        ],
+        "scores": {
+          "Narrator": 0.2098,
+          "Museum guide": 0.8261,
+          "Playback instructions": 0.406
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 10,
+        "index": 550,
+        "speaker": "Narrator",
+        "start": 720.6,
+        "end": 726.34,
+        "voiceWindow": [
+          720.6,
+          726.34
+        ],
+        "scores": {
+          "Narrator": 0.9351,
+          "Museum guide": 0.2567,
+          "Playback instructions": 0.1819
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 10,
+        "index": 569,
+        "speaker": "Playback instructions",
+        "start": 727.72,
+        "end": 730.32,
+        "voiceWindow": [
+          727.72,
+          730.32
+        ],
+        "scores": {
+          "Narrator": 0.2112,
+          "Museum guide": 0.5355,
+          "Playback instructions": 0.9765
+        },
+        "chosen": "Playback instructions"
+      },
+      {
+        "paragraph": 10,
+        "index": 575,
+        "speaker": "Narrator",
+        "start": 735.44,
+        "end": 740.32,
+        "voiceWindow": [
+          735.44,
+          740.32
+        ],
+        "scores": {
+          "Narrator": 0.8442,
+          "Museum guide": 0.1845,
+          "Playback instructions": 0.2166
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 11,
+        "index": 583,
+        "speaker": "Museum guide",
+        "start": 743.62,
+        "end": 751.55,
+        "voiceWindow": [
+          743.62,
+          751.55
+        ],
+        "scores": {
+          "Narrator": 0.236,
+          "Museum guide": 0.9093,
+          "Playback instructions": 0.5174
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 11,
+        "index": 605,
+        "speaker": "Museum guide",
+        "start": 751.55,
+        "end": 759.23,
+        "voiceWindow": [
+          751.55,
+          759.23
+        ],
+        "scores": {
+          "Narrator": 0.2224,
+          "Museum guide": 0.8086,
+          "Playback instructions": 0.5581
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 11,
+        "index": 627,
+        "speaker": "Museum guide",
+        "start": 759.23,
+        "end": 760.63,
+        "voiceWindow": [
+          759.23,
+          760.63
+        ],
+        "scores": {
+          "Narrator": 0.1452,
+          "Museum guide": 0.6273,
+          "Playback instructions": 0.3465
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 12,
+        "index": 632,
+        "speaker": "Museum guide",
+        "start": 760.63,
+        "end": 768.54,
+        "voiceWindow": [
+          760.63,
+          768.54
+        ],
+        "scores": {
+          "Narrator": 0.2274,
+          "Museum guide": 0.8781,
+          "Playback instructions": 0.518
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 12,
+        "index": 654,
+        "speaker": "Museum guide",
+        "start": 768.54,
+        "end": 775.58,
+        "voiceWindow": [
+          768.54,
+          775.58
+        ],
+        "scores": {
+          "Narrator": 0.2228,
+          "Museum guide": 0.7826,
+          "Playback instructions": 0.5395
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 12,
+        "index": 672,
+        "speaker": "Museum guide",
+        "start": 776.93,
+        "end": 778.39,
+        "voiceWindow": [
+          776.93,
+          778.39
+        ],
+        "scores": {
+          "Narrator": 0.1385,
+          "Museum guide": 0.4691,
+          "Playback instructions": 0.4264
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 13,
+        "index": 677,
+        "speaker": "Museum guide",
+        "start": 779.8,
+        "end": 787.34,
+        "voiceWindow": [
+          779.8,
+          787.34
+        ],
+        "scores": {
+          "Narrator": 0.257,
+          "Museum guide": 0.8233,
+          "Playback instructions": 0.5577
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 13,
+        "index": 699,
+        "speaker": "Museum guide",
+        "start": 787.34,
+        "end": 795.05,
+        "voiceWindow": [
+          787.34,
+          795.05
+        ],
+        "scores": {
+          "Narrator": 0.2442,
+          "Museum guide": 0.8227,
+          "Playback instructions": 0.4024
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 13,
+        "index": 718,
+        "speaker": "Museum guide",
+        "start": 795.05,
+        "end": 798.97,
+        "voiceWindow": [
+          795.05,
+          798.97
+        ],
+        "scores": {
+          "Narrator": 0.2048,
+          "Museum guide": 0.6579,
+          "Playback instructions": 0.3352
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 14,
+        "index": 730,
+        "speaker": "Museum guide",
+        "start": 799.57,
+        "end": 806.19,
+        "voiceWindow": [
+          799.57,
+          806.19
+        ],
+        "scores": {
+          "Narrator": 0.2057,
+          "Museum guide": 0.8152,
+          "Playback instructions": 0.5254
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 14,
+        "index": 752,
+        "speaker": "Museum guide",
+        "start": 807.34,
+        "end": 815.34,
+        "voiceWindow": [
+          807.34,
+          815.34
+        ],
+        "scores": {
+          "Narrator": 0.1848,
+          "Museum guide": 0.8392,
+          "Playback instructions": 0.4987
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 14,
+        "index": 775,
+        "speaker": "Museum guide",
+        "start": 815.34,
+        "end": 816.64,
+        "voiceWindow": [
+          815.34,
+          816.64
+        ],
+        "scores": {
+          "Narrator": 0.0831,
+          "Museum guide": 0.6216,
+          "Playback instructions": 0.3253
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 15,
+        "index": 779,
+        "speaker": "Museum guide",
+        "start": 817.69,
+        "end": 825.63,
+        "voiceWindow": [
+          817.69,
+          825.63
+        ],
+        "scores": {
+          "Narrator": 0.299,
+          "Museum guide": 0.8639,
+          "Playback instructions": 0.4518
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 15,
+        "index": 800,
+        "speaker": "Museum guide",
+        "start": 825.63,
+        "end": 833.45,
+        "voiceWindow": [
+          825.63,
+          833.45
+        ],
+        "scores": {
+          "Narrator": 0.2382,
+          "Museum guide": 0.795,
+          "Playback instructions": 0.4531
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 15,
+        "index": 820,
+        "speaker": "Museum guide",
+        "start": 833.45,
+        "end": 837.21,
+        "voiceWindow": [
+          833.45,
+          837.21
+        ],
+        "scores": {
+          "Narrator": 0.2745,
+          "Museum guide": 0.7306,
+          "Playback instructions": 0.4416
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 16,
+        "index": 835,
+        "speaker": "Museum guide",
+        "start": 837.31,
+        "end": 845.11,
+        "voiceWindow": [
+          837.31,
+          845.11
+        ],
+        "scores": {
+          "Narrator": 0.2157,
+          "Museum guide": 0.8306,
+          "Playback instructions": 0.4362
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 16,
+        "index": 856,
+        "speaker": "Museum guide",
+        "start": 845.11,
+        "end": 852.79,
+        "voiceWindow": [
+          845.11,
+          852.79
+        ],
+        "scores": {
+          "Narrator": 0.171,
+          "Museum guide": 0.8093,
+          "Playback instructions": 0.4123
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 16,
+        "index": 871,
+        "speaker": "Museum guide",
+        "start": 852.79,
+        "end": 859.82,
+        "voiceWindow": [
+          852.79,
+          859.82
+        ],
+        "scores": {
+          "Narrator": 0.217,
+          "Museum guide": 0.797,
+          "Playback instructions": 0.5096
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 16,
+        "index": 887,
+        "speaker": "Museum guide",
+        "start": 861,
+        "end": 863,
+        "voiceWindow": [
+          861,
+          863
+        ],
+        "scores": {
+          "Narrator": 0.1308,
+          "Museum guide": 0.3603,
+          "Playback instructions": 0.2176
+        },
+        "chosen": "Museum guide"
+      },
+      {
+        "paragraph": 16,
+        "index": 894,
+        "speaker": "Narrator",
+        "start": 868.5,
+        "end": 870.77,
+        "voiceWindow": [
+          868.5,
+          870.77
+        ],
+        "scores": {
+          "Narrator": 0.7735,
+          "Museum guide": 0.222,
+          "Playback instructions": 0.1639
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 17,
+        "index": 901,
+        "speaker": "Narrator",
+        "start": 871.57,
+        "end": 874.63,
+        "voiceWindow": [
+          871.57,
+          874.63
+        ],
+        "scores": {
+          "Narrator": 0.9126,
+          "Museum guide": 0.2046,
+          "Playback instructions": 0.1546
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "renderedGroups": [
+    {
+      "paragraph": 0,
+      "speaker": "Narrator",
+      "text": "You will hear a man taking a group of tourists around a museum site. First, you have some time to look at questions 11 to 14."
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Playback instructions",
+      "text": "Pause the recording for 30 seconds. "
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Narrator",
+      "text": "Now listen carefully and answer questions 11 to 14. "
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Museum guide",
+      "text": "Welcome to Brampton Museum."
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Museum guide",
+      "text": "I'm going to tell you a little bit about the museum first and then show you round. As you can see, Brampton is an open-air museum. The first open-air museums were established in Scandinavia towards the end of the 19th century, and the concept soon spread throughout Europe and North America, and there are several in Britain, all of which tell the history of a particular part of the country."
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Museum guide",
+      "text": "Brampton focuses on life during the 19th century. The site was chosen because there were already some historic 19th-century buildings here, and others have been dismantled in different parts of the region and rebuilt on the site. This hadn't been attempted before in these parts, so we're very proud of what we have here."
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Museum guide",
+      "text": "All of the buildings are filled with furniture, machinery and objects. You may be able to see these in other museums, but not in their original settings. What also sets Brampton apart from other museums is that the story of the exhibits is told not by labels, but by costumed staff like myself."
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Museum guide",
+      "text": "I look after sheep, cows and hens, which are much the same as those you see on modern farms, but I use traditional methods to care for them. You will also be able to see a blacksmith and a printer, as well as other craftspeople. If you talk to them, you'll be able to find out what life was really like 150 years ago."
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Museum guide",
+      "text": "Our programme of activities during the year has guided walks, an agricultural fair and all the other events you would expect a museum to have, but remember, here you experience them in the real surroundings. The site is divided into different areas. The main building contains our High Street, which is a street of 19th-century shops, offices and some homes."
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Museum guide",
+      "text": "There's a stationer's shop, which sells a range of specially selected cards, prints and copies of Victorian stationery, all available for purchase by visitors. Upstairs, in the same building, a printer demonstrates the production of posters, business cards and advertising material. Across the street from the stationers is a clothes shop, and there's a baker's, where you can watch a demonstration of someone making bread, cakes and pastries."
+    },
+    {
+      "paragraph": 8,
+      "speaker": "Museum guide",
+      "text": "We also have a sweet shop, which has old-fashioned sweets for sale. Vintage trams travel along from one end of the street to the other, carrying visitors on their journey into the past. We will also be visiting the farm and taking a ride on a steam train."
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Museum guide",
+      "text": "Of course, the main form of transport in those days was the horse, and you can watch horses being exercised in the old stables. This part of Britain was famous for coal mining, and on the site we have part of a mine which opened in 1860 and was worked for over a hundred years, before closing in 1963. Visitors can put on a hard hat and take a guided tour underground to see how coal was worked and to experience the working conditions in the early 1900s."
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the talk, you have some time to look at questions 15 to 20. "
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Playback instructions",
+      "text": "Pause the recording for 30 seconds. "
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Narrator",
+      "text": "Now listen and answer questions 15 to 20."
+    },
+    {
+      "paragraph": 11,
+      "speaker": "Museum guide",
+      "text": "Now, if you'd like to look at your map, we'll begin our tour. The site is a bit like a circle, with the railway going round the edge. You can see where we are now by the entrance, and we're going to start by walking to the high street."
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Museum guide",
+      "text": "We'll go to the crossroads in the middle of the map and go straight on, making our way between two buildings on either side of the path. The larger one is an exhibition centre, but it's not open today, unfortunately. The other building is offices."
+    },
+    {
+      "paragraph": 13,
+      "speaker": "Museum guide",
+      "text": "The path leads directly to the high street building, which is at the opposite side of the site to the entrance. Here you're free to wander around and take a ride up and down on a tram. We'll then take the path which follows the railway line and crosses it to the farm."
+    },
+    {
+      "paragraph": 14,
+      "speaker": "Museum guide",
+      "text": "If you wish, you can have tea in the farmhouse, and there'll be time to look at the animals and the machinery. Then we cross the railway line again and visit our special attraction, which is the coal mine. It's just in front of us, here at the entrance."
+    },
+    {
+      "paragraph": 15,
+      "speaker": "Museum guide",
+      "text": "We'll return to the crossroads and walk through a small wooded area to the manor house. This is one of the original buildings on the site and belonged to a wealthy farmer. You can look round the house and gardens and talk to our guides who can tell you what it was like to live there."
+    },
+    {
+      "paragraph": 16,
+      "speaker": "Museum guide",
+      "text": "We will then follow a path which goes past the pond and will take us to the railway station, which is situated between the path and the railway line. Finally, we'll take the steam train back around the site, passing alongside the high street and the coal mine back to the entrance. So, if you'd like to follow me... "
+    },
+    {
+      "paragraph": 16,
+      "speaker": "Narrator",
+      "text": "That is the end of section two."
+    },
+    {
+      "paragraph": 17,
+      "speaker": "Narrator",
+      "text": "You now have half a minute to check your answers."
+    }
+  ],
+  "annotations": [],
+  "otherPartsSha256": "0f72785b676a421b2edd2740d2412065fbffb6b0cd625f626b1165a06912e447"
+}

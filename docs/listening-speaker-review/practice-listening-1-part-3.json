@@ -1,0 +1,6049 @@
+{
+  "test": "practice-listening-1",
+  "part": 3,
+  "audioSha256": "5be20fdc6e6e405d9d106b29dae47f34a7d860a3aead4b8e10a197b8fa608c0e",
+  "scope": {
+    "start": 834.96,
+    "end": 1235.88
+  },
+  "sourceScope": "All 65 published paragraphs checked throughout in 74 bounded acoustic windows against narrator, tutor, James and Anna references, with twelve leave-one-out controls. Initial 99 paragraph-window checks and eight targeted transition checks locate turns inside six mixed paragraphs. Published prefix Section three is recovered by a narrower crop after omission in the wide crop. Twenty-two previously untimed source words gain 21 word or phrase cues; two original anchors removed for phrase merges. Duplicated source you / You will contraction across paragraphs remains unchanged with the second contraction untimed. Okay then, at questions and All right use phrase timing. Several short-reply boundaries use rounded speech-detection intervals instead of crop-boundary ASR onsets. Then is shortened to avoid overlap with Richard; final That start uses detected speech onset. All wording, annotations, audio and other parts preserved. No human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "alignmentLimitations": [
+    {
+      "index": 14,
+      "text": "You'll",
+      "reason": "Source repeats you / You'll across a paragraph break. Cropped recognition has one you will, not a second contraction; original duplicate retained untimed."
+    }
+  ],
+  "alignmentNotes": [
+    "At questions and Okay then use shared positive phrase timing for zero or very short recognizer words. All right uses one phrase cue for the recognizer contraction Alright.",
+    "Section three, initially omitted by the wide crop, is recovered from a narrower 837-845 crop.",
+    "Tutor OK, James Alright, Okay then, All right and final That starts use rounded Silero speech boundaries when ASR starts are at the crop boundary or precede speech.",
+    "Then originally overlaps Richard by 170 ms. Its end is clamped to the unchanged Richard onset; source wording remains unchanged.",
+    "Proper names Massey and Lowndes, Value / values and the singular economic are preserved as supplied. This is not a verbatim wording audit."
+  ],
+  "speechDetection": [
+    {
+      "crop": [
+        900,
+        905
+      ],
+      "speech": [
+        {
+          "start": 903.168,
+          "end": 905
+        }
+      ]
+    },
+    {
+      "crop": [
+        919.5,
+        923
+      ],
+      "speech": [
+        {
+          "start": 919.596,
+          "end": 919.756
+        },
+        {
+          "start": 920.524,
+          "end": 920.94
+        },
+        {
+          "start": 921.708,
+          "end": 923
+        }
+      ]
+    },
+    {
+      "crop": [
+        1029.5,
+        1032
+      ],
+      "speech": [
+        {
+          "start": 1029.564,
+          "end": 1029.628
+        },
+        {
+          "start": 1030.012,
+          "end": 1030.364
+        },
+        {
+          "start": 1031.196,
+          "end": 1032
+        }
+      ]
+    },
+    {
+      "crop": [
+        1134,
+        1137.5
+      ],
+      "speech": [
+        {
+          "start": 1134.768,
+          "end": 1135.216
+        },
+        {
+          "start": 1135.664,
+          "end": 1135.952
+        },
+        {
+          "start": 1136.24,
+          "end": 1137.5
+        }
+      ]
+    },
+    {
+      "crop": [
+        1198,
+        1202
+      ],
+      "speech": [
+        {
+          "start": 1200.112,
+          "end": 1202
+        }
+      ]
+    }
+  ],
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": true,
+  "wordClocksUnchanged": false,
+  "oldTranscriptEndSeconds": 1235.88,
+  "removedClocksForPhraseMerges": [
+    {
+      "index": 402,
+      "text": "then,",
+      "start": "1031.45",
+      "end": "1031.71"
+    },
+    {
+      "index": 462,
+      "text": "at",
+      "start": "1052.91",
+      "end": "1053.51"
+    }
+  ],
+  "tailVoiceComparison": [],
+  "localRecognition": [
+    {
+      "start": 834,
+      "end": 852,
+      "words": [
+        {
+          "word": "Now",
+          "start": 834,
+          "end": 834.68
+        },
+        {
+          "word": "turn",
+          "start": 834.68,
+          "end": 834.94
+        },
+        {
+          "word": "to",
+          "start": 834.94,
+          "end": 835.24
+        },
+        {
+          "word": "Section",
+          "start": 835.24,
+          "end": 835.42
+        },
+        {
+          "word": "3,",
+          "start": 835.42,
+          "end": 836.06
+        },
+        {
+          "word": "on",
+          "start": 836.54,
+          "end": 836.74
+        },
+        {
+          "word": "page",
+          "start": 836.74,
+          "end": 837.04
+        },
+        {
+          "word": "6.",
+          "start": 837.04,
+          "end": 837.68
+        },
+        {
+          "word": "Following",
+          "start": 841.7,
+          "end": 842.14
+        },
+        {
+          "word": "instructions",
+          "start": 842.14,
+          "end": 842.82
+        },
+        {
+          "word": "from",
+          "start": 842.82,
+          "end": 843.26
+        },
+        {
+          "word": "their",
+          "start": 843.26,
+          "end": 843.44
+        },
+        {
+          "word": "tutor,",
+          "start": 843.44,
+          "end": 843.8
+        },
+        {
+          "word": "you",
+          "start": 844.54,
+          "end": 844.6
+        },
+        {
+          "word": "will",
+          "start": 844.6,
+          "end": 844.76
+        },
+        {
+          "word": "hear",
+          "start": 844.76,
+          "end": 845.04
+        },
+        {
+          "word": "two",
+          "start": 845.04,
+          "end": 845.42
+        },
+        {
+          "word": "economic",
+          "start": 845.42,
+          "end": 846
+        },
+        {
+          "word": "students,",
+          "start": 846,
+          "end": 846.72
+        },
+        {
+          "word": "called",
+          "start": 846.98,
+          "end": 847.08
+        },
+        {
+          "word": "James",
+          "start": 847.08,
+          "end": 847.56
+        },
+        {
+          "word": "and",
+          "start": 847.56,
+          "end": 847.9
+        },
+        {
+          "word": "Anna,",
+          "start": 847.9,
+          "end": 848.28
+        },
+        {
+          "word": "discussing",
+          "start": 848.88,
+          "end": 849.24
+        },
+        {
+          "word": "a",
+          "start": 849.24,
+          "end": 849.58
+        },
+        {
+          "word": "recent",
+          "start": 849.58,
+          "end": 849.9
+        },
+        {
+          "word": "survey",
+          "start": 849.9,
+          "end": 850.44
+        },
+        {
+          "word": "about",
+          "start": 850.44,
+          "end": 850.76
+        },
+        {
+          "word": "the",
+          "start": 850.76,
+          "end": 850.96
+        },
+        {
+          "word": "cost",
+          "start": 850.96,
+          "end": 851.24
+        },
+        {
+          "word": "of",
+          "start": 851.24,
+          "end": 851.58
+        },
+        {
+          "word": "buying",
+          "start": 851.58,
+          "end": 851.9
+        },
+        {
+          "word": "a",
+          "start": 851.9,
+          "end": 851.98
+        },
+        {
+          "word": "house.",
+          "start": 851.98,
+          "end": 851.98
+        }
+      ]
+    },
+    {
+      "start": 901,
+      "end": 909,
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 902.96,
+          "end": 903.58
+        },
+        {
+          "word": "for",
+          "start": 904.08,
+          "end": 904.28
+        },
+        {
+          "word": "this",
+          "start": 904.28,
+          "end": 904.56
+        },
+        {
+          "word": "week's",
+          "start": 904.56,
+          "end": 904.88
+        },
+        {
+          "word": "assignment,",
+          "start": 904.88,
+          "end": 905.28
+        },
+        {
+          "word": "you're",
+          "start": 905.8,
+          "end": 905.94
+        },
+        {
+          "word": "going",
+          "start": 905.94,
+          "end": 906.12
+        },
+        {
+          "word": "to",
+          "start": 906.12,
+          "end": 906.3
+        },
+        {
+          "word": "assess",
+          "start": 906.3,
+          "end": 906.64
+        },
+        {
+          "word": "the",
+          "start": 906.64,
+          "end": 906.92
+        },
+        {
+          "word": "value",
+          "start": 906.92,
+          "end": 907.28
+        },
+        {
+          "word": "survey",
+          "start": 907.28,
+          "end": 907.84
+        },
+        {
+          "word": "on",
+          "start": 907.84,
+          "end": 908.14
+        },
+        {
+          "word": "house",
+          "start": 908.14,
+          "end": 908.44
+        },
+        {
+          "word": "prices.",
+          "start": 908.44,
+          "end": 908.88
+        }
+      ]
+    },
+    {
+      "start": 919,
+      "end": 932,
+      "words": [
+        {
+          "word": "assignment.",
+          "start": 919,
+          "end": 919.48
+        },
+        {
+          "word": "All",
+          "start": 920.62,
+          "end": 920.62
+        },
+        {
+          "word": "right.",
+          "start": 920.62,
+          "end": 920.88
+        },
+        {
+          "word": "Shall",
+          "start": 921.64,
+          "end": 921.86
+        },
+        {
+          "word": "we",
+          "start": 921.86,
+          "end": 922.02
+        },
+        {
+          "word": "work",
+          "start": 922.02,
+          "end": 922.22
+        },
+        {
+          "word": "together",
+          "start": 922.22,
+          "end": 922.58
+        },
+        {
+          "word": "Anna?",
+          "start": 922.58,
+          "end": 922.8
+        },
+        {
+          "word": "Sure",
+          "start": 923.78,
+          "end": 923.98
+        },
+        {
+          "word": "James.",
+          "start": 923.98,
+          "end": 924.22
+        },
+        {
+          "word": "So",
+          "start": 925.22,
+          "end": 925.38
+        },
+        {
+          "word": "first,",
+          "start": 925.38,
+          "end": 926.36
+        },
+        {
+          "word": "how",
+          "start": 927.02,
+          "end": 927.26
+        },
+        {
+          "word": "did",
+          "start": 927.26,
+          "end": 927.4
+        },
+        {
+          "word": "the",
+          "start": 927.4,
+          "end": 927.58
+        },
+        {
+          "word": "values",
+          "start": 927.58,
+          "end": 927.86
+        },
+        {
+          "word": "survey",
+          "start": 927.86,
+          "end": 928.32
+        },
+        {
+          "word": "actually",
+          "start": 928.32,
+          "end": 928.8
+        },
+        {
+          "word": "measure",
+          "start": 928.8,
+          "end": 929.14
+        },
+        {
+          "word": "the",
+          "start": 929.14,
+          "end": 929.32
+        },
+        {
+          "word": "cost",
+          "start": 929.32,
+          "end": 929.54
+        },
+        {
+          "word": "of",
+          "start": 929.54,
+          "end": 929.74
+        },
+        {
+          "word": "houses?",
+          "start": 929.74,
+          "end": 930.14
+        },
+        {
+          "word": "Because",
+          "start": 930.94,
+          "end": 931.06
+        },
+        {
+          "word": "there",
+          "start": 931.06,
+          "end": 931.22
+        },
+        {
+          "word": "are",
+          "start": 931.22,
+          "end": 931.34
+        },
+        {
+          "word": "lots",
+          "start": 931.34,
+          "end": 931.52
+        },
+        {
+          "word": "of",
+          "start": 931.52,
+          "end": 931.72
+        },
+        {
+          "word": "ways",
+          "start": 931.72,
+          "end": 931.9
+        },
+        {
+          "word": "of...",
+          "start": 931.9,
+          "end": 931.98
+        }
+      ]
+    },
+    {
+      "start": 963,
+      "end": 970,
+      "words": [
+        {
+          "word": "Yeah,",
+          "start": 964.06,
+          "end": 964.54
+        },
+        {
+          "word": "there's",
+          "start": 965.14,
+          "end": 965.4
+        },
+        {
+          "word": "lots",
+          "start": 965.4,
+          "end": 965.64
+        },
+        {
+          "word": "of",
+          "start": 965.64,
+          "end": 965.82
+        },
+        {
+          "word": "these",
+          "start": 965.82,
+          "end": 966
+        },
+        {
+          "word": "surveys",
+          "start": 966,
+          "end": 966.32
+        },
+        {
+          "word": "every",
+          "start": 966.32,
+          "end": 966.64
+        },
+        {
+          "word": "year.",
+          "start": 966.64,
+          "end": 967.08
+        },
+        {
+          "word": "Value",
+          "start": 968.02,
+          "end": 968.2
+        },
+        {
+          "word": "is",
+          "start": 968.2,
+          "end": 968.44
+        },
+        {
+          "word": "actually",
+          "start": 968.44,
+          "end": 968.86
+        },
+        {
+          "word": "one",
+          "start": 968.86,
+          "end": 969.1
+        },
+        {
+          "word": "of",
+          "start": 969.1,
+          "end": 969.22
+        },
+        {
+          "word": "the",
+          "start": 969.22,
+          "end": 969.32
+        },
+        {
+          "word": "newer",
+          "start": 969.32,
+          "end": 969.5
+        },
+        {
+          "word": "ones.",
+          "start": 969.5,
+          "end": 969.82
+        }
+      ]
+    },
+    {
+      "start": 1029,
+      "end": 1036,
+      "words": [
+        {
+          "word": "No",
+          "start": 1029,
+          "end": 1029.14
+        },
+        {
+          "word": "cities.",
+          "start": 1029.14,
+          "end": 1029.48
+        },
+        {
+          "word": "True.",
+          "start": 1030.08,
+          "end": 1030.2
+        },
+        {
+          "word": "OK",
+          "start": 1031.42,
+          "end": 1031.44
+        },
+        {
+          "word": "then,",
+          "start": 1031.44,
+          "end": 1031.7
+        },
+        {
+          "word": "the",
+          "start": 1032.14,
+          "end": 1032.24
+        },
+        {
+          "word": "next",
+          "start": 1032.24,
+          "end": 1032.42
+        },
+        {
+          "word": "survey,",
+          "start": 1032.42,
+          "end": 1032.82
+        },
+        {
+          "word": "what",
+          "start": 1033,
+          "end": 1033.08
+        },
+        {
+          "word": "can",
+          "start": 1033.08,
+          "end": 1033.24
+        },
+        {
+          "word": "we",
+          "start": 1033.24,
+          "end": 1033.36
+        },
+        {
+          "word": "expect?",
+          "start": 1033.36,
+          "end": 1033.72
+        },
+        {
+          "word": "Better",
+          "start": 1034.62,
+          "end": 1034.68
+        },
+        {
+          "word": "look",
+          "start": 1034.68,
+          "end": 1034.86
+        },
+        {
+          "word": "at",
+          "start": 1034.86,
+          "end": 1034.94
+        },
+        {
+          "word": "all",
+          "start": 1034.94,
+          "end": 1035.1
+        },
+        {
+          "word": "the",
+          "start": 1035.1,
+          "end": 1035.22
+        },
+        {
+          "word": "same",
+          "start": 1035.22,
+          "end": 1035.38
+        },
+        {
+          "word": "places,",
+          "start": 1035.38,
+          "end": 1035.76
+        },
+        {
+          "word": "right?",
+          "start": 1035.98,
+          "end": 1035.98
+        }
+      ]
+    },
+    {
+      "start": 1051,
+      "end": 1058,
+      "words": [
+        {
+          "word": "you",
+          "start": 1051,
+          "end": 1051.6
+        },
+        {
+          "word": "have",
+          "start": 1051.6,
+          "end": 1051.82
+        },
+        {
+          "word": "some",
+          "start": 1051.82,
+          "end": 1052.06
+        },
+        {
+          "word": "time",
+          "start": 1052.06,
+          "end": 1052.48
+        },
+        {
+          "word": "to",
+          "start": 1052.48,
+          "end": 1052.8
+        },
+        {
+          "word": "look",
+          "start": 1052.8,
+          "end": 1052.92
+        },
+        {
+          "word": "at",
+          "start": 1052.92,
+          "end": 1053.52
+        },
+        {
+          "word": "questions",
+          "start": 1053.52,
+          "end": 1053.52
+        },
+        {
+          "word": "26",
+          "start": 1053.52,
+          "end": 1054.22
+        },
+        {
+          "word": "to",
+          "start": 1054.22,
+          "end": 1054.52
+        },
+        {
+          "word": "30",
+          "start": 1054.52,
+          "end": 1054.92
+        },
+        {
+          "word": "on",
+          "start": 1054.92,
+          "end": 1055.56
+        },
+        {
+          "word": "page",
+          "start": 1055.56,
+          "end": 1055.88
+        },
+        {
+          "word": "7.",
+          "start": 1055.88,
+          "end": 1056.42
+        }
+      ]
+    },
+    {
+      "start": 1093,
+      "end": 1101,
+      "words": [
+        {
+          "word": "So",
+          "start": 1093,
+          "end": 1093.42
+        },
+        {
+          "word": "we",
+          "start": 1093.42,
+          "end": 1093.58
+        },
+        {
+          "word": "should",
+          "start": 1093.58,
+          "end": 1093.72
+        },
+        {
+          "word": "look",
+          "start": 1093.72,
+          "end": 1093.92
+        },
+        {
+          "word": "at",
+          "start": 1093.92,
+          "end": 1094.04
+        },
+        {
+          "word": "some",
+          "start": 1094.04,
+          "end": 1094.22
+        },
+        {
+          "word": "of",
+          "start": 1094.22,
+          "end": 1094.32
+        },
+        {
+          "word": "the",
+          "start": 1094.32,
+          "end": 1094.46
+        },
+        {
+          "word": "criticism",
+          "start": 1094.46,
+          "end": 1094.84
+        },
+        {
+          "word": "made",
+          "start": 1094.84,
+          "end": 1095.2
+        },
+        {
+          "word": "by",
+          "start": 1095.2,
+          "end": 1095.42
+        },
+        {
+          "word": "commentators.",
+          "start": 1095.42,
+          "end": 1095.96
+        },
+        {
+          "word": "Okay,",
+          "start": 1096.68,
+          "end": 1097.16
+        },
+        {
+          "word": "so",
+          "start": 1097.86,
+          "end": 1098.2
+        },
+        {
+          "word": "there's",
+          "start": 1098.2,
+          "end": 1098.48
+        },
+        {
+          "word": "the",
+          "start": 1098.48,
+          "end": 1098.6
+        },
+        {
+          "word": "economist",
+          "start": 1098.6,
+          "end": 1098.96
+        },
+        {
+          "word": "Andrew",
+          "start": 1098.96,
+          "end": 1099.46
+        },
+        {
+          "word": "Coleman,",
+          "start": 1099.46,
+          "end": 1100
+        },
+        {
+          "word": "he",
+          "start": 1100.5,
+          "end": 1100.7
+        },
+        {
+          "word": "actually",
+          "start": 1100.7,
+          "end": 1100.86
+        }
+      ]
+    },
+    {
+      "start": 1113,
+      "end": 1120,
+      "words": [
+        {
+          "word": "longer",
+          "start": 1113,
+          "end": 1113.24
+        },
+        {
+          "word": "time",
+          "start": 1113.24,
+          "end": 1113.52
+        },
+        {
+          "word": "frame.",
+          "start": 1113.52,
+          "end": 1113.78
+        },
+        {
+          "word": "Did",
+          "start": 1114.94,
+          "end": 1115
+        },
+        {
+          "word": "you",
+          "start": 1115,
+          "end": 1115.14
+        },
+        {
+          "word": "get",
+          "start": 1115.14,
+          "end": 1115.26
+        },
+        {
+          "word": "that",
+          "start": 1115.26,
+          "end": 1115.44
+        },
+        {
+          "word": "article",
+          "start": 1115.44,
+          "end": 1115.8
+        },
+        {
+          "word": "by",
+          "start": 1115.8,
+          "end": 1116.08
+        },
+        {
+          "word": "Professor",
+          "start": 1116.08,
+          "end": 1116.48
+        },
+        {
+          "word": "Messi?",
+          "start": 1116.48,
+          "end": 1116.8
+        },
+        {
+          "word": "Because",
+          "start": 1117.54,
+          "end": 1117.72
+        },
+        {
+          "word": "he's",
+          "start": 1117.72,
+          "end": 1117.98
+        },
+        {
+          "word": "the",
+          "start": 1117.98,
+          "end": 1118.1
+        },
+        {
+          "word": "leading",
+          "start": 1118.1,
+          "end": 1118.28
+        },
+        {
+          "word": "authority",
+          "start": 1118.28,
+          "end": 1118.66
+        },
+        {
+          "word": "on",
+          "start": 1118.66,
+          "end": 1118.94
+        },
+        {
+          "word": "this",
+          "start": 1118.94,
+          "end": 1119.1
+        },
+        {
+          "word": "topic.",
+          "start": 1119.1,
+          "end": 1119.4
+        }
+      ]
+    },
+    {
+      "start": 1134,
+      "end": 1141,
+      "words": [
+        {
+          "word": "Alright,",
+          "start": 1134,
+          "end": 1135.02
+        },
+        {
+          "word": "then",
+          "start": 1135.68,
+          "end": 1135.84
+        },
+        {
+          "word": "Richard",
+          "start": 1135.84,
+          "end": 1136.52
+        },
+        {
+          "word": "Bernard,",
+          "start": 1136.52,
+          "end": 1137.08
+        },
+        {
+          "word": "his",
+          "start": 1137.56,
+          "end": 1137.7
+        },
+        {
+          "word": "criticism",
+          "start": 1137.7,
+          "end": 1138.08
+        },
+        {
+          "word": "was",
+          "start": 1138.08,
+          "end": 1138.38
+        },
+        {
+          "word": "original,",
+          "start": 1138.38,
+          "end": 1138.78
+        },
+        {
+          "word": "he",
+          "start": 1139.72,
+          "end": 1139.86
+        },
+        {
+          "word": "found",
+          "start": 1139.86,
+          "end": 1140.1
+        },
+        {
+          "word": "out",
+          "start": 1140.1,
+          "end": 1140.36
+        },
+        {
+          "word": "they",
+          "start": 1140.36,
+          "end": 1140.52
+        },
+        {
+          "word": "were",
+          "start": 1140.52,
+          "end": 1140.6
+        },
+        {
+          "word": "using",
+          "start": 1140.6,
+          "end": 1140.86
+        }
+      ]
+    },
+    {
+      "start": 1155,
+      "end": 1161,
+      "words": [
+        {
+          "word": "Okay,",
+          "start": 1155,
+          "end": 1155.82
+        },
+        {
+          "word": "then",
+          "start": 1156.3,
+          "end": 1156.52
+        },
+        {
+          "word": "Professor",
+          "start": 1156.52,
+          "end": 1156.86
+        },
+        {
+          "word": "Lowndes.",
+          "start": 1156.86,
+          "end": 1157.62
+        },
+        {
+          "word": "He",
+          "start": 1158,
+          "end": 1158.14
+        },
+        {
+          "word": "thought",
+          "start": 1158.14,
+          "end": 1158.4
+        },
+        {
+          "word": "the",
+          "start": 1158.4,
+          "end": 1158.56
+        },
+        {
+          "word": "report",
+          "start": 1158.56,
+          "end": 1158.86
+        },
+        {
+          "word": "was",
+          "start": 1158.86,
+          "end": 1159.04
+        },
+        {
+          "word": "just",
+          "start": 1159.04,
+          "end": 1159.24
+        },
+        {
+          "word": "badly",
+          "start": 1159.24,
+          "end": 1159.5
+        },
+        {
+          "word": "written.",
+          "start": 1159.5,
+          "end": 1159.86
+        },
+        {
+          "word": "That's",
+          "start": 1160.28,
+          "end": 1160.52
+        },
+        {
+          "word": "right.",
+          "start": 1160.52,
+          "end": 1160.72
+        }
+      ]
+    },
+    {
+      "start": 1198,
+      "end": 1207,
+      "words": [
+        {
+          "word": "That",
+          "start": 1199.68,
+          "end": 1200.24
+        },
+        {
+          "word": "is",
+          "start": 1200.24,
+          "end": 1200.38
+        },
+        {
+          "word": "the",
+          "start": 1200.38,
+          "end": 1200.54
+        },
+        {
+          "word": "end",
+          "start": 1200.54,
+          "end": 1200.9
+        },
+        {
+          "word": "of",
+          "start": 1200.9,
+          "end": 1201.14
+        },
+        {
+          "word": "section",
+          "start": 1201.14,
+          "end": 1201.38
+        },
+        {
+          "word": "3.",
+          "start": 1201.38,
+          "end": 1201.92
+        },
+        {
+          "word": "You",
+          "start": 1202.58,
+          "end": 1202.88
+        },
+        {
+          "word": "now",
+          "start": 1202.88,
+          "end": 1203.14
+        },
+        {
+          "word": "have",
+          "start": 1203.14,
+          "end": 1203.46
+        },
+        {
+          "word": "half",
+          "start": 1203.46,
+          "end": 1203.74
+        },
+        {
+          "word": "a",
+          "start": 1203.74,
+          "end": 1203.92
+        },
+        {
+          "word": "minute",
+          "start": 1203.92,
+          "end": 1204.12
+        },
+        {
+          "word": "to",
+          "start": 1204.12,
+          "end": 1204.42
+        },
+        {
+          "word": "check",
+          "start": 1204.42,
+          "end": 1204.64
+        },
+        {
+          "word": "your",
+          "start": 1204.64,
+          "end": 1204.86
+        },
+        {
+          "word": "answers.",
+          "start": 1204.86,
+          "end": 1205.24
+        }
+      ]
+    },
+    {
+      "start": 837,
+      "end": 845,
+      "words": [
+        {
+          "word": "Section",
+          "start": 839.12,
+          "end": 840.04
+        },
+        {
+          "word": "3.",
+          "start": 840.04,
+          "end": 840.66
+        },
+        {
+          "word": "Following",
+          "start": 841.78,
+          "end": 842.28
+        },
+        {
+          "word": "instructions",
+          "start": 842.28,
+          "end": 842.82
+        },
+        {
+          "word": "from",
+          "start": 842.82,
+          "end": 843.24
+        },
+        {
+          "word": "their",
+          "start": 843.24,
+          "end": 843.44
+        },
+        {
+          "word": "tutor,",
+          "start": 843.44,
+          "end": 843.78
+        },
+        {
+          "word": "you",
+          "start": 844.38,
+          "end": 844.62
+        },
+        {
+          "word": "will",
+          "start": 844.62,
+          "end": 844.76
+        },
+        {
+          "word": "hear...",
+          "start": 844.76,
+          "end": 844.98
+        }
+      ]
+    },
+    {
+      "start": 1132,
+      "end": 1139,
+      "words": [
+        {
+          "word": "making",
+          "start": 1132,
+          "end": 1132.16
+        },
+        {
+          "word": "houses",
+          "start": 1132.16,
+          "end": 1132.5
+        },
+        {
+          "word": "cheaper",
+          "start": 1132.5,
+          "end": 1132.96
+        },
+        {
+          "word": "in",
+          "start": 1132.96,
+          "end": 1133.22
+        },
+        {
+          "word": "real",
+          "start": 1133.22,
+          "end": 1133.4
+        },
+        {
+          "word": "terms.",
+          "start": 1133.4,
+          "end": 1133.94
+        }
+      ]
+    },
+    {
+      "start": 1153,
+      "end": 1159,
+      "words": [
+        {
+          "word": "interpreted",
+          "start": 1153,
+          "end": 1153.42
+        },
+        {
+          "word": "was",
+          "start": 1153.42,
+          "end": 1153.76
+        },
+        {
+          "word": "open",
+          "start": 1153.76,
+          "end": 1153.98
+        },
+        {
+          "word": "to",
+          "start": 1153.98,
+          "end": 1154.14
+        },
+        {
+          "word": "question.",
+          "start": 1154.14,
+          "end": 1154.52
+        },
+        {
+          "word": "Okay,",
+          "start": 1155.64,
+          "end": 1155.84
+        },
+        {
+          "word": "then",
+          "start": 1156.38,
+          "end": 1156.52
+        },
+        {
+          "word": "Professor",
+          "start": 1156.52,
+          "end": 1156.84
+        },
+        {
+          "word": "Lowndes.",
+          "start": 1156.84,
+          "end": 1157.62
+        },
+        {
+          "word": "He",
+          "start": 1157.98,
+          "end": 1158.16
+        },
+        {
+          "word": "thought",
+          "start": 1158.16,
+          "end": 1158.38
+        },
+        {
+          "word": "the",
+          "start": 1158.38,
+          "end": 1158.56
+        },
+        {
+          "word": "report",
+          "start": 1158.56,
+          "end": 1158.84
+        },
+        {
+          "word": "was",
+          "start": 1158.84,
+          "end": 1158.98
+        }
+      ]
+    }
+  ],
+  "initialVoiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          844.77,
+          853.29
+        ],
+        [
+          854.66,
+          860
+        ],
+        [
+          1200.2,
+          1205.26
+        ]
+      ],
+      "Tutor": [
+        [
+          903.96,
+          908.92
+        ],
+        [
+          909.74,
+          913.5
+        ],
+        [
+          914.57,
+          919.41
+        ]
+      ],
+      "James": [
+        [
+          933.59,
+          943.01
+        ],
+        [
+          957.3,
+          963.62
+        ],
+        [
+          983.38,
+          986.82
+        ]
+      ],
+      "Anna": [
+        [
+          923.63,
+          930.07
+        ],
+        [
+          945.74,
+          953.92
+        ],
+        [
+          987.81,
+          996.99
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          844.77,
+          853.29
+        ],
+        "scores": {
+          "Narrator": 0.8637,
+          "Tutor": 0.6066,
+          "James": 0.1471,
+          "Anna": 0.3001
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          854.66,
+          860
+        ],
+        "scores": {
+          "Narrator": 0.8481,
+          "Tutor": 0.5678,
+          "James": 0.1351,
+          "Anna": 0.2769
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          1200.2,
+          1205.26
+        ],
+        "scores": {
+          "Narrator": 0.7296,
+          "Tutor": 0.5226,
+          "James": 0.1709,
+          "Anna": 0.2164
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          903.96,
+          908.92
+        ],
+        "scores": {
+          "Narrator": 0.5707,
+          "Tutor": 0.8469,
+          "James": 0.2526,
+          "Anna": 0.4686
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          909.74,
+          913.5
+        ],
+        "scores": {
+          "Narrator": 0.5502,
+          "Tutor": 0.7589,
+          "James": 0.2236,
+          "Anna": 0.3479
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          914.57,
+          919.41
+        ],
+        "scores": {
+          "Narrator": 0.5755,
+          "Tutor": 0.8305,
+          "James": 0.246,
+          "Anna": 0.4253
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "James",
+        "window": [
+          933.59,
+          943.01
+        ],
+        "scores": {
+          "Narrator": 0.1736,
+          "Tutor": 0.2445,
+          "James": 0.8983,
+          "Anna": 0.3915
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "James",
+        "window": [
+          957.3,
+          963.62
+        ],
+        "scores": {
+          "Narrator": 0.167,
+          "Tutor": 0.2577,
+          "James": 0.8959,
+          "Anna": 0.3995
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "James",
+        "window": [
+          983.38,
+          986.82
+        ],
+        "scores": {
+          "Narrator": 0.1276,
+          "Tutor": 0.2442,
+          "James": 0.8524,
+          "Anna": 0.3749
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          923.63,
+          930.07
+        ],
+        "scores": {
+          "Narrator": 0.2748,
+          "Tutor": 0.3844,
+          "James": 0.231,
+          "Anna": 0.8031
+        },
+        "chosen": "Anna"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          945.74,
+          953.92
+        ],
+        "scores": {
+          "Narrator": 0.2842,
+          "Tutor": 0.4025,
+          "James": 0.2267,
+          "Anna": 0.7641
+        },
+        "chosen": "Anna"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          987.81,
+          996.99
+        ],
+        "scores": {
+          "Narrator": 0.2064,
+          "Tutor": 0.4115,
+          "James": 0.6309,
+          "Anna": 0.6513
+        },
+        "chosen": "Anna"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 8,
+        "speaker": "Unassigned",
+        "start": 841.47,
+        "end": 844.61,
+        "text": "Following instructions from their tutor, you",
+        "voiceWindow": [
+          841.47,
+          844.61
+        ],
+        "scores": {
+          "Narrator": 0.7626,
+          "Tutor": 0.561,
+          "James": 0.1374,
+          "Anna": 0.2881
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 15,
+        "speaker": "Unassigned",
+        "start": 844.77,
+        "end": 848.77,
+        "text": "hear two economic students, called James and Anna, discussing a recent survey",
+        "voiceWindow": [
+          844.77,
+          848.77
+        ],
+        "scores": {
+          "Narrator": 0.8753,
+          "Tutor": 0.5638,
+          "James": 0.1491,
+          "Anna": 0.3188
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 15,
+        "speaker": "Unassigned",
+        "start": 847.43,
+        "end": 850.43,
+        "tail": true,
+        "voiceWindow": [
+          847.43,
+          850.43
+        ],
+        "scores": {
+          "Narrator": 0.8339,
+          "Tutor": 0.5135,
+          "James": 0.1194,
+          "Anna": 0.2441
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 27,
+        "speaker": "Unassigned",
+        "start": 850.43,
+        "end": 853.29,
+        "text": "about the cost of buying a house in New Zealand.",
+        "voiceWindow": [
+          850.43,
+          853.29
+        ],
+        "scores": {
+          "Narrator": 0.9011,
+          "Tutor": 0.5608,
+          "James": 0.1496,
+          "Anna": 0.2817
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 3,
+        "index": 37,
+        "speaker": "Unassigned",
+        "start": 854.66,
+        "end": 858.66,
+        "text": "First you have some time to look at questions 21 to 25 on page 6.",
+        "voiceWindow": [
+          854.66,
+          858.66
+        ],
+        "scores": {
+          "Narrator": 0.8964,
+          "Tutor": 0.521,
+          "James": 0.1171,
+          "Anna": 0.3048
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 3,
+        "index": 37,
+        "speaker": "Unassigned",
+        "start": 857,
+        "end": 860,
+        "tail": true,
+        "voiceWindow": [
+          857,
+          860
+        ],
+        "scores": {
+          "Narrator": 0.9054,
+          "Tutor": 0.558,
+          "James": 0.1471,
+          "Anna": 0.2426
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 4,
+        "index": 52,
+        "speaker": "Unassigned",
+        "start": 895.18,
+        "end": 899.18,
+        "text": "Now listen carefully and answer questions 21 to 25.",
+        "voiceWindow": [
+          895.18,
+          899.18
+        ],
+        "scores": {
+          "Narrator": 0.8249,
+          "Tutor": 0.5124,
+          "James": 0.1305,
+          "Anna": 0.2153
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 4,
+        "index": 52,
+        "speaker": "Unassigned",
+        "start": 896.34,
+        "end": 899.34,
+        "tail": true,
+        "voiceWindow": [
+          896.34,
+          899.34
+        ],
+        "scores": {
+          "Narrator": 0.8333,
+          "Tutor": 0.5095,
+          "James": 0.1056,
+          "Anna": 0.1745
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 62,
+        "speaker": "Unassigned",
+        "start": 903.96,
+        "end": 907.96,
+        "text": "for this week's assignment, you're going to assess the value survey on house prices.",
+        "voiceWindow": [
+          903.96,
+          907.96
+        ],
+        "scores": {
+          "Narrator": 0.5633,
+          "Tutor": 0.9196,
+          "James": 0.221,
+          "Anna": 0.4471
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 5,
+        "index": 62,
+        "speaker": "Unassigned",
+        "start": 905.92,
+        "end": 908.92,
+        "tail": true,
+        "voiceWindow": [
+          905.92,
+          908.92
+        ],
+        "scores": {
+          "Narrator": 0.5348,
+          "Tutor": 0.8748,
+          "James": 0.2171,
+          "Anna": 0.3984
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 6,
+        "index": 76,
+        "speaker": "Unassigned",
+        "start": 909.74,
+        "end": 913.5,
+        "text": "What were the survey's findings? Was it a reliable survey?",
+        "voiceWindow": [
+          909.74,
+          913.5
+        ],
+        "scores": {
+          "Narrator": 0.5502,
+          "Tutor": 0.8915,
+          "James": 0.2236,
+          "Anna": 0.3479
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 7,
+        "index": 86,
+        "speaker": "Unassigned",
+        "start": 914.57,
+        "end": 918.57,
+        "text": "Work in pairs, discuss what you've read and generate some ideas for the assignment.",
+        "voiceWindow": [
+          914.57,
+          918.57
+        ],
+        "scores": {
+          "Narrator": 0.5167,
+          "Tutor": 0.8562,
+          "James": 0.2309,
+          "Anna": 0.4343
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 7,
+        "index": 86,
+        "speaker": "Unassigned",
+        "start": 916.41,
+        "end": 919.41,
+        "tail": true,
+        "voiceWindow": [
+          916.41,
+          919.41
+        ],
+        "scores": {
+          "Narrator": 0.6013,
+          "Tutor": 0.9059,
+          "James": 0.2245,
+          "Anna": 0.3708
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 8,
+        "index": 101,
+        "speaker": "Unassigned",
+        "start": 921.61,
+        "end": 922.59,
+        "text": "Shall we work together",
+        "voiceWindow": [
+          921.61,
+          922.59
+        ],
+        "scores": {
+          "Narrator": 0.1157,
+          "Tutor": 0.0933,
+          "James": 0.6326,
+          "Anna": 0.337
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 9,
+        "index": 106,
+        "speaker": "Unassigned",
+        "start": 923.63,
+        "end": 927.63,
+        "text": "Sure James. So first, how did the survey actually measure the cost of houses?",
+        "voiceWindow": [
+          923.63,
+          927.63
+        ],
+        "scores": {
+          "Narrator": 0.1991,
+          "Tutor": 0.2786,
+          "James": 0.2154,
+          "Anna": 0.7485
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 9,
+        "index": 106,
+        "speaker": "Unassigned",
+        "start": 927.07,
+        "end": 930.07,
+        "tail": true,
+        "voiceWindow": [
+          927.07,
+          930.07
+        ],
+        "scores": {
+          "Narrator": 0.2581,
+          "Tutor": 0.399,
+          "James": 0.2008,
+          "Anna": 0.8549
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 10,
+        "index": 121,
+        "speaker": "Unassigned",
+        "start": 930.65,
+        "end": 932.99,
+        "text": "Because there are lots of ways of calculating it.",
+        "voiceWindow": [
+          930.65,
+          932.99
+        ],
+        "scores": {
+          "Narrator": 0.1209,
+          "Tutor": 0.1899,
+          "James": 0.2162,
+          "Anna": 0.7287
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 11,
+        "index": 130,
+        "speaker": "Unassigned",
+        "start": 933.59,
+        "end": 936.75,
+        "text": "Well, it looked at all houses didn't it? New and old.",
+        "voiceWindow": [
+          933.59,
+          936.75
+        ],
+        "scores": {
+          "Narrator": 0.0945,
+          "Tutor": 0.1822,
+          "James": 0.8266,
+          "Anna": 0.2614
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 12,
+        "index": 141,
+        "speaker": "Unassigned",
+        "start": 937.41,
+        "end": 941.41,
+        "text": "So it started with average incomes across the whole workforce and then worked out house prices in relation to that.",
+        "voiceWindow": [
+          937.41,
+          941.41
+        ],
+        "scores": {
+          "Narrator": 0.1636,
+          "Tutor": 0.2599,
+          "James": 0.9038,
+          "Anna": 0.388
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 12,
+        "index": 141,
+        "speaker": "Unassigned",
+        "start": 940.01,
+        "end": 943.01,
+        "tail": true,
+        "voiceWindow": [
+          940.01,
+          943.01
+        ],
+        "scores": {
+          "Narrator": 0.2091,
+          "Tutor": 0.2589,
+          "James": 0.8808,
+          "Anna": 0.3862
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 13,
+        "index": 161,
+        "speaker": "Unassigned",
+        "start": 943.43,
+        "end": 944.73,
+        "text": "I mean, to what people were earning.",
+        "voiceWindow": [
+          943.43,
+          944.73
+        ],
+        "scores": {
+          "Narrator": 0.0569,
+          "Tutor": 0.1937,
+          "James": 0.7497,
+          "Anna": 0.3448
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 14,
+        "index": 168,
+        "speaker": "Unassigned",
+        "start": 945.74,
+        "end": 949.62,
+        "text": "So it's about affordability. What people pay in real terms.",
+        "voiceWindow": [
+          945.74,
+          949.62
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Tutor": 0.3833,
+          "James": 0.2266,
+          "Anna": 0.8287
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 15,
+        "index": 178,
+        "speaker": "Unassigned",
+        "start": 950.24,
+        "end": 953.92,
+        "text": "There's no information about the size of a house a typical family can buy.",
+        "voiceWindow": [
+          950.24,
+          953.92
+        ],
+        "scores": {
+          "Narrator": 0.2208,
+          "Tutor": 0.2972,
+          "James": 0.1715,
+          "Anna": 0.8375
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 16,
+        "index": 192,
+        "speaker": "Unassigned",
+        "start": 954.65,
+        "end": 956.13,
+        "text": "No, that's a limitation.",
+        "voiceWindow": [
+          954.65,
+          956.13
+        ],
+        "scores": {
+          "Narrator": 0.1484,
+          "Tutor": 0.1724,
+          "James": 0.7478,
+          "Anna": 0.3814
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 17,
+        "index": 196,
+        "speaker": "Unassigned",
+        "start": 957.3,
+        "end": 960.66,
+        "text": "OK, then, in the assignment we should give some background.",
+        "voiceWindow": [
+          957.3,
+          960.66
+        ],
+        "scores": {
+          "Narrator": 0.1383,
+          "Tutor": 0.2396,
+          "James": 0.9037,
+          "Anna": 0.3842
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 18,
+        "index": 206,
+        "speaker": "Unassigned",
+        "start": 961.16,
+        "end": 963.62,
+        "text": "I mean, what's different about the value survey?",
+        "voiceWindow": [
+          961.16,
+          963.62
+        ],
+        "scores": {
+          "Narrator": 0.1741,
+          "Tutor": 0.2616,
+          "James": 0.9005,
+          "Anna": 0.4044
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 19,
+        "index": 214,
+        "speaker": "Unassigned",
+        "start": 964.44,
+        "end": 968.44,
+        "text": "Yeah, there's lots of these surveys every year. is actually one of the newer ones,",
+        "voiceWindow": [
+          964.44,
+          968.44
+        ],
+        "scores": {
+          "Narrator": 0.133,
+          "Tutor": 0.349,
+          "James": 0.1873,
+          "Anna": 0.7407
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 19,
+        "index": 214,
+        "speaker": "Unassigned",
+        "start": 966.98,
+        "end": 969.98,
+        "tail": true,
+        "voiceWindow": [
+          966.98,
+          969.98
+        ],
+        "scores": {
+          "Narrator": 0.2526,
+          "Tutor": 0.4475,
+          "James": 0.209,
+          "Anna": 0.7302
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 20,
+        "index": 230,
+        "speaker": "Unassigned",
+        "start": 970.48,
+        "end": 974.48,
+        "text": "but it stands out because it gives figures for a range of the largest urban centres,",
+        "voiceWindow": [
+          970.48,
+          974.48
+        ],
+        "scores": {
+          "Narrator": 0.26,
+          "Tutor": 0.3396,
+          "James": 0.2401,
+          "Anna": 0.7948
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 20,
+        "index": 230,
+        "speaker": "Unassigned",
+        "start": 971.56,
+        "end": 974.56,
+        "tail": true,
+        "voiceWindow": [
+          971.56,
+          974.56
+        ],
+        "scores": {
+          "Narrator": 0.2162,
+          "Tutor": 0.2918,
+          "James": 0.2369,
+          "Anna": 0.7461
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 21,
+        "index": 246,
+        "speaker": "Unassigned",
+        "start": 974.92,
+        "end": 976.14,
+        "text": "which none of the others do.",
+        "voiceWindow": [
+          974.92,
+          976.14
+        ],
+        "scores": {
+          "Narrator": 0.2131,
+          "Tutor": 0.3184,
+          "James": 0.2085,
+          "Anna": 0.7167
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 22,
+        "index": 252,
+        "speaker": "Unassigned",
+        "start": 976.6,
+        "end": 980.6,
+        "text": "OK, good point. Then one finding was that New Zealand houses are relatively expensive.",
+        "voiceWindow": [
+          976.6,
+          980.6
+        ],
+        "scores": {
+          "Narrator": 0.1596,
+          "Tutor": 0.2609,
+          "James": 0.8917,
+          "Anna": 0.419
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 22,
+        "index": 252,
+        "speaker": "Unassigned",
+        "start": 979.6,
+        "end": 982.6,
+        "tail": true,
+        "voiceWindow": [
+          979.6,
+          982.6
+        ],
+        "scores": {
+          "Narrator": 0.1674,
+          "Tutor": 0.2429,
+          "James": 0.8473,
+          "Anna": 0.3664
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 23,
+        "index": 266,
+        "speaker": "Unassigned",
+        "start": 983.38,
+        "end": 986.82,
+        "text": "Why is that? Because most of them are built of wood, and that's quite cheap.",
+        "voiceWindow": [
+          983.38,
+          986.82
+        ],
+        "scores": {
+          "Narrator": 0.1276,
+          "Tutor": 0.2442,
+          "James": 0.934,
+          "Anna": 0.3749
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 24,
+        "index": 281,
+        "speaker": "Unassigned",
+        "start": 987.81,
+        "end": 991.81,
+        "text": "Yeah, it is. But the problem is, there are too many regulations and restrictions about",
+        "voiceWindow": [
+          987.81,
+          991.81
+        ],
+        "scores": {
+          "Narrator": 0.2612,
+          "Tutor": 0.4383,
+          "James": 0.1086,
+          "Anna": 0.779
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 24,
+        "index": 281,
+        "speaker": "Unassigned",
+        "start": 989.61,
+        "end": 992.61,
+        "tail": true,
+        "voiceWindow": [
+          989.61,
+          992.61
+        ],
+        "scores": {
+          "Narrator": 0.1948,
+          "Tutor": 0.3752,
+          "James": 0.1362,
+          "Anna": 0.7978
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 25,
+        "index": 296,
+        "speaker": "Unassigned",
+        "start": 992.61,
+        "end": 996.61,
+        "text": "where you can build. So if more building sites were created for housing, the costs would",
+        "voiceWindow": [
+          992.61,
+          996.61
+        ],
+        "scores": {
+          "Narrator": 0.1103,
+          "Tutor": 0.2557,
+          "James": 0.7366,
+          "Anna": 0.5612
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 25,
+        "index": 296,
+        "speaker": "Unassigned",
+        "start": 993.99,
+        "end": 996.99,
+        "tail": true,
+        "voiceWindow": [
+          993.99,
+          996.99
+        ],
+        "scores": {
+          "Narrator": 0.11,
+          "Tutor": 0.1804,
+          "James": 0.7648,
+          "Anna": 0.403
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 26,
+        "index": 312,
+        "speaker": "Unassigned",
+        "start": 996.99,
+        "end": 1000.99,
+        "text": "come down. That's it, isn't it? Because there are plenty of contractors ready to do the",
+        "voiceWindow": [
+          996.99,
+          1000.99
+        ],
+        "scores": {
+          "Narrator": 0.0226,
+          "Tutor": 0.0572,
+          "James": 0.6926,
+          "Anna": 0.3323
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 26,
+        "index": 312,
+        "speaker": "Unassigned",
+        "start": 999.66,
+        "end": 1002.66,
+        "tail": true,
+        "voiceWindow": [
+          999.66,
+          1002.66
+        ],
+        "scores": {
+          "Narrator": 0.0787,
+          "Tutor": 0.1489,
+          "James": 0.8157,
+          "Anna": 0.4077
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 27,
+        "index": 328,
+        "speaker": "Unassigned",
+        "start": 1002.66,
+        "end": 1006.66,
+        "text": "work. Exactly. So, um, what else? Well, what about transport? I mean, it's all very well",
+        "voiceWindow": [
+          1002.66,
+          1006.66
+        ],
+        "scores": {
+          "Narrator": 0.2239,
+          "Tutor": 0.2995,
+          "James": 0.3661,
+          "Anna": 0.7145
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 27,
+        "index": 328,
+        "speaker": "Unassigned",
+        "start": 1007.5,
+        "end": 1010.5,
+        "tail": true,
+        "voiceWindow": [
+          1007.5,
+          1010.5
+        ],
+        "scores": {
+          "Narrator": 0.1163,
+          "Tutor": 0.1771,
+          "James": 0.8386,
+          "Anna": 0.3254
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 28,
+        "index": 344,
+        "speaker": "Unassigned",
+        "start": 1010.5,
+        "end": 1014.5,
+        "text": "to talk about new housing, but how are people going to get there? Is the survey proposing",
+        "voiceWindow": [
+          1010.5,
+          1014.5
+        ],
+        "scores": {
+          "Narrator": 0.1035,
+          "Tutor": 0.189,
+          "James": 0.8447,
+          "Anna": 0.3992
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 28,
+        "index": 344,
+        "speaker": "Unassigned",
+        "start": 1012.33,
+        "end": 1015.33,
+        "tail": true,
+        "voiceWindow": [
+          1012.33,
+          1015.33
+        ],
+        "scores": {
+          "Narrator": 0.137,
+          "Tutor": 0.1832,
+          "James": 0.7862,
+          "Anna": 0.4043
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 29,
+        "index": 361,
+        "speaker": "Unassigned",
+        "start": 1015.33,
+        "end": 1019.33,
+        "text": "new roads, new rail networks? It should be a coordinated approach. Yeah, but the survey",
+        "voiceWindow": [
+          1015.33,
+          1019.33
+        ],
+        "scores": {
+          "Narrator": 0.0753,
+          "Tutor": 0.1947,
+          "James": 0.864,
+          "Anna": 0.4179
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 29,
+        "index": 361,
+        "speaker": "Unassigned",
+        "start": 1018.17,
+        "end": 1021.17,
+        "tail": true,
+        "voiceWindow": [
+          1018.17,
+          1021.17
+        ],
+        "scores": {
+          "Narrator": 0.1257,
+          "Tutor": 0.2131,
+          "James": 0.6658,
+          "Anna": 0.4347
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 30,
+        "index": 376,
+        "speaker": "Unassigned",
+        "start": 1021.17,
+        "end": 1025.17,
+        "text": "didn't mention it. It's a missed opportunity because a commitment to",
+        "voiceWindow": [
+          1021.17,
+          1025.17
+        ],
+        "scores": {
+          "Narrator": 0.2247,
+          "Tutor": 0.2638,
+          "James": 0.2217,
+          "Anna": 0.7116
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 30,
+        "index": 376,
+        "speaker": "Unassigned",
+        "start": 1022.4300000000001,
+        "end": 1025.43,
+        "tail": true,
+        "voiceWindow": [
+          1022.4300000000001,
+          1025.43
+        ],
+        "scores": {
+          "Narrator": 0.2215,
+          "Tutor": 0.2491,
+          "James": 0.2403,
+          "Anna": 0.6398
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 31,
+        "index": 387,
+        "speaker": "Unassigned",
+        "start": 1025.43,
+        "end": 1029.41,
+        "text": "funding public transport from the outset would improve air quality in our cities.",
+        "voiceWindow": [
+          1025.43,
+          1029.41
+        ],
+        "scores": {
+          "Narrator": 0.2126,
+          "Tutor": 0.3697,
+          "James": 0.2603,
+          "Anna": 0.806
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 32,
+        "index": 400,
+        "speaker": "Unassigned",
+        "start": 1030.01,
+        "end": 1034.01,
+        "text": "True. then, the next survey what can we expect? It'll look at all the same",
+        "voiceWindow": [
+          1030.01,
+          1034.01
+        ],
+        "scores": {
+          "Narrator": 0.1621,
+          "Tutor": 0.1871,
+          "James": 0.7997,
+          "Anna": 0.4074
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 32,
+        "index": 400,
+        "speaker": "Unassigned",
+        "start": 1032.41,
+        "end": 1035.41,
+        "tail": true,
+        "voiceWindow": [
+          1032.41,
+          1035.41
+        ],
+        "scores": {
+          "Narrator": 0.1382,
+          "Tutor": 0.2087,
+          "James": 0.766,
+          "Anna": 0.3882
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 33,
+        "index": 416,
+        "speaker": "Unassigned",
+        "start": 1035.41,
+        "end": 1039.41,
+        "text": "places, right? Exactly the same. But the next one will give an idea of the way",
+        "voiceWindow": [
+          1035.41,
+          1039.41
+        ],
+        "scores": {
+          "Narrator": 0.1821,
+          "Tutor": 0.3164,
+          "James": 0.4303,
+          "Anna": 0.7055
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 33,
+        "index": 416,
+        "speaker": "Unassigned",
+        "start": 1037.48,
+        "end": 1040.48,
+        "tail": true,
+        "voiceWindow": [
+          1037.48,
+          1040.48
+        ],
+        "scores": {
+          "Narrator": 0.2279,
+          "Tutor": 0.2537,
+          "James": 0.2132,
+          "Anna": 0.709
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 34,
+        "index": 432,
+        "speaker": "Unassigned",
+        "start": 1040.48,
+        "end": 1044.46,
+        "text": "prices are moving. The government may have to think about how house prices are",
+        "voiceWindow": [
+          1040.48,
+          1044.46
+        ],
+        "scores": {
+          "Narrator": 0.2432,
+          "Tutor": 0.2722,
+          "James": 0.6289,
+          "Anna": 0.587
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 35,
+        "index": 446,
+        "speaker": "Unassigned",
+        "start": 1044.46,
+        "end": 1048.46,
+        "text": "affecting society. Before you hear the rest of the discussion you have some",
+        "voiceWindow": [
+          1044.46,
+          1048.46
+        ],
+        "scores": {
+          "Narrator": 0.1275,
+          "Tutor": 0.0449,
+          "James": 0.2187,
+          "Anna": 0.1034
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 35,
+        "index": 446,
+        "speaker": "Unassigned",
+        "start": 1049.09,
+        "end": 1052.09,
+        "tail": true,
+        "voiceWindow": [
+          1049.09,
+          1052.09
+        ],
+        "scores": {
+          "Narrator": 0.7948,
+          "Tutor": 0.5861,
+          "James": 0.175,
+          "Anna": 0.3368
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 36,
+        "index": 459,
+        "speaker": "Unassigned",
+        "start": 1052.09,
+        "end": 1056.09,
+        "text": "time to look at 26 to 30 on page 7. Now listen and answer questions 26 to 30.",
+        "voiceWindow": [
+          1052.09,
+          1056.09
+        ],
+        "scores": {
+          "Narrator": 0.7828,
+          "Tutor": 0.4964,
+          "James": 0.1206,
+          "Anna": 0.2853
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 36,
+        "index": 459,
+        "speaker": "Unassigned",
+        "start": 1082.32,
+        "end": 1085.32,
+        "tail": true,
+        "voiceWindow": [
+          1082.32,
+          1085.32
+        ],
+        "scores": {
+          "Narrator": 0.74,
+          "Tutor": 0.4056,
+          "James": 0.1881,
+          "Anna": 0.3157
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 37,
+        "index": 478,
+        "speaker": "Unassigned",
+        "start": 1088.75,
+        "end": 1092.75,
+        "text": "Then in the assignment we need to evaluate how reliable the survey was, so we should",
+        "voiceWindow": [
+          1088.75,
+          1092.75
+        ],
+        "scores": {
+          "Narrator": 0.1711,
+          "Tutor": 0.3645,
+          "James": 0.2064,
+          "Anna": 0.7842
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 37,
+        "index": 478,
+        "speaker": "Unassigned",
+        "start": 1090.73,
+        "end": 1093.73,
+        "tail": true,
+        "voiceWindow": [
+          1090.73,
+          1093.73
+        ],
+        "scores": {
+          "Narrator": 0.1743,
+          "Tutor": 0.3003,
+          "James": 0.2274,
+          "Anna": 0.7363
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 38,
+        "index": 494,
+        "speaker": "Unassigned",
+        "start": 1093.73,
+        "end": 1097.73,
+        "text": "look at some of the criticism made by commentators. so there's the economist Andrew Coleman.",
+        "voiceWindow": [
+          1093.73,
+          1097.73
+        ],
+        "scores": {
+          "Narrator": 0.2003,
+          "Tutor": 0.2958,
+          "James": 0.2398,
+          "Anna": 0.7808
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 38,
+        "index": 494,
+        "speaker": "Unassigned",
+        "start": 1096.93,
+        "end": 1099.93,
+        "tail": true,
+        "voiceWindow": [
+          1096.93,
+          1099.93
+        ],
+        "scores": {
+          "Narrator": 0.266,
+          "Tutor": 0.4246,
+          "James": 0.2425,
+          "Anna": 0.6759
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 39,
+        "index": 510,
+        "speaker": "Unassigned",
+        "start": 1100.47,
+        "end": 1104.47,
+        "text": "He actually questioned whether the survey was money well spent, because it only looked",
+        "voiceWindow": [
+          1100.47,
+          1104.47
+        ],
+        "scores": {
+          "Narrator": 0.2372,
+          "Tutor": 0.4686,
+          "James": 0.2404,
+          "Anna": 0.7022
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 39,
+        "index": 510,
+        "speaker": "Unassigned",
+        "start": 1101.75,
+        "end": 1104.75,
+        "tail": true,
+        "voiceWindow": [
+          1101.75,
+          1104.75
+        ],
+        "scores": {
+          "Narrator": 0.2071,
+          "Tutor": 0.3909,
+          "James": 0.2863,
+          "Anna": 0.6387
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 40,
+        "index": 524,
+        "speaker": "Unassigned",
+        "start": 1104.75,
+        "end": 1106.09,
+        "text": "at a single year in isolation.",
+        "voiceWindow": [
+          1104.75,
+          1106.09
+        ],
+        "scores": {
+          "Narrator": 0.1183,
+          "Tutor": 0.1804,
+          "James": 0.1215,
+          "Anna": 0.6097
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 41,
+        "index": 530,
+        "speaker": "Unassigned",
+        "start": 1106.6,
+        "end": 1110.34,
+        "text": "A year when it was difficult to borrow money to buy a house, pushing up costs.",
+        "voiceWindow": [
+          1106.6,
+          1110.34
+        ],
+        "scores": {
+          "Narrator": 0.1044,
+          "Tutor": 0.1734,
+          "James": 0.8175,
+          "Anna": 0.3701
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 42,
+        "index": 546,
+        "speaker": "Unassigned",
+        "start": 1111.02,
+        "end": 1113.76,
+        "text": "So he thought the survey should consider a longer time frame.",
+        "voiceWindow": [
+          1111.02,
+          1113.76
+        ],
+        "scores": {
+          "Narrator": 0.1047,
+          "Tutor": 0.1887,
+          "James": 0.7479,
+          "Anna": 0.4233
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 43,
+        "index": 557,
+        "speaker": "Unassigned",
+        "start": 1114.93,
+        "end": 1116.45,
+        "text": "Did you get that article by Professor",
+        "voiceWindow": [
+          1114.93,
+          1116.45
+        ],
+        "scores": {
+          "Narrator": 0.1327,
+          "Tutor": 0.2054,
+          "James": 0.6431,
+          "Anna": 0.3372
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 44,
+        "index": 565,
+        "speaker": "Unassigned",
+        "start": 1117.51,
+        "end": 1119.41,
+        "text": "Because he's the leading authority on this topic.",
+        "voiceWindow": [
+          1117.51,
+          1119.41
+        ],
+        "scores": {
+          "Narrator": 0.1661,
+          "Tutor": 0.2306,
+          "James": 0.8366,
+          "Anna": 0.4299
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 45,
+        "index": 573,
+        "speaker": "Unassigned",
+        "start": 1120.27,
+        "end": 1121.03,
+        "text": "Yeah, interesting.",
+        "voiceWindow": [
+          1120.27,
+          1121.03
+        ],
+        "scores": {
+          "Narrator": 0.0769,
+          "Tutor": 0.2385,
+          "James": 0.0911,
+          "Anna": 0.524
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 46,
+        "index": 575,
+        "speaker": "Unassigned",
+        "start": 1121.93,
+        "end": 1125.93,
+        "text": "He realised the method used to calculate how much money people had didn't take savings",
+        "voiceWindow": [
+          1121.93,
+          1125.93
+        ],
+        "scores": {
+          "Narrator": 0.2831,
+          "Tutor": 0.4063,
+          "James": 0.1516,
+          "Anna": 0.7664
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 46,
+        "index": 575,
+        "speaker": "Unassigned",
+        "start": 1123.89,
+        "end": 1126.89,
+        "tail": true,
+        "voiceWindow": [
+          1123.89,
+          1126.89
+        ],
+        "scores": {
+          "Narrator": 0.237,
+          "Tutor": 0.4039,
+          "James": 0.1985,
+          "Anna": 0.7102
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 47,
+        "index": 590,
+        "speaker": "Unassigned",
+        "start": 1126.89,
+        "end": 1130.89,
+        "text": "into account, so actually people looking for a house were richer than the survey shows,",
+        "voiceWindow": [
+          1126.89,
+          1130.89
+        ],
+        "scores": {
+          "Narrator": 0.2755,
+          "Tutor": 0.367,
+          "James": 0.1927,
+          "Anna": 0.7627
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 47,
+        "index": 590,
+        "speaker": "Unassigned",
+        "start": 1128.35,
+        "end": 1131.35,
+        "tail": true,
+        "voiceWindow": [
+          1128.35,
+          1131.35
+        ],
+        "scores": {
+          "Narrator": 0.2683,
+          "Tutor": 0.3406,
+          "James": 0.2066,
+          "Anna": 0.7246
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 48,
+        "index": 605,
+        "speaker": "Unassigned",
+        "start": 1131.83,
+        "end": 1133.89,
+        "text": "making houses cheaper in real terms.",
+        "voiceWindow": [
+          1131.83,
+          1133.89
+        ],
+        "scores": {
+          "Narrator": 0.3286,
+          "Tutor": 0.2856,
+          "James": 0.1425,
+          "Anna": 0.7067
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 49,
+        "index": 613,
+        "speaker": "Unassigned",
+        "start": 1135.73,
+        "end": 1139.73,
+        "text": "Then Richard Bernard, his criticism was original. He found out they were using",
+        "voiceWindow": [
+          1135.73,
+          1139.73
+        ],
+        "scores": {
+          "Narrator": 0.1374,
+          "Tutor": 0.2166,
+          "James": 0.7684,
+          "Anna": 0.3902
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 49,
+        "index": 613,
+        "speaker": "Unassigned",
+        "start": 1137.92,
+        "end": 1140.92,
+        "tail": true,
+        "voiceWindow": [
+          1137.92,
+          1140.92
+        ],
+        "scores": {
+          "Narrator": 0.1612,
+          "Tutor": 0.2057,
+          "James": 0.8423,
+          "Anna": 0.3838
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 50,
+        "index": 626,
+        "speaker": "Unassigned",
+        "start": 1140.92,
+        "end": 1144.92,
+        "text": "quite outdated software to process all the information they gathered, which was crazy",
+        "voiceWindow": [
+          1140.92,
+          1144.92
+        ],
+        "scores": {
+          "Narrator": 0.1346,
+          "Tutor": 0.2273,
+          "James": 0.8839,
+          "Anna": 0.3711
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 50,
+        "index": 626,
+        "speaker": "Unassigned",
+        "start": 1142.38,
+        "end": 1145.38,
+        "tail": true,
+        "voiceWindow": [
+          1142.38,
+          1145.38
+        ],
+        "scores": {
+          "Narrator": 0.1343,
+          "Tutor": 0.2221,
+          "James": 0.8571,
+          "Anna": 0.3839
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 51,
+        "index": 639,
+        "speaker": "Unassigned",
+        "start": 1145.38,
+        "end": 1149.38,
+        "text": "because they actually had the money available for an upgrade. So even though it was a highly",
+        "voiceWindow": [
+          1145.38,
+          1149.38
+        ],
+        "scores": {
+          "Narrator": 0.1099,
+          "Tutor": 0.2391,
+          "James": 0.838,
+          "Anna": 0.4131
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 51,
+        "index": 639,
+        "speaker": "Unassigned",
+        "start": 1147.14,
+        "end": 1150.14,
+        "tail": true,
+        "voiceWindow": [
+          1147.14,
+          1150.14
+        ],
+        "scores": {
+          "Narrator": 0.1071,
+          "Tutor": 0.2674,
+          "James": 0.8237,
+          "Anna": 0.3933
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 52,
+        "index": 656,
+        "speaker": "Unassigned",
+        "start": 1150.14,
+        "end": 1154.14,
+        "text": "regarded team of people, the way the statistics were interpreted was open to question.",
+        "voiceWindow": [
+          1150.14,
+          1154.14
+        ],
+        "scores": {
+          "Narrator": 0.1081,
+          "Tutor": 0.2494,
+          "James": 0.8967,
+          "Anna": 0.4261
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 52,
+        "index": 656,
+        "speaker": "Unassigned",
+        "start": 1151.48,
+        "end": 1154.48,
+        "tail": true,
+        "voiceWindow": [
+          1151.48,
+          1154.48
+        ],
+        "scores": {
+          "Narrator": 0.1174,
+          "Tutor": 0.2484,
+          "James": 0.8585,
+          "Anna": 0.4291
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 53,
+        "index": 671,
+        "speaker": "Unassigned",
+        "start": 1156.29,
+        "end": 1159.83,
+        "text": "Then Professor He thought the report was just badly written.",
+        "voiceWindow": [
+          1156.29,
+          1159.83
+        ],
+        "scores": {
+          "Narrator": 0.1335,
+          "Tutor": 0.3743,
+          "James": 0.1859,
+          "Anna": 0.6361
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 54,
+        "index": 682,
+        "speaker": "Unassigned",
+        "start": 1160.27,
+        "end": 1164.27,
+        "text": "That's right. After all the work that went into gathering valid information, the finished",
+        "voiceWindow": [
+          1160.27,
+          1164.27
+        ],
+        "scores": {
+          "Narrator": 0.0495,
+          "Tutor": 0.1723,
+          "James": 0.8253,
+          "Anna": 0.373
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 54,
+        "index": 682,
+        "speaker": "Unassigned",
+        "start": 1161.73,
+        "end": 1164.73,
+        "tail": true,
+        "voiceWindow": [
+          1161.73,
+          1164.73
+        ],
+        "scores": {
+          "Narrator": 0.0649,
+          "Tutor": 0.1769,
+          "James": 0.7676,
+          "Anna": 0.3662
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 55,
+        "index": 696,
+        "speaker": "Unassigned",
+        "start": 1164.73,
+        "end": 1168.73,
+        "text": "report was just too long and weakly structured. And there was too much unnecessary detail.",
+        "voiceWindow": [
+          1164.73,
+          1168.73
+        ],
+        "scores": {
+          "Narrator": 0.1136,
+          "Tutor": 0.1872,
+          "James": 0.8243,
+          "Anna": 0.365
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 55,
+        "index": 696,
+        "speaker": "Unassigned",
+        "start": 1166.37,
+        "end": 1169.37,
+        "tail": true,
+        "voiceWindow": [
+          1166.37,
+          1169.37
+        ],
+        "scores": {
+          "Narrator": 0.1252,
+          "Tutor": 0.2223,
+          "James": 0.8484,
+          "Anna": 0.3567
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 56,
+        "index": 711,
+        "speaker": "Unassigned",
+        "start": 1170.23,
+        "end": 1174.23,
+        "text": "And the last one, Maria Darling. She made a point about the properties that were evaluated.",
+        "voiceWindow": [
+          1170.23,
+          1174.23
+        ],
+        "scores": {
+          "Narrator": 0.2953,
+          "Tutor": 0.4448,
+          "James": 0.2178,
+          "Anna": 0.8037
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 56,
+        "index": 711,
+        "speaker": "Unassigned",
+        "start": 1172.63,
+        "end": 1175.63,
+        "tail": true,
+        "voiceWindow": [
+          1172.63,
+          1175.63
+        ],
+        "scores": {
+          "Narrator": 0.2077,
+          "Tutor": 0.4242,
+          "James": 0.2834,
+          "Anna": 0.7419
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 57,
+        "index": 727,
+        "speaker": "Unassigned",
+        "start": 1176.21,
+        "end": 1177.31,
+        "text": "There weren't enough of them, you mean?",
+        "voiceWindow": [
+          1176.21,
+          1177.31
+        ],
+        "scores": {
+          "Narrator": 0.0112,
+          "Tutor": 0.1643,
+          "James": 0.6217,
+          "Anna": 0.2941
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 58,
+        "index": 734,
+        "speaker": "Unassigned",
+        "start": 1177.77,
+        "end": 1181.77,
+        "text": "No, it wasn't that. But they were never identified for privacy reasons. But she thought",
+        "voiceWindow": [
+          1177.77,
+          1181.77
+        ],
+        "scores": {
+          "Narrator": 0.2207,
+          "Tutor": 0.3999,
+          "James": 0.2267,
+          "Anna": 0.7602
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 58,
+        "index": 734,
+        "speaker": "Unassigned",
+        "start": 1180.33,
+        "end": 1183.33,
+        "tail": true,
+        "voiceWindow": [
+          1180.33,
+          1183.33
+        ],
+        "scores": {
+          "Narrator": 0.2535,
+          "Tutor": 0.386,
+          "James": 0.2174,
+          "Anna": 0.6841
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 59,
+        "index": 749,
+        "speaker": "Unassigned",
+        "start": 1183.33,
+        "end": 1187.13,
+        "text": "the actual properties used should have been revealed, you know. The process should have",
+        "voiceWindow": [
+          1183.33,
+          1187.13
+        ],
+        "scores": {
+          "Narrator": 0.183,
+          "Tutor": 0.3824,
+          "James": 0.165,
+          "Anna": 0.7087
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 60,
+        "index": 763,
+        "speaker": "Unassigned",
+        "start": 1187.13,
+        "end": 1190.97,
+        "text": "been transparent if the people are going to have full confidence in the survey.",
+        "voiceWindow": [
+          1187.13,
+          1190.97
+        ],
+        "scores": {
+          "Narrator": 0.2819,
+          "Tutor": 0.3035,
+          "James": 0.165,
+          "Anna": 0.7253
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 61,
+        "index": 777,
+        "speaker": "Unassigned",
+        "start": 1191.41,
+        "end": 1193.03,
+        "text": "Right. So a lot of criticism.",
+        "voiceWindow": [
+          1191.41,
+          1193.03
+        ],
+        "scores": {
+          "Narrator": 0.0255,
+          "Tutor": 0.0501,
+          "James": 0.6774,
+          "Anna": 0.3175
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 62,
+        "index": 783,
+        "speaker": "Unassigned",
+        "start": 1193.47,
+        "end": 1196.38,
+        "text": "Yeah. But this sort of research is often controversial.",
+        "voiceWindow": [
+          1193.47,
+          1196.38
+        ],
+        "scores": {
+          "Narrator": 0.1806,
+          "Tutor": 0.3338,
+          "James": 0.1976,
+          "Anna": 0.7067
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 63,
+        "index": 792,
+        "speaker": "Unassigned",
+        "start": 1200.2,
+        "end": 1201.36,
+        "text": "That is the end of section",
+        "voiceWindow": [
+          1200.2,
+          1201.36
+        ],
+        "scores": {
+          "Narrator": 0.6939,
+          "Tutor": 0.5319,
+          "James": 0.1564,
+          "Anna": 0.2555
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 64,
+        "index": 799,
+        "speaker": "Unassigned",
+        "start": 1202.62,
+        "end": 1205.26,
+        "text": "You now have half a minute to check your answers.",
+        "voiceWindow": [
+          1202.62,
+          1205.26
+        ],
+        "scores": {
+          "Narrator": 0.8315,
+          "Tutor": 0.4752,
+          "James": 0.166,
+          "Anna": 0.2707
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "transitionVoiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          844.77,
+          853.29
+        ],
+        [
+          854.66,
+          860
+        ],
+        [
+          1200.2,
+          1205.26
+        ]
+      ],
+      "Tutor": [
+        [
+          903.96,
+          908.92
+        ],
+        [
+          909.74,
+          913.5
+        ],
+        [
+          914.57,
+          919.41
+        ]
+      ],
+      "James": [
+        [
+          933.59,
+          943.01
+        ],
+        [
+          957.3,
+          963.62
+        ],
+        [
+          983.38,
+          986.82
+        ]
+      ],
+      "Anna": [
+        [
+          923.63,
+          930.07
+        ],
+        [
+          945.74,
+          953.92
+        ],
+        [
+          987.81,
+          996.99
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          844.77,
+          853.29
+        ],
+        "scores": {
+          "Narrator": 0.8637,
+          "Tutor": 0.6066,
+          "James": 0.1471,
+          "Anna": 0.3001
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          854.66,
+          860
+        ],
+        "scores": {
+          "Narrator": 0.8481,
+          "Tutor": 0.5678,
+          "James": 0.1351,
+          "Anna": 0.2769
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          1200.2,
+          1205.26
+        ],
+        "scores": {
+          "Narrator": 0.7296,
+          "Tutor": 0.5226,
+          "James": 0.1709,
+          "Anna": 0.2164
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          903.96,
+          908.92
+        ],
+        "scores": {
+          "Narrator": 0.5707,
+          "Tutor": 0.8469,
+          "James": 0.2526,
+          "Anna": 0.4686
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          909.74,
+          913.5
+        ],
+        "scores": {
+          "Narrator": 0.5502,
+          "Tutor": 0.7589,
+          "James": 0.2236,
+          "Anna": 0.3479
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          914.57,
+          919.41
+        ],
+        "scores": {
+          "Narrator": 0.5755,
+          "Tutor": 0.8305,
+          "James": 0.246,
+          "Anna": 0.4253
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "James",
+        "window": [
+          933.59,
+          943.01
+        ],
+        "scores": {
+          "Narrator": 0.1736,
+          "Tutor": 0.2445,
+          "James": 0.8983,
+          "Anna": 0.3915
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "James",
+        "window": [
+          957.3,
+          963.62
+        ],
+        "scores": {
+          "Narrator": 0.167,
+          "Tutor": 0.2577,
+          "James": 0.8959,
+          "Anna": 0.3995
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "James",
+        "window": [
+          983.38,
+          986.82
+        ],
+        "scores": {
+          "Narrator": 0.1276,
+          "Tutor": 0.2442,
+          "James": 0.8524,
+          "Anna": 0.3749
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          923.63,
+          930.07
+        ],
+        "scores": {
+          "Narrator": 0.2748,
+          "Tutor": 0.3844,
+          "James": 0.231,
+          "Anna": 0.8031
+        },
+        "chosen": "Anna"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          945.74,
+          953.92
+        ],
+        "scores": {
+          "Narrator": 0.2842,
+          "Tutor": 0.4025,
+          "James": 0.2267,
+          "Anna": 0.7641
+        },
+        "chosen": "Anna"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          987.81,
+          996.99
+        ],
+        "scores": {
+          "Narrator": 0.2064,
+          "Tutor": 0.4115,
+          "James": 0.6309,
+          "Anna": 0.6513
+        },
+        "chosen": "Anna"
+      }
+    ],
+    "checks": [
+      {
+        "index": 296,
+        "paragraph": 25,
+        "speaker": "Unassigned",
+        "start": 992.61,
+        "end": 993.5,
+        "voiceWindow": [
+          992.61,
+          993.5
+        ],
+        "scores": {
+          "Narrator": -0.0178,
+          "Tutor": 0.1727,
+          "James": 0.1094,
+          "Anna": 0.513
+        },
+        "chosen": "Anna"
+      },
+      {
+        "index": 300,
+        "paragraph": 25,
+        "speaker": "Unassigned",
+        "start": 993.5,
+        "end": 997.55,
+        "voiceWindow": [
+          993.5,
+          997.55
+        ],
+        "scores": {
+          "Narrator": 0.1395,
+          "Tutor": 0.1972,
+          "James": 0.8139,
+          "Anna": 0.4041
+        },
+        "chosen": "James"
+      },
+      {
+        "index": 314,
+        "paragraph": 26,
+        "speaker": "Unassigned",
+        "start": 999.08,
+        "end": 1002.96,
+        "voiceWindow": [
+          999.08,
+          1002.96
+        ],
+        "scores": {
+          "Narrator": 0.0988,
+          "Tutor": 0.16,
+          "James": 0.8626,
+          "Anna": 0.4127
+        },
+        "chosen": "James"
+      },
+      {
+        "index": 329,
+        "paragraph": 27,
+        "speaker": "Unassigned",
+        "start": 1003.44,
+        "end": 1006.14,
+        "voiceWindow": [
+          1003.44,
+          1006.14
+        ],
+        "scores": {
+          "Narrator": 0.1959,
+          "Tutor": 0.2828,
+          "James": 0.2674,
+          "Anna": 0.6878
+        },
+        "chosen": "Anna"
+      },
+      {
+        "index": 334,
+        "paragraph": 27,
+        "speaker": "Unassigned",
+        "start": 1006.92,
+        "end": 1008.22,
+        "voiceWindow": [
+          1006.92,
+          1008.22
+        ],
+        "scores": {
+          "Narrator": 0.0325,
+          "Tutor": 0.0984,
+          "James": 0.615,
+          "Anna": 0.2136
+        },
+        "chosen": "James"
+      },
+      {
+        "index": 418,
+        "paragraph": 33,
+        "speaker": "Unassigned",
+        "start": 1036.55,
+        "end": 1041.2,
+        "voiceWindow": [
+          1036.55,
+          1041.2
+        ],
+        "scores": {
+          "Narrator": 0.2151,
+          "Tutor": 0.2772,
+          "James": 0.208,
+          "Anna": 0.7841
+        },
+        "chosen": "Anna"
+      },
+      {
+        "index": 435,
+        "paragraph": 34,
+        "speaker": "Unassigned",
+        "start": 1041.2,
+        "end": 1045.26,
+        "voiceWindow": [
+          1041.2,
+          1045.26
+        ],
+        "scores": {
+          "Narrator": 0.1949,
+          "Tutor": 0.2491,
+          "James": 0.8098,
+          "Anna": 0.4393
+        },
+        "chosen": "James"
+      },
+      {
+        "index": 503,
+        "paragraph": 38,
+        "speaker": "Unassigned",
+        "start": 1096.68,
+        "end": 1099.93,
+        "voiceWindow": [
+          1096.68,
+          1099.93
+        ],
+        "scores": {
+          "Narrator": 0.2629,
+          "Tutor": 0.4246,
+          "James": 0.2424,
+          "Anna": 0.6813
+        },
+        "chosen": "Anna"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "correctedWordClocks": [
+    {
+      "index": 613,
+      "text": "Then",
+      "old": [
+        "1135.73",
+        "1136.25"
+      ],
+      "new": [
+        1135.73,
+        1136.08
+      ]
+    },
+    {
+      "index": 792,
+      "text": "That",
+      "old": [
+        "1200.20",
+        "1200.24"
+      ],
+      "new": [
+        1200.11,
+        1200.24
+      ]
+    }
+  ],
+  "addedClocks": [
+    {
+      "index": 0,
+      "text": "to",
+      "start": 834.96,
+      "end": 835.24,
+      "granularity": "source-token"
+    },
+    {
+      "index": 1,
+      "text": "section",
+      "start": 835.24,
+      "end": 835.42,
+      "granularity": "source-token"
+    },
+    {
+      "index": 2,
+      "text": "three",
+      "start": 835.42,
+      "end": 836.06,
+      "granularity": "source-token"
+    },
+    {
+      "index": 3,
+      "text": "on",
+      "start": 836.54,
+      "end": 836.74,
+      "granularity": "source-token"
+    },
+    {
+      "index": 4,
+      "text": "page",
+      "start": 836.74,
+      "end": 837.04,
+      "granularity": "source-token"
+    },
+    {
+      "index": 5,
+      "text": "six.",
+      "start": 837.04,
+      "end": 837.68,
+      "granularity": "source-token"
+    },
+    {
+      "index": 6,
+      "text": "Section",
+      "start": 839.12,
+      "end": 840.04,
+      "granularity": "source-token"
+    },
+    {
+      "index": 7,
+      "text": "three.",
+      "start": 840.04,
+      "end": 840.66,
+      "granularity": "source-token"
+    },
+    {
+      "index": 61,
+      "text": "OK,",
+      "start": 903.17,
+      "end": 903.58,
+      "granularity": "source-token"
+    },
+    {
+      "index": 100,
+      "text": "Alright.",
+      "start": 920.52,
+      "end": 920.94,
+      "granularity": "source-token"
+    },
+    {
+      "index": 105,
+      "text": "Anna?",
+      "start": 922.59,
+      "end": 922.8,
+      "granularity": "source-token"
+    },
+    {
+      "index": 113,
+      "text": "values",
+      "start": 927.59,
+      "end": 927.85,
+      "granularity": "source-token"
+    },
+    {
+      "index": 222,
+      "text": "Value",
+      "start": 968.02,
+      "end": 968.16,
+      "granularity": "source-token"
+    },
+    {
+      "index": 401,
+      "text": "Okay then,",
+      "start": 1031.2,
+      "end": 1031.71,
+      "granularity": "phrase"
+    },
+    {
+      "index": 462,
+      "text": "at questions",
+      "start": 1052.91,
+      "end": 1053.51,
+      "granularity": "phrase"
+    },
+    {
+      "index": 503,
+      "text": "Okay,",
+      "start": 1096.68,
+      "end": 1097.16,
+      "granularity": "source-token"
+    },
+    {
+      "index": 564,
+      "text": "Massey?",
+      "start": 1116.48,
+      "end": 1116.8,
+      "granularity": "source-token"
+    },
+    {
+      "index": 611,
+      "text": "All right.",
+      "start": 1134.77,
+      "end": 1135.22,
+      "granularity": "phrase"
+    },
+    {
+      "index": 670,
+      "text": "Okay.",
+      "start": 1155.64,
+      "end": 1155.84,
+      "granularity": "source-token"
+    },
+    {
+      "index": 673,
+      "text": "Lowndes.",
+      "start": 1156.91,
+      "end": 1157.62,
+      "granularity": "source-token"
+    },
+    {
+      "index": 798,
+      "text": "three.",
+      "start": 1201.38,
+      "end": 1201.92,
+      "granularity": "source-token"
+    }
+  ],
+  "annotationsUnchanged": true,
+  "wordClockCount": 805,
+  "wordClocksSha256": "083190c371fb5841b1f541ac0714cad11280adb67032e7c823e4bdbc2a3159ff",
+  "tokenCount": 809,
+  "tokensSha256": "6f65f695a7b097bb76a7d5c0257e2894ed30648f384c092b8ecc16501250c7d8",
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          844.77,
+          853.29
+        ],
+        [
+          854.66,
+          860
+        ],
+        [
+          1200.2,
+          1205.26
+        ]
+      ],
+      "Tutor": [
+        [
+          903.96,
+          908.92
+        ],
+        [
+          909.74,
+          913.5
+        ],
+        [
+          914.57,
+          919.41
+        ]
+      ],
+      "James": [
+        [
+          933.59,
+          943.01
+        ],
+        [
+          957.3,
+          963.62
+        ],
+        [
+          983.38,
+          986.82
+        ]
+      ],
+      "Anna": [
+        [
+          923.63,
+          930.07
+        ],
+        [
+          945.74,
+          953.92
+        ],
+        [
+          987.81,
+          996.99
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          844.77,
+          853.29
+        ],
+        "scores": {
+          "Narrator": 0.8637,
+          "Tutor": 0.6066,
+          "James": 0.1471,
+          "Anna": 0.3001
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          854.66,
+          860
+        ],
+        "scores": {
+          "Narrator": 0.8481,
+          "Tutor": 0.5678,
+          "James": 0.1351,
+          "Anna": 0.2769
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          1200.2,
+          1205.26
+        ],
+        "scores": {
+          "Narrator": 0.7296,
+          "Tutor": 0.5226,
+          "James": 0.1709,
+          "Anna": 0.2164
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          903.96,
+          908.92
+        ],
+        "scores": {
+          "Narrator": 0.5707,
+          "Tutor": 0.8469,
+          "James": 0.2526,
+          "Anna": 0.4686
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          909.74,
+          913.5
+        ],
+        "scores": {
+          "Narrator": 0.5502,
+          "Tutor": 0.7589,
+          "James": 0.2236,
+          "Anna": 0.3479
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "Tutor",
+        "window": [
+          914.57,
+          919.41
+        ],
+        "scores": {
+          "Narrator": 0.5755,
+          "Tutor": 0.8305,
+          "James": 0.246,
+          "Anna": 0.4253
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "label": "James",
+        "window": [
+          933.59,
+          943.01
+        ],
+        "scores": {
+          "Narrator": 0.1736,
+          "Tutor": 0.2445,
+          "James": 0.8983,
+          "Anna": 0.3915
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "James",
+        "window": [
+          957.3,
+          963.62
+        ],
+        "scores": {
+          "Narrator": 0.167,
+          "Tutor": 0.2577,
+          "James": 0.8959,
+          "Anna": 0.3995
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "James",
+        "window": [
+          983.38,
+          986.82
+        ],
+        "scores": {
+          "Narrator": 0.1276,
+          "Tutor": 0.2442,
+          "James": 0.8524,
+          "Anna": 0.3749
+        },
+        "chosen": "James"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          923.63,
+          930.07
+        ],
+        "scores": {
+          "Narrator": 0.2748,
+          "Tutor": 0.3844,
+          "James": 0.231,
+          "Anna": 0.8031
+        },
+        "chosen": "Anna"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          945.74,
+          953.92
+        ],
+        "scores": {
+          "Narrator": 0.2842,
+          "Tutor": 0.4025,
+          "James": 0.2267,
+          "Anna": 0.7641
+        },
+        "chosen": "Anna"
+      },
+      {
+        "label": "Anna",
+        "window": [
+          987.81,
+          996.99
+        ],
+        "scores": {
+          "Narrator": 0.2064,
+          "Tutor": 0.4115,
+          "James": 0.6309,
+          "Anna": 0.6513
+        },
+        "chosen": "Anna"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 834.96,
+        "end": 842.79,
+        "voiceWindow": [
+          834.96,
+          842.79
+        ],
+        "scores": {
+          "Narrator": 0.7306,
+          "Tutor": 0.4745,
+          "James": 0.1566,
+          "Anna": 0.202
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 10,
+        "speaker": "Narrator",
+        "start": 842.79,
+        "end": 844.61,
+        "voiceWindow": [
+          842.79,
+          844.61
+        ],
+        "scores": {
+          "Narrator": 0.679,
+          "Tutor": 0.4764,
+          "James": 0.1327,
+          "Anna": 0.2969
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 15,
+        "speaker": "Narrator",
+        "start": 844.77,
+        "end": 850.43,
+        "voiceWindow": [
+          844.77,
+          850.43
+        ],
+        "scores": {
+          "Narrator": 0.8948,
+          "Tutor": 0.5738,
+          "James": 0.1447,
+          "Anna": 0.2927
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 27,
+        "speaker": "Narrator",
+        "start": 850.43,
+        "end": 853.29,
+        "voiceWindow": [
+          850.43,
+          853.29
+        ],
+        "scores": {
+          "Narrator": 0.9011,
+          "Tutor": 0.5608,
+          "James": 0.1496,
+          "Anna": 0.2817
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 3,
+        "index": 37,
+        "speaker": "Narrator",
+        "start": 854.66,
+        "end": 860,
+        "voiceWindow": [
+          854.66,
+          860
+        ],
+        "scores": {
+          "Narrator": 0.9343,
+          "Tutor": 0.5678,
+          "James": 0.1351,
+          "Anna": 0.2769
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 4,
+        "index": 52,
+        "speaker": "Narrator",
+        "start": 895.18,
+        "end": 899.34,
+        "voiceWindow": [
+          895.18,
+          899.34
+        ],
+        "scores": {
+          "Narrator": 0.8194,
+          "Tutor": 0.5133,
+          "James": 0.1268,
+          "Anna": 0.2142
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 61,
+        "speaker": "Tutor",
+        "start": 903.17,
+        "end": 908.92,
+        "voiceWindow": [
+          903.17,
+          908.92
+        ],
+        "scores": {
+          "Narrator": 0.5709,
+          "Tutor": 0.9247,
+          "James": 0.2517,
+          "Anna": 0.4475
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 6,
+        "index": 76,
+        "speaker": "Tutor",
+        "start": 909.74,
+        "end": 913.5,
+        "voiceWindow": [
+          909.74,
+          913.5
+        ],
+        "scores": {
+          "Narrator": 0.5502,
+          "Tutor": 0.8915,
+          "James": 0.2236,
+          "Anna": 0.3479
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 7,
+        "index": 86,
+        "speaker": "Tutor",
+        "start": 914.57,
+        "end": 919.41,
+        "voiceWindow": [
+          914.57,
+          919.41
+        ],
+        "scores": {
+          "Narrator": 0.5755,
+          "Tutor": 0.9261,
+          "James": 0.246,
+          "Anna": 0.4253
+        },
+        "chosen": "Tutor"
+      },
+      {
+        "paragraph": 8,
+        "index": 100,
+        "speaker": "James",
+        "start": 920.52,
+        "end": 922.8,
+        "voiceWindow": [
+          920.52,
+          922.8
+        ],
+        "scores": {
+          "Narrator": 0.1141,
+          "Tutor": 0.0839,
+          "James": 0.7247,
+          "Anna": 0.3779
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 9,
+        "index": 106,
+        "speaker": "Anna",
+        "start": 923.63,
+        "end": 930.07,
+        "voiceWindow": [
+          923.63,
+          930.07
+        ],
+        "scores": {
+          "Narrator": 0.2748,
+          "Tutor": 0.3844,
+          "James": 0.231,
+          "Anna": 0.9163
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 10,
+        "index": 121,
+        "speaker": "Anna",
+        "start": 930.65,
+        "end": 932.99,
+        "voiceWindow": [
+          930.65,
+          932.99
+        ],
+        "scores": {
+          "Narrator": 0.1209,
+          "Tutor": 0.1899,
+          "James": 0.2162,
+          "Anna": 0.7287
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 11,
+        "index": 130,
+        "speaker": "James",
+        "start": 933.59,
+        "end": 936.75,
+        "voiceWindow": [
+          933.59,
+          936.75
+        ],
+        "scores": {
+          "Narrator": 0.0945,
+          "Tutor": 0.1822,
+          "James": 0.8266,
+          "Anna": 0.2614
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 12,
+        "index": 141,
+        "speaker": "James",
+        "start": 937.41,
+        "end": 943.01,
+        "voiceWindow": [
+          937.41,
+          943.01
+        ],
+        "scores": {
+          "Narrator": 0.1905,
+          "Tutor": 0.2605,
+          "James": 0.9206,
+          "Anna": 0.3988
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 13,
+        "index": 161,
+        "speaker": "James",
+        "start": 943.43,
+        "end": 944.73,
+        "voiceWindow": [
+          943.43,
+          944.73
+        ],
+        "scores": {
+          "Narrator": 0.0569,
+          "Tutor": 0.1937,
+          "James": 0.7497,
+          "Anna": 0.3448
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 14,
+        "index": 168,
+        "speaker": "Anna",
+        "start": 945.74,
+        "end": 949.62,
+        "voiceWindow": [
+          945.74,
+          949.62
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Tutor": 0.3833,
+          "James": 0.2266,
+          "Anna": 0.8287
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 15,
+        "index": 178,
+        "speaker": "Anna",
+        "start": 950.24,
+        "end": 953.92,
+        "voiceWindow": [
+          950.24,
+          953.92
+        ],
+        "scores": {
+          "Narrator": 0.2208,
+          "Tutor": 0.2972,
+          "James": 0.1715,
+          "Anna": 0.8375
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 16,
+        "index": 192,
+        "speaker": "James",
+        "start": 954.65,
+        "end": 956.13,
+        "voiceWindow": [
+          954.65,
+          956.13
+        ],
+        "scores": {
+          "Narrator": 0.1484,
+          "Tutor": 0.1724,
+          "James": 0.7478,
+          "Anna": 0.3814
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 17,
+        "index": 196,
+        "speaker": "James",
+        "start": 957.3,
+        "end": 960.66,
+        "voiceWindow": [
+          957.3,
+          960.66
+        ],
+        "scores": {
+          "Narrator": 0.1383,
+          "Tutor": 0.2396,
+          "James": 0.9037,
+          "Anna": 0.3842
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 18,
+        "index": 206,
+        "speaker": "James",
+        "start": 961.16,
+        "end": 963.62,
+        "voiceWindow": [
+          961.16,
+          963.62
+        ],
+        "scores": {
+          "Narrator": 0.1741,
+          "Tutor": 0.2616,
+          "James": 0.9005,
+          "Anna": 0.4044
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 19,
+        "index": 214,
+        "speaker": "Anna",
+        "start": 964.44,
+        "end": 969.98,
+        "voiceWindow": [
+          964.44,
+          969.98
+        ],
+        "scores": {
+          "Narrator": 0.2055,
+          "Tutor": 0.4255,
+          "James": 0.235,
+          "Anna": 0.8092
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 20,
+        "index": 230,
+        "speaker": "Anna",
+        "start": 970.48,
+        "end": 974.56,
+        "voiceWindow": [
+          970.48,
+          974.56
+        ],
+        "scores": {
+          "Narrator": 0.2836,
+          "Tutor": 0.3522,
+          "James": 0.2393,
+          "Anna": 0.7873
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 21,
+        "index": 246,
+        "speaker": "Anna",
+        "start": 974.92,
+        "end": 976.14,
+        "voiceWindow": [
+          974.92,
+          976.14
+        ],
+        "scores": {
+          "Narrator": 0.2131,
+          "Tutor": 0.3184,
+          "James": 0.2085,
+          "Anna": 0.7167
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 22,
+        "index": 252,
+        "speaker": "James",
+        "start": 976.6,
+        "end": 982.6,
+        "voiceWindow": [
+          976.6,
+          982.6
+        ],
+        "scores": {
+          "Narrator": 0.1555,
+          "Tutor": 0.2669,
+          "James": 0.9231,
+          "Anna": 0.3995
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 23,
+        "index": 266,
+        "speaker": "James",
+        "start": 983.38,
+        "end": 986.82,
+        "voiceWindow": [
+          983.38,
+          986.82
+        ],
+        "scores": {
+          "Narrator": 0.1276,
+          "Tutor": 0.2442,
+          "James": 0.934,
+          "Anna": 0.3749
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 24,
+        "index": 281,
+        "speaker": "Anna",
+        "start": 987.81,
+        "end": 992.61,
+        "voiceWindow": [
+          987.81,
+          992.61
+        ],
+        "scores": {
+          "Narrator": 0.2617,
+          "Tutor": 0.4445,
+          "James": 0.1315,
+          "Anna": 0.7999
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 25,
+        "index": 296,
+        "speaker": "Anna",
+        "start": 992.61,
+        "end": 993.47,
+        "voiceWindow": [
+          992.61,
+          993.47
+        ],
+        "scores": {
+          "Narrator": -0.0113,
+          "Tutor": 0.1665,
+          "James": 0.1176,
+          "Anna": 0.5258
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 25,
+        "index": 300,
+        "speaker": "James",
+        "start": 994.07,
+        "end": 996.99,
+        "voiceWindow": [
+          994.07,
+          996.99
+        ],
+        "scores": {
+          "Narrator": 0.1047,
+          "Tutor": 0.1916,
+          "James": 0.768,
+          "Anna": 0.4072
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 26,
+        "index": 312,
+        "speaker": "James",
+        "start": 996.99,
+        "end": 1002.66,
+        "voiceWindow": [
+          996.99,
+          1002.66
+        ],
+        "scores": {
+          "Narrator": 0.0717,
+          "Tutor": 0.1221,
+          "James": 0.8399,
+          "Anna": 0.3876
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 27,
+        "index": 328,
+        "speaker": "James",
+        "start": 1002.66,
+        "end": 1002.96,
+        "voiceWindow": [
+          1002.66,
+          1002.96
+        ],
+        "scores": {
+          "Narrator": -0.0575,
+          "Tutor": -0.0078,
+          "James": 0.4749,
+          "Anna": 0.2114
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 27,
+        "index": 329,
+        "speaker": "Anna",
+        "start": 1003.44,
+        "end": 1006.14,
+        "voiceWindow": [
+          1003.44,
+          1006.14
+        ],
+        "scores": {
+          "Narrator": 0.1959,
+          "Tutor": 0.2828,
+          "James": 0.2674,
+          "Anna": 0.6878
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 27,
+        "index": 334,
+        "speaker": "James",
+        "start": 1006.92,
+        "end": 1010.5,
+        "voiceWindow": [
+          1006.92,
+          1010.5
+        ],
+        "scores": {
+          "Narrator": 0.0988,
+          "Tutor": 0.1762,
+          "James": 0.8179,
+          "Anna": 0.3136
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 28,
+        "index": 344,
+        "speaker": "James",
+        "start": 1010.5,
+        "end": 1015.33,
+        "voiceWindow": [
+          1010.5,
+          1015.33
+        ],
+        "scores": {
+          "Narrator": 0.1171,
+          "Tutor": 0.1942,
+          "James": 0.8421,
+          "Anna": 0.4014
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 29,
+        "index": 361,
+        "speaker": "James",
+        "start": 1015.33,
+        "end": 1019.21,
+        "voiceWindow": [
+          1015.33,
+          1019.21
+        ],
+        "scores": {
+          "Narrator": 0.0781,
+          "Tutor": 0.1914,
+          "James": 0.8622,
+          "Anna": 0.4165
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 29,
+        "index": 372,
+        "speaker": "Anna",
+        "start": 1019.93,
+        "end": 1021.17,
+        "voiceWindow": [
+          1019.93,
+          1021.17
+        ],
+        "scores": {
+          "Narrator": 0.1845,
+          "Tutor": 0.3168,
+          "James": 0.1797,
+          "Anna": 0.565
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 30,
+        "index": 376,
+        "speaker": "Anna",
+        "start": 1021.17,
+        "end": 1025.43,
+        "voiceWindow": [
+          1021.17,
+          1025.43
+        ],
+        "scores": {
+          "Narrator": 0.2244,
+          "Tutor": 0.2417,
+          "James": 0.226,
+          "Anna": 0.7035
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 31,
+        "index": 387,
+        "speaker": "Anna",
+        "start": 1025.43,
+        "end": 1029.41,
+        "voiceWindow": [
+          1025.43,
+          1029.41
+        ],
+        "scores": {
+          "Narrator": 0.2126,
+          "Tutor": 0.3697,
+          "James": 0.2603,
+          "Anna": 0.806
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 32,
+        "index": 400,
+        "speaker": "James",
+        "start": 1030.01,
+        "end": 1035.41,
+        "voiceWindow": [
+          1030.01,
+          1035.41
+        ],
+        "scores": {
+          "Narrator": 0.1466,
+          "Tutor": 0.1947,
+          "James": 0.8121,
+          "Anna": 0.4093
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 33,
+        "index": 416,
+        "speaker": "James",
+        "start": 1035.41,
+        "end": 1036.07,
+        "voiceWindow": [
+          1035.41,
+          1036.07
+        ],
+        "scores": {
+          "Narrator": 0.0862,
+          "Tutor": 0.1961,
+          "James": 0.6101,
+          "Anna": 0.3484
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 33,
+        "index": 418,
+        "speaker": "Anna",
+        "start": 1036.55,
+        "end": 1040.48,
+        "voiceWindow": [
+          1036.55,
+          1040.48
+        ],
+        "scores": {
+          "Narrator": 0.18,
+          "Tutor": 0.2589,
+          "James": 0.2265,
+          "Anna": 0.7687
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 34,
+        "index": 432,
+        "speaker": "Anna",
+        "start": 1040.48,
+        "end": 1041.48,
+        "voiceWindow": [
+          1040.48,
+          1041.48
+        ],
+        "scores": {
+          "Narrator": 0.218,
+          "Tutor": 0.2644,
+          "James": 0.1508,
+          "Anna": 0.5843
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 34,
+        "index": 435,
+        "speaker": "James",
+        "start": 1041.88,
+        "end": 1044.46,
+        "voiceWindow": [
+          1041.88,
+          1044.46
+        ],
+        "scores": {
+          "Narrator": 0.1523,
+          "Tutor": 0.2011,
+          "James": 0.7819,
+          "Anna": 0.3578
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 35,
+        "index": 446,
+        "speaker": "James",
+        "start": 1044.46,
+        "end": 1045.26,
+        "voiceWindow": [
+          1044.46,
+          1045.26
+        ],
+        "scores": {
+          "Narrator": 0.1661,
+          "Tutor": 0.1526,
+          "James": 0.6006,
+          "Anna": 0.3
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 35,
+        "index": 448,
+        "speaker": "Narrator",
+        "start": 1049.05,
+        "end": 1052.09,
+        "voiceWindow": [
+          1049.05,
+          1052.09
+        ],
+        "scores": {
+          "Narrator": 0.8146,
+          "Tutor": 0.5737,
+          "James": 0.1877,
+          "Anna": 0.362
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 36,
+        "index": 459,
+        "speaker": "Narrator",
+        "start": 1052.09,
+        "end": 1056.39,
+        "voiceWindow": [
+          1052.09,
+          1056.39
+        ],
+        "scores": {
+          "Narrator": 0.7803,
+          "Tutor": 0.4916,
+          "James": 0.1234,
+          "Anna": 0.2842
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 36,
+        "index": 470,
+        "speaker": "Narrator",
+        "start": 1082.02,
+        "end": 1085.32,
+        "voiceWindow": [
+          1082.02,
+          1085.32
+        ],
+        "scores": {
+          "Narrator": 0.7454,
+          "Tutor": 0.397,
+          "James": 0.1576,
+          "Anna": 0.2809
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 37,
+        "index": 478,
+        "speaker": "Anna",
+        "start": 1088.75,
+        "end": 1093.73,
+        "voiceWindow": [
+          1088.75,
+          1093.73
+        ],
+        "scores": {
+          "Narrator": 0.1961,
+          "Tutor": 0.3729,
+          "James": 0.2123,
+          "Anna": 0.8024
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 38,
+        "index": 494,
+        "speaker": "Anna",
+        "start": 1093.73,
+        "end": 1099.93,
+        "voiceWindow": [
+          1093.73,
+          1099.93
+        ],
+        "scores": {
+          "Narrator": 0.2317,
+          "Tutor": 0.3741,
+          "James": 0.2499,
+          "Anna": 0.8178
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 39,
+        "index": 510,
+        "speaker": "Anna",
+        "start": 1100.47,
+        "end": 1104.75,
+        "voiceWindow": [
+          1100.47,
+          1104.75
+        ],
+        "scores": {
+          "Narrator": 0.2321,
+          "Tutor": 0.4605,
+          "James": 0.2512,
+          "Anna": 0.6967
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 40,
+        "index": 524,
+        "speaker": "Anna",
+        "start": 1104.75,
+        "end": 1106.09,
+        "voiceWindow": [
+          1104.75,
+          1106.09
+        ],
+        "scores": {
+          "Narrator": 0.1183,
+          "Tutor": 0.1804,
+          "James": 0.1215,
+          "Anna": 0.6097
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 41,
+        "index": 530,
+        "speaker": "James",
+        "start": 1106.6,
+        "end": 1110.34,
+        "voiceWindow": [
+          1106.6,
+          1110.34
+        ],
+        "scores": {
+          "Narrator": 0.1044,
+          "Tutor": 0.1734,
+          "James": 0.8175,
+          "Anna": 0.3701
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 42,
+        "index": 546,
+        "speaker": "James",
+        "start": 1111.02,
+        "end": 1113.76,
+        "voiceWindow": [
+          1111.02,
+          1113.76
+        ],
+        "scores": {
+          "Narrator": 0.1047,
+          "Tutor": 0.1887,
+          "James": 0.7479,
+          "Anna": 0.4233
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 43,
+        "index": 557,
+        "speaker": "James",
+        "start": 1114.93,
+        "end": 1116.8,
+        "voiceWindow": [
+          1114.93,
+          1116.8
+        ],
+        "scores": {
+          "Narrator": 0.1655,
+          "Tutor": 0.2415,
+          "James": 0.6928,
+          "Anna": 0.3494
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 44,
+        "index": 565,
+        "speaker": "James",
+        "start": 1117.51,
+        "end": 1119.41,
+        "voiceWindow": [
+          1117.51,
+          1119.41
+        ],
+        "scores": {
+          "Narrator": 0.1661,
+          "Tutor": 0.2306,
+          "James": 0.8366,
+          "Anna": 0.4299
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 45,
+        "index": 573,
+        "speaker": "Anna",
+        "start": 1120.27,
+        "end": 1121.03,
+        "voiceWindow": [
+          1120.27,
+          1121.03
+        ],
+        "scores": {
+          "Narrator": 0.0769,
+          "Tutor": 0.2385,
+          "James": 0.0911,
+          "Anna": 0.524
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 46,
+        "index": 575,
+        "speaker": "Anna",
+        "start": 1121.93,
+        "end": 1126.89,
+        "voiceWindow": [
+          1121.93,
+          1126.89
+        ],
+        "scores": {
+          "Narrator": 0.2844,
+          "Tutor": 0.4184,
+          "James": 0.169,
+          "Anna": 0.777
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 47,
+        "index": 590,
+        "speaker": "Anna",
+        "start": 1126.89,
+        "end": 1131.35,
+        "voiceWindow": [
+          1126.89,
+          1131.35
+        ],
+        "scores": {
+          "Narrator": 0.2519,
+          "Tutor": 0.3574,
+          "James": 0.1985,
+          "Anna": 0.7809
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 48,
+        "index": 605,
+        "speaker": "Anna",
+        "start": 1131.83,
+        "end": 1133.89,
+        "voiceWindow": [
+          1131.83,
+          1133.89
+        ],
+        "scores": {
+          "Narrator": 0.3286,
+          "Tutor": 0.2856,
+          "James": 0.1425,
+          "Anna": 0.7067
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 49,
+        "index": 611,
+        "speaker": "James",
+        "start": 1134.77,
+        "end": 1140.92,
+        "voiceWindow": [
+          1134.77,
+          1140.92
+        ],
+        "scores": {
+          "Narrator": 0.1703,
+          "Tutor": 0.2057,
+          "James": 0.8794,
+          "Anna": 0.3946
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 50,
+        "index": 626,
+        "speaker": "James",
+        "start": 1140.92,
+        "end": 1145.38,
+        "voiceWindow": [
+          1140.92,
+          1145.38
+        ],
+        "scores": {
+          "Narrator": 0.1419,
+          "Tutor": 0.2246,
+          "James": 0.89,
+          "Anna": 0.3716
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 51,
+        "index": 639,
+        "speaker": "James",
+        "start": 1145.38,
+        "end": 1150.14,
+        "voiceWindow": [
+          1145.38,
+          1150.14
+        ],
+        "scores": {
+          "Narrator": 0.1245,
+          "Tutor": 0.2581,
+          "James": 0.8653,
+          "Anna": 0.4259
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 52,
+        "index": 656,
+        "speaker": "James",
+        "start": 1150.14,
+        "end": 1154.48,
+        "voiceWindow": [
+          1150.14,
+          1154.48
+        ],
+        "scores": {
+          "Narrator": 0.1146,
+          "Tutor": 0.256,
+          "James": 0.9008,
+          "Anna": 0.4358
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 53,
+        "index": 670,
+        "speaker": "Anna",
+        "start": 1155.64,
+        "end": 1159.83,
+        "voiceWindow": [
+          1155.64,
+          1159.83
+        ],
+        "scores": {
+          "Narrator": 0.1807,
+          "Tutor": 0.4129,
+          "James": 0.1971,
+          "Anna": 0.6688
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 54,
+        "index": 682,
+        "speaker": "James",
+        "start": 1160.27,
+        "end": 1164.73,
+        "voiceWindow": [
+          1160.27,
+          1164.73
+        ],
+        "scores": {
+          "Narrator": 0.0532,
+          "Tutor": 0.1837,
+          "James": 0.8235,
+          "Anna": 0.3812
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 55,
+        "index": 696,
+        "speaker": "James",
+        "start": 1164.73,
+        "end": 1169.37,
+        "voiceWindow": [
+          1164.73,
+          1169.37
+        ],
+        "scores": {
+          "Narrator": 0.1336,
+          "Tutor": 0.2049,
+          "James": 0.85,
+          "Anna": 0.3854
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 56,
+        "index": 711,
+        "speaker": "Anna",
+        "start": 1170.23,
+        "end": 1175.63,
+        "voiceWindow": [
+          1170.23,
+          1175.63
+        ],
+        "scores": {
+          "Narrator": 0.2295,
+          "Tutor": 0.4207,
+          "James": 0.255,
+          "Anna": 0.8202
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 57,
+        "index": 727,
+        "speaker": "James",
+        "start": 1176.21,
+        "end": 1177.31,
+        "voiceWindow": [
+          1176.21,
+          1177.31
+        ],
+        "scores": {
+          "Narrator": 0.0112,
+          "Tutor": 0.1643,
+          "James": 0.6217,
+          "Anna": 0.2941
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 58,
+        "index": 734,
+        "speaker": "Anna",
+        "start": 1177.77,
+        "end": 1183.33,
+        "voiceWindow": [
+          1177.77,
+          1183.33
+        ],
+        "scores": {
+          "Narrator": 0.2417,
+          "Tutor": 0.4287,
+          "James": 0.2351,
+          "Anna": 0.8027
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 59,
+        "index": 749,
+        "speaker": "Anna",
+        "start": 1183.33,
+        "end": 1187.13,
+        "voiceWindow": [
+          1183.33,
+          1187.13
+        ],
+        "scores": {
+          "Narrator": 0.183,
+          "Tutor": 0.3824,
+          "James": 0.165,
+          "Anna": 0.7087
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 60,
+        "index": 763,
+        "speaker": "Anna",
+        "start": 1187.13,
+        "end": 1190.97,
+        "voiceWindow": [
+          1187.13,
+          1190.97
+        ],
+        "scores": {
+          "Narrator": 0.2819,
+          "Tutor": 0.3035,
+          "James": 0.165,
+          "Anna": 0.7253
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 61,
+        "index": 777,
+        "speaker": "James",
+        "start": 1191.41,
+        "end": 1193.03,
+        "voiceWindow": [
+          1191.41,
+          1193.03
+        ],
+        "scores": {
+          "Narrator": 0.0255,
+          "Tutor": 0.0501,
+          "James": 0.6774,
+          "Anna": 0.3175
+        },
+        "chosen": "James"
+      },
+      {
+        "paragraph": 62,
+        "index": 783,
+        "speaker": "Anna",
+        "start": 1193.47,
+        "end": 1196.38,
+        "voiceWindow": [
+          1193.47,
+          1196.38
+        ],
+        "scores": {
+          "Narrator": 0.1806,
+          "Tutor": 0.3338,
+          "James": 0.1976,
+          "Anna": 0.7067
+        },
+        "chosen": "Anna"
+      },
+      {
+        "paragraph": 63,
+        "index": 792,
+        "speaker": "Narrator",
+        "start": 1200.11,
+        "end": 1201.92,
+        "voiceWindow": [
+          1200.11,
+          1201.92
+        ],
+        "scores": {
+          "Narrator": 0.757,
+          "Tutor": 0.5553,
+          "James": 0.2004,
+          "Anna": 0.2646
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 64,
+        "index": 799,
+        "speaker": "Narrator",
+        "start": 1202.62,
+        "end": 1205.26,
+        "voiceWindow": [
+          1202.62,
+          1205.26
+        ],
+        "scores": {
+          "Narrator": 0.8315,
+          "Tutor": 0.4752,
+          "James": 0.166,
+          "Anna": 0.2707
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "renderedGroups": [
+    {
+      "paragraph": 0,
+      "speaker": "Narrator",
+      "text": " to section three on page six. Section three. Following instructions from their tutor, you"
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Narrator",
+      "text": " You'll hear two economic students, called James and Anna, discussing a recent survey"
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Narrator",
+      "text": " about the cost of buying a house in New Zealand."
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Narrator",
+      "text": " First you have some time to look at questions 21 to 25 on page 6."
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Narrator",
+      "text": " Now listen carefully and answer questions 21 to 25."
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Tutor",
+      "text": " OK, for this week's assignment, you're going to assess the value survey on house prices."
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Tutor",
+      "text": " What were the survey's findings? Was it a reliable survey?"
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Tutor",
+      "text": " Work in pairs, discuss what you've read and generate some ideas for the assignment."
+    },
+    {
+      "paragraph": 8,
+      "speaker": "James",
+      "text": " Alright. Shall we work together Anna?"
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Anna",
+      "text": " Sure James. So first, how did the values survey actually measure the cost of houses?"
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Anna",
+      "text": " Because there are lots of ways of calculating it."
+    },
+    {
+      "paragraph": 11,
+      "speaker": "James",
+      "text": " Well, it looked at all houses didn't it? New and old."
+    },
+    {
+      "paragraph": 12,
+      "speaker": "James",
+      "text": " So it started with average incomes across the whole workforce and then worked out house prices in relation to that."
+    },
+    {
+      "paragraph": 13,
+      "speaker": "James",
+      "text": " I mean, to what people were earning."
+    },
+    {
+      "paragraph": 14,
+      "speaker": "Anna",
+      "text": " So it's about affordability. What people pay in real terms."
+    },
+    {
+      "paragraph": 15,
+      "speaker": "Anna",
+      "text": " There's no information about the size of a house a typical family can buy."
+    },
+    {
+      "paragraph": 16,
+      "speaker": "James",
+      "text": " No, that's a limitation."
+    },
+    {
+      "paragraph": 17,
+      "speaker": "James",
+      "text": " OK, then, in the assignment we should give some background."
+    },
+    {
+      "paragraph": 18,
+      "speaker": "James",
+      "text": " I mean, what's different about the value survey?"
+    },
+    {
+      "paragraph": 19,
+      "speaker": "Anna",
+      "text": " Yeah, there's lots of these surveys every year. Value is actually one of the newer ones,"
+    },
+    {
+      "paragraph": 20,
+      "speaker": "Anna",
+      "text": " but it stands out because it gives figures for a range of the largest urban centres,"
+    },
+    {
+      "paragraph": 21,
+      "speaker": "Anna",
+      "text": " which none of the others do."
+    },
+    {
+      "paragraph": 22,
+      "speaker": "James",
+      "text": " OK, good point. Then one finding was that New Zealand houses are relatively expensive."
+    },
+    {
+      "paragraph": 23,
+      "speaker": "James",
+      "text": " Why is that? Because most of them are built of wood, and that's quite cheap."
+    },
+    {
+      "paragraph": 24,
+      "speaker": "Anna",
+      "text": " Yeah, it is. But the problem is, there are too many regulations and restrictions about"
+    },
+    {
+      "paragraph": 25,
+      "speaker": "Anna",
+      "text": " where you can build. "
+    },
+    {
+      "paragraph": 25,
+      "speaker": "James",
+      "text": "So if more building sites were created for housing, the costs would"
+    },
+    {
+      "paragraph": 26,
+      "speaker": "James",
+      "text": " come down. That's it, isn't it? Because there are plenty of contractors ready to do the"
+    },
+    {
+      "paragraph": 27,
+      "speaker": "James",
+      "text": " work. "
+    },
+    {
+      "paragraph": 27,
+      "speaker": "Anna",
+      "text": "Exactly. So, um, what else? "
+    },
+    {
+      "paragraph": 27,
+      "speaker": "James",
+      "text": "Well, what about transport? I mean, it's all very well"
+    },
+    {
+      "paragraph": 28,
+      "speaker": "James",
+      "text": " to talk about new housing, but how are people going to get there? Is the survey proposing"
+    },
+    {
+      "paragraph": 29,
+      "speaker": "James",
+      "text": " new roads, new rail networks? It should be a coordinated approach. "
+    },
+    {
+      "paragraph": 29,
+      "speaker": "Anna",
+      "text": "Yeah, but the survey"
+    },
+    {
+      "paragraph": 30,
+      "speaker": "Anna",
+      "text": " didn't mention it. It's a missed opportunity because a commitment to"
+    },
+    {
+      "paragraph": 31,
+      "speaker": "Anna",
+      "text": " funding public transport from the outset would improve air quality in our cities."
+    },
+    {
+      "paragraph": 32,
+      "speaker": "James",
+      "text": " True. Okay then, the next survey what can we expect? It'll look at all the same"
+    },
+    {
+      "paragraph": 33,
+      "speaker": "James",
+      "text": " places, right? "
+    },
+    {
+      "paragraph": 33,
+      "speaker": "Anna",
+      "text": "Exactly the same. But the next one will give an idea of the way"
+    },
+    {
+      "paragraph": 34,
+      "speaker": "Anna",
+      "text": " prices are moving. "
+    },
+    {
+      "paragraph": 34,
+      "speaker": "James",
+      "text": "The government may have to think about how house prices are"
+    },
+    {
+      "paragraph": 35,
+      "speaker": "James",
+      "text": " affecting society. "
+    },
+    {
+      "paragraph": 35,
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the discussion you have some"
+    },
+    {
+      "paragraph": 36,
+      "speaker": "Narrator",
+      "text": " time to look at questions 26 to 30 on page 7. Now listen and answer questions 26 to 30."
+    },
+    {
+      "paragraph": 37,
+      "speaker": "Anna",
+      "text": " Then in the assignment we need to evaluate how reliable the survey was, so we should"
+    },
+    {
+      "paragraph": 38,
+      "speaker": "Anna",
+      "text": " look at some of the criticism made by commentators. Okay, so there's the economist Andrew Coleman."
+    },
+    {
+      "paragraph": 39,
+      "speaker": "Anna",
+      "text": " He actually questioned whether the survey was money well spent, because it only looked"
+    },
+    {
+      "paragraph": 40,
+      "speaker": "Anna",
+      "text": " at a single year in isolation."
+    },
+    {
+      "paragraph": 41,
+      "speaker": "James",
+      "text": " A year when it was difficult to borrow money to buy a house, pushing up costs."
+    },
+    {
+      "paragraph": 42,
+      "speaker": "James",
+      "text": " So he thought the survey should consider a longer time frame."
+    },
+    {
+      "paragraph": 43,
+      "speaker": "James",
+      "text": " Did you get that article by Professor Massey?"
+    },
+    {
+      "paragraph": 44,
+      "speaker": "James",
+      "text": " Because he's the leading authority on this topic."
+    },
+    {
+      "paragraph": 45,
+      "speaker": "Anna",
+      "text": " Yeah, interesting."
+    },
+    {
+      "paragraph": 46,
+      "speaker": "Anna",
+      "text": " He realised the method used to calculate how much money people had didn't take savings"
+    },
+    {
+      "paragraph": 47,
+      "speaker": "Anna",
+      "text": " into account, so actually people looking for a house were richer than the survey shows,"
+    },
+    {
+      "paragraph": 48,
+      "speaker": "Anna",
+      "text": " making houses cheaper in real terms."
+    },
+    {
+      "paragraph": 49,
+      "speaker": "James",
+      "text": " All right. Then Richard Bernard, his criticism was original. He found out they were using"
+    },
+    {
+      "paragraph": 50,
+      "speaker": "James",
+      "text": " quite outdated software to process all the information they gathered, which was crazy"
+    },
+    {
+      "paragraph": 51,
+      "speaker": "James",
+      "text": " because they actually had the money available for an upgrade. So even though it was a highly"
+    },
+    {
+      "paragraph": 52,
+      "speaker": "James",
+      "text": " regarded team of people, the way the statistics were interpreted was open to question."
+    },
+    {
+      "paragraph": 53,
+      "speaker": "Anna",
+      "text": " Okay. Then Professor Lowndes. He thought the report was just badly written."
+    },
+    {
+      "paragraph": 54,
+      "speaker": "James",
+      "text": " That's right. After all the work that went into gathering valid information, the finished"
+    },
+    {
+      "paragraph": 55,
+      "speaker": "James",
+      "text": " report was just too long and weakly structured. And there was too much unnecessary detail."
+    },
+    {
+      "paragraph": 56,
+      "speaker": "Anna",
+      "text": " And the last one, Maria Darling. She made a point about the properties that were evaluated."
+    },
+    {
+      "paragraph": 57,
+      "speaker": "James",
+      "text": " There weren't enough of them, you mean?"
+    },
+    {
+      "paragraph": 58,
+      "speaker": "Anna",
+      "text": " No, it wasn't that. But they were never identified for privacy reasons. But she thought"
+    },
+    {
+      "paragraph": 59,
+      "speaker": "Anna",
+      "text": " the actual properties used should have been revealed, you know. The process should have"
+    },
+    {
+      "paragraph": 60,
+      "speaker": "Anna",
+      "text": " been transparent if the people are going to have full confidence in the survey."
+    },
+    {
+      "paragraph": 61,
+      "speaker": "James",
+      "text": " Right. So a lot of criticism."
+    },
+    {
+      "paragraph": 62,
+      "speaker": "Anna",
+      "text": " Yeah. But this sort of research is often controversial."
+    },
+    {
+      "paragraph": 63,
+      "speaker": "Narrator",
+      "text": " That is the end of section three."
+    },
+    {
+      "paragraph": 64,
+      "speaker": "Narrator",
+      "text": " You now have half a minute to check your answers."
+    }
+  ],
+  "annotations": [],
+  "otherPartsSha256": "f4783e4e6729dce2762f54254064e2618b0cc34ad4b7ac27e00c09e575cee638"
+}

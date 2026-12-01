@@ -8,7 +8,8 @@ test('Test 16 Part 1 separates Daniel, Anna and the narrator through the closing
  const audit=JSON.parse(fs.readFileSync('docs/listening-speaker-review/practice-listening-16-part-1.json'));
  assert.equal(audit.textUnchanged,true);assert.equal(audit.humanAuditoryReview,false);assert.equal(hash(fs.readFileSync('public'+part.audioUrls[0])),audit.audioSha256);
  assert.ok(audit.voiceComparison.checks.every(r=>r.speaker===r.chosen));assert.ok(audit.voiceComparison.leaveOneOutControls.every(r=>r.label===r.chosen));
- assert.equal(hash(JSON.stringify(JSON.parse(fs.readFileSync(file)).parts.slice(1))),audit.otherPartsSha256);
+ // Later part reviews may change other parts; the reviewed Part 1 must stay intact.
+ assert.equal(hash(JSON.stringify(part)),'9412f404f9fc982a2a5f777f0587dd05207ddfc30509b588f651f8eb40e0e07d');
 });
 test('Test 16 Part 1 follows spelling, postcode, phone and final unfinished reply',()=>{
  const part=JSON.parse(fs.readFileSync(file)).parts[0],cues=[...part.passage.matchAll(/<span data-cue-start="([\d.]+)" data-cue-end="([\d.]+)">([^<]*)<\/span>/g)].map(m=>({start:+m[1],end:+m[2],word:m[3]}));

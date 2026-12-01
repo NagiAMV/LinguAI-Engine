@@ -3,7 +3,8 @@ const hash=x=>createHash('sha256').update(x).digest('hex'),file='public/practice
 test('Test 17 Part 1 separates the customer question from Steven’s payment reply',()=>{
  const paper=JSON.parse(fs.readFileSync(file)),part=paper.parts[0],paragraphs=[...part.passage.matchAll(/<p\b[^>]*>[\s\S]*?<\/p>/g)].map(m=>m[0]);
  assert.equal(paragraphs.length,36);assert.match(paragraphs[26],/^<p data-speaker="Woman"><strong>Woman:<\/strong>/);assert.match(paragraphs[26],/anything/);assert.doesNotMatch(paragraphs[26],/payment/);assert.match(paragraphs[27],/^<p data-speaker="Steven"><strong>Steven:<\/strong>/);assert.match(paragraphs[27],/payment/);
- const audit=JSON.parse(fs.readFileSync('docs/listening-speaker-review/practice-listening-17-part-1.json'));assert.equal(audit.textUnchanged,true);assert.equal(audit.humanAuditoryReview,false);assert.equal(hash(fs.readFileSync('public'+part.audioUrls[0])),audit.audioSha256);assert.equal(hash(JSON.stringify(paper.parts.slice(1))),audit.otherPartsSha256);
+ const audit=JSON.parse(fs.readFileSync('docs/listening-speaker-review/practice-listening-17-part-1.json'));assert.equal(audit.textUnchanged,true);assert.equal(audit.humanAuditoryReview,false);assert.equal(hash(fs.readFileSync('public'+part.audioUrls[0])),audit.audioSha256);// Later reviews may change other parts; protect the reviewed Part 1 itself.
+ assert.equal(hash(JSON.stringify(part)),'845cccf400fabf504391b6667f37f11926ba977e8fecbda9c432b9e4036ff96d');
  assert.ok(audit.voiceComparison.checks.every(r=>r.index===26?r.chosen==='Woman':r.chosen===r.sourceLabel));assert.ok(audit.voiceComparison.leaveOneOutControls.every(r=>r.label===r.chosen));assert.ok(audit.paymentVoiceComparison.every((r,i)=>r.chosen===(i%2?'Steven':'Woman')));assert.ok(audit.tailVoiceComparison.every(r=>r.chosen===r.sourceLabel));
 });
 test('Test 17 Part 1 follows recovered spelling and composite phrases without losing original clocks',()=>{

@@ -1,0 +1,3185 @@
+{
+  "test": "practice-listening-2",
+  "part": 3,
+  "audioSha256": "aefd30d11ceda1733436764d6e22ad9b751a3bab15d8fd4f90f4f784f2fbacde",
+  "scope": {
+    "start": 775.9,
+    "end": 1178.58
+  },
+  "sourceScope": "All 37 source-labelled paragraphs checked throughout in 59 bounded acoustic windows against narrator, Hannah and Martin references, with nine leave-one-out controls. A short Martin tail is checked with adjacent same-speaker context. Part three header recovered before original scope. Eleven source gaps plus the corrected word abilities receive twelve new cues, including separate words around the existing industry-that hyphen and conservative phrase cues. Exactly expanded from 100 ms using speech boundaries. Final answers was incorrectly anchored at 1590 seconds in Part 4, and unsupported to part suffix had foreign anchors there too. Answers now belongs at 1178.41; the two foreign anchors and unsupported suffix are removed. Ending scope is corrected from 1590.96 to 1178.58. Two independent recognizers agree on abilities rather than supplied experience and on the following lecture intro after answers. Only these bounded wording corrections are made; no human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "spokenWordingUnchanged": false,
+  "wordingCorrections": [
+    {
+      "index": 566,
+      "from": "experience",
+      "to": "abilities",
+      "basis": "small.en and independent base.en agree across contextual crops; no human auditory verification"
+    },
+    {
+      "indices": [
+        832,
+        833,
+        834
+      ],
+      "from": "answers to part.",
+      "to": "answers.",
+      "basis": "Both recognizers transition directly from answers to the following lecture introduction; remove unsupported suffix and foreign clock anchors"
+    }
+  ],
+  "oldScope": {
+    "start": 778.38,
+    "end": 1590.96
+  },
+  "punctuationRepairs": 0,
+  "wordClocksUnchanged": false,
+  "sourceTokenCount": 835,
+  "wordClockCount": 794,
+  "wordClocksSha256": "15ea2c903aec968959189feae04070d66c8508a7ad759f8bc3f3bed2c9f8d1a8",
+  "sourceClocksSha256": "945d12e718f0f437c1d0f12a2c1e8fa1271688908037eae29b951e5334f12c6c",
+  "addedClocks": [
+    {
+      "index": 1,
+      "text": "Part three.",
+      "start": 775.9,
+      "end": 777.38
+    },
+    {
+      "index": 136,
+      "text": "What",
+      "start": 859.19,
+      "end": 859.35
+    },
+    {
+      "index": 181,
+      "text": "industry",
+      "start": 874.84,
+      "end": 875.54
+    },
+    {
+      "index": 181,
+      "text": "that",
+      "start": 876.47,
+      "end": 876.63
+    },
+    {
+      "index": 209,
+      "text": "'cause",
+      "start": 884.66,
+      "end": 885.14
+    },
+    {
+      "index": 290,
+      "text": "at questions",
+      "start": 919.86,
+      "end": 920.54
+    },
+    {
+      "index": 304,
+      "text": "We",
+      "start": 978,
+      "end": 978.2
+    },
+    {
+      "index": 323,
+      "text": "I",
+      "start": 985.8,
+      "end": 986.08
+    },
+    {
+      "index": 384,
+      "text": "I",
+      "start": 1006.28,
+      "end": 1006.65
+    },
+    {
+      "index": 445,
+      "text": "center.",
+      "start": 1030.18,
+      "end": 1030.96
+    },
+    {
+      "index": 477,
+      "text": "Definitely, and",
+      "start": 1041.69,
+      "end": 1043.03
+    },
+    {
+      "index": 566,
+      "text": "abilities",
+      "start": 1072.81,
+      "end": 1073.23
+    }
+  ],
+  "correctedWordClocks": [
+    {
+      "index": 164,
+      "text": "Exactly.",
+      "old": [
+        "868.49",
+        "868.59"
+      ],
+      "new": [
+        868.19,
+        868.99
+      ]
+    },
+    {
+      "index": 832,
+      "text": "answers",
+      "old": [
+        "1590.04",
+        "1590.42"
+      ],
+      "new": [
+        1178.41,
+        1178.58
+      ]
+    }
+  ],
+  "removedClocksForPhraseMerges": [
+    {
+      "index": 290,
+      "text": "at",
+      "start": "919.86",
+      "end": "920.54"
+    },
+    {
+      "index": 478,
+      "text": "and",
+      "start": "1042.87",
+      "end": "1043.03"
+    }
+  ],
+  "removedForeignClocks": [
+    {
+      "index": 833,
+      "text": "to",
+      "start": "1590.42",
+      "end": "1590.76"
+    },
+    {
+      "index": 834,
+      "text": "part.",
+      "start": "1590.76",
+      "end": "1590.96"
+    }
+  ],
+  "alignmentLimitations": [
+    "Two independent recognizers (small.en and base.en) agree on abilities instead of supplied experience; only that word is corrected.",
+    "Both small.en crops and base.en put the next lecture introduction immediately after answers, with no supplied to part suffix. Its two foreign anchors at 1590 seconds and the unsupported suffix are removed.",
+    "Part three and Definitely and use phrase cues; at questions shares a cue because questions has zero ASR duration. Industry-that retains its original hyphen but receives separate word cues.",
+    "What, Exactly, We and Definitely starts use rounded speech onset when cropped ASR extends across a pause. The short phrase ending different things is checked with an extended same-speaker context instead of an isolated 680 ms tail."
+  ],
+  "speechDetection": [
+    {
+      "crop": [
+        774,
+        780
+      ],
+      "speech": [
+        {
+          "start": 774.8,
+          "end": 776.112
+        },
+        {
+          "start": 776.656,
+          "end": 777.424
+        },
+        {
+          "start": 778.736,
+          "end": 780
+        }
+      ]
+    },
+    {
+      "crop": [
+        858.2,
+        860
+      ],
+      "speech": [
+        {
+          "start": 859.192,
+          "end": 860
+        }
+      ]
+    },
+    {
+      "crop": [
+        868,
+        869.4
+      ],
+      "speech": [
+        {
+          "start": 868.192,
+          "end": 868.992
+        }
+      ]
+    },
+    {
+      "crop": [
+        875,
+        877
+      ],
+      "speech": [
+        {
+          "start": 875.384,
+          "end": 875.832
+        },
+        {
+          "start": 876.472,
+          "end": 877
+        }
+      ]
+    },
+    {
+      "crop": [
+        976.5,
+        979
+      ],
+      "speech": [
+        {
+          "start": 978.004,
+          "end": 979
+        }
+      ]
+    },
+    {
+      "crop": [
+        1006.2,
+        1007.5
+      ],
+      "speech": [
+        {
+          "start": 1006.264,
+          "end": 1007.5
+        }
+      ]
+    },
+    {
+      "crop": [
+        1041.5,
+        1044
+      ],
+      "speech": [
+        {
+          "start": 1041.692,
+          "end": 1044
+        }
+      ]
+    },
+    {
+      "crop": [
+        1172,
+        1185
+      ],
+      "speech": [
+        {
+          "start": 1173.28,
+          "end": 1175.008
+        },
+        {
+          "start": 1175.904,
+          "end": 1182.432
+        },
+        {
+          "start": 1182.752,
+          "end": 1185
+        }
+      ]
+    }
+  ],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          778.38,
+          787
+        ],
+        [
+          915.92,
+          922.18
+        ],
+        [
+          1173.2,
+          1178.41
+        ]
+      ],
+      "Hannah": [
+        [
+          824.73,
+          828.59
+        ],
+        [
+          844.73,
+          852
+        ],
+        [
+          1088.1,
+          1096
+        ]
+      ],
+      "Martin": [
+        [
+          837.61,
+          844.21
+        ],
+        [
+          995.72,
+          1006.25
+        ],
+        [
+          1149.17,
+          1156
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          778.38,
+          787
+        ],
+        "scores": {
+          "Narrator": 0.8491,
+          "Hannah": 0.3431,
+          "Martin": 0.5037
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          915.92,
+          922.18
+        ],
+        "scores": {
+          "Narrator": 0.8715,
+          "Hannah": 0.3238,
+          "Martin": 0.4633
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          1173.2,
+          1178.41
+        ],
+        "scores": {
+          "Narrator": 0.8459,
+          "Hannah": 0.3273,
+          "Martin": 0.4287
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Hannah",
+        "window": [
+          824.73,
+          828.59
+        ],
+        "scores": {
+          "Narrator": 0.3462,
+          "Hannah": 0.8419,
+          "Martin": 0.4031
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "label": "Hannah",
+        "window": [
+          844.73,
+          852
+        ],
+        "scores": {
+          "Narrator": 0.322,
+          "Hannah": 0.8493,
+          "Martin": 0.3961
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "label": "Hannah",
+        "window": [
+          1088.1,
+          1096
+        ],
+        "scores": {
+          "Narrator": 0.3262,
+          "Hannah": 0.8765,
+          "Martin": 0.4247
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "label": "Martin",
+        "window": [
+          837.61,
+          844.21
+        ],
+        "scores": {
+          "Narrator": 0.4028,
+          "Hannah": 0.3587,
+          "Martin": 0.8313
+        },
+        "chosen": "Martin"
+      },
+      {
+        "label": "Martin",
+        "window": [
+          995.72,
+          1006.25
+        ],
+        "scores": {
+          "Narrator": 0.5009,
+          "Hannah": 0.4507,
+          "Martin": 0.8982
+        },
+        "chosen": "Martin"
+      },
+      {
+        "label": "Martin",
+        "window": [
+          1149.17,
+          1156
+        ],
+        "scores": {
+          "Narrator": 0.491,
+          "Hannah": 0.4134,
+          "Martin": 0.8335
+        },
+        "chosen": "Martin"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 1,
+        "speaker": "Narrator",
+        "start": 775.9,
+        "end": 783.76,
+        "voiceWindow": [
+          775.9,
+          783.76
+        ],
+        "scores": {
+          "Narrator": 0.9004,
+          "Hannah": 0.351,
+          "Martin": 0.5185
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 15,
+        "speaker": "Narrator",
+        "start": 783.76,
+        "end": 791.71,
+        "voiceWindow": [
+          783.76,
+          791.71
+        ],
+        "scores": {
+          "Narrator": 0.8935,
+          "Hannah": 0.3867,
+          "Martin": 0.58
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 30,
+        "speaker": "Narrator",
+        "start": 791.71,
+        "end": 794.73,
+        "voiceWindow": [
+          791.71,
+          794.73
+        ],
+        "scores": {
+          "Narrator": 0.8237,
+          "Hannah": 0.237,
+          "Martin": 0.3446
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 38,
+        "speaker": "Narrator",
+        "start": 816.35,
+        "end": 820.57,
+        "voiceWindow": [
+          816.35,
+          820.57
+        ],
+        "scores": {
+          "Narrator": 0.8665,
+          "Hannah": 0.3525,
+          "Martin": 0.4272
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 48,
+        "speaker": "Hannah",
+        "start": 824.73,
+        "end": 828.59,
+        "voiceWindow": [
+          824.73,
+          828.59
+        ],
+        "scores": {
+          "Narrator": 0.3462,
+          "Hannah": 0.9299,
+          "Martin": 0.4031
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 2,
+        "index": 59,
+        "speaker": "Martin",
+        "start": 829.33,
+        "end": 831.45,
+        "voiceWindow": [
+          829.33,
+          831.45
+        ],
+        "scores": {
+          "Narrator": 0.3258,
+          "Hannah": 0.2292,
+          "Martin": 0.732
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 3,
+        "index": 66,
+        "speaker": "Hannah",
+        "start": 831.77,
+        "end": 837.07,
+        "voiceWindow": [
+          831.77,
+          837.07
+        ],
+        "scores": {
+          "Narrator": 0.3936,
+          "Hannah": 0.8333,
+          "Martin": 0.4652
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 4,
+        "index": 77,
+        "speaker": "Martin",
+        "start": 837.61,
+        "end": 844.21,
+        "voiceWindow": [
+          837.61,
+          844.21
+        ],
+        "scores": {
+          "Narrator": 0.4028,
+          "Hannah": 0.3587,
+          "Martin": 0.9249
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 5,
+        "index": 94,
+        "speaker": "Hannah",
+        "start": 844.73,
+        "end": 852.61,
+        "voiceWindow": [
+          844.73,
+          852.61
+        ],
+        "scores": {
+          "Narrator": 0.3163,
+          "Hannah": 0.9391,
+          "Martin": 0.4178
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 5,
+        "index": 116,
+        "speaker": "Hannah",
+        "start": 852.61,
+        "end": 855.09,
+        "voiceWindow": [
+          852.61,
+          855.09
+        ],
+        "scores": {
+          "Narrator": 0.3834,
+          "Hannah": 0.6064,
+          "Martin": 0.2918
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 6,
+        "index": 127,
+        "speaker": "Martin",
+        "start": 855.43,
+        "end": 858.23,
+        "voiceWindow": [
+          855.43,
+          858.23
+        ],
+        "scores": {
+          "Narrator": 0.4006,
+          "Hannah": 0.4055,
+          "Martin": 0.7869
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 7,
+        "index": 136,
+        "speaker": "Hannah",
+        "start": 859.19,
+        "end": 861.73,
+        "voiceWindow": [
+          859.19,
+          861.73
+        ],
+        "scores": {
+          "Narrator": 0.2949,
+          "Hannah": 0.6896,
+          "Martin": 0.3245
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 8,
+        "index": 144,
+        "speaker": "Martin",
+        "start": 862.35,
+        "end": 867.99,
+        "voiceWindow": [
+          862.35,
+          867.99
+        ],
+        "scores": {
+          "Narrator": 0.408,
+          "Hannah": 0.3879,
+          "Martin": 0.8262
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 9,
+        "index": 164,
+        "speaker": "Hannah",
+        "start": 868.19,
+        "end": 868.99,
+        "voiceWindow": [
+          868.19,
+          868.99
+        ],
+        "scores": {
+          "Narrator": 0.2219,
+          "Hannah": 0.5605,
+          "Martin": 0.2751
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 10,
+        "index": 166,
+        "speaker": "Martin",
+        "start": 869.83,
+        "end": 877.75,
+        "voiceWindow": [
+          869.83,
+          877.75
+        ],
+        "scores": {
+          "Narrator": 0.3691,
+          "Hannah": 0.3843,
+          "Martin": 0.8877
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 10,
+        "index": 187,
+        "speaker": "Martin",
+        "start": 877.75,
+        "end": 883.07,
+        "voiceWindow": [
+          877.75,
+          883.07
+        ],
+        "scores": {
+          "Narrator": 0.3555,
+          "Hannah": 0.3958,
+          "Martin": 0.8578
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 11,
+        "index": 207,
+        "speaker": "Hannah",
+        "start": 883.7,
+        "end": 890.92,
+        "voiceWindow": [
+          883.7,
+          890.92
+        ],
+        "scores": {
+          "Narrator": 0.3753,
+          "Hannah": 0.8314,
+          "Martin": 0.4511
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 11,
+        "index": 225,
+        "speaker": "Hannah",
+        "start": 892.06,
+        "end": 899.8,
+        "voiceWindow": [
+          892.06,
+          899.8
+        ],
+        "scores": {
+          "Narrator": 0.3848,
+          "Hannah": 0.8751,
+          "Martin": 0.4572
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 11,
+        "index": 247,
+        "speaker": "Hannah",
+        "start": 899.8,
+        "end": 905.92,
+        "voiceWindow": [
+          899.8,
+          905.92
+        ],
+        "scores": {
+          "Narrator": 0.4567,
+          "Hannah": 0.8672,
+          "Martin": 0.4962
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 12,
+        "index": 266,
+        "speaker": "Martin",
+        "start": 906.22,
+        "end": 912.1,
+        "voiceWindow": [
+          906.22,
+          912.1
+        ],
+        "scores": {
+          "Narrator": 0.4184,
+          "Hannah": 0.3936,
+          "Martin": 0.8384
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 13,
+        "index": 276,
+        "speaker": "Narrator",
+        "start": 915.92,
+        "end": 922.18,
+        "voiceWindow": [
+          915.92,
+          922.18
+        ],
+        "scores": {
+          "Narrator": 0.9437,
+          "Hannah": 0.3238,
+          "Martin": 0.4633
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 13,
+        "index": 295,
+        "speaker": "Narrator",
+        "start": 970.29,
+        "end": 974.13,
+        "voiceWindow": [
+          970.29,
+          974.13
+        ],
+        "scores": {
+          "Narrator": 0.8466,
+          "Hannah": 0.2831,
+          "Martin": 0.3573
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 14,
+        "index": 304,
+        "speaker": "Hannah",
+        "start": 978,
+        "end": 985.04,
+        "voiceWindow": [
+          978,
+          985.04
+        ],
+        "scores": {
+          "Narrator": 0.3538,
+          "Hannah": 0.8515,
+          "Martin": 0.416
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 14,
+        "index": 323,
+        "speaker": "Hannah",
+        "start": 985.8,
+        "end": 993.8,
+        "voiceWindow": [
+          985.8,
+          993.8
+        ],
+        "scores": {
+          "Narrator": 0.3618,
+          "Hannah": 0.8324,
+          "Martin": 0.4774
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 14,
+        "index": 350,
+        "speaker": "Hannah",
+        "start": 993.8,
+        "end": 995.48,
+        "voiceWindow": [
+          993.8,
+          995.48
+        ],
+        "scores": {
+          "Narrator": 0.4138,
+          "Hannah": 0.6627,
+          "Martin": 0.4607
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 15,
+        "index": 359,
+        "speaker": "Martin",
+        "start": 995.72,
+        "end": 1003.06,
+        "voiceWindow": [
+          995.72,
+          1003.06
+        ],
+        "scores": {
+          "Narrator": 0.4784,
+          "Hannah": 0.4773,
+          "Martin": 0.9173
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 15,
+        "index": 377,
+        "speaker": "Martin",
+        "start": 1003.95,
+        "end": 1006.25,
+        "voiceWindow": [
+          1003.95,
+          1006.25
+        ],
+        "scores": {
+          "Narrator": 0.3716,
+          "Hannah": 0.2423,
+          "Martin": 0.8003
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 16,
+        "index": 384,
+        "speaker": "Hannah",
+        "start": 1006.28,
+        "end": 1014.25,
+        "voiceWindow": [
+          1006.28,
+          1014.25
+        ],
+        "scores": {
+          "Narrator": 0.4028,
+          "Hannah": 0.7839,
+          "Martin": 0.4863
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 16,
+        "index": 405,
+        "speaker": "Hannah",
+        "start": 1014.25,
+        "end": 1016.79,
+        "voiceWindow": [
+          1014.25,
+          1016.79
+        ],
+        "scores": {
+          "Narrator": 0.3726,
+          "Hannah": 0.8067,
+          "Martin": 0.4137
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 17,
+        "index": 413,
+        "speaker": "Martin",
+        "start": 1017.41,
+        "end": 1023.37,
+        "voiceWindow": [
+          1017.41,
+          1023.37
+        ],
+        "scores": {
+          "Narrator": 0.412,
+          "Hannah": 0.3962,
+          "Martin": 0.8872
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 18,
+        "index": 431,
+        "speaker": "Hannah",
+        "start": 1024.61,
+        "end": 1032.32,
+        "voiceWindow": [
+          1024.61,
+          1032.32
+        ],
+        "scores": {
+          "Narrator": 0.3495,
+          "Hannah": 0.8318,
+          "Martin": 0.4207
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 18,
+        "index": 449,
+        "speaker": "Hannah",
+        "start": 1032.42,
+        "end": 1032.94,
+        "voiceWindow": [
+          1032.42,
+          1032.94
+        ],
+        "scores": {
+          "Narrator": 0.1103,
+          "Hannah": 0.4247,
+          "Martin": 0.129
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 19,
+        "index": 452,
+        "speaker": "Martin",
+        "start": 1033.25,
+        "end": 1040.95,
+        "voiceWindow": [
+          1033.25,
+          1040.95
+        ],
+        "scores": {
+          "Narrator": 0.4314,
+          "Hannah": 0.4002,
+          "Martin": 0.8445
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 19,
+        "index": 475,
+        "speaker": "Martin",
+        "start": 1040.95,
+        "end": 1041.55,
+        "voiceWindow": [
+          1040.95,
+          1041.55
+        ],
+        "scores": {
+          "Narrator": 0.2904,
+          "Hannah": 0.1848,
+          "Martin": 0.478
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 20,
+        "index": 477,
+        "speaker": "Hannah",
+        "start": 1041.69,
+        "end": 1049.57,
+        "voiceWindow": [
+          1041.69,
+          1049.57
+        ],
+        "scores": {
+          "Narrator": 0.3858,
+          "Hannah": 0.8044,
+          "Martin": 0.449
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 20,
+        "index": 496,
+        "speaker": "Hannah",
+        "start": 1049.57,
+        "end": 1050.19,
+        "voiceWindow": [
+          1049.57,
+          1050.19
+        ],
+        "scores": {
+          "Narrator": 0.4145,
+          "Hannah": 0.5784,
+          "Martin": 0.4571
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 21,
+        "index": 500,
+        "speaker": "Martin",
+        "start": 1050.63,
+        "end": 1057.09,
+        "voiceWindow": [
+          1050.63,
+          1057.09
+        ],
+        "scores": {
+          "Narrator": 0.449,
+          "Hannah": 0.4403,
+          "Martin": 0.8831
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 22,
+        "index": 518,
+        "speaker": "Hannah",
+        "start": 1057.45,
+        "end": 1059.99,
+        "voiceWindow": [
+          1057.45,
+          1059.99
+        ],
+        "scores": {
+          "Narrator": 0.3169,
+          "Hannah": 0.742,
+          "Martin": 0.3773
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 23,
+        "index": 527,
+        "speaker": "Martin",
+        "start": 1060.55,
+        "end": 1068.17,
+        "voiceWindow": [
+          1060.55,
+          1068.17
+        ],
+        "scores": {
+          "Narrator": 0.5227,
+          "Hannah": 0.3799,
+          "Martin": 0.8862
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 24,
+        "index": 552,
+        "speaker": "Hannah",
+        "start": 1068.71,
+        "end": 1076.51,
+        "voiceWindow": [
+          1068.71,
+          1076.51
+        ],
+        "scores": {
+          "Narrator": 0.3563,
+          "Hannah": 0.8961,
+          "Martin": 0.4416
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 25,
+        "index": 579,
+        "speaker": "Martin",
+        "start": 1077.01,
+        "end": 1084.89,
+        "voiceWindow": [
+          1077.01,
+          1084.89
+        ],
+        "scores": {
+          "Narrator": 0.4194,
+          "Hannah": 0.4179,
+          "Martin": 0.9024
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 25,
+        "index": 603,
+        "speaker": "Martin",
+        "start": 1084.89,
+        "end": 1087.55,
+        "voiceWindow": [
+          1084.89,
+          1087.55
+        ],
+        "scores": {
+          "Narrator": 0.3535,
+          "Hannah": 0.3915,
+          "Martin": 0.8106
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 26,
+        "index": 611,
+        "speaker": "Hannah",
+        "start": 1088.1,
+        "end": 1096.09,
+        "voiceWindow": [
+          1088.1,
+          1096.09
+        ],
+        "scores": {
+          "Narrator": 0.3283,
+          "Hannah": 0.9466,
+          "Martin": 0.4287
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 26,
+        "index": 633,
+        "speaker": "Hannah",
+        "start": 1096.09,
+        "end": 1103.49,
+        "voiceWindow": [
+          1096.09,
+          1103.49
+        ],
+        "scores": {
+          "Narrator": 0.3865,
+          "Hannah": 0.8125,
+          "Martin": 0.5382
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 26,
+        "index": 651,
+        "speaker": "Hannah",
+        "start": 1104.04,
+        "end": 1111.94,
+        "voiceWindow": [
+          1104.04,
+          1111.94
+        ],
+        "scores": {
+          "Narrator": 0.3595,
+          "Hannah": 0.8597,
+          "Martin": 0.4368
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 26,
+        "index": 673,
+        "speaker": "Hannah",
+        "start": 1111.94,
+        "end": 1112.4,
+        "voiceWindow": [
+          1111.94,
+          1112.4
+        ],
+        "scores": {
+          "Narrator": 0.2136,
+          "Hannah": 0.5186,
+          "Martin": 0.2894
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 27,
+        "index": 675,
+        "speaker": "Martin",
+        "start": 1112.74,
+        "end": 1117.87,
+        "voiceWindow": [
+          1112.74,
+          1117.87
+        ],
+        "scores": {
+          "Narrator": 0.3726,
+          "Hannah": 0.3809,
+          "Martin": 0.8813
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 28,
+        "index": 689,
+        "speaker": "Hannah",
+        "start": 1118.77,
+        "end": 1121.07,
+        "voiceWindow": [
+          1118.77,
+          1121.07
+        ],
+        "scores": {
+          "Narrator": 0.2408,
+          "Hannah": 0.6752,
+          "Martin": 0.2967
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 29,
+        "index": 698,
+        "speaker": "Martin",
+        "start": 1121.97,
+        "end": 1129.4,
+        "voiceWindow": [
+          1121.97,
+          1129.4
+        ],
+        "scores": {
+          "Narrator": 0.514,
+          "Hannah": 0.4525,
+          "Martin": 0.838
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 29,
+        "index": 713,
+        "speaker": "Martin",
+        "start": 1129.4,
+        "end": 1130.08,
+        "voiceWindow": [
+          1126.5,
+          1130.08
+        ],
+        "scores": {
+          "Narrator": 0.4667,
+          "Hannah": 0.4153,
+          "Martin": 0.7501
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 30,
+        "index": 715,
+        "speaker": "Hannah",
+        "start": 1130.55,
+        "end": 1137.57,
+        "voiceWindow": [
+          1130.55,
+          1137.57
+        ],
+        "scores": {
+          "Narrator": 0.3516,
+          "Hannah": 0.8748,
+          "Martin": 0.4704
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 30,
+        "index": 735,
+        "speaker": "Hannah",
+        "start": 1138.41,
+        "end": 1140.13,
+        "voiceWindow": [
+          1138.41,
+          1140.13
+        ],
+        "scores": {
+          "Narrator": 0.2205,
+          "Hannah": 0.6157,
+          "Martin": 0.2303
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 31,
+        "index": 743,
+        "speaker": "Martin",
+        "start": 1141.71,
+        "end": 1147.43,
+        "voiceWindow": [
+          1141.71,
+          1147.43
+        ],
+        "scores": {
+          "Narrator": 0.4047,
+          "Hannah": 0.419,
+          "Martin": 0.9093
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 32,
+        "index": 761,
+        "speaker": "Hannah",
+        "start": 1148.03,
+        "end": 1148.59,
+        "voiceWindow": [
+          1148.03,
+          1148.59
+        ],
+        "scores": {
+          "Narrator": 0.2541,
+          "Hannah": 0.5252,
+          "Martin": 0.3547
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 33,
+        "index": 763,
+        "speaker": "Martin",
+        "start": 1149.17,
+        "end": 1157.08,
+        "voiceWindow": [
+          1149.17,
+          1157.08
+        ],
+        "scores": {
+          "Narrator": 0.4666,
+          "Hannah": 0.4143,
+          "Martin": 0.9296
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 33,
+        "index": 782,
+        "speaker": "Martin",
+        "start": 1157.08,
+        "end": 1160.54,
+        "voiceWindow": [
+          1157.08,
+          1160.54
+        ],
+        "scores": {
+          "Narrator": 0.4063,
+          "Hannah": 0.4054,
+          "Martin": 0.8285
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 34,
+        "index": 792,
+        "speaker": "Hannah",
+        "start": 1160.92,
+        "end": 1165.04,
+        "voiceWindow": [
+          1160.92,
+          1165.04
+        ],
+        "scores": {
+          "Narrator": 0.2203,
+          "Hannah": 0.6858,
+          "Martin": 0.3678
+        },
+        "chosen": "Hannah"
+      },
+      {
+        "paragraph": 35,
+        "index": 804,
+        "speaker": "Martin",
+        "start": 1165.46,
+        "end": 1169.5,
+        "voiceWindow": [
+          1165.46,
+          1169.5
+        ],
+        "scores": {
+          "Narrator": 0.4535,
+          "Hannah": 0.4829,
+          "Martin": 0.8267
+        },
+        "chosen": "Martin"
+      },
+      {
+        "paragraph": 36,
+        "index": 817,
+        "speaker": "Narrator",
+        "start": 1173.2,
+        "end": 1178.58,
+        "voiceWindow": [
+          1173.2,
+          1178.58
+        ],
+        "scores": {
+          "Narrator": 0.9262,
+          "Hannah": 0.3132,
+          "Martin": 0.4165
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "independentRecognition": [
+    {
+      "start": 1068,
+      "end": 1077,
+      "words": [
+        {
+          "word": "Mm,",
+          "start": 1068,
+          "end": 1068.68
+        },
+        {
+          "word": "normie.",
+          "start": 1069.04,
+          "end": 1069.3
+        },
+        {
+          "word": "But",
+          "start": 1070.12,
+          "end": 1070.14
+        },
+        {
+          "word": "it",
+          "start": 1070.14,
+          "end": 1070.24
+        },
+        {
+          "word": "was",
+          "start": 1070.24,
+          "end": 1070.34
+        },
+        {
+          "word": "good",
+          "start": 1070.34,
+          "end": 1070.62
+        },
+        {
+          "word": "to",
+          "start": 1070.62,
+          "end": 1070.8
+        },
+        {
+          "word": "learn",
+          "start": 1070.8,
+          "end": 1071.04
+        },
+        {
+          "word": "about",
+          "start": 1071.04,
+          "end": 1071.28
+        },
+        {
+          "word": "ways",
+          "start": 1071.28,
+          "end": 1071.64
+        },
+        {
+          "word": "of",
+          "start": 1071.64,
+          "end": 1071.82
+        },
+        {
+          "word": "talking",
+          "start": 1071.82,
+          "end": 1072.1
+        },
+        {
+          "word": "about",
+          "start": 1072.1,
+          "end": 1072.48
+        },
+        {
+          "word": "our",
+          "start": 1072.48,
+          "end": 1072.76
+        },
+        {
+          "word": "abilities",
+          "start": 1072.76,
+          "end": 1073.26
+        },
+        {
+          "word": "and",
+          "start": 1073.26,
+          "end": 1073.74
+        },
+        {
+          "word": "supporting",
+          "start": 1073.74,
+          "end": 1074.08
+        },
+        {
+          "word": "the",
+          "start": 1074.08,
+          "end": 1074.44
+        },
+        {
+          "word": "claims",
+          "start": 1074.44,
+          "end": 1074.66
+        },
+        {
+          "word": "we",
+          "start": 1074.66,
+          "end": 1074.98
+        },
+        {
+          "word": "make",
+          "start": 1074.98,
+          "end": 1075.14
+        },
+        {
+          "word": "about",
+          "start": 1075.14,
+          "end": 1075.48
+        },
+        {
+          "word": "the",
+          "start": 1075.48,
+          "end": 1075.64
+        },
+        {
+          "word": "skills",
+          "start": 1075.64,
+          "end": 1075.82
+        },
+        {
+          "word": "we",
+          "start": 1075.82,
+          "end": 1076.16
+        },
+        {
+          "word": "have.",
+          "start": 1076.16,
+          "end": 1076.46
+        }
+      ]
+    },
+    {
+      "start": 1173,
+      "end": 1182,
+      "words": [
+        {
+          "word": "That",
+          "start": 1173,
+          "end": 1173.34
+        },
+        {
+          "word": "is",
+          "start": 1173.34,
+          "end": 1173.48
+        },
+        {
+          "word": "the",
+          "start": 1173.48,
+          "end": 1173.64
+        },
+        {
+          "word": "end",
+          "start": 1173.64,
+          "end": 1173.96
+        },
+        {
+          "word": "of",
+          "start": 1173.96,
+          "end": 1174.14
+        },
+        {
+          "word": "Part",
+          "start": 1174.14,
+          "end": 1174.3
+        },
+        {
+          "word": "3.",
+          "start": 1174.3,
+          "end": 1174.76
+        },
+        {
+          "word": "You",
+          "start": 1175.98,
+          "end": 1176
+        },
+        {
+          "word": "now",
+          "start": 1176,
+          "end": 1176.26
+        },
+        {
+          "word": "have",
+          "start": 1176.26,
+          "end": 1176.58
+        },
+        {
+          "word": "30",
+          "start": 1176.58,
+          "end": 1176.98
+        },
+        {
+          "word": "seconds",
+          "start": 1176.98,
+          "end": 1177.46
+        },
+        {
+          "word": "to",
+          "start": 1177.46,
+          "end": 1177.84
+        },
+        {
+          "word": "check",
+          "start": 1177.84,
+          "end": 1178.04
+        },
+        {
+          "word": "your",
+          "start": 1178.04,
+          "end": 1178.32
+        },
+        {
+          "word": "ends.",
+          "start": 1178.32,
+          "end": 1178.5
+        },
+        {
+          "word": "You",
+          "start": 1178.8,
+          "end": 1178.84
+        },
+        {
+          "word": "will",
+          "start": 1178.84,
+          "end": 1179.04
+        },
+        {
+          "word": "hear",
+          "start": 1179.04,
+          "end": 1179.28
+        },
+        {
+          "word": "a",
+          "start": 1179.28,
+          "end": 1179.56
+        },
+        {
+          "word": "University",
+          "start": 1179.56,
+          "end": 1180.06
+        },
+        {
+          "word": "lecture",
+          "start": 1180.06,
+          "end": 1180.6
+        },
+        {
+          "word": "by",
+          "start": 1180.6,
+          "end": 1181.14
+        },
+        {
+          "word": "a",
+          "start": 1181.14,
+          "end": 1181.3
+        },
+        {
+          "word": "guest's...",
+          "start": 1181.3,
+          "end": 1181.98
+        }
+      ]
+    }
+  ],
+  "localRecognition": [
+    {
+      "start": 771,
+      "end": 784,
+      "words": [
+        {
+          "word": "that",
+          "start": 771,
+          "end": 772.14
+        },
+        {
+          "word": "is",
+          "start": 772.14,
+          "end": 772.3
+        },
+        {
+          "word": "the",
+          "start": 772.3,
+          "end": 772.48
+        },
+        {
+          "word": "end",
+          "start": 772.48,
+          "end": 772.86
+        },
+        {
+          "word": "of",
+          "start": 772.86,
+          "end": 773.06
+        },
+        {
+          "word": "part",
+          "start": 773.06,
+          "end": 773.26
+        },
+        {
+          "word": "two",
+          "start": 773.26,
+          "end": 773.9
+        },
+        {
+          "word": "you",
+          "start": 773.9,
+          "end": 774.92
+        },
+        {
+          "word": "now",
+          "start": 774.92,
+          "end": 775.2
+        },
+        {
+          "word": "have",
+          "start": 775.2,
+          "end": 775.54
+        },
+        {
+          "word": "30",
+          "start": 775.54,
+          "end": 775.9
+        },
+        {
+          "word": "part",
+          "start": 775.9,
+          "end": 776.82
+        },
+        {
+          "word": "three",
+          "start": 776.82,
+          "end": 777.26
+        },
+        {
+          "word": "you",
+          "start": 777.26,
+          "end": 778.9
+        },
+        {
+          "word": "will",
+          "start": 778.9,
+          "end": 779.1
+        },
+        {
+          "word": "hear",
+          "start": 779.1,
+          "end": 779.48
+        },
+        {
+          "word": "two",
+          "start": 779.48,
+          "end": 779.96
+        },
+        {
+          "word": "final",
+          "start": 779.96,
+          "end": 780.42
+        },
+        {
+          "word": "year",
+          "start": 780.42,
+          "end": 780.94
+        },
+        {
+          "word": "tourism",
+          "start": 780.94,
+          "end": 781.48
+        },
+        {
+          "word": "students",
+          "start": 781.48,
+          "end": 782.2
+        },
+        {
+          "word": "called",
+          "start": 782.2,
+          "end": 782.68
+        },
+        {
+          "word": "Hannah",
+          "start": 782.68,
+          "end": 783.08
+        },
+        {
+          "word": "and",
+          "start": 783.08,
+          "end": 783.4
+        },
+        {
+          "word": "Martin",
+          "start": 783.4,
+          "end": 783.64
+        }
+      ]
+    },
+    {
+      "start": 857,
+      "end": 863,
+      "words": [
+        {
+          "word": "forget",
+          "start": 857,
+          "end": 857.34
+        },
+        {
+          "word": "that",
+          "start": 857.34,
+          "end": 857.66
+        },
+        {
+          "word": "session",
+          "start": 857.66,
+          "end": 858.26
+        },
+        {
+          "word": "what",
+          "start": 858.26,
+          "end": 859.24
+        },
+        {
+          "word": "about",
+          "start": 859.24,
+          "end": 859.48
+        },
+        {
+          "word": "the",
+          "start": 859.48,
+          "end": 859.68
+        },
+        {
+          "word": "presentations",
+          "start": 859.68,
+          "end": 860.28
+        },
+        {
+          "word": "given",
+          "start": 860.28,
+          "end": 860.78
+        },
+        {
+          "word": "by",
+          "start": 860.78,
+          "end": 861.12
+        },
+        {
+          "word": "employers",
+          "start": 861.12,
+          "end": 861.78
+        },
+        {
+          "word": "it",
+          "start": 861.78,
+          "end": 862.76
+        },
+        {
+          "word": "was",
+          "start": 862.76,
+          "end": 862.88
+        }
+      ]
+    },
+    {
+      "start": 866,
+      "end": 870,
+      "words": [
+        {
+          "word": "Straight",
+          "start": 866,
+          "end": 866.34
+        },
+        {
+          "word": "away",
+          "start": 866.34,
+          "end": 866.7
+        },
+        {
+          "word": "in",
+          "start": 866.7,
+          "end": 866.9
+        },
+        {
+          "word": "our",
+          "start": 866.9,
+          "end": 867.06
+        },
+        {
+          "word": "job",
+          "start": 867.06,
+          "end": 867.26
+        },
+        {
+          "word": "applications.",
+          "start": 867.26,
+          "end": 868
+        },
+        {
+          "word": "Exactly!",
+          "start": 868.48,
+          "end": 868.56
+        },
+        {
+          "word": "Now...",
+          "start": 869.54,
+          "end": 869.98
+        }
+      ]
+    },
+    {
+      "start": 873,
+      "end": 878,
+      "words": [
+        {
+          "word": "We",
+          "start": 873,
+          "end": 873.08
+        },
+        {
+          "word": "met",
+          "start": 873.08,
+          "end": 873.26
+        },
+        {
+          "word": "all",
+          "start": 873.26,
+          "end": 873.42
+        },
+        {
+          "word": "those",
+          "start": 873.42,
+          "end": 873.64
+        },
+        {
+          "word": "people",
+          "start": 873.64,
+          "end": 873.94
+        },
+        {
+          "word": "from",
+          "start": 873.94,
+          "end": 874.24
+        },
+        {
+          "word": "the",
+          "start": 874.24,
+          "end": 874.42
+        },
+        {
+          "word": "tourism",
+          "start": 874.42,
+          "end": 874.84
+        },
+        {
+          "word": "industry",
+          "start": 874.84,
+          "end": 875.54
+        },
+        {
+          "word": "that",
+          "start": 875.54,
+          "end": 876.62
+        },
+        {
+          "word": "really",
+          "start": 876.62,
+          "end": 876.88
+        },
+        {
+          "word": "made",
+          "start": 876.88,
+          "end": 877.14
+        },
+        {
+          "word": "me",
+          "start": 877.14,
+          "end": 877.3
+        },
+        {
+          "word": "think",
+          "start": 877.3,
+          "end": 877.5
+        },
+        {
+          "word": "about",
+          "start": 877.5,
+          "end": 877.74
+        },
+        {
+          "word": "how",
+          "start": 877.74,
+          "end": 877.98
+        }
+      ]
+    },
+    {
+      "start": 883,
+      "end": 888,
+      "words": [
+        {
+          "word": "that's",
+          "start": 883,
+          "end": 884
+        },
+        {
+          "word": "interesting",
+          "start": 884,
+          "end": 884.66
+        },
+        {
+          "word": "because",
+          "start": 884.66,
+          "end": 885.18
+        },
+        {
+          "word": "I",
+          "start": 885.18,
+          "end": 885.56
+        },
+        {
+          "word": "felt",
+          "start": 885.56,
+          "end": 885.78
+        },
+        {
+          "word": "the",
+          "start": 885.78,
+          "end": 885.94
+        },
+        {
+          "word": "same",
+          "start": 885.94,
+          "end": 886.3
+        },
+        {
+          "word": "I've",
+          "start": 886.3,
+          "end": 887.2
+        },
+        {
+          "word": "been",
+          "start": 887.2,
+          "end": 887.34
+        },
+        {
+          "word": "wondering",
+          "start": 887.34,
+          "end": 887.72
+        }
+      ]
+    },
+    {
+      "start": 918,
+      "end": 923,
+      "words": [
+        {
+          "word": "You",
+          "start": 918,
+          "end": 918.6
+        },
+        {
+          "word": "have",
+          "start": 918.6,
+          "end": 918.82
+        },
+        {
+          "word": "some",
+          "start": 918.82,
+          "end": 919.06
+        },
+        {
+          "word": "time",
+          "start": 919.06,
+          "end": 919.42
+        },
+        {
+          "word": "to",
+          "start": 919.42,
+          "end": 919.72
+        },
+        {
+          "word": "look",
+          "start": 919.72,
+          "end": 919.86
+        },
+        {
+          "word": "at",
+          "start": 919.86,
+          "end": 920.52
+        },
+        {
+          "word": "questions",
+          "start": 920.52,
+          "end": 920.52
+        },
+        {
+          "word": "25",
+          "start": 920.52,
+          "end": 921.38
+        },
+        {
+          "word": "to",
+          "start": 921.38,
+          "end": 921.76
+        },
+        {
+          "word": "30.",
+          "start": 921.76,
+          "end": 922.18
+        }
+      ]
+    },
+    {
+      "start": 976,
+      "end": 988,
+      "words": [
+        {
+          "word": "We",
+          "start": 977.52,
+          "end": 978.14
+        },
+        {
+          "word": "need",
+          "start": 978.14,
+          "end": 978.44
+        },
+        {
+          "word": "to",
+          "start": 978.44,
+          "end": 978.66
+        },
+        {
+          "word": "review",
+          "start": 978.66,
+          "end": 979.08
+        },
+        {
+          "word": "the",
+          "start": 979.08,
+          "end": 979.3
+        },
+        {
+          "word": "rest",
+          "start": 979.3,
+          "end": 979.5
+        },
+        {
+          "word": "of",
+          "start": 979.5,
+          "end": 979.74
+        },
+        {
+          "word": "the",
+          "start": 979.74,
+          "end": 979.9
+        },
+        {
+          "word": "careers",
+          "start": 979.9,
+          "end": 980.34
+        },
+        {
+          "word": "advice",
+          "start": 980.34,
+          "end": 980.88
+        },
+        {
+          "word": "module.",
+          "start": 980.88,
+          "end": 981.48
+        },
+        {
+          "word": "Let's",
+          "start": 982.32,
+          "end": 982.66
+        },
+        {
+          "word": "talk",
+          "start": 982.66,
+          "end": 982.82
+        },
+        {
+          "word": "about",
+          "start": 982.82,
+          "end": 983.14
+        },
+        {
+          "word": "the",
+          "start": 983.14,
+          "end": 983.34
+        },
+        {
+          "word": "online",
+          "start": 983.34,
+          "end": 983.72
+        },
+        {
+          "word": "assessment",
+          "start": 983.72,
+          "end": 984.2
+        },
+        {
+          "word": "we",
+          "start": 984.2,
+          "end": 984.62
+        },
+        {
+          "word": "did.",
+          "start": 984.62,
+          "end": 985.04
+        },
+        {
+          "word": "I'd",
+          "start": 985.8,
+          "end": 986.1
+        },
+        {
+          "word": "thought",
+          "start": 986.1,
+          "end": 986.3
+        },
+        {
+          "word": "it",
+          "start": 986.3,
+          "end": 986.5
+        },
+        {
+          "word": "would",
+          "start": 986.5,
+          "end": 986.66
+        },
+        {
+          "word": "check",
+          "start": 986.66,
+          "end": 987.02
+        },
+        {
+          "word": "what",
+          "start": 987.02,
+          "end": 987.36
+        },
+        {
+          "word": "we",
+          "start": 987.36,
+          "end": 987.56
+        },
+        {
+          "word": "knew",
+          "start": 987.56,
+          "end": 987.74
+        },
+        {
+          "word": "about",
+          "start": 987.74,
+          "end": 987.98
+        }
+      ]
+    },
+    {
+      "start": 1005,
+      "end": 1010,
+      "words": [
+        {
+          "word": "much",
+          "start": 1005,
+          "end": 1005.18
+        },
+        {
+          "word": "information",
+          "start": 1005.18,
+          "end": 1005.72
+        },
+        {
+          "word": "there",
+          "start": 1005.72,
+          "end": 1006.28
+        },
+        {
+          "word": "I",
+          "start": 1006.28,
+          "end": 1006.64
+        },
+        {
+          "word": "enjoyed",
+          "start": 1006.64,
+          "end": 1007.06
+        },
+        {
+          "word": "that",
+          "start": 1007.06,
+          "end": 1007.48
+        },
+        {
+          "word": "personally",
+          "start": 1007.48,
+          "end": 1008.18
+        },
+        {
+          "word": "she",
+          "start": 1008.18,
+          "end": 1009.08
+        },
+        {
+          "word": "wasn't",
+          "start": 1009.08,
+          "end": 1009.46
+        },
+        {
+          "word": "the",
+          "start": 1009.46,
+          "end": 1009.56
+        },
+        {
+          "word": "most",
+          "start": 1009.56,
+          "end": 1009.82
+        }
+      ]
+    },
+    {
+      "start": 1028,
+      "end": 1033,
+      "words": [
+        {
+          "word": "We",
+          "start": 1028,
+          "end": 1028.18
+        },
+        {
+          "word": "spent",
+          "start": 1028.18,
+          "end": 1028.5
+        },
+        {
+          "word": "off",
+          "start": 1028.5,
+          "end": 1028.74
+        },
+        {
+          "word": "campus",
+          "start": 1028.74,
+          "end": 1029.26
+        },
+        {
+          "word": "at",
+          "start": 1029.26,
+          "end": 1029.52
+        },
+        {
+          "word": "the",
+          "start": 1029.52,
+          "end": 1029.66
+        },
+        {
+          "word": "exhibition",
+          "start": 1029.66,
+          "end": 1030.14
+        },
+        {
+          "word": "centre.",
+          "start": 1030.14,
+          "end": 1030.96
+        },
+        {
+          "word": "That",
+          "start": 1031.62,
+          "end": 1031.82
+        },
+        {
+          "word": "was",
+          "start": 1031.82,
+          "end": 1031.96
+        },
+        {
+          "word": "fun,",
+          "start": 1031.96,
+          "end": 1032.3
+        },
+        {
+          "word": "wasn't",
+          "start": 1032.42,
+          "end": 1032.7
+        },
+        {
+          "word": "it?",
+          "start": 1032.7,
+          "end": 1032.9
+        }
+      ]
+    },
+    {
+      "start": 1040,
+      "end": 1045,
+      "words": [
+        {
+          "word": "be",
+          "start": 1040,
+          "end": 1040.1
+        },
+        {
+          "word": "doing",
+          "start": 1040.1,
+          "end": 1040.42
+        },
+        {
+          "word": "in",
+          "start": 1040.42,
+          "end": 1040.64
+        },
+        {
+          "word": "future",
+          "start": 1040.64,
+          "end": 1040.96
+        },
+        {
+          "word": "jobs",
+          "start": 1040.96,
+          "end": 1041.54
+        },
+        {
+          "word": "definitely",
+          "start": 1041.54,
+          "end": 1042.22
+        },
+        {
+          "word": "and",
+          "start": 1042.22,
+          "end": 1043.02
+        },
+        {
+          "word": "personally",
+          "start": 1043.02,
+          "end": 1043.58
+        },
+        {
+          "word": "i",
+          "start": 1043.58,
+          "end": 1044.1
+        },
+        {
+          "word": "enjoyed",
+          "start": 1044.1,
+          "end": 1044.44
+        },
+        {
+          "word": "being",
+          "start": 1044.44,
+          "end": 1044.74
+        },
+        {
+          "word": "given",
+          "start": 1044.74,
+          "end": 1044.98
+        }
+      ]
+    },
+    {
+      "start": 1071,
+      "end": 1076,
+      "words": [
+        {
+          "word": "about",
+          "start": 1071,
+          "end": 1071.3
+        },
+        {
+          "word": "ways",
+          "start": 1071.3,
+          "end": 1071.62
+        },
+        {
+          "word": "of",
+          "start": 1071.62,
+          "end": 1071.88
+        },
+        {
+          "word": "talking",
+          "start": 1071.88,
+          "end": 1072.2
+        },
+        {
+          "word": "about",
+          "start": 1072.2,
+          "end": 1072.54
+        },
+        {
+          "word": "our",
+          "start": 1072.54,
+          "end": 1072.82
+        },
+        {
+          "word": "abilities",
+          "start": 1072.82,
+          "end": 1073.32
+        },
+        {
+          "word": "and",
+          "start": 1073.32,
+          "end": 1073.8
+        },
+        {
+          "word": "supporting",
+          "start": 1073.8,
+          "end": 1074.18
+        },
+        {
+          "word": "the",
+          "start": 1074.18,
+          "end": 1074.48
+        },
+        {
+          "word": "claims",
+          "start": 1074.48,
+          "end": 1074.76
+        },
+        {
+          "word": "we",
+          "start": 1074.76,
+          "end": 1075.04
+        },
+        {
+          "word": "make",
+          "start": 1075.04,
+          "end": 1075.24
+        },
+        {
+          "word": "about",
+          "start": 1075.24,
+          "end": 1075.54
+        },
+        {
+          "word": "the",
+          "start": 1075.54,
+          "end": 1075.72
+        },
+        {
+          "word": "skills",
+          "start": 1075.72,
+          "end": 1075.86
+        }
+      ]
+    },
+    {
+      "start": 1171,
+      "end": 1183,
+      "words": [
+        {
+          "word": "That",
+          "start": 1172.8,
+          "end": 1173.36
+        },
+        {
+          "word": "is",
+          "start": 1173.36,
+          "end": 1173.52
+        },
+        {
+          "word": "the",
+          "start": 1173.52,
+          "end": 1173.7
+        },
+        {
+          "word": "end",
+          "start": 1173.7,
+          "end": 1174.02
+        },
+        {
+          "word": "of",
+          "start": 1174.02,
+          "end": 1174.22
+        },
+        {
+          "word": "part",
+          "start": 1174.22,
+          "end": 1174.4
+        },
+        {
+          "word": "3.",
+          "start": 1174.4,
+          "end": 1174.9
+        },
+        {
+          "word": "You",
+          "start": 1175.78,
+          "end": 1176.06
+        },
+        {
+          "word": "now",
+          "start": 1176.06,
+          "end": 1176.32
+        },
+        {
+          "word": "have",
+          "start": 1176.32,
+          "end": 1176.68
+        },
+        {
+          "word": "30",
+          "start": 1176.68,
+          "end": 1177.08
+        },
+        {
+          "word": "seconds",
+          "start": 1177.08,
+          "end": 1177.58
+        },
+        {
+          "word": "to",
+          "start": 1177.58,
+          "end": 1177.9
+        },
+        {
+          "word": "check",
+          "start": 1177.9,
+          "end": 1178.18
+        },
+        {
+          "word": "your",
+          "start": 1178.18,
+          "end": 1178.4
+        },
+        {
+          "word": "answers.",
+          "start": 1178.4,
+          "end": 1178.58
+        },
+        {
+          "word": "You",
+          "start": 1178.72,
+          "end": 1178.9
+        },
+        {
+          "word": "will",
+          "start": 1178.9,
+          "end": 1179.1
+        },
+        {
+          "word": "hear",
+          "start": 1179.1,
+          "end": 1179.38
+        },
+        {
+          "word": "a",
+          "start": 1179.38,
+          "end": 1179.64
+        },
+        {
+          "word": "university",
+          "start": 1179.64,
+          "end": 1180.18
+        },
+        {
+          "word": "lecture",
+          "start": 1180.18,
+          "end": 1180.78
+        },
+        {
+          "word": "by",
+          "start": 1180.78,
+          "end": 1181.2
+        },
+        {
+          "word": "a",
+          "start": 1181.2,
+          "end": 1181.4
+        },
+        {
+          "word": "guest",
+          "start": 1181.4,
+          "end": 1181.72
+        },
+        {
+          "word": "speaker",
+          "start": 1181.72,
+          "end": 1182.24
+        },
+        {
+          "word": "who",
+          "start": 1182.24,
+          "end": 1182.84
+        },
+        {
+          "word": "works",
+          "start": 1182.84,
+          "end": 1182.98
+        },
+        {
+          "word": "for",
+          "start": 1182.98,
+          "end": 1182.98
+        },
+        {
+          "word": "you.",
+          "start": 1182.98,
+          "end": 1182.98
+        }
+      ]
+    },
+    {
+      "start": 774,
+      "end": 780,
+      "words": [
+        {
+          "word": "you",
+          "start": 774,
+          "end": 774.92
+        },
+        {
+          "word": "now",
+          "start": 774.92,
+          "end": 775.2
+        },
+        {
+          "word": "have",
+          "start": 775.2,
+          "end": 775.54
+        },
+        {
+          "word": "30",
+          "start": 775.54,
+          "end": 775.9
+        },
+        {
+          "word": "part",
+          "start": 775.9,
+          "end": 776.82
+        },
+        {
+          "word": "3",
+          "start": 776.82,
+          "end": 777.38
+        },
+        {
+          "word": "you",
+          "start": 777.38,
+          "end": 778.9
+        },
+        {
+          "word": "will",
+          "start": 778.9,
+          "end": 779.1
+        },
+        {
+          "word": "hear",
+          "start": 779.1,
+          "end": 779.48
+        },
+        {
+          "word": "to",
+          "start": 779.48,
+          "end": 779.88
+        }
+      ]
+    },
+    {
+      "start": 1174,
+      "end": 1186,
+      "words": [
+        {
+          "word": "of",
+          "start": 1174,
+          "end": 1174.16
+        },
+        {
+          "word": "part",
+          "start": 1174.16,
+          "end": 1174.42
+        },
+        {
+          "word": "three.",
+          "start": 1174.42,
+          "end": 1174.86
+        },
+        {
+          "word": "You",
+          "start": 1176.06,
+          "end": 1176.06
+        },
+        {
+          "word": "now",
+          "start": 1176.06,
+          "end": 1176.34
+        },
+        {
+          "word": "have",
+          "start": 1176.34,
+          "end": 1176.68
+        },
+        {
+          "word": "30",
+          "start": 1176.68,
+          "end": 1177.08
+        },
+        {
+          "word": "seconds",
+          "start": 1177.08,
+          "end": 1177.62
+        },
+        {
+          "word": "to",
+          "start": 1177.62,
+          "end": 1177.88
+        },
+        {
+          "word": "check",
+          "start": 1177.88,
+          "end": 1178.18
+        },
+        {
+          "word": "your",
+          "start": 1178.18,
+          "end": 1178.4
+        },
+        {
+          "word": "answer.",
+          "start": 1178.4,
+          "end": 1178.58
+        },
+        {
+          "word": "You",
+          "start": 1178.92,
+          "end": 1178.92
+        },
+        {
+          "word": "will",
+          "start": 1178.92,
+          "end": 1179.1
+        },
+        {
+          "word": "hear",
+          "start": 1179.1,
+          "end": 1179.4
+        },
+        {
+          "word": "a",
+          "start": 1179.4,
+          "end": 1179.64
+        },
+        {
+          "word": "university",
+          "start": 1179.64,
+          "end": 1180.2
+        },
+        {
+          "word": "lecture",
+          "start": 1180.2,
+          "end": 1180.78
+        },
+        {
+          "word": "by",
+          "start": 1180.78,
+          "end": 1181.2
+        },
+        {
+          "word": "a",
+          "start": 1181.2,
+          "end": 1181.4
+        },
+        {
+          "word": "guest",
+          "start": 1181.4,
+          "end": 1181.74
+        },
+        {
+          "word": "speaker",
+          "start": 1181.74,
+          "end": 1182.28
+        },
+        {
+          "word": "who",
+          "start": 1182.28,
+          "end": 1182.82
+        },
+        {
+          "word": "works",
+          "start": 1182.82,
+          "end": 1183.18
+        },
+        {
+          "word": "at",
+          "start": 1183.18,
+          "end": 1183.48
+        },
+        {
+          "word": "the",
+          "start": 1183.48,
+          "end": 1183.66
+        },
+        {
+          "word": "Environmental",
+          "start": 1183.66,
+          "end": 1184.22
+        },
+        {
+          "word": "Protection",
+          "start": 1184.22,
+          "end": 1184.84
+        },
+        {
+          "word": "Agency.",
+          "start": 1184.84,
+          "end": 1185.48
+        }
+      ]
+    },
+    {
+      "start": 1070,
+      "end": 1077,
+      "words": [
+        {
+          "word": "But",
+          "start": 1070,
+          "end": 1070.18
+        },
+        {
+          "word": "it",
+          "start": 1070.18,
+          "end": 1070.28
+        },
+        {
+          "word": "was",
+          "start": 1070.28,
+          "end": 1070.44
+        },
+        {
+          "word": "good",
+          "start": 1070.44,
+          "end": 1070.64
+        },
+        {
+          "word": "to",
+          "start": 1070.64,
+          "end": 1070.88
+        },
+        {
+          "word": "learn",
+          "start": 1070.88,
+          "end": 1071.06
+        },
+        {
+          "word": "about",
+          "start": 1071.06,
+          "end": 1071.34
+        },
+        {
+          "word": "ways",
+          "start": 1071.34,
+          "end": 1071.64
+        },
+        {
+          "word": "of",
+          "start": 1071.64,
+          "end": 1071.88
+        },
+        {
+          "word": "talking",
+          "start": 1071.88,
+          "end": 1072.2
+        },
+        {
+          "word": "about",
+          "start": 1072.2,
+          "end": 1072.54
+        },
+        {
+          "word": "our",
+          "start": 1072.54,
+          "end": 1072.8
+        },
+        {
+          "word": "abilities",
+          "start": 1072.8,
+          "end": 1073.24
+        },
+        {
+          "word": "and",
+          "start": 1073.24,
+          "end": 1073.8
+        },
+        {
+          "word": "supporting",
+          "start": 1073.8,
+          "end": 1074.16
+        },
+        {
+          "word": "the",
+          "start": 1074.16,
+          "end": 1074.5
+        },
+        {
+          "word": "claims",
+          "start": 1074.5,
+          "end": 1074.78
+        },
+        {
+          "word": "we",
+          "start": 1074.78,
+          "end": 1075.04
+        },
+        {
+          "word": "make",
+          "start": 1075.04,
+          "end": 1075.24
+        },
+        {
+          "word": "about",
+          "start": 1075.24,
+          "end": 1075.52
+        },
+        {
+          "word": "the",
+          "start": 1075.52,
+          "end": 1075.7
+        },
+        {
+          "word": "skills",
+          "start": 1075.7,
+          "end": 1075.9
+        },
+        {
+          "word": "we",
+          "start": 1075.9,
+          "end": 1076.2
+        },
+        {
+          "word": "have.",
+          "start": 1076.2,
+          "end": 1076.5
+        }
+      ]
+    }
+  ],
+  "roles": [
+    "Narrator",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Narrator",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Hannah",
+    "Martin",
+    "Narrator"
+  ],
+  "sourceLabels": [
+    "Narrator:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Narrator:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Hannah:",
+    "Martin:",
+    "Narrator:"
+  ],
+  "otherPartsSha256": "eb3fa9adaf8a3fc37b9f5b0045482e6472273b521fd7d45ed872c0ae9c8e7ec3"
+}

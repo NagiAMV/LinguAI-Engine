@@ -1,0 +1,1803 @@
+{
+  "test": "practice-listening-18",
+  "part": 2,
+  "audioSha256": "04fca0e2a8806bda814285904cf1a39547650ff0d7477a0bfdc68a0951d0cec5",
+  "scope": {
+    "start": 0,
+    "end": 382.29
+  },
+  "sourceScope": "All 13 published paragraphs checked throughout in 48 bounded acoustic windows against narrator and Mary Linden references, with six leave-one-out controls. Three mixed paragraphs split at On behalf, Okay now, and That is the end. Four previously untimed source words recover in two compound cues and two shared at questions cues. You will uses shared timing because cropped recognition yields a zero-duration You. Five new cues replace four original anchors, with all 895 source tokens timed across 892 cues. Closing That was only 20 ms long: inconsistent early cropped-ASR starts are rejected and the rounded speech onset 371.176 is used with the original end. Source text, annotations, audio and other parts preserved. No human auditory or full verbatim audit",
+  "humanAuditoryReview": false,
+  "alignmentLimitations": [
+    "You will shares the original positive interval: cropped recognition gives You zero duration, and its individual original cue is only 20 ms.",
+    "Both at questions pairs share the original interval because repeated cropped recognition places questions at a zero-duration endpoint.",
+    "Compound spans are bounded by unchanged neighbouring cues; multi-purpose start clamped by 20 ms, state-of-the-art end by 10 ms.",
+    "Closing That original interval 371.39-371.41 is too short. Cropped recognition places it inconsistently at 370.02 or 370.66, both before detected speech. Those early starts are rejected. Use rounded Silero speech onset 371.176 and retain original end 371.41 and subsequent is interval."
+  ],
+  "speechDetection": [
+    {
+      "crop": [
+        0,
+        12
+      ],
+      "speech": [
+        {
+          "start": 2.848,
+          "end": 10.848
+        },
+        {
+          "start": 11.232,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "crop": [
+        369,
+        374
+      ],
+      "speech": [
+        {
+          "start": 371.176,
+          "end": 373.48
+        },
+        {
+          "start": 373.864,
+          "end": 374
+        }
+      ]
+    }
+  ],
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": true,
+  "wordClocksUnchanged": false,
+  "oldTranscriptEndSeconds": 382.29,
+  "removedClocksForPhraseMerges": [
+    {
+      "index": 2,
+      "text": "You",
+      "start": "4.09",
+      "end": "4.11"
+    },
+    {
+      "index": 3,
+      "text": "will",
+      "start": "4.11",
+      "end": "4.29"
+    },
+    {
+      "index": 26,
+      "text": "at",
+      "start": "13.55",
+      "end": "14.21"
+    },
+    {
+      "index": 361,
+      "text": "at",
+      "start": "157.91",
+      "end": "158.51"
+    }
+  ],
+  "tailVoiceComparison": [],
+  "localRecognition": [
+    {
+      "start": 10,
+      "end": 17,
+      "words": [
+        {
+          "word": "First,",
+          "start": 10,
+          "end": 11
+        },
+        {
+          "word": "you",
+          "start": 11.92,
+          "end": 12.16
+        },
+        {
+          "word": "have",
+          "start": 12.16,
+          "end": 12.42
+        },
+        {
+          "word": "some",
+          "start": 12.42,
+          "end": 12.72
+        },
+        {
+          "word": "time",
+          "start": 12.72,
+          "end": 13.12
+        },
+        {
+          "word": "to",
+          "start": 13.12,
+          "end": 13.4
+        },
+        {
+          "word": "look",
+          "start": 13.4,
+          "end": 13.56
+        },
+        {
+          "word": "at",
+          "start": 13.56,
+          "end": 14.2
+        },
+        {
+          "word": "questions",
+          "start": 14.2,
+          "end": 14.2
+        },
+        {
+          "word": "11",
+          "start": 14.2,
+          "end": 14.64
+        },
+        {
+          "word": "to",
+          "start": 14.64,
+          "end": 15.08
+        },
+        {
+          "word": "14.",
+          "start": 15.08,
+          "end": 15.72
+        }
+      ]
+    },
+    {
+      "start": 47,
+      "end": 52,
+      "words": [
+        {
+          "word": "As",
+          "start": 47,
+          "end": 47.78
+        },
+        {
+          "word": "you",
+          "start": 47.78,
+          "end": 47.92
+        },
+        {
+          "word": "can",
+          "start": 47.92,
+          "end": 48.06
+        },
+        {
+          "word": "see",
+          "start": 48.06,
+          "end": 48.28
+        },
+        {
+          "word": "here,",
+          "start": 48.28,
+          "end": 48.62
+        },
+        {
+          "word": "this",
+          "start": 48.86,
+          "end": 48.98
+        },
+        {
+          "word": "multi",
+          "start": 48.98,
+          "end": 49.32
+        },
+        {
+          "word": "-purpose",
+          "start": 49.32,
+          "end": 49.74
+        },
+        {
+          "word": "hall",
+          "start": 49.74,
+          "end": 50.1
+        },
+        {
+          "word": "is",
+          "start": 50.1,
+          "end": 50.44
+        },
+        {
+          "word": "a",
+          "start": 50.44,
+          "end": 50.62
+        },
+        {
+          "word": "great",
+          "start": 50.62,
+          "end": 50.92
+        },
+        {
+          "word": "venue",
+          "start": 50.92,
+          "end": 51.38
+        },
+        {
+          "word": "for",
+          "start": 51.38,
+          "end": 51.66
+        },
+        {
+          "word": "very",
+          "start": 51.66,
+          "end": 51.98
+        }
+      ]
+    },
+    {
+      "start": 153,
+      "end": 161,
+      "words": [
+        {
+          "word": "Before",
+          "start": 153.84,
+          "end": 154.44
+        },
+        {
+          "word": "you",
+          "start": 154.44,
+          "end": 154.66
+        },
+        {
+          "word": "hear",
+          "start": 154.66,
+          "end": 154.96
+        },
+        {
+          "word": "the",
+          "start": 154.96,
+          "end": 155.16
+        },
+        {
+          "word": "rest",
+          "start": 155.16,
+          "end": 155.42
+        },
+        {
+          "word": "of",
+          "start": 155.42,
+          "end": 155.68
+        },
+        {
+          "word": "the",
+          "start": 155.68,
+          "end": 155.8
+        },
+        {
+          "word": "talk,",
+          "start": 155.8,
+          "end": 156.18
+        },
+        {
+          "word": "you",
+          "start": 156.48,
+          "end": 156.5
+        },
+        {
+          "word": "have",
+          "start": 156.5,
+          "end": 156.74
+        },
+        {
+          "word": "some",
+          "start": 156.74,
+          "end": 157.04
+        },
+        {
+          "word": "time",
+          "start": 157.04,
+          "end": 157.42
+        },
+        {
+          "word": "to",
+          "start": 157.42,
+          "end": 157.74
+        },
+        {
+          "word": "look",
+          "start": 157.74,
+          "end": 157.9
+        },
+        {
+          "word": "at",
+          "start": 157.9,
+          "end": 158.56
+        },
+        {
+          "word": "questions",
+          "start": 158.56,
+          "end": 158.56
+        },
+        {
+          "word": "15",
+          "start": 158.56,
+          "end": 159.18
+        },
+        {
+          "word": "to",
+          "start": 159.18,
+          "end": 159.58
+        },
+        {
+          "word": "20.",
+          "start": 159.58,
+          "end": 160.06
+        }
+      ]
+    },
+    {
+      "start": 261,
+      "end": 267,
+      "words": [
+        {
+          "word": "with",
+          "start": 261,
+          "end": 261.62
+        },
+        {
+          "word": "various",
+          "start": 261.62,
+          "end": 262.18
+        },
+        {
+          "word": "musical",
+          "start": 262.18,
+          "end": 262.64
+        },
+        {
+          "word": "instruments",
+          "start": 262.64,
+          "end": 263.18
+        },
+        {
+          "word": "and",
+          "start": 263.18,
+          "end": 263.9
+        },
+        {
+          "word": "state",
+          "start": 263.9,
+          "end": 264.22
+        },
+        {
+          "word": "-of",
+          "start": 264.22,
+          "end": 264.4
+        },
+        {
+          "word": "-the",
+          "start": 264.4,
+          "end": 264.54
+        },
+        {
+          "word": "-art",
+          "start": 264.54,
+          "end": 264.74
+        },
+        {
+          "word": "stereos",
+          "start": 264.74,
+          "end": 265.58
+        },
+        {
+          "word": "if",
+          "start": 265.58,
+          "end": 265.9
+        },
+        {
+          "word": "you",
+          "start": 265.9,
+          "end": 266.02
+        },
+        {
+          "word": "want",
+          "start": 266.02,
+          "end": 266.18
+        },
+        {
+          "word": "to",
+          "start": 266.18,
+          "end": 266.32
+        },
+        {
+          "word": "get",
+          "start": 266.32,
+          "end": 266.48
+        },
+        {
+          "word": "there.",
+          "start": 266.48,
+          "end": 266.8
+        }
+      ]
+    },
+    {
+      "start": 369,
+      "end": 379,
+      "words": [
+        {
+          "word": "That",
+          "start": 370.66,
+          "end": 371.42
+        },
+        {
+          "word": "is",
+          "start": 371.42,
+          "end": 371.62
+        },
+        {
+          "word": "the",
+          "start": 371.62,
+          "end": 371.8
+        },
+        {
+          "word": "end",
+          "start": 371.8,
+          "end": 372.12
+        },
+        {
+          "word": "of",
+          "start": 372.12,
+          "end": 372.54
+        },
+        {
+          "word": "part",
+          "start": 372.54,
+          "end": 372.84
+        },
+        {
+          "word": "2.",
+          "start": 372.84,
+          "end": 373.38
+        },
+        {
+          "word": "You",
+          "start": 373.8,
+          "end": 374.04
+        },
+        {
+          "word": "now",
+          "start": 374.04,
+          "end": 374.32
+        },
+        {
+          "word": "have",
+          "start": 374.32,
+          "end": 374.64
+        },
+        {
+          "word": "30",
+          "start": 374.64,
+          "end": 375.18
+        },
+        {
+          "word": "seconds",
+          "start": 375.18,
+          "end": 375.64
+        },
+        {
+          "word": "to",
+          "start": 375.64,
+          "end": 376.1
+        },
+        {
+          "word": "check",
+          "start": 376.1,
+          "end": 376.32
+        },
+        {
+          "word": "your",
+          "start": 376.32,
+          "end": 376.58
+        },
+        {
+          "word": "answers",
+          "start": 376.58,
+          "end": 376.96
+        },
+        {
+          "word": "to",
+          "start": 376.96,
+          "end": 377.4
+        },
+        {
+          "word": "part",
+          "start": 377.4,
+          "end": 377.68
+        },
+        {
+          "word": "2.",
+          "start": 377.68,
+          "end": 378.22
+        }
+      ]
+    },
+    {
+      "start": 0,
+      "end": 18,
+      "words": [
+        {
+          "word": "Part",
+          "start": 2.16,
+          "end": 3
+        },
+        {
+          "word": "2.",
+          "start": 3,
+          "end": 3.58
+        },
+        {
+          "word": "You",
+          "start": 4.1,
+          "end": 4.1
+        },
+        {
+          "word": "will",
+          "start": 4.1,
+          "end": 4.28
+        },
+        {
+          "word": "hear",
+          "start": 4.28,
+          "end": 4.56
+        },
+        {
+          "word": "a",
+          "start": 4.56,
+          "end": 4.82
+        },
+        {
+          "word": "member",
+          "start": 4.82,
+          "end": 5.04
+        },
+        {
+          "word": "of",
+          "start": 5.04,
+          "end": 5.34
+        },
+        {
+          "word": "staff",
+          "start": 5.34,
+          "end": 5.78
+        },
+        {
+          "word": "called",
+          "start": 5.78,
+          "end": 6.32
+        },
+        {
+          "word": "Mary",
+          "start": 6.32,
+          "end": 6.84
+        },
+        {
+          "word": "Linden",
+          "start": 6.84,
+          "end": 7.46
+        },
+        {
+          "word": "giving",
+          "start": 7.46,
+          "end": 7.76
+        },
+        {
+          "word": "some",
+          "start": 7.76,
+          "end": 8.12
+        },
+        {
+          "word": "information",
+          "start": 8.12,
+          "end": 8.66
+        },
+        {
+          "word": "about",
+          "start": 8.66,
+          "end": 9.32
+        },
+        {
+          "word": "their",
+          "start": 9.32,
+          "end": 9.64
+        },
+        {
+          "word": "community",
+          "start": 9.64,
+          "end": 10.12
+        },
+        {
+          "word": "centre.",
+          "start": 10.12,
+          "end": 10.74
+        },
+        {
+          "word": "First,",
+          "start": 11.26,
+          "end": 11.52
+        },
+        {
+          "word": "you",
+          "start": 11.92,
+          "end": 12.16
+        },
+        {
+          "word": "have",
+          "start": 12.16,
+          "end": 12.42
+        },
+        {
+          "word": "some",
+          "start": 12.42,
+          "end": 12.72
+        },
+        {
+          "word": "time",
+          "start": 12.72,
+          "end": 13.14
+        },
+        {
+          "word": "to",
+          "start": 13.14,
+          "end": 13.4
+        },
+        {
+          "word": "look",
+          "start": 13.4,
+          "end": 13.56
+        },
+        {
+          "word": "at",
+          "start": 13.56,
+          "end": 14.22
+        },
+        {
+          "word": "questions",
+          "start": 14.22,
+          "end": 14.22
+        },
+        {
+          "word": "11",
+          "start": 14.22,
+          "end": 14.64
+        },
+        {
+          "word": "to",
+          "start": 14.64,
+          "end": 15.08
+        },
+        {
+          "word": "14.",
+          "start": 15.08,
+          "end": 15.72
+        }
+      ]
+    },
+    {
+      "start": 367,
+      "end": 380,
+      "words": [
+        {
+          "word": "That",
+          "start": 370.02,
+          "end": 370.82
+        },
+        {
+          "word": "is",
+          "start": 370.82,
+          "end": 371.62
+        },
+        {
+          "word": "the",
+          "start": 371.62,
+          "end": 371.78
+        },
+        {
+          "word": "end",
+          "start": 371.78,
+          "end": 372.1
+        },
+        {
+          "word": "of",
+          "start": 372.1,
+          "end": 372.54
+        },
+        {
+          "word": "part",
+          "start": 372.54,
+          "end": 372.82
+        },
+        {
+          "word": "2.",
+          "start": 372.82,
+          "end": 373.4
+        },
+        {
+          "word": "You",
+          "start": 373.8,
+          "end": 374.04
+        },
+        {
+          "word": "now",
+          "start": 374.04,
+          "end": 374.34
+        },
+        {
+          "word": "have",
+          "start": 374.34,
+          "end": 374.64
+        },
+        {
+          "word": "30",
+          "start": 374.64,
+          "end": 375.18
+        },
+        {
+          "word": "seconds",
+          "start": 375.18,
+          "end": 375.64
+        },
+        {
+          "word": "to",
+          "start": 375.64,
+          "end": 376.1
+        },
+        {
+          "word": "check",
+          "start": 376.1,
+          "end": 376.32
+        },
+        {
+          "word": "your",
+          "start": 376.32,
+          "end": 376.58
+        },
+        {
+          "word": "answers",
+          "start": 376.58,
+          "end": 376.96
+        },
+        {
+          "word": "to",
+          "start": 376.96,
+          "end": 377.4
+        },
+        {
+          "word": "part",
+          "start": 377.4,
+          "end": 377.68
+        },
+        {
+          "word": "2.",
+          "start": 377.68,
+          "end": 378.22
+        }
+      ]
+    }
+  ],
+  "correctedWordClocks": [
+    {
+      "index": 876,
+      "text": "That",
+      "old": [
+        "371.39",
+        "371.41"
+      ],
+      "new": [
+        371.18,
+        371.41
+      ]
+    }
+  ],
+  "addedClocks": [
+    {
+      "index": 2,
+      "text": "You will",
+      "start": 4.09,
+      "end": 4.29,
+      "granularity": "phrase"
+    },
+    {
+      "index": 26,
+      "text": "at questions",
+      "start": 13.55,
+      "end": 14.21,
+      "granularity": "phrase"
+    },
+    {
+      "index": 65,
+      "text": "multi-purpose",
+      "start": 49,
+      "end": 49.74,
+      "granularity": "source-token"
+    },
+    {
+      "index": 361,
+      "text": "at questions",
+      "start": 157.91,
+      "end": 158.51,
+      "granularity": "phrase"
+    },
+    {
+      "index": 577,
+      "text": "state-of-the-art",
+      "start": 263.9,
+      "end": 264.73,
+      "granularity": "source-token"
+    }
+  ],
+  "annotationsUnchanged": true,
+  "wordClockCount": 892,
+  "wordClocksSha256": "557f99a371a9205671c9ec85a7f834f52d036e838cae8bfbd77c2421a0b861fc",
+  "tokenCount": 895,
+  "tokensSha256": "d4a999f014685a797981187d1722feeadede6cc1aa60ba3228383feac360f539",
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          4.29,
+          10.67
+        ],
+        [
+          153.71,
+          160.05
+        ],
+        [
+          371.39,
+          378.17
+        ]
+      ],
+      "Mary Linden": [
+        [
+          75.81,
+          83.5
+        ],
+        [
+          99.09,
+          105.5
+        ],
+        [
+          280.28,
+          287.6
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          4.29,
+          10.67
+        ],
+        "scores": {
+          "Narrator": 0.8482,
+          "Mary Linden": 0.7592
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          153.71,
+          160.05
+        ],
+        "scores": {
+          "Narrator": 0.8516,
+          "Mary Linden": 0.7794
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          371.39,
+          378.17
+        ],
+        "scores": {
+          "Narrator": 0.8238,
+          "Mary Linden": 0.7298
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Mary Linden",
+        "window": [
+          75.81,
+          83.5
+        ],
+        "scores": {
+          "Narrator": 0.7599,
+          "Mary Linden": 0.8386
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "label": "Mary Linden",
+        "window": [
+          99.09,
+          105.5
+        ],
+        "scores": {
+          "Narrator": 0.73,
+          "Mary Linden": 0.799
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "label": "Mary Linden",
+        "window": [
+          280.28,
+          287.6
+        ],
+        "scores": {
+          "Narrator": 0.7623,
+          "Mary Linden": 0.8407
+        },
+        "chosen": "Mary Linden"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 2.45,
+        "end": 10.13,
+        "voiceWindow": [
+          2.45,
+          10.13
+        ],
+        "scores": {
+          "Narrator": 0.8974,
+          "Mary Linden": 0.7538
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 18,
+        "speaker": "Narrator",
+        "start": 10.13,
+        "end": 15.75,
+        "voiceWindow": [
+          10.13,
+          15.75
+        ],
+        "scores": {
+          "Narrator": 0.883,
+          "Mary Linden": 0.7826
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 31,
+        "speaker": "Narrator",
+        "start": 34.06,
+        "end": 38.8,
+        "voiceWindow": [
+          34.06,
+          38.8
+        ],
+        "scores": {
+          "Narrator": 0.8574,
+          "Mary Linden": 0.7372
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 40,
+        "speaker": "Mary Linden",
+        "start": 41.71,
+        "end": 47.25,
+        "voiceWindow": [
+          41.71,
+          47.25
+        ],
+        "scores": {
+          "Narrator": 0.641,
+          "Mary Linden": 0.7905
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 1,
+        "index": 59,
+        "speaker": "Mary Linden",
+        "start": 47.52,
+        "end": 55.46,
+        "voiceWindow": [
+          47.52,
+          55.46
+        ],
+        "scores": {
+          "Narrator": 0.7639,
+          "Mary Linden": 0.8664
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 1,
+        "index": 79,
+        "speaker": "Mary Linden",
+        "start": 56.12,
+        "end": 63.72,
+        "voiceWindow": [
+          56.12,
+          63.72
+        ],
+        "scores": {
+          "Narrator": 0.6371,
+          "Mary Linden": 0.847
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 1,
+        "index": 102,
+        "speaker": "Mary Linden",
+        "start": 63.72,
+        "end": 71.7,
+        "voiceWindow": [
+          63.72,
+          71.7
+        ],
+        "scores": {
+          "Narrator": 0.737,
+          "Mary Linden": 0.8858
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 1,
+        "index": 118,
+        "speaker": "Mary Linden",
+        "start": 71.7,
+        "end": 75.54,
+        "voiceWindow": [
+          71.7,
+          75.54
+        ],
+        "scores": {
+          "Narrator": 0.5947,
+          "Mary Linden": 0.7868
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 2,
+        "index": 131,
+        "speaker": "Mary Linden",
+        "start": 75.81,
+        "end": 83.63,
+        "voiceWindow": [
+          75.81,
+          83.63
+        ],
+        "scores": {
+          "Narrator": 0.7671,
+          "Mary Linden": 0.9331
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 2,
+        "index": 148,
+        "speaker": "Mary Linden",
+        "start": 84.31,
+        "end": 92.17,
+        "voiceWindow": [
+          84.31,
+          92.17
+        ],
+        "scores": {
+          "Narrator": 0.6348,
+          "Mary Linden": 0.8657
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 2,
+        "index": 172,
+        "speaker": "Mary Linden",
+        "start": 92.17,
+        "end": 98.45,
+        "voiceWindow": [
+          92.17,
+          98.45
+        ],
+        "scores": {
+          "Narrator": 0.6423,
+          "Mary Linden": 0.8322
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 3,
+        "index": 187,
+        "speaker": "Mary Linden",
+        "start": 99.09,
+        "end": 107.05,
+        "voiceWindow": [
+          99.09,
+          107.05
+        ],
+        "scores": {
+          "Narrator": 0.7345,
+          "Mary Linden": 0.9254
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 3,
+        "index": 214,
+        "speaker": "Mary Linden",
+        "start": 107.05,
+        "end": 114.91,
+        "voiceWindow": [
+          107.05,
+          114.91
+        ],
+        "scores": {
+          "Narrator": 0.6459,
+          "Mary Linden": 0.8423
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 3,
+        "index": 241,
+        "speaker": "Mary Linden",
+        "start": 114.91,
+        "end": 122.83,
+        "voiceWindow": [
+          114.91,
+          122.83
+        ],
+        "scores": {
+          "Narrator": 0.7356,
+          "Mary Linden": 0.8856
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 3,
+        "index": 263,
+        "speaker": "Mary Linden",
+        "start": 122.83,
+        "end": 125.93,
+        "voiceWindow": [
+          122.83,
+          125.93
+        ],
+        "scores": {
+          "Narrator": 0.6169,
+          "Mary Linden": 0.7538
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 4,
+        "index": 274,
+        "speaker": "Mary Linden",
+        "start": 126.38,
+        "end": 133.98,
+        "voiceWindow": [
+          126.38,
+          133.98
+        ],
+        "scores": {
+          "Narrator": 0.725,
+          "Mary Linden": 0.8587
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 4,
+        "index": 295,
+        "speaker": "Mary Linden",
+        "start": 133.98,
+        "end": 141.54,
+        "voiceWindow": [
+          133.98,
+          141.54
+        ],
+        "scores": {
+          "Narrator": 0.7345,
+          "Mary Linden": 0.8804
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 4,
+        "index": 318,
+        "speaker": "Mary Linden",
+        "start": 141.54,
+        "end": 149.38,
+        "voiceWindow": [
+          141.54,
+          149.38
+        ],
+        "scores": {
+          "Narrator": 0.6935,
+          "Mary Linden": 0.8647
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 4,
+        "index": 340,
+        "speaker": "Mary Linden",
+        "start": 149.38,
+        "end": 151.08,
+        "voiceWindow": [
+          149.38,
+          151.08
+        ],
+        "scores": {
+          "Narrator": 0.3265,
+          "Mary Linden": 0.4786
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 5,
+        "index": 347,
+        "speaker": "Narrator",
+        "start": 153.71,
+        "end": 160.05,
+        "voiceWindow": [
+          153.71,
+          160.05
+        ],
+        "scores": {
+          "Narrator": 0.9349,
+          "Mary Linden": 0.7794
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 366,
+        "speaker": "Narrator",
+        "start": 187.43,
+        "end": 191.61,
+        "voiceWindow": [
+          187.43,
+          191.61
+        ],
+        "scores": {
+          "Narrator": 0.8394,
+          "Mary Linden": 0.6628
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 374,
+        "speaker": "Mary Linden",
+        "start": 194.48,
+        "end": 202.1,
+        "voiceWindow": [
+          194.48,
+          202.1
+        ],
+        "scores": {
+          "Narrator": 0.7266,
+          "Mary Linden": 0.8576
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 5,
+        "index": 394,
+        "speaker": "Mary Linden",
+        "start": 202.1,
+        "end": 209.94,
+        "voiceWindow": [
+          202.1,
+          209.94
+        ],
+        "scores": {
+          "Narrator": 0.7442,
+          "Mary Linden": 0.8592
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 5,
+        "index": 412,
+        "speaker": "Mary Linden",
+        "start": 209.94,
+        "end": 211.48,
+        "voiceWindow": [
+          209.94,
+          211.48
+        ],
+        "scores": {
+          "Narrator": 0.5566,
+          "Mary Linden": 0.6296
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 6,
+        "index": 417,
+        "speaker": "Mary Linden",
+        "start": 211.8,
+        "end": 219.64,
+        "voiceWindow": [
+          211.8,
+          219.64
+        ],
+        "scores": {
+          "Narrator": 0.7236,
+          "Mary Linden": 0.8426
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 6,
+        "index": 438,
+        "speaker": "Mary Linden",
+        "start": 219.64,
+        "end": 227.64,
+        "voiceWindow": [
+          219.64,
+          227.64
+        ],
+        "scores": {
+          "Narrator": 0.735,
+          "Mary Linden": 0.8772
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 6,
+        "index": 466,
+        "speaker": "Mary Linden",
+        "start": 227.64,
+        "end": 233.72,
+        "voiceWindow": [
+          227.64,
+          233.72
+        ],
+        "scores": {
+          "Narrator": 0.7201,
+          "Mary Linden": 0.8442
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 7,
+        "index": 485,
+        "speaker": "Mary Linden",
+        "start": 233.91,
+        "end": 241.57,
+        "voiceWindow": [
+          233.91,
+          241.57
+        ],
+        "scores": {
+          "Narrator": 0.7577,
+          "Mary Linden": 0.8948
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 7,
+        "index": 508,
+        "speaker": "Mary Linden",
+        "start": 242.01,
+        "end": 250.01,
+        "voiceWindow": [
+          242.01,
+          250.01
+        ],
+        "scores": {
+          "Narrator": 0.6653,
+          "Mary Linden": 0.8549
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 7,
+        "index": 534,
+        "speaker": "Mary Linden",
+        "start": 250.01,
+        "end": 257.59,
+        "voiceWindow": [
+          250.01,
+          257.59
+        ],
+        "scores": {
+          "Narrator": 0.6481,
+          "Mary Linden": 0.8538
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 7,
+        "index": 559,
+        "speaker": "Mary Linden",
+        "start": 257.59,
+        "end": 259.79,
+        "voiceWindow": [
+          257.59,
+          259.79
+        ],
+        "scores": {
+          "Narrator": 0.68,
+          "Mary Linden": 0.7161
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 8,
+        "index": 567,
+        "speaker": "Mary Linden",
+        "start": 260.01,
+        "end": 267.89,
+        "voiceWindow": [
+          260.01,
+          267.89
+        ],
+        "scores": {
+          "Narrator": 0.6776,
+          "Mary Linden": 0.84
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 8,
+        "index": 588,
+        "speaker": "Mary Linden",
+        "start": 268.27,
+        "end": 276.13,
+        "voiceWindow": [
+          268.27,
+          276.13
+        ],
+        "scores": {
+          "Narrator": 0.7395,
+          "Mary Linden": 0.8299
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 8,
+        "index": 609,
+        "speaker": "Mary Linden",
+        "start": 276.13,
+        "end": 280.07,
+        "voiceWindow": [
+          276.13,
+          280.07
+        ],
+        "scores": {
+          "Narrator": 0.6531,
+          "Mary Linden": 0.8133
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 9,
+        "index": 620,
+        "speaker": "Mary Linden",
+        "start": 280.28,
+        "end": 287.94,
+        "voiceWindow": [
+          280.28,
+          287.94
+        ],
+        "scores": {
+          "Narrator": 0.7644,
+          "Mary Linden": 0.9273
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 9,
+        "index": 643,
+        "speaker": "Mary Linden",
+        "start": 287.94,
+        "end": 295.86,
+        "voiceWindow": [
+          287.94,
+          295.86
+        ],
+        "scores": {
+          "Narrator": 0.7039,
+          "Mary Linden": 0.8098
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 9,
+        "index": 664,
+        "speaker": "Mary Linden",
+        "start": 295.86,
+        "end": 303.84,
+        "voiceWindow": [
+          295.86,
+          303.84
+        ],
+        "scores": {
+          "Narrator": 0.737,
+          "Mary Linden": 0.863
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 9,
+        "index": 685,
+        "speaker": "Mary Linden",
+        "start": 303.84,
+        "end": 306.9,
+        "voiceWindow": [
+          303.84,
+          306.9
+        ],
+        "scores": {
+          "Narrator": 0.5936,
+          "Mary Linden": 0.6823
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 10,
+        "index": 695,
+        "speaker": "Mary Linden",
+        "start": 307.23,
+        "end": 314.51,
+        "voiceWindow": [
+          307.23,
+          314.51
+        ],
+        "scores": {
+          "Narrator": 0.7763,
+          "Mary Linden": 0.8843
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 10,
+        "index": 720,
+        "speaker": "Mary Linden",
+        "start": 314.89,
+        "end": 322.57,
+        "voiceWindow": [
+          314.89,
+          322.57
+        ],
+        "scores": {
+          "Narrator": 0.6902,
+          "Mary Linden": 0.852
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 10,
+        "index": 739,
+        "speaker": "Mary Linden",
+        "start": 322.57,
+        "end": 330.53,
+        "voiceWindow": [
+          322.57,
+          330.53
+        ],
+        "scores": {
+          "Narrator": 0.7138,
+          "Mary Linden": 0.8448
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 10,
+        "index": 762,
+        "speaker": "Mary Linden",
+        "start": 330.53,
+        "end": 333.91,
+        "voiceWindow": [
+          330.53,
+          333.91
+        ],
+        "scores": {
+          "Narrator": 0.6333,
+          "Mary Linden": 0.6907
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 11,
+        "index": 774,
+        "speaker": "Mary Linden",
+        "start": 334.07,
+        "end": 341.87,
+        "voiceWindow": [
+          334.07,
+          341.87
+        ],
+        "scores": {
+          "Narrator": 0.6758,
+          "Mary Linden": 0.8488
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 11,
+        "index": 798,
+        "speaker": "Mary Linden",
+        "start": 341.87,
+        "end": 349.73,
+        "voiceWindow": [
+          341.87,
+          349.73
+        ],
+        "scores": {
+          "Narrator": 0.7091,
+          "Mary Linden": 0.8246
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 11,
+        "index": 820,
+        "speaker": "Mary Linden",
+        "start": 349.73,
+        "end": 357.59,
+        "voiceWindow": [
+          349.73,
+          357.59
+        ],
+        "scores": {
+          "Narrator": 0.6457,
+          "Mary Linden": 0.8279
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 11,
+        "index": 844,
+        "speaker": "Mary Linden",
+        "start": 357.59,
+        "end": 362.91,
+        "voiceWindow": [
+          357.59,
+          362.91
+        ],
+        "scores": {
+          "Narrator": 0.5206,
+          "Mary Linden": 0.7297
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 12,
+        "index": 862,
+        "speaker": "Mary Linden",
+        "start": 363.35,
+        "end": 368.27,
+        "voiceWindow": [
+          363.35,
+          368.27
+        ],
+        "scores": {
+          "Narrator": 0.6293,
+          "Mary Linden": 0.7621
+        },
+        "chosen": "Mary Linden"
+      },
+      {
+        "paragraph": 12,
+        "index": 876,
+        "speaker": "Narrator",
+        "start": 371.18,
+        "end": 378.17,
+        "voiceWindow": [
+          371.18,
+          378.17
+        ],
+        "scores": {
+          "Narrator": 0.9157,
+          "Mary Linden": 0.718
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "renderedGroups": [
+    {
+      "paragraph": 0,
+      "speaker": "Narrator",
+      "text": " Part 2. You will hear a member of staff called Mary Linden giving some information about their Community Centre. First, you have some time to look at questions 11 to 14. Now, listen carefully and answer questions 11 to 14. "
+    },
+    {
+      "paragraph": 0,
+      "speaker": "Mary Linden",
+      "text": "On behalf of our Community Centre, I'd like to welcome you all here today. My name is Mary Linden."
+    },
+    {
+      "paragraph": 1,
+      "speaker": "Mary Linden",
+      "text": " As you can see here, this multi-purpose hall is a great venue for various events, including banquets, seminars or dances. The centre provides services for all ages. As the majority of you have already signed up for our dance workshops, I'll introduce relevant information first before we start the tour and get ourselves oriented. Okay, now, when participants check in for their first dancing session, they will be given a class list,"
+    },
+    {
+      "paragraph": 2,
+      "speaker": "Mary Linden",
+      "text": " printed with available seasonal classes ranging from Zumba to Ballet as well as detailed descriptions and schedules. The dance studio will also give you a complimentary shoe bag to store your dance shoes. Every week will be a surprise in cardio movement. Our fitness professional will guide you through an upbeat heart pumping lively dance class."
+    },
+    {
+      "paragraph": 3,
+      "speaker": "Mary Linden",
+      "text": " Therefore, it is highly advised to bring a face towel and a water bottle with you. As things get mixed up easily, you might also want to attach a name tag to your belongings. It will be sent to you by mail in advance. Now, let us get a closer look at our dance workshops and its curriculum. There is a list of activities to participate during and after each session. You'll have the chance to make your own costume, but it won't be held until tomorrow."
+    },
+    {
+      "paragraph": 4,
+      "speaker": "Mary Linden",
+      "text": " You can also practice dance with music whenever the studio is available. In the first afternoon and evening of your dance class, there will be an introduction to the development of dance for the past few decades. Then we'll warm up with an informal dance. I know you don't have much experience in dancing, but we'll get there soon. Rest assured, there won't be a dance test until the end of the course."
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Narrator",
+      "text": " Before you hear the rest of the talk you have some time to look at questions 15 to 20. Now listen and answer questions 15 to 20. "
+    },
+    {
+      "paragraph": 5,
+      "speaker": "Mary Linden",
+      "text": "Okay, now a word about the layout of the centre. Our beautiful facility has 25 rooms altogether which are both very functional and aesthetically pleasing. We're standing here right at the entrance. To your left you can see two rooms in a row."
+    },
+    {
+      "paragraph": 6,
+      "speaker": "Mary Linden",
+      "text": " After each dance session, you're probably soaking in sweat and in desperate need of a shower. Just go straight ahead, turn left and the shower room is on your left hand side. If you just want to take a nap, there is a six bed bunk room. It's immediately to the left of where you are standing right before the shower room. We also have a games room"
+    },
+    {
+      "paragraph": 7,
+      "speaker": "Mary Linden",
+      "text": " with dartboards, table tennis, pool and card games. It is a good place to have fun with friends. Just take the first right. It is the second area to your right. You can explore it well later during our tour. Further ahead, in the corner, there are the bike racks. You can either park your bike here or hire one if you want to ride. The first hour is free. Part of our dance sessions will take place in the music room."
+    },
+    {
+      "paragraph": 8,
+      "speaker": "Mary Linden",
+      "text": " It has a large mirror with various musical instruments and state-of-the-art stereos. If you want to get there, just go straight, take the second right, and it's the second area to your left. Our friendly reception team is an invaluable resource for any visitor to the center. If your mobile phone needs charging,"
+    },
+    {
+      "paragraph": 9,
+      "speaker": "Mary Linden",
+      "text": " We have several adapters and can easily get your phone back up and running again. We also offer a range of chargeable services including photocopy, scanning and faxing. The reception is located in the centre to the south of the music room. There is a medical centre providing a full spectrum of care and treatment, especially for sports injuries like a sprained knee. It's right opposite the reception to the left of the music room."
+    },
+    {
+      "paragraph": 10,
+      "speaker": "Mary Linden",
+      "text": " Now, I have to tell you about our gym, where some of our dance sessions take place. It is also equipped with the latest equipment, including exercise bikes, treadmills, rowing machines, etc. If you walk straight ahead before you come to the end, and turn right, it's the second room to your left. And speaking of food, if you ever feel hungry, you can either cook in the kitchen, or grab a snack at the store to reach it,"
+    },
+    {
+      "paragraph": 11,
+      "speaker": "Mary Linden",
+      "text": " Keep straight on until you get to the third passageway, turn right, and it's the one after the gym. And the kitchen sits right next to the gym on the same side of the passageway. It has all the utensils you need, spatulas, frying pans, ladles and plates, you name it. Just feel free to use it. By the way, if you have coats, umbrellas or any large bags with you, the cloak room is available. It's the room in the top right corner on the far side."
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Mary Linden",
+      "text": " Right, well, if you're ready, we'll start the tour of our lovely community center. "
+    },
+    {
+      "paragraph": 12,
+      "speaker": "Narrator",
+      "text": "That is the end of part two. You now have 30 seconds to check your answers to part two."
+    }
+  ],
+  "annotations": [],
+  "otherPartsSha256": "a9e476cc9d1b40375f7bf56c9c07f00433dcafd838448133c526249753d8efb5"
+}
