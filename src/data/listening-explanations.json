@@ -1452,11 +1452,11 @@
     },
     "21": {
       "part": 3,
-      "en": "A — physics conferences. Rangi says he attended conferences in Massachusetts and New York, and the professor confirms they were physics conferences.",
-      "ru": "A — конференции по физике. Ранги говорит, что ездил на конференции в Массачусетс и Нью-Йорк; профессор уточняет, что это были конференции по физике.",
+      "en": "A — physics conferences. Professor Anderson says she has just returned from conferences in Massachusetts and New York. Rangi asks whether they were physics conferences, and she confirms this.",
+      "ru": "A — конференции по физике. Профессор Андерсон рассказывает, что вернулась с конференций в Массачусетсе и Нью-Йорке. Ранги уточняет, были ли они по физике, и она подтверждает это.",
       "quotes": [
-        "Conferences in Massachusetts and New York",
-        "Physics conferences?"
+        "Conferences in Massachusetts and New York.",
+        "For physics?"
       ]
     },
     "22": {
@@ -1464,8 +1464,8 @@
       "en": "B — A plus. The professor says only two students out of 180 earned an A plus in Classical Mechanics, and Rangi confirms he enjoyed that course.",
       "ru": "B — A plus. Профессор говорит, что оценку A plus получили лишь двое из 180 студентов. Ранги подтверждает, что это был курс Classical Mechanics.",
       "quotes": [
-        "your Classical Mechanics exam",
-        "one of only two students out of 180 to get an A plus"
+        "your Classical Mechanics exam.",
+        "one of only two students out of 180 to get an A+."
       ]
     },
     "23": {
@@ -1473,17 +1473,17 @@
       "en": "C — Arts. Rangi had been doing Science and Arts degrees but has decided to drop Arts and focus on Science.",
       "ru": "C — Arts. Ранги учился на программах Science и Arts, но решил отказаться от Arts и сосредоточиться на Science.",
       "quotes": [
-        "You’re doing two degrees – science and arts",
-        "I’ve decided to focus on science"
+        "You're doing two degrees, aren't you, science and arts?",
+        "I've decided to focus on science."
       ]
     },
     "24": {
       "part": 3,
-      "en": "B — the timetable is unclear. The professor agrees that the Science Faculty has an unclear timetable for students; the website is mentioned as missing a regulation, not as comprehensive.",
-      "ru": "B — расписание факультета неясное. Профессор соглашается, что расписание Science Faculty для студентов непонятное. Сайт упомянут потому, что на нём нет правила, а не как подробный ресурс.",
+      "en": "B — the faculty is disorganised. The professor criticises its organisation after Rangi describes inconsistent approval and a rule missing from the faculty website. She does not praise its response times or the completeness of its website.",
+      "ru": "B — факультет плохо организован. Профессор критикует организацию его работы после рассказа Ранги о противоречивых согласованиях и правиле, которого нет на сайте. Она не хвалит ни скорость ответов, ни полноту сайта.",
       "quotes": [
-        "that faculty has an unclear timetable for students",
-        "the regulation [does not] appear anywhere on the science faculty’s website"
+        "This faculty is disorganised.",
+        "nor does the regulation appear on the science faculty website."
       ]
     },
     "25": {
@@ -1491,7 +1491,7 @@
       "en": "A — finish his degree earlier. Rangi says that dropping Arts will let him finish his Science degree sooner; he does not claim it will raise marks or improve writing.",
       "ru": "A — закончить обучение раньше. Ранги объясняет, что отказ от Arts позволит ему быстрее завершить программу Science. Про повышение оценок или улучшение письма он не говорит.",
       "quotes": [
-        "Doing that means I’ll finish my science degree earlier"
+        "Without doing the arts courses, I could finish my science degree earlier."
       ]
     },
     "26": {
@@ -1499,7 +1499,7 @@
       "en": "B — doubtful. The professor says she doubts some lecturers’ claims that Arts courses are necessary for scientists to gain a rounded education and improve their writing and thinking.",
       "ru": "B — сомнительные. Профессор сомневается в утверждениях некоторых преподавателей о том, что гуманитарные курсы необходимы будущим учёным для разностороннего образования и улучшения письма и мышления.",
       "quotes": [
-        "I do think the claims made by some lecturers are doubtful"
+        "I do think the claims made by some lecturers are dubious."
       ]
     },
     "27": {
@@ -1507,8 +1507,8 @@
       "en": "C — he will not be going to Europe. Rangi is disappointed because the change of study plan means he must stay next year instead of taking the year abroad he had hoped for.",
       "ru": "C — он не поедет в Европу. Ранги расстроен, что из-за изменения учебного плана ему придётся остаться в следующем году, а не провести год за границей.",
       "quotes": [
-        "I’m going to be stuck here next year",
-        "I was so excited about going to Europe"
+        "I'm going to be stuck here next year.",
+        "I was so excited about going to Europe."
       ]
     },
     "28": {
@@ -1516,9 +1516,9 @@
       "en": "A — a part-time job in the professor’s lab. She offers paid work for six hours a week; learning to use the new laser is part of the job, not a separate offer to supervise experiments.",
       "ru": "A — работу на неполный день в лаборатории профессора. Она предлагает оплачиваемую работу на шесть часов в неделю; освоение нового лазера входит в неё, а не является отдельным предложением помощи с экспериментами.",
       "quotes": [
-        "looking for students to work six hours a week in my lab",
-        "It’s paid work",
-        "we’ve just bought a new laser, which you’d learn to use"
+        "looking for students to work six hours a week in my lab.",
+        "It's paid work,",
+        "Also, we've just bought a new laser, which you'd learn to use."
       ]
     },
     "29": {
@@ -1526,7 +1526,7 @@
       "en": "C — highly likely. The professor says an A-plus student like Rangi has a very good chance of winning a major scholarship.",
       "ru": "C — высокая вероятность. Профессор говорит, что у студента с оценкой A plus, как у Ранги, очень хорошие шансы получить крупную стипендию.",
       "quotes": [
-        "an A-plus student like you has a very good chance of winning a major scholarship"
+        "an A-plus student like you has a very good chance of winning a major scholarship."
       ]
     },
     "30": {
@@ -1534,8 +1534,8 @@
       "en": "B — relieved and grateful. Rangi thanks the professor and says she has taken a load off his mind, showing relief and appreciation.",
       "ru": "B — облегчение и благодарность. Ранги благодарит профессора и говорит, что она сняла с него груз забот, показывая облегчение и признательность.",
       "quotes": [
-        "Thanks, Professor Anderson",
-        "you’ve taken a load off my mind"
+        "Thanks, Professor Anderson.",
+        "You've taken a load off my mind."
       ]
     },
     "31": {
@@ -1822,7 +1822,7 @@
       "ru": "A — не было документов о происхождении картины. Главным доводом против подлинности была невозможность проследить цепочку владельцев до мастерской Поллока. Низкая цена сама по себе не доказывала подделку.",
       "quotes": [
         "there were no records of previous owners",
-        "trace the painting all the way back to the artists studio"
+        "trace the painting all the way back to the artist's studio"
       ]
     },
     "23": {
@@ -1836,8 +1836,8 @@
     },
     "24": {
       "part": 3,
-      "en": "C — science and art experts should work together. Emily proposes a combination of scientific techniques and traditional art expertise, and Josh agrees.",
-      "ru": "C — экспертам из науки и искусства нужно работать вместе. Эмили предлагает сочетать научные методы с традиционной экспертизой в искусстве, и Джош соглашается.",
+      "en": "C — science and art experts should work together. Josh proposes a combination of scientific techniques and traditional art expertise, and Emily agrees.",
+      "ru": "C — учёные и искусствоведы должны работать вместе. Джош предлагает сочетать научные методы и традиционную экспертизу искусства, а Эмили соглашается.",
       "quotes": [
         "maybe we need a combination",
         "I think you're right"
@@ -2185,7 +2185,7 @@
       "en": "COURSEWORK. The tutor says the module is assessed through coursework rather than an exam.",
       "ru": "COURSEWORK — письменные/проектные работы. Преподаватель говорит, что оценивание проходит по текущим работам, а не по экзамену.",
       "quotes": [
-        "No it's all based on coursework"
+        "No, it's all based on coursework."
       ]
     },
     "26": {
@@ -2201,7 +2201,7 @@
       "en": "ORIGINS. The module covers the origins and development of built environments. The gap asks for the first topic in that pair.",
       "ru": "ORIGINS — происхождение. Модуль посвящён происхождению и развитию застроенной среды; в пропуске требуется первое из этих понятий.",
       "quotes": [
-        "the modules about the origins of built environments and how they developed"
+        "the module's about the origins of built environments and how they developed"
       ]
     },
     "28": {
@@ -2223,8 +2223,8 @@
     },
     "30": {
       "part": 3,
-      "en": "LOCATION. The date of the site survey is known, but its location has not yet been decided or announced.",
-      "ru": "LOCATION — место проведения. Дата выездного обследования известна, но место пока не объявили.",
+      "en": "LOCATION. The date of the site survey is known, but the tutor cannot give its location yet and says it will be announced later.",
+      "ru": "LOCATION — место проведения. Дата выездного обследования известна, но преподаватель пока не сообщает место и говорит, что его объявят позже.",
       "quotes": [
         "I can't tell you the location yet",
         "That will be announced later"

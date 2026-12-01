@@ -40,3 +40,13 @@ test('Test 3 Part 3 clocks belong only to speech and never jump from Come into r
  assert.equal(part.passage.replace(/<strong>[^<]*<\/strong>/g,'').replace(pattern,'').replace(/<[^>]*>/g,'').replace(/\s+/g,''),'');
  for(const t of [835.99,1001,1130])assert.ok(!cues.some(([s,e])=>t>=+s&&t<+e),`No speech cue in gap at ${t}`);
 });
+
+test('Test 3 Part 3 explanation citations all exist in the corrected transcript',()=>{
+ const part=read(),text=turns(part).map(t=>t.text).join(' ').toLowerCase();
+ const explanations=JSON.parse(fs.readFileSync('src/data/listening-explanations.json'))['practice-listening-3'];
+ for(let number=21;number<=30;number++){assert.equal(explanations[number].part,3);for(const quote of explanations[number].quotes)assert.ok(text.includes(quote.toLowerCase()),`Question ${number}: ${quote}`);}
+ assert.ok(explanations[21].en.startsWith('A — physics conferences. Professor Anderson'));
+ assert.ok(explanations[24].en.includes('faculty is disorganised'));
+ assert.ok(part.questions.includes('is disorganised in its administration'));
+ assert.ok(part.questions.includes('a part-time job in her lab.'));
+});
