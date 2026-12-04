@@ -1,0 +1,1430 @@
+{
+  "test": "single-listening-33",
+  "part": 2,
+  "exercise": 13,
+  "audioSha256": "e66ad16cc33164c0057b31072c045632a9a60e2267d792a8734275b9e8eb32c4",
+  "scope": {
+    "start": 0,
+    "end": 361.55
+  },
+  "renderedSpeechScope": {
+    "start": 0,
+    "end": 331.16
+  },
+  "sourceScope": "All published Section 2 speech reviewed throughout in bounded acoustic windows with recording-specific leave-one-out controls. Automatic voice switches replaced by semantic speaker turns checked against recording-specific voices. Missing cues recovered from cached recognition, contextual base.en/small.en crops and bounded speech detection; unknown internal boundaries use shared phrase clocks or remain untimed. Unrelated book instructions, recording numbers, editorial warning notes and the next-section announcement are excluded from published speech. Supplied wording is retained except documented corrections and restored missing openings/closings. No human auditory or exhaustive verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:00]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"0.00\" data-cue-end=\"0.58\">Now</span> <span data-cue-start=\"0.58\" data-cue-end=\"0.90\">turn</span> <span data-cue-start=\"0.90\" data-cue-end=\"1.20\">to</span> <span data-cue-start=\"1.20\" data-cue-end=\"1.38\">section</span> <span data-cue-start=\"1.38\" data-cue-end=\"2.02\">2.</span> Section <span data-cue-start=\"7.58\" data-cue-end=\"8.14\">2.</span> <span data-cue-start=\"9.62\" data-cue-end=\"9.84\">You</span> <span data-cue-start=\"9.84\" data-cue-end=\"10.00\">will</span> <span data-cue-start=\"10.00\" data-cue-end=\"10.22\">hear</span> <span data-cue-start=\"10.22\" data-cue-end=\"10.40\">the</span> <span data-cue-start=\"10.40\" data-cue-end=\"10.92\">education</span> <span data-cue-start=\"10.92\" data-cue-end=\"11.32\">officer</span> <span data-cue-start=\"11.32\" data-cue-end=\"11.68\">of</span> <span data-cue-start=\"11.68\" data-cue-end=\"11.90\">a</span> <span data-cue-start=\"11.90\" data-cue-end=\"12.20\">dinosaur</span> <span data-cue-start=\"12.20\" data-cue-end=\"12.80\">museum</span> <span data-cue-start=\"12.80\" data-cue-end=\"13.56\">giving</span> <span data-cue-start=\"13.56\" data-cue-end=\"13.98\">information</span> <span data-cue-start=\"13.98\" data-cue-end=\"14.40\">to</span> <span data-cue-start=\"14.40\" data-cue-end=\"14.60\">some</span> <span data-cue-start=\"14.60\" data-cue-end=\"15.06\">teachers</span> <span data-cue-start=\"15.06\" data-cue-end=\"15.72\">who</span> <span data-cue-start=\"15.72\" data-cue-end=\"15.82\">are</span> <span data-cue-start=\"15.82\" data-cue-end=\"16.14\">planning</span> <span data-cue-start=\"16.14\" data-cue-end=\"16.34\">a</span> <span data-cue-start=\"16.34\" data-cue-end=\"16.60\">school</span> <span data-cue-start=\"16.60\" data-cue-end=\"17.02\">visit.</span> <span data-cue-start=\"18.55\" data-cue-end=\"18.81\">First,</span> <span data-cue-start=\"19.25\" data-cue-end=\"19.51\">you</span> <span data-cue-start=\"19.51\" data-cue-end=\"19.67\">have</span> <span data-cue-start=\"19.67\" data-cue-end=\"19.93\">some</span> <span data-cue-start=\"19.93\" data-cue-end=\"20.21\">time</span> <span data-cue-start=\"20.21\" data-cue-end=\"20.45\">to</span> <span data-cue-start=\"20.45\" data-cue-end=\"20.57\">look</span> <span data-cue-start=\"20.57\" data-cue-end=\"21.13\">at</span> questions <span data-cue-start=\"21.13\" data-cue-end=\"21.55\">11</span> <span data-cue-start=\"21.55\" data-cue-end=\"21.85\">to</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"21.85\" data-cue-end=\"22.35\">15.</span> <span data-cue-start=\"47.84\" data-cue-end=\"48.12\">Now</span> <span data-cue-start=\"48.12\" data-cue-end=\"48.44\">listen</span> <span data-cue-start=\"48.44\" data-cue-end=\"49.00\">carefully</span> <span data-cue-start=\"49.00\" data-cue-end=\"49.82\">and</span> <span data-cue-start=\"49.82\" data-cue-end=\"50.14\">answer</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"50.14\" data-cue-end=\"50.62\">questions</span> <span data-cue-start=\"50.62\" data-cue-end=\"51.00\">11</span> <span data-cue-start=\"51.00\" data-cue-end=\"51.22\">to</span> <span data-cue-start=\"51.22\" data-cue-end=\"51.82\">15.</span> <span data-cue-start=\"55.54\" data-cue-end=\"55.74\">Hello,</span> <span data-cue-start=\"56.16\" data-cue-end=\"56.58\">and</span> <span data-cue-start=\"56.58\" data-cue-end=\"56.82\">thank</span> <span data-cue-start=\"56.82\" data-cue-end=\"57.04\">you</span> <span data-cue-start=\"57.04\" data-cue-end=\"57.20\">for</span> <span data-cue-start=\"57.20\" data-cue-end=\"57.58\">asking</span> <span data-cue-start=\"57.58\" data-cue-end=\"57.80\">me</span> <span data-cue-start=\"57.80\" data-cue-end=\"57.94\">to</span> <span data-cue-start=\"57.94\" data-cue-end=\"58.12\">your</span> <span data-cue-start=\"58.12\" data-cue-end=\"58.64\">teacher's</span> <span data-cue-start=\"58.64\" data-cue-end=\"58.84\">meeting</span> <span data-cue-start=\"58.84\" data-cue-end=\"59.18\">to</span> <span data-cue-start=\"59.18\" data-cue-end=\"59.34\">talk</span> <span data-cue-start=\"59.34\" data-cue-end=\"59.60\">about</span> <span data-cue-start=\"59.60\" data-cue-end=\"59.78\">the</span> <span data-cue-start=\"59.78\" data-cue-end=\"60.16\">dinosaur</span> <span data-cue-start=\"60.16\" data-cue-end=\"60.82\">museum.</span></span></p>\n<p><small>[01:01]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"61.22\" data-cue-end=\"61.42\">and</span> <span data-cue-start=\"61.42\" data-cue-end=\"61.58\">to</span> <span data-cue-start=\"61.58\" data-cue-end=\"61.74\">tell</span> <span data-cue-start=\"61.74\" data-cue-end=\"61.88\">you</span> <span data-cue-start=\"61.88\" data-cue-end=\"61.96\">a</span> <span data-cue-start=\"61.96\" data-cue-end=\"62.10\">bit</span> <span data-cue-start=\"62.10\" data-cue-end=\"62.40\">about</span> <span data-cue-start=\"62.40\" data-cue-end=\"62.64\">what</span> <span data-cue-start=\"62.64\" data-cue-end=\"62.82\">you</span> <span data-cue-start=\"62.82\" data-cue-end=\"63.00\">can</span> <span data-cue-start=\"63.00\" data-cue-end=\"63.26\">do</span> <span data-cue-start=\"63.26\" data-cue-end=\"63.44\">with</span> <span data-cue-start=\"63.44\" data-cue-end=\"63.58\">your</span> <span data-cue-start=\"63.58\" data-cue-end=\"64.00\">students</span> <span data-cue-start=\"64.00\" data-cue-end=\"64.42\">there.</span> <span data-cue-start=\"65.56\" data-cue-end=\"65.70\">Well,</span> <span data-cue-start=\"65.84\" data-cue-end=\"66.04\">let</span> <span data-cue-start=\"66.04\" data-cue-end=\"66.20\">me</span> <span data-cue-start=\"66.20\" data-cue-end=\"66.38\">give</span> <span data-cue-start=\"66.38\" data-cue-end=\"66.52\">you</span> <span data-cue-start=\"66.52\" data-cue-end=\"66.78\">some</span> <span data-cue-start=\"66.78\" data-cue-end=\"66.92\">of</span> <span data-cue-start=\"66.92\" data-cue-end=\"67.06\">the</span> <span data-cue-start=\"67.06\" data-cue-end=\"67.42\">basic</span> <span data-cue-start=\"67.42\" data-cue-end=\"68.00\">information</span> <span data-cue-start=\"68.00\" data-cue-end=\"68.62\">first.</span> <span data-cue-start=\"69.30\" data-cue-end=\"69.58\">In</span> <span data-cue-start=\"69.58\" data-cue-end=\"69.92\">regard</span> <span data-cue-start=\"69.92\" data-cue-end=\"70.22\">to</span> <span data-cue-start=\"70.22\" data-cue-end=\"70.64\">opening</span> <span data-cue-start=\"70.64\" data-cue-end=\"71.08\">hours,</span> <span data-cue-start=\"71.74\" data-cue-end=\"71.82\">we're</span> <span data-cue-start=\"71.82\" data-cue-end=\"72.10\">open</span> <span data-cue-start=\"72.10\" data-cue-end=\"72.48\">every</span> <span data-cue-start=\"72.48\" data-cue-end=\"72.70\">day</span> <span data-cue-start=\"72.70\" data-cue-end=\"72.86\">of</span> <span data-cue-start=\"72.86\" data-cue-end=\"72.96\">the</span> <span data-cue-start=\"72.96\" data-cue-end=\"73.24\">week</span> <span data-cue-start=\"73.24\" data-cue-end=\"73.60\">from</span> <span data-cue-start=\"73.60\" data-cue-end=\"74.24\">9am</span> <span data-cue-start=\"74.24\" data-cue-end=\"74.76\">to</span> <span data-cue-start=\"74.76\" data-cue-end=\"75.44\">8pm,</span> <span data-cue-start=\"75.80\" data-cue-end=\"76.04\">except</span> <span data-cue-start=\"76.04\" data-cue-end=\"76.32\">on</span> <span data-cue-start=\"76.32\" data-cue-end=\"76.74\">Mondays,</span> <span data-cue-start=\"77.14\" data-cue-end=\"77.40\">when</span> <span data-cue-start=\"77.40\" data-cue-end=\"77.56\">we</span> <span data-cue-start=\"77.56\" data-cue-end=\"77.78\">close</span> <span data-cue-start=\"77.78\" data-cue-end=\"78.00\">at</span> 1.30pm. <span data-cue-start=\"80.30\" data-cue-end=\"80.44\">And</span> <span data-cue-start=\"80.44\" data-cue-end=\"80.56\">in</span> <span data-cue-start=\"80.56\" data-cue-end=\"80.76\">fact</span> <span data-cue-start=\"80.76\" data-cue-end=\"80.96\">the</span> <span data-cue-start=\"80.96\" data-cue-end=\"81.16\">only</span> <span data-cue-start=\"81.16\" data-cue-end=\"81.46\">day</span> <span data-cue-start=\"81.46\" data-cue-end=\"81.60\">in</span> <span data-cue-start=\"81.60\" data-cue-end=\"81.74\">the</span> <span data-cue-start=\"81.74\" data-cue-end=\"81.94\">year</span> <span data-cue-start=\"81.94\" data-cue-end=\"82.14\">when</span> <span data-cue-start=\"82.14\" data-cue-end=\"82.38\">we're</span> <span data-cue-start=\"82.38\" data-cue-end=\"82.76\">closed</span> <span data-cue-start=\"82.76\" data-cue-end=\"83.10\">is</span> <span data-cue-start=\"83.10\" data-cue-end=\"83.30\">on</span> <span data-cue-start=\"83.30\" data-cue-end=\"83.42\">the</span> <span data-cue-start=\"83.42\" data-cue-end=\"84.02\">25th</span> <span data-cue-start=\"84.02\" data-cue-end=\"84.18\">of</span> <span data-cue-start=\"84.18\" data-cue-end=\"84.50\">December.</span> <span data-cue-start=\"85.66\" data-cue-end=\"85.90\">You</span> <span data-cue-start=\"85.90\" data-cue-end=\"86.10\">can</span> <span data-cue-start=\"86.10\" data-cue-end=\"86.30\">book</span> <span data-cue-start=\"86.30\" data-cue-end=\"86.54\">a</span> <span data-cue-start=\"86.54\" data-cue-end=\"86.86\">guided</span> <span data-cue-start=\"86.86\" data-cue-end=\"87.30\">tour</span> <span data-cue-start=\"87.30\" data-cue-end=\"87.58\">for</span> <span data-cue-start=\"87.58\" data-cue-end=\"87.74\">your</span> <span data-cue-start=\"87.74\" data-cue-end=\"88.08\">school</span> <span data-cue-start=\"88.08\" data-cue-end=\"88.38\">group</span> <span data-cue-start=\"88.38\" data-cue-end=\"88.76\">any</span> <span data-cue-start=\"88.76\" data-cue-end=\"89.08\">time</span> <span data-cue-start=\"89.08\" data-cue-end=\"89.28\">that</span> <span data-cue-start=\"89.28\" data-cue-end=\"89.48\">we're</span> <span data-cue-start=\"89.48\" data-cue-end=\"89.82\">open.</span></span></p>\n<p><small>[01:30]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"90.54\" data-cue-end=\"91.06\">If</span> <span data-cue-start=\"91.06\" data-cue-end=\"91.26\">you</span> <span data-cue-start=\"91.26\" data-cue-end=\"91.52\">bring</span> <span data-cue-start=\"91.52\" data-cue-end=\"91.76\">a</span> <span data-cue-start=\"91.76\" data-cue-end=\"92.12\">school</span> <span data-cue-start=\"92.12\" data-cue-end=\"92.38\">group</span> <span data-cue-start=\"92.38\" data-cue-end=\"92.58\">to</span> <span data-cue-start=\"92.58\" data-cue-end=\"92.72\">the</span> <span data-cue-start=\"92.72\" data-cue-end=\"93.14\">museum,</span> <span data-cue-start=\"93.76\" data-cue-end=\"93.90\">when</span> <span data-cue-start=\"93.90\" data-cue-end=\"94.06\">you</span> <span data-cue-start=\"94.06\" data-cue-end=\"94.52\">arrive</span> <span data-cue-start=\"94.52\" data-cue-end=\"94.82\">we</span> <span data-cue-start=\"94.82\" data-cue-end=\"95.16\">ask</span> <span data-cue-start=\"95.16\" data-cue-end=\"95.38\">you</span> <span data-cue-start=\"95.38\" data-cue-end=\"95.58\">to</span> <span data-cue-start=\"95.58\" data-cue-end=\"96.00\">remain</span> <span data-cue-start=\"96.00\" data-cue-end=\"96.26\">with</span> <span data-cue-start=\"96.26\" data-cue-end=\"96.46\">your</span> <span data-cue-start=\"96.46\" data-cue-end=\"96.70\">group</span> <span data-cue-start=\"96.70\" data-cue-end=\"96.86\">in</span> <span data-cue-start=\"96.86\" data-cue-end=\"96.98\">the</span> <span data-cue-start=\"96.98\" data-cue-end=\"97.24\">car</span> <span data-cue-start=\"97.24\" data-cue-end=\"97.62\">park.</span> <span data-cue-start=\"98.42\" data-cue-end=\"98.64\">One</span> <span data-cue-start=\"98.64\" data-cue-end=\"98.82\">or</span> <span data-cue-start=\"98.82\" data-cue-end=\"99.08\">more</span> <span data-cue-start=\"99.08\" data-cue-end=\"99.30\">of</span> <span data-cue-start=\"99.30\" data-cue-end=\"99.44\">the</span> <span data-cue-start=\"99.44\" data-cue-end=\"99.66\">tour</span> <span data-cue-start=\"99.66\" data-cue-end=\"100.04\">guides</span> <span data-cue-start=\"100.04\" data-cue-end=\"100.28\">will</span> <span data-cue-start=\"100.28\" data-cue-end=\"100.60\">welcome</span> <span data-cue-start=\"100.60\" data-cue-end=\"100.86\">you</span> <span data-cue-start=\"100.86\" data-cue-end=\"101.24\">there</span> <span data-cue-start=\"101.24\" data-cue-end=\"101.82\">and</span> <span data-cue-start=\"101.82\" data-cue-end=\"102.14\">brief</span> <span data-cue-start=\"102.14\" data-cue-end=\"102.38\">you</span> <span data-cue-start=\"102.38\" data-cue-end=\"102.66\">about</span> <span data-cue-start=\"102.66\" data-cue-end=\"102.92\">what</span> <span data-cue-start=\"102.92\" data-cue-end=\"103.10\">the</span> <span data-cue-start=\"103.10\" data-cue-end=\"103.32\">tour</span> <span data-cue-start=\"103.32\" data-cue-end=\"103.50\">will</span> <span data-cue-start=\"103.50\" data-cue-end=\"103.64\">be</span> <span data-cue-start=\"103.64\" data-cue-end=\"104.02\">about.</span> <span data-cue-start=\"104.96\" data-cue-end=\"105.14\">We</span> <span data-cue-start=\"105.14\" data-cue-end=\"105.36\">do</span> <span data-cue-start=\"105.36\" data-cue-end=\"105.58\">this</span> <span data-cue-start=\"105.58\" data-cue-end=\"106.06\">there</span> <span data-cue-start=\"106.06\" data-cue-end=\"106.50\">because</span> <span data-cue-start=\"106.50\" data-cue-end=\"106.88\">our</span> <span data-cue-start=\"106.88\" data-cue-end=\"107.24\">entrance</span> <span data-cue-start=\"107.24\" data-cue-end=\"107.54\">is</span> <span data-cue-start=\"107.54\" data-cue-end=\"107.74\">quite</span> <span data-cue-start=\"107.74\" data-cue-end=\"108.36\">small</span> <span data-cue-start=\"108.36\" data-cue-end=\"109.04\">and</span> <span data-cue-start=\"109.04\" data-cue-end=\"109.26\">we</span> <span data-cue-start=\"109.26\" data-cue-end=\"109.50\">really</span> <span data-cue-start=\"109.50\" data-cue-end=\"109.82\">haven't</span> <span data-cue-start=\"109.82\" data-cue-end=\"109.98\">got</span> <span data-cue-start=\"109.98\" data-cue-end=\"110.24\">much</span> <span data-cue-start=\"110.24\" data-cue-end=\"110.50\">room</span> <span data-cue-start=\"110.50\" data-cue-end=\"110.78\">for</span> <span data-cue-start=\"110.78\" data-cue-end=\"111.08\">briefing</span> <span data-cue-start=\"111.08\" data-cue-end=\"111.48\">groups</span> <span data-cue-start=\"111.48\" data-cue-end=\"111.74\">in</span> <span data-cue-start=\"111.74\" data-cue-end=\"111.88\">the</span> <span data-cue-start=\"111.88\" data-cue-end=\"112.24\">exhibition</span> <span data-cue-start=\"112.24\" data-cue-end=\"112.78\">area.</span> <span data-cue-start=\"114.20\" data-cue-end=\"114.36\">As</span> <span data-cue-start=\"114.36\" data-cue-end=\"114.66\">far</span> <span data-cue-start=\"114.66\" data-cue-end=\"114.94\">as</span> <span data-cue-start=\"114.94\" data-cue-end=\"115.10\">the</span> <span data-cue-start=\"115.10\" data-cue-end=\"115.34\">amount</span> <span data-cue-start=\"115.34\" data-cue-end=\"115.60\">of</span> <span data-cue-start=\"115.60\" data-cue-end=\"115.98\">time</span> <span data-cue-start=\"115.98\" data-cue-end=\"116.30\">you'll</span> <span data-cue-start=\"116.30\" data-cue-end=\"116.56\">need</span> <span data-cue-start=\"116.56\" data-cue-end=\"117.16\">goes,</span></span></p>\n<p><small>[01:57]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"117.58\" data-cue-end=\"117.86\">If</span> <span data-cue-start=\"117.86\" data-cue-end=\"118.02\">you</span> <span data-cue-start=\"118.02\" data-cue-end=\"118.20\">bring</span> <span data-cue-start=\"118.20\" data-cue-end=\"118.38\">a</span> <span data-cue-start=\"118.38\" data-cue-end=\"118.68\">school</span> <span data-cue-start=\"118.68\" data-cue-end=\"119.14\">group</span> <span data-cue-start=\"119.14\" data-cue-end=\"119.60\">you</span> <span data-cue-start=\"119.60\" data-cue-end=\"119.84\">should</span> <span data-cue-start=\"119.84\" data-cue-end=\"120.12\">plan</span> <span data-cue-start=\"120.12\" data-cue-end=\"120.32\">on</span> <span data-cue-start=\"120.32\" data-cue-end=\"120.66\">allowing</span> <span data-cue-start=\"120.66\" data-cue-end=\"120.94\">a</span> <span data-cue-start=\"120.94\" data-cue-end=\"121.24\">minimum</span> <span data-cue-start=\"121.24\" data-cue-end=\"121.62\">of</span> <span data-cue-start=\"121.62\" data-cue-end=\"122.16\">90</span> <span data-cue-start=\"122.16\" data-cue-end=\"122.54\">minutes</span> <span data-cue-start=\"122.54\" data-cue-end=\"122.84\">for</span> <span data-cue-start=\"122.84\" data-cue-end=\"122.94\">the</span> <span data-cue-start=\"122.94\" data-cue-end=\"123.22\">visit.</span> <span data-cue-start=\"124.00\" data-cue-end=\"124.30\">This</span> <span data-cue-start=\"124.30\" data-cue-end=\"124.74\">allows</span> <span data-cue-start=\"124.74\" data-cue-end=\"125.28\">15</span> <span data-cue-start=\"125.28\" data-cue-end=\"125.56\">minutes</span> <span data-cue-start=\"125.56\" data-cue-end=\"125.82\">to</span> <span data-cue-start=\"125.82\" data-cue-end=\"125.98\">get</span> <span data-cue-start=\"125.98\" data-cue-end=\"126.22\">on</span> <span data-cue-start=\"126.22\" data-cue-end=\"126.44\">and</span> <span data-cue-start=\"126.44\" data-cue-end=\"126.66\">off</span> <span data-cue-start=\"126.66\" data-cue-end=\"126.86\">the</span> <span data-cue-start=\"126.86\" data-cue-end=\"127.22\">coach,</span> <span data-cue-start=\"127.98\" data-cue-end=\"128.48\">45</span> <span data-cue-start=\"128.48\" data-cue-end=\"128.92\">minutes</span> <span data-cue-start=\"128.92\" data-cue-end=\"129.18\">for</span> <span data-cue-start=\"129.18\" data-cue-end=\"129.30\">the</span> <span data-cue-start=\"129.30\" data-cue-end=\"129.58\">guided</span> <span data-cue-start=\"129.58\" data-cue-end=\"130.08\">tour</span> <span data-cue-start=\"130.08\" data-cue-end=\"130.82\">and</span> <span data-cue-start=\"130.82\" data-cue-end=\"131.38\">30</span> <span data-cue-start=\"131.38\" data-cue-end=\"131.70\">minutes</span> <span data-cue-start=\"131.70\" data-cue-end=\"132.04\">for</span> <span data-cue-start=\"132.04\" data-cue-end=\"132.42\">after</span> <span data-cue-start=\"132.42\" data-cue-end=\"132.76\">tour</span> <span data-cue-start=\"132.76\" data-cue-end=\"133.36\">activities.</span> <span data-cue-start=\"134.83\" data-cue-end=\"135.19\">If</span> <span data-cue-start=\"135.19\" data-cue-end=\"135.37\">you're</span> <span data-cue-start=\"135.37\" data-cue-end=\"135.53\">going</span> <span data-cue-start=\"135.53\" data-cue-end=\"135.73\">to</span> <span data-cue-start=\"135.73\" data-cue-end=\"135.91\">have</span> <span data-cue-start=\"135.91\" data-cue-end=\"136.13\">lunch</span> <span data-cue-start=\"136.13\" data-cue-end=\"136.33\">at</span> <span data-cue-start=\"136.33\" data-cue-end=\"136.47\">the</span> <span data-cue-start=\"136.47\" data-cue-end=\"136.91\">museum</span> <span data-cue-start=\"136.91\" data-cue-end=\"137.59\">you</span> <span data-cue-start=\"137.59\" data-cue-end=\"137.75\">will</span> <span data-cue-start=\"137.75\" data-cue-end=\"137.89\">of</span> <span data-cue-start=\"137.89\" data-cue-end=\"138.21\">course</span> <span data-cue-start=\"138.21\" data-cue-end=\"138.49\">have</span> <span data-cue-start=\"138.49\" data-cue-end=\"138.65\">to</span> <span data-cue-start=\"138.65\" data-cue-end=\"138.93\">allow</span> <span data-cue-start=\"138.93\" data-cue-end=\"139.23\">more</span> <span data-cue-start=\"139.23\" data-cue-end=\"139.67\">time.</span> <span data-cue-start=\"140.74\" data-cue-end=\"140.92\">There</span> <span data-cue-start=\"140.92\" data-cue-end=\"141.06\">are</span> <span data-cue-start=\"141.06\" data-cue-end=\"141.28\">two</span> <span data-cue-start=\"141.28\" data-cue-end=\"141.68\">cafes</span> <span data-cue-start=\"141.68\" data-cue-end=\"142.08\">in</span> <span data-cue-start=\"142.08\" data-cue-end=\"142.20\">the</span> <span data-cue-start=\"142.20\" data-cue-end=\"142.64\">museum</span> <span data-cue-start=\"142.64\" data-cue-end=\"143.08\">with</span> <span data-cue-start=\"143.08\" data-cue-end=\"143.40\">seating</span> <span data-cue-start=\"143.40\" data-cue-end=\"143.78\">for</span> <span data-cue-start=\"143.78\" data-cue-end=\"144.12\">80</span> <span data-cue-start=\"144.12\" data-cue-end=\"144.62\">people.</span></span></p>\n<p><small>[02:25]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"145.44\" data-cue-end=\"145.96\">If</span> <span data-cue-start=\"145.96\" data-cue-end=\"146.12\">you</span> <span data-cue-start=\"146.12\" data-cue-end=\"146.26\">want</span> <span data-cue-start=\"146.26\" data-cue-end=\"146.46\">to</span> <span data-cue-start=\"146.46\" data-cue-end=\"146.58\">eat</span> <span data-cue-start=\"146.58\" data-cue-end=\"146.92\">there,</span> <span data-cue-start=\"147.20\" data-cue-end=\"147.32\">you'll</span> <span data-cue-start=\"147.32\" data-cue-end=\"147.50\">need</span> <span data-cue-start=\"147.50\" data-cue-end=\"147.68\">to</span> <span data-cue-start=\"147.68\" data-cue-end=\"148.08\">reserve</span> <span data-cue-start=\"148.08\" data-cue-end=\"148.38\">some</span> <span data-cue-start=\"148.38\" data-cue-end=\"148.78\">seating</span> <span data-cue-start=\"148.78\" data-cue-end=\"149.42\">as</span> <span data-cue-start=\"149.42\" data-cue-end=\"149.64\">they</span> <span data-cue-start=\"149.64\" data-cue-end=\"149.88\">can</span> <span data-cue-start=\"149.88\" data-cue-end=\"150.10\">get</span> <span data-cue-start=\"150.10\" data-cue-end=\"150.32\">quite</span> <span data-cue-start=\"150.32\" data-cue-end=\"150.80\">crowded</span> <span data-cue-start=\"150.80\" data-cue-end=\"151.04\">at</span> <span data-cue-start=\"151.04\" data-cue-end=\"151.66\">lunchtime.</span> <span data-cue-start=\"152.86\" data-cue-end=\"153.02\">Then</span> <span data-cue-start=\"153.02\" data-cue-end=\"153.52\">outside</span> <span data-cue-start=\"153.52\" data-cue-end=\"153.80\">the</span> <span data-cue-start=\"153.80\" data-cue-end=\"154.14\">museum</span> <span data-cue-start=\"154.14\" data-cue-end=\"154.38\">at</span> <span data-cue-start=\"154.38\" data-cue-end=\"154.52\">the</span> <span data-cue-start=\"154.52\" data-cue-end=\"154.78\">back</span> <span data-cue-start=\"154.78\" data-cue-end=\"155.04\">there</span> <span data-cue-start=\"155.04\" data-cue-end=\"155.24\">are</span> <span data-cue-start=\"155.24\" data-cue-end=\"155.60\">tables</span> <span data-cue-start=\"155.60\" data-cue-end=\"156.36\">and</span> <span data-cue-start=\"156.36\" data-cue-end=\"156.82\">students</span> <span data-cue-start=\"156.82\" data-cue-end=\"157.08\">can</span> <span data-cue-start=\"157.08\" data-cue-end=\"157.32\">bring</span> <span data-cue-start=\"157.32\" data-cue-end=\"157.52\">their</span> <span data-cue-start=\"157.52\" data-cue-end=\"157.70\">own</span> <span data-cue-start=\"157.70\" data-cue-end=\"157.98\">lunch</span> <span data-cue-start=\"157.98\" data-cue-end=\"158.16\">and</span> <span data-cue-start=\"158.16\" data-cue-end=\"158.32\">eat</span> <span data-cue-start=\"158.32\" data-cue-end=\"158.46\">it</span> <span data-cue-start=\"158.46\" data-cue-end=\"158.74\">there</span> <span data-cue-start=\"158.74\" data-cue-end=\"158.96\">in</span> <span data-cue-start=\"158.96\" data-cue-end=\"159.08\">the</span> <span data-cue-start=\"159.08\" data-cue-end=\"159.30\">open</span> <span data-cue-start=\"159.30\" data-cue-end=\"159.60\">air.</span> <span data-cue-start=\"163.46\" data-cue-end=\"163.68\">Before</span> <span data-cue-start=\"163.68\" data-cue-end=\"163.92\">you</span> <span data-cue-start=\"163.92\" data-cue-end=\"164.10\">hear</span> <span data-cue-start=\"164.10\" data-cue-end=\"164.26\">the</span> <span data-cue-start=\"164.26\" data-cue-end=\"164.42\">rest</span> <span data-cue-start=\"164.42\" data-cue-end=\"164.64\">of</span> <span data-cue-start=\"164.64\" data-cue-end=\"164.72\">the</span> <span data-cue-start=\"164.72\" data-cue-end=\"165.06\">talk,</span> <span data-cue-start=\"165.54\" data-cue-end=\"165.80\">you</span> <span data-cue-start=\"165.80\" data-cue-end=\"165.98\">have</span> <span data-cue-start=\"165.98\" data-cue-end=\"166.24\">some</span> <span data-cue-start=\"166.24\" data-cue-end=\"166.56\">time</span> <span data-cue-start=\"166.56\" data-cue-end=\"166.80\">to</span> <span data-cue-start=\"166.80\" data-cue-end=\"166.94\">look</span> <span data-cue-start=\"166.94\" data-cue-end=\"167.50\">at</span> questions <span data-cue-start=\"167.50\" data-cue-end=\"168.12\">16</span> <span data-cue-start=\"168.12\" data-cue-end=\"168.34\">to</span> <span data-cue-start=\"168.34\" data-cue-end=\"168.82\">20.</span> <span data-cue-start=\"194.21\" data-cue-end=\"194.45\">Now</span> <span data-cue-start=\"194.45\" data-cue-end=\"194.83\">listen</span> <span data-cue-start=\"194.83\" data-cue-end=\"195.65\">and</span> <span data-cue-start=\"195.65\" data-cue-end=\"195.97\">answer</span> <span data-cue-start=\"195.97\" data-cue-end=\"196.43\">questions</span> <span data-cue-start=\"196.43\" data-cue-end=\"197.13\">16</span> <span data-cue-start=\"197.13\" data-cue-end=\"197.41\">to</span> <span data-cue-start=\"197.41\" data-cue-end=\"197.89\">20.</span> <span data-cue-start=\"201.74\" data-cue-end=\"201.94\">When</span> <span data-cue-start=\"201.94\" data-cue-end=\"202.10\">the</span> <span data-cue-start=\"202.10\" data-cue-end=\"202.50\">students</span> <span data-cue-start=\"202.50\" data-cue-end=\"202.84\">come</span> <span data-cue-start=\"202.84\" data-cue-end=\"203.10\">into</span> <span data-cue-start=\"203.10\" data-cue-end=\"203.26\">the</span> <span data-cue-start=\"203.26\" data-cue-end=\"203.66\">museum</span> <span data-cue-start=\"203.66\" data-cue-end=\"204.12\">foyer,</span></span></p>\n<p><small>[03:24]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"204.59\" data-cue-end=\"204.85\">We</span> <span data-cue-start=\"204.85\" data-cue-end=\"205.15\">ask</span> <span data-cue-start=\"205.15\" data-cue-end=\"205.41\">them</span> <span data-cue-start=\"205.41\" data-cue-end=\"205.67\">to</span> <span data-cue-start=\"205.67\" data-cue-end=\"205.97\">check</span> <span data-cue-start=\"205.97\" data-cue-end=\"206.21\">in</span> <span data-cue-start=\"206.21\" data-cue-end=\"206.41\">their</span> <span data-cue-start=\"206.41\" data-cue-end=\"206.99\">backpacks</span> <span data-cue-start=\"206.99\" data-cue-end=\"207.21\">with</span> <span data-cue-start=\"207.21\" data-cue-end=\"207.45\">their</span> <span data-cue-start=\"207.45\" data-cue-end=\"207.75\">books,</span> <span data-cue-start=\"208.11\" data-cue-end=\"208.25\">lunch</span> <span data-cue-start=\"208.25\" data-cue-end=\"208.67\">boxes</span> <span data-cue-start=\"208.67\" data-cue-end=\"209.07\">etc</span> <span data-cue-start=\"209.07\" data-cue-end=\"209.51\">at</span> <span data-cue-start=\"209.51\" data-cue-end=\"209.65\">the</span> <span data-cue-start=\"209.65\" data-cue-end=\"209.95\">cloak</span> <span data-cue-start=\"209.95\" data-cue-end=\"210.25\">room</span> <span data-cue-start=\"210.25\" data-cue-end=\"210.85\">before</span> <span data-cue-start=\"210.85\" data-cue-end=\"211.05\">they</span> <span data-cue-start=\"211.05\" data-cue-end=\"211.29\">enter</span> <span data-cue-start=\"211.29\" data-cue-end=\"211.49\">the</span> <span data-cue-start=\"211.49\" data-cue-end=\"211.83\">museum</span> <span data-cue-start=\"211.83\" data-cue-end=\"212.27\">proper.</span> <span data-cue-start=\"213.21\" data-cue-end=\"213.29\">I'm</span> <span data-cue-start=\"213.29\" data-cue-end=\"213.55\">afraid</span> <span data-cue-start=\"213.55\" data-cue-end=\"213.77\">in</span> <span data-cue-start=\"213.77\" data-cue-end=\"213.91\">the</span> <span data-cue-start=\"213.91\" data-cue-end=\"214.25\">past</span> <span data-cue-start=\"214.25\" data-cue-end=\"214.61\">we</span> <span data-cue-start=\"214.61\" data-cue-end=\"214.81\">have</span> <span data-cue-start=\"214.81\" data-cue-end=\"215.03\">had</span> <span data-cue-start=\"215.03\" data-cue-end=\"215.17\">a</span> <span data-cue-start=\"215.17\" data-cue-end=\"215.37\">few</span> <span data-cue-start=\"215.37\" data-cue-end=\"215.69\">things</span> <span data-cue-start=\"215.69\" data-cue-end=\"215.91\">gone</span> <span data-cue-start=\"215.91\" data-cue-end=\"216.31\">missing</span> <span data-cue-start=\"216.31\" data-cue-end=\"216.69\">after</span> <span data-cue-start=\"216.69\" data-cue-end=\"217.05\">school</span> <span data-cue-start=\"217.05\" data-cue-end=\"217.45\">visits</span> <span data-cue-start=\"217.45\" data-cue-end=\"218.07\">so</span> <span data-cue-start=\"218.07\" data-cue-end=\"218.39\">this</span> <span data-cue-start=\"218.39\" data-cue-end=\"218.59\">is</span> <span data-cue-start=\"218.59\" data-cue-end=\"218.73\">a</span> <span data-cue-start=\"218.73\" data-cue-end=\"218.99\">strict</span> <span data-cue-start=\"218.99\" data-cue-end=\"219.49\">rule.</span> <span data-cue-start=\"220.69\" data-cue-end=\"221.03\">Also</span> <span data-cue-start=\"221.03\" data-cue-end=\"221.41\">some</span> <span data-cue-start=\"221.41\" data-cue-end=\"221.57\">of</span> <span data-cue-start=\"221.57\" data-cue-end=\"221.69\">the</span> <span data-cue-start=\"221.69\" data-cue-end=\"222.01\">exhibits</span> <span data-cue-start=\"222.01\" data-cue-end=\"222.45\">are</span> <span data-cue-start=\"222.45\" data-cue-end=\"222.99\">fragile</span> <span data-cue-start=\"222.99\" data-cue-end=\"223.69\">and</span> <span data-cue-start=\"223.69\" data-cue-end=\"223.85\">we</span> <span data-cue-start=\"223.85\" data-cue-end=\"224.07\">don't</span> <span data-cue-start=\"224.07\" data-cue-end=\"224.23\">want</span> <span data-cue-start=\"224.23\" data-cue-end=\"224.37\">them</span> <span data-cue-start=\"224.37\" data-cue-end=\"224.47\">to</span> <span data-cue-start=\"224.47\" data-cue-end=\"224.59\">be</span> <span data-cue-start=\"224.59\" data-cue-end=\"225.13\">accidentally</span> <span data-cue-start=\"225.13\" data-cue-end=\"225.81\">knocked.</span> <span data-cue-start=\"226.64\" data-cue-end=\"226.86\">But</span> <span data-cue-start=\"226.86\" data-cue-end=\"227.00\">we</span> <span data-cue-start=\"227.00\" data-cue-end=\"227.22\">do</span> <span data-cue-start=\"227.22\" data-cue-end=\"227.64\">provide</span> <span data-cue-start=\"227.64\" data-cue-end=\"228.02\">school</span> <span data-cue-start=\"228.02\" data-cue-end=\"228.46\">students</span> <span data-cue-start=\"228.46\" data-cue-end=\"228.76\">with</span> <span data-cue-start=\"228.76\" data-cue-end=\"229.40\">handouts</span> <span data-cue-start=\"229.40\" data-cue-end=\"229.74\">with</span> <span data-cue-start=\"229.74\" data-cue-end=\"230.22\">questions</span> <span data-cue-start=\"230.22\" data-cue-end=\"230.56\">and</span> <span data-cue-start=\"230.56\" data-cue-end=\"230.92\">quizzes</span> <span data-cue-start=\"230.92\" data-cue-end=\"231.10\">on</span> <span data-cue-start=\"231.10\" data-cue-end=\"231.32\">them.</span></span></p>\n<p><small>[03:51]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"231.97\" data-cue-end=\"232.49\">There's</span> <span data-cue-start=\"232.49\" data-cue-end=\"232.71\">so</span> <span data-cue-start=\"232.71\" data-cue-end=\"233.09\">much</span> <span data-cue-start=\"233.09\" data-cue-end=\"233.29\">that</span> <span data-cue-start=\"233.29\" data-cue-end=\"233.65\">students</span> <span data-cue-start=\"233.65\" data-cue-end=\"233.91\">can</span> <span data-cue-start=\"233.91\" data-cue-end=\"234.21\">learn</span> <span data-cue-start=\"234.21\" data-cue-end=\"234.43\">in</span> <span data-cue-start=\"234.43\" data-cue-end=\"234.53\">the</span> <span data-cue-start=\"234.53\" data-cue-end=\"234.91\">museum</span> <span data-cue-start=\"234.91\" data-cue-end=\"235.61\">and</span> <span data-cue-start=\"235.61\" data-cue-end=\"235.85\">it's</span> <span data-cue-start=\"235.85\" data-cue-end=\"236.03\">fun</span> <span data-cue-start=\"236.03\" data-cue-end=\"236.27\">for</span> <span data-cue-start=\"236.27\" data-cue-end=\"236.43\">them</span> <span data-cue-start=\"236.43\" data-cue-end=\"236.57\">to</span> <span data-cue-start=\"236.57\" data-cue-end=\"236.71\">have</span> <span data-cue-start=\"236.71\" data-cue-end=\"236.97\">something</span> <span data-cue-start=\"236.97\" data-cue-end=\"237.21\">to</span> <span data-cue-start=\"237.21\" data-cue-end=\"237.69\">do.</span> <span data-cue-start=\"238.52\" data-cue-end=\"238.68\">Of</span> <span data-cue-start=\"238.68\" data-cue-end=\"238.88\">course,</span> <span data-cue-start=\"239.00\" data-cue-end=\"239.24\">they'll</span> <span data-cue-start=\"239.24\" data-cue-end=\"239.38\">need</span> <span data-cue-start=\"239.38\" data-cue-end=\"239.54\">to</span> <span data-cue-start=\"239.54\" data-cue-end=\"239.68\">bring</span> <span data-cue-start=\"239.68\" data-cue-end=\"240.00\">something</span> <span data-cue-start=\"240.00\" data-cue-end=\"240.32\">to</span> <span data-cue-start=\"240.32\" data-cue-end=\"240.58\">write</span> <span data-cue-start=\"240.58\" data-cue-end=\"240.88\">with</span> <span data-cue-start=\"240.88\" data-cue-end=\"241.08\">for</span> <span data-cue-start=\"241.08\" data-cue-end=\"241.40\">these.</span> <span data-cue-start=\"242.46\" data-cue-end=\"242.70\">We</span> <span data-cue-start=\"242.70\" data-cue-end=\"242.98\">do</span> <span data-cue-start=\"242.98\" data-cue-end=\"243.38\">allow</span> <span data-cue-start=\"243.38\" data-cue-end=\"243.80\">students</span> <span data-cue-start=\"243.80\" data-cue-end=\"244.06\">to</span> <span data-cue-start=\"244.06\" data-cue-end=\"244.26\">take</span> <span data-cue-start=\"244.26\" data-cue-end=\"244.84\">photographs.</span> <span data-cue-start=\"245.85\" data-cue-end=\"246.01\">For</span> <span data-cue-start=\"246.01\" data-cue-end=\"246.41\">students</span> <span data-cue-start=\"246.41\" data-cue-end=\"246.63\">who</span> <span data-cue-start=\"246.63\" data-cue-end=\"246.71\">are</span> <span data-cue-start=\"246.71\" data-cue-end=\"246.91\">doing</span> <span data-cue-start=\"246.91\" data-cue-end=\"247.47\">projects,</span> <span data-cue-start=\"247.81\" data-cue-end=\"248.09\">it's</span> <span data-cue-start=\"248.09\" data-cue-end=\"248.41\">useful</span> <span data-cue-start=\"248.41\" data-cue-end=\"248.65\">to</span> <span data-cue-start=\"248.65\" data-cue-end=\"248.81\">make</span> <span data-cue-start=\"248.81\" data-cue-end=\"249.05\">some</span> <span data-cue-start=\"249.05\" data-cue-end=\"249.27\">kind</span> <span data-cue-start=\"249.27\" data-cue-end=\"249.47\">of</span> <span data-cue-start=\"249.47\" data-cue-end=\"249.79\">visual</span> <span data-cue-start=\"249.79\" data-cue-end=\"250.25\">record</span> <span data-cue-start=\"250.25\" data-cue-end=\"250.49\">of</span> <span data-cue-start=\"250.49\" data-cue-end=\"250.69\">what</span> <span data-cue-start=\"250.69\" data-cue-end=\"250.91\">they</span> <span data-cue-start=\"250.91\" data-cue-end=\"251.29\">see</span> <span data-cue-start=\"251.29\" data-cue-end=\"251.73\">that</span> <span data-cue-start=\"251.73\" data-cue-end=\"251.91\">they</span> <span data-cue-start=\"251.91\" data-cue-end=\"252.07\">can</span> <span data-cue-start=\"252.07\" data-cue-end=\"252.33\">add</span> <span data-cue-start=\"252.33\" data-cue-end=\"252.47\">to</span> <span data-cue-start=\"252.47\" data-cue-end=\"252.63\">their</span> <span data-cue-start=\"252.63\" data-cue-end=\"253.07\">reports.</span> <span data-cue-start=\"254.23\" data-cue-end=\"254.49\">And</span> <span data-cue-start=\"254.49\" data-cue-end=\"254.95\">finally,</span> <span data-cue-start=\"255.39\" data-cue-end=\"255.69\">they</span> <span data-cue-start=\"255.69\" data-cue-end=\"255.85\">should</span> <span data-cue-start=\"255.85\" data-cue-end=\"256.15\">not</span> <span data-cue-start=\"256.15\" data-cue-end=\"256.37\">bring</span> <span data-cue-start=\"256.37\" data-cue-end=\"256.69\">anything</span> <span data-cue-start=\"256.69\" data-cue-end=\"257.01\">to</span> <span data-cue-start=\"257.01\" data-cue-end=\"257.35\">eat</span> <span data-cue-start=\"257.35\" data-cue-end=\"257.83\">into</span> <span data-cue-start=\"257.83\" data-cue-end=\"257.99\">the</span> <span data-cue-start=\"257.99\" data-cue-end=\"258.45\">museum</span> <span data-cue-start=\"258.45\" data-cue-end=\"258.99\">or</span> <span data-cue-start=\"258.99\" data-cue-end=\"259.37\">drinks</span> <span data-cue-start=\"259.37\" data-cue-end=\"259.59\">of</span> <span data-cue-start=\"259.59\" data-cue-end=\"259.77\">any</span> <span data-cue-start=\"259.77\" data-cue-end=\"260.11\">kind.</span></span></p>\n<p><small>[04:21]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"261.54\" data-cue-end=\"262.02\">There</span> <span data-cue-start=\"262.02\" data-cue-end=\"262.18\">are</span> <span data-cue-start=\"262.18\" data-cue-end=\"262.54\">also</span> <span data-cue-start=\"262.54\" data-cue-end=\"262.74\">a</span> <span data-cue-start=\"262.74\" data-cue-end=\"262.94\">few</span> <span data-cue-start=\"262.94\" data-cue-end=\"263.22\">things</span> <span data-cue-start=\"263.22\" data-cue-end=\"263.42\">that</span> <span data-cue-start=\"263.42\" data-cue-end=\"263.66\">students</span> <span data-cue-start=\"263.66\" data-cue-end=\"264.02\">can</span> <span data-cue-start=\"264.02\" data-cue-end=\"264.28\">do</span> <span data-cue-start=\"264.28\" data-cue-end=\"264.70\">after</span> <span data-cue-start=\"264.70\" data-cue-end=\"264.90\">the</span> <span data-cue-start=\"264.90\" data-cue-end=\"265.24\">tour.</span> <span data-cue-start=\"266.32\" data-cue-end=\"266.46\">In</span> <span data-cue-start=\"266.46\" data-cue-end=\"266.62\">the</span> <span data-cue-start=\"266.62\" data-cue-end=\"267.38\">Theorette,</span> <span data-cue-start=\"267.46\" data-cue-end=\"267.62\">on</span> <span data-cue-start=\"267.62\" data-cue-end=\"267.78\">the</span> <span data-cue-start=\"267.78\" data-cue-end=\"268.02\">ground</span> <span data-cue-start=\"268.02\" data-cue-end=\"268.42\">floor,</span> <span data-cue-start=\"269.08\" data-cue-end=\"269.20\">there</span> <span data-cue-start=\"269.20\" data-cue-end=\"269.34\">are</span> <span data-cue-start=\"269.34\" data-cue-end=\"269.86\">continuous</span> <span data-cue-start=\"269.86\" data-cue-end=\"270.42\">screenings</span> <span data-cue-start=\"270.42\" data-cue-end=\"270.76\">of</span> <span data-cue-start=\"270.76\" data-cue-end=\"271.14\">short</span> <span data-cue-start=\"271.14\" data-cue-end=\"271.90\">documentaries</span> <span data-cue-start=\"271.90\" data-cue-end=\"272.28\">about</span> <span data-cue-start=\"272.28\" data-cue-end=\"272.88\">dinosaurs</span> <span data-cue-start=\"272.88\" data-cue-end=\"273.22\">which</span> <span data-cue-start=\"273.22\" data-cue-end=\"273.44\">they</span> <span data-cue-start=\"273.44\" data-cue-end=\"273.60\">can</span> <span data-cue-start=\"273.60\" data-cue-end=\"273.80\">see</span> <span data-cue-start=\"273.80\" data-cue-end=\"273.94\">at</span> <span data-cue-start=\"273.94\" data-cue-end=\"274.20\">any</span> <span data-cue-start=\"274.20\" data-cue-end=\"274.62\">time.</span> <span data-cue-start=\"275.52\" data-cue-end=\"275.70\">We</span> <span data-cue-start=\"275.70\" data-cue-end=\"275.92\">used</span> <span data-cue-start=\"275.92\" data-cue-end=\"276.10\">to</span> <span data-cue-start=\"276.10\" data-cue-end=\"276.28\">have</span> <span data-cue-start=\"276.28\" data-cue-end=\"276.40\">an</span> <span data-cue-start=\"276.40\" data-cue-end=\"276.88\">activity</span> <span data-cue-start=\"276.88\" data-cue-end=\"277.22\">room</span> <span data-cue-start=\"277.22\" data-cue-end=\"277.40\">with</span> <span data-cue-start=\"277.40\" data-cue-end=\"277.68\">more</span> <span data-cue-start=\"277.68\" data-cue-end=\"278.28\">interactive</span> <span data-cue-start=\"278.28\" data-cue-end=\"278.70\">things</span> <span data-cue-start=\"278.70\" data-cue-end=\"278.98\">like</span> <span data-cue-start=\"278.98\" data-cue-end=\"279.42\">making</span> <span data-cue-start=\"279.42\" data-cue-end=\"279.72\">models</span> <span data-cue-start=\"279.72\" data-cue-end=\"280.00\">of</span> <span data-cue-start=\"280.00\" data-cue-end=\"280.56\">dinosaurs</span> <span data-cue-start=\"280.56\" data-cue-end=\"281.34\">and</span> <span data-cue-start=\"281.34\" data-cue-end=\"281.90\">drawing</span> <span data-cue-start=\"281.90\" data-cue-end=\"282.18\">and</span> <span data-cue-start=\"282.18\" data-cue-end=\"282.54\">painting</span> <span data-cue-start=\"282.54\" data-cue-end=\"283.06\">pictures,</span> <span data-cue-start=\"283.48\" data-cue-end=\"283.70\">even</span> <span data-cue-start=\"283.70\" data-cue-end=\"284.08\">hunting</span> <span data-cue-start=\"284.08\" data-cue-end=\"284.34\">for</span> <span data-cue-start=\"284.34\" data-cue-end=\"284.74\">dinosaur</span> <span data-cue-start=\"284.74\" data-cue-end=\"285.18\">eggs.</span></span></p>\n<p><small>[04:45]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"285.71\" data-cue-end=\"286.03\">but</span> <span data-cue-start=\"286.03\" data-cue-end=\"286.89\">unfortunately</span> <span data-cue-start=\"286.89\" data-cue-end=\"287.31\">the</span> <span data-cue-start=\"287.31\" data-cue-end=\"287.47\">room</span> <span data-cue-start=\"287.47\" data-cue-end=\"287.69\">was</span> <span data-cue-start=\"287.69\" data-cue-end=\"288.11\">damaged</span> <span data-cue-start=\"288.11\" data-cue-end=\"288.39\">in</span> <span data-cue-start=\"288.39\" data-cue-end=\"288.51\">a</span> <span data-cue-start=\"288.51\" data-cue-end=\"288.73\">bad</span> <span data-cue-start=\"288.73\" data-cue-end=\"289.21\">storm</span> <span data-cue-start=\"289.21\" data-cue-end=\"289.65\">recently</span> <span data-cue-start=\"289.65\" data-cue-end=\"290.01\">when</span> <span data-cue-start=\"290.01\" data-cue-end=\"290.39\">water</span> <span data-cue-start=\"290.39\" data-cue-end=\"290.73\">came</span> <span data-cue-start=\"290.73\" data-cue-end=\"290.91\">in</span> <span data-cue-start=\"290.91\" data-cue-end=\"291.01\">the</span> <span data-cue-start=\"291.01\" data-cue-end=\"291.33\">roof,</span> <span data-cue-start=\"291.61\" data-cue-end=\"291.95\">so</span> <span data-cue-start=\"291.95\" data-cue-end=\"292.49\">that's</span> <span data-cue-start=\"292.49\" data-cue-end=\"292.77\">closed</span> <span data-cue-start=\"292.77\" data-cue-end=\"292.99\">at</span> <span data-cue-start=\"292.99\" data-cue-end=\"293.09\">the</span> <span data-cue-start=\"293.09\" data-cue-end=\"293.39\">moment.</span> <span data-cue-start=\"294.11\" data-cue-end=\"294.35\">But</span> <span data-cue-start=\"294.35\" data-cue-end=\"294.53\">we</span> <span data-cue-start=\"294.53\" data-cue-end=\"294.75\">do</span> <span data-cue-start=\"294.75\" data-cue-end=\"295.03\">have</span> <span data-cue-start=\"295.03\" data-cue-end=\"295.17\">an</span> <span data-cue-start=\"295.17\" data-cue-end=\"295.55\">IT</span> <span data-cue-start=\"295.55\" data-cue-end=\"295.93\">centre</span> <span data-cue-start=\"295.93\" data-cue-end=\"296.63\">where</span> <span data-cue-start=\"296.63\" data-cue-end=\"297.03\">students</span> <span data-cue-start=\"297.03\" data-cue-end=\"297.33\">have</span> <span data-cue-start=\"297.33\" data-cue-end=\"297.71\">access</span> <span data-cue-start=\"297.71\" data-cue-end=\"297.99\">to</span> CD-ROMs <span data-cue-start=\"299.01\" data-cue-end=\"299.41\">with</span> <span data-cue-start=\"299.41\" data-cue-end=\"299.55\">a</span> <span data-cue-start=\"299.55\" data-cue-end=\"299.79\">range</span> <span data-cue-start=\"299.79\" data-cue-end=\"299.99\">of</span> <span data-cue-start=\"299.99\" data-cue-end=\"300.37\">dinosaur</span> <span data-cue-start=\"300.37\" data-cue-end=\"300.83\">games.</span> <span data-cue-start=\"301.80\" data-cue-end=\"302.02\">These</span> <span data-cue-start=\"302.02\" data-cue-end=\"302.34\">games</span> <span data-cue-start=\"302.34\" data-cue-end=\"302.68\">are</span> <span data-cue-start=\"302.68\" data-cue-end=\"302.82\">a</span> <span data-cue-start=\"302.82\" data-cue-end=\"303.00\">lot</span> <span data-cue-start=\"303.00\" data-cue-end=\"303.22\">of</span> <span data-cue-start=\"303.22\" data-cue-end=\"303.52\">fun,</span> <span data-cue-start=\"303.84\" data-cue-end=\"304.22\">but</span> <span data-cue-start=\"304.22\" data-cue-end=\"304.36\">they</span> <span data-cue-start=\"304.36\" data-cue-end=\"304.64\">also</span> <span data-cue-start=\"304.64\" data-cue-end=\"305.00\">teach</span> <span data-cue-start=\"305.00\" data-cue-end=\"305.26\">the</span> <span data-cue-start=\"305.26\" data-cue-end=\"305.58\">students</span> <span data-cue-start=\"305.58\" data-cue-end=\"305.90\">about</span> <span data-cue-start=\"305.90\" data-cue-end=\"306.10\">the</span> <span data-cue-start=\"306.10\" data-cue-end=\"306.36\">lives</span> <span data-cue-start=\"306.36\" data-cue-end=\"306.66\">of</span> <span data-cue-start=\"306.66\" data-cue-end=\"307.18\">dinosaurs,</span> <span data-cue-start=\"307.46\" data-cue-end=\"307.76\">how</span> <span data-cue-start=\"307.76\" data-cue-end=\"307.92\">they</span> <span data-cue-start=\"307.92\" data-cue-end=\"308.26\">found</span> <span data-cue-start=\"308.26\" data-cue-end=\"308.84\">food,</span> <span data-cue-start=\"309.26\" data-cue-end=\"309.76\">protected</span> <span data-cue-start=\"309.76\" data-cue-end=\"309.96\">their</span> <span data-cue-start=\"309.96\" data-cue-end=\"310.42\">habitat,</span> <span data-cue-start=\"310.90\" data-cue-end=\"311.30\">survived</span> <span data-cue-start=\"311.30\" data-cue-end=\"311.82\">threats,</span> <span data-cue-start=\"312.16\" data-cue-end=\"312.38\">that</span> <span data-cue-start=\"312.38\" data-cue-end=\"312.58\">kind</span> <span data-cue-start=\"312.58\" data-cue-end=\"312.70\">of</span> <span data-cue-start=\"312.70\" data-cue-end=\"312.90\">thing.</span></span></p>\n<p><small>[05:14]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"314.00\" data-cue-end=\"314.44\">And,</span> <span data-cue-start=\"314.60\" data-cue-end=\"314.78\">um,</span> <span data-cue-start=\"315.16\" data-cue-end=\"315.28\">I</span> <span data-cue-start=\"315.28\" data-cue-end=\"315.44\">think</span> <span data-cue-start=\"315.44\" data-cue-end=\"315.74\">that's</span> <span data-cue-start=\"315.74\" data-cue-end=\"315.86\">all</span> <span data-cue-start=\"315.86\" data-cue-end=\"316.04\">I</span> <span data-cue-start=\"316.04\" data-cue-end=\"316.18\">have</span> <span data-cue-start=\"316.18\" data-cue-end=\"316.34\">to</span> <span data-cue-start=\"316.34\" data-cue-end=\"316.54\">tell</span> <span data-cue-start=\"316.54\" data-cue-end=\"316.80\">you.</span> <span data-cue-start=\"317.60\" data-cue-end=\"317.66\">Please</span> <span data-cue-start=\"317.66\" data-cue-end=\"317.98\">feel</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"317.98\" data-cue-end=\"318.28\">free</span> <span data-cue-start=\"318.28\" data-cue-end=\"318.50\">to</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"318.50\" data-cue-end=\"318.74\">ask</span> <span data-cue-start=\"318.74\" data-cue-end=\"319.04\">any</span> <span data-cue-start=\"319.04\" data-cue-end=\"319.50\">questions</span> <span data-cue-start=\"319.50\" data-cue-end=\"319.88\">if</span> <span data-cue-start=\"319.88\" data-cue-end=\"319.98\">you</span> <span data-cue-start=\"319.98\" data-cue-end=\"320.12\">would</span> <span data-cue-start=\"320.12\" data-cue-end=\"320.30\">like</span> <span data-cue-start=\"320.30\" data-cue-end=\"320.44\">to</span> <span data-cue-start=\"320.44\" data-cue-end=\"320.66\">know</span> <span data-cue-start=\"320.66\" data-cue-end=\"321.08\">anything</span> <span data-cue-start=\"321.08\" data-cue-end=\"321.76\">else...</span></span></p>",
+  "originalPassageSha256": "be60884ca8aadf849ffe16e2f3b9a80402cf1108c6dc397b75c091adcea0b66c",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "e66ad16cc33164c0057b31072c045632a9a60e2267d792a8734275b9e8eb32c4",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 700,
+    "partWindow": {
+      "start": 0,
+      "end": 361.55
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 44 bounded acoustic windows with recording-specific controls. Uncertain source words remain untimed. No human auditory or exhaustive verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 0,
+        "end": 331.16,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-33-part-2.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "e66ad16cc33164c0057b31072c045632a9a60e2267d792a8734275b9e8eb32c4",
+    "matchedWords": 695,
+    "totalWords": 700
+  },
+  "originalTokenCount": 700,
+  "publishedTurnCount": 14,
+  "wordClockCount": 714,
+  "wordClocksSha256": "70fe261079c89e52506c51cf970d199195f47cce0d3710d089d62f4990de48d3",
+  "timedWordCount": 717,
+  "totalSpokenWordCount": 717,
+  "untimedSourceWords": [],
+  "removedSourceIndices": [],
+  "textChanges": [],
+  "timingRepairs": {
+    "5": {
+      "start": 7.06,
+      "end": 8.14,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "Section 2."
+    },
+    "35": {
+      "start": 20.57,
+      "end": 21.13,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "at questions"
+    },
+    "115": {
+      "start": 78,
+      "end": 79.02,
+      "cacheWords": 2
+    },
+    "360": {
+      "start": 166.94,
+      "end": 167.5,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "at questions"
+    },
+    "636": {
+      "start": 297.99,
+      "end": 299.01,
+      "cacheWords": 2
+    }
+  },
+  "restoredSegments": [
+    {
+      "speaker": "Narrator",
+      "words": [
+        {
+          "text": "That",
+          "start": 325.16,
+          "end": 325.64,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "is",
+          "start": 325.64,
+          "end": 325.88,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "the",
+          "start": 325.88,
+          "end": 326.06,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "end",
+          "start": 326.06,
+          "end": 326.34,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "of",
+          "start": 326.34,
+          "end": 326.58,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "section",
+          "start": 326.58,
+          "end": 326.78,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "two.",
+          "start": 326.78,
+          "end": 327.3,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "You",
+          "start": 328.3,
+          "end": 328.78,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "now",
+          "start": 328.78,
+          "end": 329.02,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "have",
+          "start": 329.02,
+          "end": 329.4,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "half",
+          "start": 329.4,
+          "end": 329.64,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "a",
+          "start": 329.64,
+          "end": 329.86,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "minute",
+          "start": 329.86,
+          "end": 330.1,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "to",
+          "start": 330.1,
+          "end": 330.36,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "check",
+          "start": 330.36,
+          "end": 330.54,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "your",
+          "start": 330.54,
+          "end": 330.8,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        },
+        {
+          "text": "answers.",
+          "start": 330.8,
+          "end": 331.16,
+          "sourceIndex": null,
+          "basis": "contextual-closing"
+        }
+      ]
+    }
+  ],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          7.06,
+          13.98
+        ],
+        [
+          163.46,
+          168.82
+        ],
+        [
+          325.16,
+          331.16
+        ]
+      ],
+      "Education officer": [
+        [
+          55.54,
+          60.82
+        ],
+        [
+          204.59,
+          211.49
+        ],
+        [
+          314,
+          320.66
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          7.06,
+          13.98
+        ],
+        "scores": {
+          "Narrator": 0.7318,
+          "Education officer": 0.423
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          163.46,
+          168.82
+        ],
+        "scores": {
+          "Narrator": 0.7711,
+          "Education officer": 0.4079
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          325.16,
+          331.16
+        ],
+        "scores": {
+          "Narrator": 0.8105,
+          "Education officer": 0.4416
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Education officer",
+        "window": [
+          55.54,
+          60.82
+        ],
+        "scores": {
+          "Narrator": 0.4232,
+          "Education officer": 0.8091
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "label": "Education officer",
+        "window": [
+          204.59,
+          211.49
+        ],
+        "scores": {
+          "Narrator": 0.4497,
+          "Education officer": 0.8527
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "label": "Education officer",
+        "window": [
+          314,
+          320.66
+        ],
+        "scores": {
+          "Narrator": 0.4424,
+          "Education officer": 0.8591
+        },
+        "chosen": "Education officer"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 0,
+        "end": 2.02,
+        "voiceWindow": [
+          0,
+          2.02
+        ],
+        "scores": {
+          "Narrator": 0.736,
+          "Education officer": 0.3039
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 5,
+        "speaker": "Narrator",
+        "start": 7.06,
+        "end": 13.98,
+        "voiceWindow": [
+          7.06,
+          13.98
+        ],
+        "scores": {
+          "Narrator": 0.8802,
+          "Education officer": 0.423
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 19,
+        "speaker": "Narrator",
+        "start": 13.98,
+        "end": 20.57,
+        "voiceWindow": [
+          13.98,
+          20.57
+        ],
+        "scores": {
+          "Narrator": 0.8466,
+          "Education officer": 0.4676
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 35,
+        "speaker": "Narrator",
+        "start": 20.57,
+        "end": 22.35,
+        "voiceWindow": [
+          20.57,
+          22.35
+        ],
+        "scores": {
+          "Narrator": 0.6613,
+          "Education officer": 0.4268
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 40,
+        "speaker": "Narrator",
+        "start": 47.84,
+        "end": 51.82,
+        "voiceWindow": [
+          47.84,
+          51.82
+        ],
+        "scores": {
+          "Narrator": 0.7725,
+          "Education officer": 0.3913
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 49,
+        "speaker": "Education officer",
+        "start": 55.54,
+        "end": 60.82,
+        "voiceWindow": [
+          55.54,
+          60.82
+        ],
+        "scores": {
+          "Narrator": 0.4232,
+          "Education officer": 0.9148
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 66,
+        "speaker": "Education officer",
+        "start": 61.22,
+        "end": 68,
+        "voiceWindow": [
+          61.22,
+          68
+        ],
+        "scores": {
+          "Narrator": 0.4902,
+          "Education officer": 0.8522
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 91,
+        "speaker": "Education officer",
+        "start": 68,
+        "end": 74.76,
+        "voiceWindow": [
+          68,
+          74.76
+        ],
+        "scores": {
+          "Narrator": 0.5324,
+          "Education officer": 0.8208
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 107,
+        "speaker": "Education officer",
+        "start": 74.76,
+        "end": 81.74,
+        "voiceWindow": [
+          74.76,
+          81.74
+        ],
+        "scores": {
+          "Narrator": 0.4975,
+          "Education officer": 0.8715
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 124,
+        "speaker": "Education officer",
+        "start": 81.74,
+        "end": 88.38,
+        "voiceWindow": [
+          81.74,
+          88.38
+        ],
+        "scores": {
+          "Narrator": 0.4413,
+          "Education officer": 0.8438
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 144,
+        "speaker": "Education officer",
+        "start": 88.38,
+        "end": 89.82,
+        "voiceWindow": [
+          88.38,
+          89.82
+        ],
+        "scores": {
+          "Narrator": 0.4935,
+          "Education officer": 0.7851
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 3,
+        "index": 149,
+        "speaker": "Education officer",
+        "start": 90.54,
+        "end": 97.24,
+        "voiceWindow": [
+          90.54,
+          97.24
+        ],
+        "scores": {
+          "Narrator": 0.4644,
+          "Education officer": 0.8599
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 3,
+        "index": 172,
+        "speaker": "Education officer",
+        "start": 97.24,
+        "end": 104.02,
+        "voiceWindow": [
+          97.24,
+          104.02
+        ],
+        "scores": {
+          "Narrator": 0.3725,
+          "Education officer": 0.8594
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 3,
+        "index": 194,
+        "speaker": "Education officer",
+        "start": 104.96,
+        "end": 111.88,
+        "voiceWindow": [
+          104.96,
+          111.88
+        ],
+        "scores": {
+          "Narrator": 0.3825,
+          "Education officer": 0.8764
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 3,
+        "index": 216,
+        "speaker": "Education officer",
+        "start": 111.88,
+        "end": 117.16,
+        "voiceWindow": [
+          111.88,
+          117.16
+        ],
+        "scores": {
+          "Narrator": 0.5548,
+          "Education officer": 0.8145
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 4,
+        "index": 228,
+        "speaker": "Education officer",
+        "start": 117.58,
+        "end": 124.3,
+        "voiceWindow": [
+          117.58,
+          124.3
+        ],
+        "scores": {
+          "Narrator": 0.4984,
+          "Education officer": 0.8325
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 4,
+        "index": 248,
+        "speaker": "Education officer",
+        "start": 124.3,
+        "end": 130.82,
+        "voiceWindow": [
+          124.3,
+          130.82
+        ],
+        "scores": {
+          "Narrator": 0.4143,
+          "Education officer": 0.8401
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 4,
+        "index": 265,
+        "speaker": "Education officer",
+        "start": 130.82,
+        "end": 137.75,
+        "voiceWindow": [
+          130.82,
+          137.75
+        ],
+        "scores": {
+          "Narrator": 0.4171,
+          "Education officer": 0.7956
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 4,
+        "index": 282,
+        "speaker": "Education officer",
+        "start": 137.75,
+        "end": 144.62,
+        "voiceWindow": [
+          137.75,
+          144.62
+        ],
+        "scores": {
+          "Narrator": 0.4656,
+          "Education officer": 0.7837
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 5,
+        "index": 301,
+        "speaker": "Education officer",
+        "start": 145.44,
+        "end": 151.66,
+        "voiceWindow": [
+          145.44,
+          151.66
+        ],
+        "scores": {
+          "Narrator": 0.4129,
+          "Education officer": 0.8584
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 5,
+        "index": 321,
+        "speaker": "Education officer",
+        "start": 152.86,
+        "end": 159.6,
+        "voiceWindow": [
+          152.86,
+          159.6
+        ],
+        "scores": {
+          "Narrator": 0.4032,
+          "Education officer": 0.8469
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 6,
+        "index": 346,
+        "speaker": "Narrator",
+        "start": 163.46,
+        "end": 168.82,
+        "voiceWindow": [
+          163.46,
+          168.82
+        ],
+        "scores": {
+          "Narrator": 0.8996,
+          "Education officer": 0.4079
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 6,
+        "index": 365,
+        "speaker": "Narrator",
+        "start": 194.21,
+        "end": 197.89,
+        "voiceWindow": [
+          194.21,
+          197.89
+        ],
+        "scores": {
+          "Narrator": 0.778,
+          "Education officer": 0.3338
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 7,
+        "index": 373,
+        "speaker": "Education officer",
+        "start": 201.74,
+        "end": 204.12,
+        "voiceWindow": [
+          201.74,
+          204.12
+        ],
+        "scores": {
+          "Narrator": 0.434,
+          "Education officer": 0.7014
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 8,
+        "index": 381,
+        "speaker": "Education officer",
+        "start": 204.59,
+        "end": 211.49,
+        "voiceWindow": [
+          204.59,
+          211.49
+        ],
+        "scores": {
+          "Narrator": 0.4497,
+          "Education officer": 0.9355
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 8,
+        "index": 403,
+        "speaker": "Education officer",
+        "start": 211.49,
+        "end": 218.39,
+        "voiceWindow": [
+          211.49,
+          218.39
+        ],
+        "scores": {
+          "Narrator": 0.4117,
+          "Education officer": 0.8467
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 8,
+        "index": 423,
+        "speaker": "Education officer",
+        "start": 218.39,
+        "end": 225.13,
+        "voiceWindow": [
+          218.39,
+          225.13
+        ],
+        "scores": {
+          "Narrator": 0.4302,
+          "Education officer": 0.8623
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 8,
+        "index": 442,
+        "speaker": "Education officer",
+        "start": 225.13,
+        "end": 231.32,
+        "voiceWindow": [
+          225.13,
+          231.32
+        ],
+        "scores": {
+          "Narrator": 0.5302,
+          "Education officer": 0.8452
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 9,
+        "index": 457,
+        "speaker": "Education officer",
+        "start": 231.97,
+        "end": 238.88,
+        "voiceWindow": [
+          231.97,
+          238.88
+        ],
+        "scores": {
+          "Narrator": 0.4655,
+          "Education officer": 0.811
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 9,
+        "index": 479,
+        "speaker": "Education officer",
+        "start": 239,
+        "end": 244.84,
+        "voiceWindow": [
+          239,
+          244.84
+        ],
+        "scores": {
+          "Narrator": 0.5753,
+          "Education officer": 0.8483
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 9,
+        "index": 496,
+        "speaker": "Education officer",
+        "start": 245.85,
+        "end": 252.63,
+        "voiceWindow": [
+          245.85,
+          252.63
+        ],
+        "scores": {
+          "Narrator": 0.4143,
+          "Education officer": 0.8335
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 9,
+        "index": 521,
+        "speaker": "Education officer",
+        "start": 252.63,
+        "end": 259.59,
+        "voiceWindow": [
+          252.63,
+          259.59
+        ],
+        "scores": {
+          "Narrator": 0.5009,
+          "Education officer": 0.7479
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 9,
+        "index": 537,
+        "speaker": "Education officer",
+        "start": 259.59,
+        "end": 260.11,
+        "voiceWindow": [
+          259.59,
+          260.11
+        ],
+        "scores": {
+          "Narrator": 0.3222,
+          "Education officer": 0.4812
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 10,
+        "index": 539,
+        "speaker": "Education officer",
+        "start": 261.54,
+        "end": 268.42,
+        "voiceWindow": [
+          261.54,
+          268.42
+        ],
+        "scores": {
+          "Narrator": 0.4421,
+          "Education officer": 0.8239
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 10,
+        "index": 559,
+        "speaker": "Education officer",
+        "start": 269.08,
+        "end": 275.92,
+        "voiceWindow": [
+          269.08,
+          275.92
+        ],
+        "scores": {
+          "Narrator": 0.536,
+          "Education officer": 0.8429
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 10,
+        "index": 577,
+        "speaker": "Education officer",
+        "start": 275.92,
+        "end": 282.54,
+        "voiceWindow": [
+          275.92,
+          282.54
+        ],
+        "scores": {
+          "Narrator": 0.4106,
+          "Education officer": 0.8418
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 10,
+        "index": 595,
+        "speaker": "Education officer",
+        "start": 282.54,
+        "end": 285.18,
+        "voiceWindow": [
+          282.54,
+          285.18
+        ],
+        "scores": {
+          "Narrator": 0.3865,
+          "Education officer": 0.7834
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 11,
+        "index": 601,
+        "speaker": "Education officer",
+        "start": 285.71,
+        "end": 292.49,
+        "voiceWindow": [
+          285.71,
+          292.49
+        ],
+        "scores": {
+          "Narrator": 0.396,
+          "Education officer": 0.8206
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 11,
+        "index": 620,
+        "speaker": "Education officer",
+        "start": 292.49,
+        "end": 299.41,
+        "voiceWindow": [
+          292.49,
+          299.41
+        ],
+        "scores": {
+          "Narrator": 0.4676,
+          "Education officer": 0.847
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 11,
+        "index": 638,
+        "speaker": "Education officer",
+        "start": 299.41,
+        "end": 306.36,
+        "voiceWindow": [
+          299.41,
+          306.36
+        ],
+        "scores": {
+          "Narrator": 0.4457,
+          "Education officer": 0.8088
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 11,
+        "index": 659,
+        "speaker": "Education officer",
+        "start": 306.36,
+        "end": 312.9,
+        "voiceWindow": [
+          306.36,
+          312.9
+        ],
+        "scores": {
+          "Narrator": 0.4298,
+          "Education officer": 0.8575
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 12,
+        "index": 674,
+        "speaker": "Education officer",
+        "start": 314,
+        "end": 320.66,
+        "voiceWindow": [
+          314,
+          320.66
+        ],
+        "scores": {
+          "Narrator": 0.4424,
+          "Education officer": 0.9384
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 12,
+        "index": 698,
+        "speaker": "Education officer",
+        "start": 320.66,
+        "end": 321.76,
+        "voiceWindow": [
+          320.66,
+          321.76
+        ],
+        "scores": {
+          "Narrator": 0.2846,
+          "Education officer": 0.4973
+        },
+        "chosen": "Education officer"
+      },
+      {
+        "paragraph": 13,
+        "index": null,
+        "speaker": "Narrator",
+        "start": 325.16,
+        "end": 331.16,
+        "voiceWindow": [
+          325.16,
+          331.16
+        ],
+        "scores": {
+          "Narrator": 0.9183,
+          "Education officer": 0.4416
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "localRecognition": [
+    {
+      "single": 33,
+      "start": 5,
+      "end": 11,
+      "reason": "Section 2 title",
+      "words": [
+        {
+          "text": "Section",
+          "start": 7.06,
+          "end": 7.54
+        },
+        {
+          "text": "2.",
+          "start": 7.54,
+          "end": 8.02
+        },
+        {
+          "text": "You",
+          "start": 9.56,
+          "end": 9.8
+        },
+        {
+          "text": "will",
+          "start": 9.8,
+          "end": 9.96
+        },
+        {
+          "text": "hear",
+          "start": 9.96,
+          "end": 10.16
+        },
+        {
+          "text": "the",
+          "start": 10.16,
+          "end": 10.34
+        },
+        {
+          "text": "education",
+          "start": 10.34,
+          "end": 10.64
+        },
+        {
+          "text": "-",
+          "start": 10.64,
+          "end": 10.66
+        }
+      ]
+    },
+    {
+      "single": 33,
+      "start": 312,
+      "end": 342,
+      "reason": "opening/closing or critical turn",
+      "words": [
+        {
+          "text": "That",
+          "start": 312,
+          "end": 312.32
+        },
+        {
+          "text": "kind",
+          "start": 312.32,
+          "end": 312.54
+        },
+        {
+          "text": "of",
+          "start": 312.54,
+          "end": 312.66
+        },
+        {
+          "text": "thing.",
+          "start": 312.66,
+          "end": 312.86
+        },
+        {
+          "text": "And",
+          "start": 314.26,
+          "end": 314.74
+        },
+        {
+          "text": "I",
+          "start": 314.74,
+          "end": 315.22
+        },
+        {
+          "text": "think",
+          "start": 315.22,
+          "end": 315.4
+        },
+        {
+          "text": "that's",
+          "start": 315.4,
+          "end": 315.7
+        },
+        {
+          "text": "all",
+          "start": 315.7,
+          "end": 315.82
+        },
+        {
+          "text": "I",
+          "start": 315.82,
+          "end": 316
+        },
+        {
+          "text": "have",
+          "start": 316,
+          "end": 316.14
+        },
+        {
+          "text": "to",
+          "start": 316.14,
+          "end": 316.28
+        },
+        {
+          "text": "tell",
+          "start": 316.28,
+          "end": 316.54
+        },
+        {
+          "text": "you.",
+          "start": 316.54,
+          "end": 316.72
+        },
+        {
+          "text": "Please",
+          "start": 317.18,
+          "end": 317.54
+        },
+        {
+          "text": "feel",
+          "start": 317.54,
+          "end": 317.88
+        },
+        {
+          "text": "free",
+          "start": 317.88,
+          "end": 318.24
+        },
+        {
+          "text": "to",
+          "start": 318.24,
+          "end": 318.44
+        },
+        {
+          "text": "ask",
+          "start": 318.44,
+          "end": 318.68
+        },
+        {
+          "text": "any",
+          "start": 318.68,
+          "end": 318.98
+        },
+        {
+          "text": "questions",
+          "start": 318.98,
+          "end": 319.42
+        },
+        {
+          "text": "if",
+          "start": 319.42,
+          "end": 319.82
+        },
+        {
+          "text": "you",
+          "start": 319.82,
+          "end": 319.96
+        },
+        {
+          "text": "would",
+          "start": 319.96,
+          "end": 320.06
+        },
+        {
+          "text": "like",
+          "start": 320.06,
+          "end": 320.24
+        },
+        {
+          "text": "to",
+          "start": 320.24,
+          "end": 320.42
+        },
+        {
+          "text": "know",
+          "start": 320.42,
+          "end": 320.6
+        },
+        {
+          "text": "anything",
+          "start": 320.6,
+          "end": 321.2
+        },
+        {
+          "text": "else",
+          "start": 321.2,
+          "end": 321.42
+        },
+        {
+          "text": "about",
+          "start": 321.42,
+          "end": 321.76
+        },
+        {
+          "text": "it.",
+          "start": 321.76,
+          "end": 321.96
+        },
+        {
+          "text": "That",
+          "start": 325.16,
+          "end": 325.64
+        },
+        {
+          "text": "is",
+          "start": 325.64,
+          "end": 325.88
+        },
+        {
+          "text": "the",
+          "start": 325.88,
+          "end": 326.06
+        },
+        {
+          "text": "end",
+          "start": 326.06,
+          "end": 326.34
+        },
+        {
+          "text": "of",
+          "start": 326.34,
+          "end": 326.58
+        },
+        {
+          "text": "section",
+          "start": 326.58,
+          "end": 326.78
+        },
+        {
+          "text": "two.",
+          "start": 326.78,
+          "end": 327.3
+        },
+        {
+          "text": "You",
+          "start": 328.3,
+          "end": 328.78
+        },
+        {
+          "text": "now",
+          "start": 328.78,
+          "end": 329.02
+        },
+        {
+          "text": "have",
+          "start": 329.02,
+          "end": 329.4
+        },
+        {
+          "text": "half",
+          "start": 329.4,
+          "end": 329.64
+        },
+        {
+          "text": "a",
+          "start": 329.64,
+          "end": 329.86
+        },
+        {
+          "text": "minute",
+          "start": 329.86,
+          "end": 330.1
+        },
+        {
+          "text": "to",
+          "start": 330.1,
+          "end": 330.36
+        },
+        {
+          "text": "check",
+          "start": 330.36,
+          "end": 330.54
+        },
+        {
+          "text": "your",
+          "start": 330.54,
+          "end": 330.8
+        },
+        {
+          "text": "answers.",
+          "start": 330.8,
+          "end": 331.16
+        }
+      ]
+    }
+  ],
+  "speechDetection": [],
+  "extraSpeechDetection": [],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "text": "Now turn to section 2. Section 2. You will hear the education officer of a dinosaur museum giving information to some teachers who are planning a school visit. First, you have some time to look at questions 11 to 15. Now listen carefully and answer questions 11 to 15."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "Hello, and thank you for asking me to your teacher's meeting to talk about the dinosaur museum."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "and to tell you a bit about what you can do with your students there. Well, let me give you some of the basic information first. In regard to opening hours, we're open every day of the week from 9am to 8pm, except on Mondays, when we close at 1.30pm. And in fact the only day in the year when we're closed is on the 25th of December. You can book a guided tour for your school group any time that we're open."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "If you bring a school group to the museum, when you arrive we ask you to remain with your group in the car park. One or more of the tour guides will welcome you there and brief you about what the tour will be about. We do this there because our entrance is quite small and we really haven't got much room for briefing groups in the exhibition area. As far as the amount of time you'll need goes,"
+    },
+    {
+      "speaker": "Education officer",
+      "text": "If you bring a school group you should plan on allowing a minimum of 90 minutes for the visit. This allows 15 minutes to get on and off the coach, 45 minutes for the guided tour and 30 minutes for after tour activities. If you're going to have lunch at the museum you will of course have to allow more time. There are two cafes in the museum with seating for 80 people."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "If you want to eat there, you'll need to reserve some seating as they can get quite crowded at lunchtime. Then outside the museum at the back there are tables and students can bring their own lunch and eat it there in the open air."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the talk, you have some time to look at questions 16 to 20. Now listen and answer questions 16 to 20."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "When the students come into the museum foyer,"
+    },
+    {
+      "speaker": "Education officer",
+      "text": "We ask them to check in their backpacks with their books, lunch boxes etc at the cloak room before they enter the museum proper. I'm afraid in the past we have had a few things gone missing after school visits so this is a strict rule. Also some of the exhibits are fragile and we don't want them to be accidentally knocked. But we do provide school students with handouts with questions and quizzes on them."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "There's so much that students can learn in the museum and it's fun for them to have something to do. Of course, they'll need to bring something to write with for these. We do allow students to take photographs. For students who are doing projects, it's useful to make some kind of visual record of what they see that they can add to their reports. And finally, they should not bring anything to eat into the museum or drinks of any kind."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "There are also a few things that students can do after the tour. In the Theorette, on the ground floor, there are continuous screenings of short documentaries about dinosaurs which they can see at any time. We used to have an activity room with more interactive things like making models of dinosaurs and drawing and painting pictures, even hunting for dinosaur eggs."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "but unfortunately the room was damaged in a bad storm recently when water came in the roof, so that's closed at the moment. But we do have an IT centre where students have access to CD-ROMs with a range of dinosaur games. These games are a lot of fun, but they also teach the students about the lives of dinosaurs, how they found food, protected their habitat, survived threats, that kind of thing."
+    },
+    {
+      "speaker": "Education officer",
+      "text": "And, um, I think that's all I have to tell you. Please feel free to ask any questions if you would like to know anything else..."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "That is the end of section two. You now have half a minute to check your answers."
+    }
+  ],
+  "otherMetadataSha256": "b6d113f4adc231a5fb3c424f1cfa0b27e8c37988145f95d2215f54348d82462a",
+  "questionsSha256": "eaf6d100e42ce50de9bac87cb8be6a42f4b4ff7872eb2110c866fec4aed4e083",
+  "timingNotes": [
+    "Every cue has positive duration and belongs to this section recording timeline; no interpolation across reading pauses.",
+    "Printed speaker labels are untimed UI nodes, allowing evidence citations to cross original transcription segment breaks.",
+    "Uncertain source words remain visible without an invented word clock.",
+    "The missing closing narrator announcement is restored from a contextual crop."
+  ],
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 13,
+    "single": 33,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 139,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 143,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 7,
+    "explanationQuestions": 10,
+    "groupTranslations": true,
+    "pausedSpeakerSeeks": 5,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 11–15",
+      "Questions 16–20"
+    ]
+  }
+}

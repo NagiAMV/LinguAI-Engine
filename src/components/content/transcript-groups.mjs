@@ -7,9 +7,11 @@ export function transcriptQuestionRange(text) {
  const match=value.match(/questions?\s+(\d{1,2})\s*(?:to|and|–|-)\s*(\d{1,2})/);
  return match&&Number(match[1])<=Number(match[2])?[Number(match[1]),Number(match[2])]:null;
 }
-export function prepareTranscriptGroups(root, part) {
+export function prepareTranscriptGroups(root, part, questionNumbers = []) {
  const paragraphs=[...root.querySelectorAll('p')].filter(p=>!p.closest('.transcript-source-note,[data-review-feedback]'));
- const numbers=Object.values(part.fieldLabels||{}).flatMap(value=>(value.match(/\d+/g)||[]).map(Number));
+ // One input can represent several answers, so its label may omit the last
+ // question in a group. Prefer the actual review question numbers.
+ const numbers=(questionNumbers.length?questionNumbers:Object.values(part.fieldLabels||{})).flatMap(value=>(String(value).match(/\d+/g)||[]).map(Number));
  const min=Math.min(...numbers),max=Math.max(...numbers),seen=new Set(),inserted=[];
  paragraphs.forEach((paragraph,index)=>{
   const text=paragraph.textContent;

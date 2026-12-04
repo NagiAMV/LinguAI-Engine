@@ -1,6 +1,7 @@
 "use client";
 import { normalizeAnswer } from "./answer-review.mjs";
 import { evidenceRange } from "./review-evidence.mjs";
+import { reviewRowExplanation } from "./review-row-explanation.mjs";
 import { layoutMapQuestions, arrangeImportedMaps } from "./map-layout.mjs";
 import { prepareReviewTables } from "./review-tables.mjs";
 import TextHighlights from "./TextHighlights";
@@ -62,7 +63,7 @@ function AnnotatedContent({ html, answers, rows, active, highlights, part, area,
       const reasons=ru?{correct:'Ответ совпадает с одним из допустимых вариантов ключа.',partial:'Часть ответов верна; каждый засчитан отдельно.',incorrect:'Ответ не совпадает с допустимыми вариантами ключа.',blank:'Ответ не введён.',pending:'Проверенного ключа нет, поэтому оценка не выставлена.'}:uz?{correct:'Javobingiz kalitdagi qabul qilinadigan javobga mos.',partial:'Javoblarning bir qismi to‘g‘ri; ular alohida hisoblangan.',incorrect:'Javobingiz kalitdagi qabul qilinadigan javoblarga mos emas.',blank:'Javob kiritilmagan.',pending:'Tasdiqlangan javob kaliti yo‘q, shu sababli bu javob baholanmaydi.'}:{correct:'Your answer matches an accepted answer in the key.',partial:'Some answers are correct; each is credited separately.',incorrect:'Your answer does not match the accepted answers in the key.',blank:'No answer was entered.',pending:'No verified answer key is available, so this answer is not graded.'};
       reason.textContent=reasons[row.status];detail.append(reason);
       if(row.names.length>1 || row.numbers.includes('–')) {const group=document.createElement('p');group.textContent=ru?'Каждый правильный ответ даёт один балл. Порядок не важен.':uz?'Har bir to‘g‘ri javob uchun bir ball beriladi. Tartibi muhim emas.':'Each correct answer earns one mark. Order does not matter.';detail.append(group);}
-      const explanation=explanations[row.numbers] || explanations[row.questionNumbers?.[0]];
+      const explanation=reviewRowExplanation(explanations,row,part);
       if(explanation?.part===part){
         const quotes=explanation.quotes?.length?explanation.quotes:explanation.quote?[explanation.quote]:[];
         summary.addEventListener('click',()=>{if(!detail.open)onEvidence(quotes,false);});
@@ -116,10 +117,10 @@ export default function ExamPassageReview({ test, answers, rows, initialRow, onB
     if (test.resource !== 'listening' || !part.audioUrls?.length) return;
     const element = root.current?.querySelector('[data-review-passage] .review-content');
     if (!element) return;
-    const groups=prepareTranscriptGroups(element,part);
+    const groups=prepareTranscriptGroups(element,part,rows.filter(row=>row.part===part.id).flatMap(row=>row.questionNumbers||[]));
     const timestamps=prepareTranscriptTimestamps(element, time => setSeekRequest({ time, partId: part.id }), language);
     return()=>{timestamps();groups();};
-  }, [test.resource, part.id, part.passage, language]);
+  }, [test.resource, part.id, part.passage, language, rows]);
   const partRows = useMemo(() => rows.filter(row => row.part === partId), [rows, partId]);
   const visible = partRows.filter(row => !errorsOnly || ['incorrect','partial','blank'].includes(row.status));
   const activeErrors = splitResultRows(partRows.filter(row => row.name === active)).filter(row => ['incorrect','blank'].includes(row.status));
@@ -144,7 +145,7 @@ export default function ExamPassageReview({ test, answers, rows, initialRow, onB
     if(target?.matches('.worksheet-input'))target=[...root.current.querySelectorAll('.review-diagram-feedback [data-review-feedback]')].find(node=>node.dataset.reviewFeedback===jump)||target;
     if (target) { target.tabIndex = -1; target.scrollIntoView({ block: 'center', inline: 'nearest' }); target.focus({ preventScroll: true }); }
     const row=rows.find(item=>item.name===jump&&item.part===partId);
-    const explanation=row&&(explanations[row.numbers] || explanations[row.questionNumbers?.[0]]);
+    const explanation=reviewRowExplanation(explanations,row,partId);
     globalThis.CSS?.highlights?.delete('review-evidence');
     if(row){
       const detail=[...root.current.querySelectorAll('[data-explanation]')].find(node=>node.dataset.explanation===row.name);

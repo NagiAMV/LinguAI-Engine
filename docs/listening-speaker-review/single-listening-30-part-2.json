@@ -1,0 +1,1379 @@
+{
+  "test": "single-listening-30",
+  "part": 2,
+  "exercise": 10,
+  "audioSha256": "b3dce9106a83466b2c95d65fff3363bec5109a3c83beb48d2ba39f1b4f065129",
+  "scope": {
+    "start": 0,
+    "end": 315.23
+  },
+  "renderedSpeechScope": {
+    "start": 0,
+    "end": 284.86
+  },
+  "sourceScope": "All published Section 2 speech reviewed throughout in bounded acoustic windows with recording-specific leave-one-out controls. Automatic voice switches replaced by semantic speaker turns checked against recording-specific voices. Missing cues recovered from cached recognition, contextual base.en/small.en crops and bounded speech detection; unknown internal boundaries use shared phrase clocks or remain untimed. Unrelated book instructions, recording numbers, editorial warning notes and the next-section announcement are excluded from published speech. Supplied wording is retained except documented corrections and restored missing openings/closings. No human auditory or exhaustive verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:00]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"0.00\" data-cue-end=\"0.58\">Now</span> <span data-cue-start=\"0.58\" data-cue-end=\"0.90\">turn</span> <span data-cue-start=\"0.90\" data-cue-end=\"1.24\">to</span> <span data-cue-start=\"1.24\" data-cue-end=\"1.46\">Section</span> <span data-cue-start=\"1.46\" data-cue-end=\"2.12\">2.</span> Section <span data-cue-start=\"7.81\" data-cue-end=\"8.41\">2.</span> <span data-cue-start=\"9.31\" data-cue-end=\"9.57\">You</span> <span data-cue-start=\"9.57\" data-cue-end=\"9.71\">will</span> <span data-cue-start=\"9.71\" data-cue-end=\"9.93\">hear</span> <span data-cue-start=\"9.93\" data-cue-end=\"10.15\">a</span> <span data-cue-start=\"10.15\" data-cue-end=\"10.61\">recorded</span> <span data-cue-start=\"10.61\" data-cue-end=\"11.29\">message</span> <span data-cue-start=\"11.29\" data-cue-end=\"11.93\">giving</span> <span data-cue-start=\"11.93\" data-cue-end=\"12.51\">tourists</span> <span data-cue-start=\"12.51\" data-cue-end=\"13.01\">travel</span> <span data-cue-start=\"13.01\" data-cue-end=\"13.63\">information</span> <span data-cue-start=\"13.63\" data-cue-end=\"14.19\">in</span> <span data-cue-start=\"14.19\" data-cue-end=\"14.33\">a</span> <span data-cue-start=\"14.33\" data-cue-end=\"14.61\">large</span> <span data-cue-start=\"14.61\" data-cue-end=\"15.07\">city.</span> <span data-cue-start=\"16.67\" data-cue-end=\"16.91\">First,</span> <span data-cue-start=\"17.27\" data-cue-end=\"17.49\">you</span> <span data-cue-start=\"17.49\" data-cue-end=\"17.65\">have</span> <span data-cue-start=\"17.65\" data-cue-end=\"17.87\">some</span> <span data-cue-start=\"17.87\" data-cue-end=\"18.19\">time</span> <span data-cue-start=\"18.19\" data-cue-end=\"18.47\">to</span> <span data-cue-start=\"18.47\" data-cue-end=\"18.63\">look</span> <span data-cue-start=\"18.63\" data-cue-end=\"19.39\">at</span> questions <span data-cue-start=\"19.39\" data-cue-end=\"20.25\">11</span> <span data-cue-start=\"20.25\" data-cue-end=\"20.89\">to</span> <span data-cue-start=\"20.89\" data-cue-end=\"21.43\">18.</span> <span data-cue-start=\"52.04\" data-cue-end=\"52.32\">Now</span> <span data-cue-start=\"52.32\" data-cue-end=\"52.60\">listen</span> <span data-cue-start=\"52.60\" data-cue-end=\"53.12\">carefully</span> <span data-cue-start=\"53.12\" data-cue-end=\"53.80\">and</span> <span data-cue-start=\"53.80\" data-cue-end=\"54.20\">answer</span> <span data-cue-start=\"54.20\" data-cue-end=\"54.82\">questions</span> <span data-cue-start=\"54.82\" data-cue-end=\"55.58\">11</span> <span data-cue-start=\"55.58\" data-cue-end=\"56.14\">to</span> <span data-cue-start=\"56.14\" data-cue-end=\"56.72\">18.</span> <span data-cue-start=\"61.73\" data-cue-end=\"61.93\">Thank</span> <span data-cue-start=\"61.93\" data-cue-end=\"62.11\">you</span> <span data-cue-start=\"62.11\" data-cue-end=\"62.31\">for</span> <span data-cue-start=\"62.31\" data-cue-end=\"62.61\">calling</span> <span data-cue-start=\"62.61\" data-cue-end=\"62.85\">the</span> <span data-cue-start=\"62.85\" data-cue-end=\"63.11\">tourist</span> <span data-cue-start=\"63.11\" data-cue-end=\"63.47\">line.</span> <span data-cue-start=\"64.41\" data-cue-end=\"64.55\">There</span> <span data-cue-start=\"64.55\" data-cue-end=\"64.69\">are</span> <span data-cue-start=\"64.69\" data-cue-end=\"64.95\">many</span> <span data-cue-start=\"64.95\" data-cue-end=\"65.25\">different</span> <span data-cue-start=\"65.25\" data-cue-end=\"65.59\">ways</span> <span data-cue-start=\"65.59\" data-cue-end=\"65.81\">of</span> <span data-cue-start=\"65.81\" data-cue-end=\"65.99\">getting</span> <span data-cue-start=\"65.99\" data-cue-end=\"66.29\">round</span> <span data-cue-start=\"66.29\" data-cue-end=\"66.49\">the</span> <span data-cue-start=\"66.49\" data-cue-end=\"66.75\">city.</span></span></p>\n<p><small>[01:07]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"67.23\" data-cue-end=\"67.53\">And</span> <span data-cue-start=\"67.53\" data-cue-end=\"67.81\">we'd</span> <span data-cue-start=\"67.81\" data-cue-end=\"67.95\">like</span> <span data-cue-start=\"67.95\" data-cue-end=\"68.15\">to</span> <span data-cue-start=\"68.15\" data-cue-end=\"68.45\">suggest</span> <span data-cue-start=\"68.45\" data-cue-end=\"68.87\">some</span> <span data-cue-start=\"68.87\" data-cue-end=\"69.07\">you</span> <span data-cue-start=\"69.07\" data-cue-end=\"69.25\">may</span> <span data-cue-start=\"69.25\" data-cue-end=\"69.41\">not</span> <span data-cue-start=\"69.41\" data-cue-end=\"69.53\">have</span> <span data-cue-start=\"69.53\" data-cue-end=\"69.75\">thought</span> <span data-cue-start=\"69.75\" data-cue-end=\"70.19\">of.</span> <span data-cue-start=\"71.31\" data-cue-end=\"71.47\">How</span> <span data-cue-start=\"71.47\" data-cue-end=\"71.73\">about</span> <span data-cue-start=\"71.73\" data-cue-end=\"71.95\">a</span> <span data-cue-start=\"71.95\" data-cue-end=\"72.15\">city</span> <span data-cue-start=\"72.15\" data-cue-end=\"72.47\">trip</span> <span data-cue-start=\"72.47\" data-cue-end=\"72.77\">by</span> <span data-cue-start=\"72.77\" data-cue-end=\"73.11\">boat?</span> <span data-cue-start=\"74.06\" data-cue-end=\"74.30\">There</span> <span data-cue-start=\"74.30\" data-cue-end=\"74.50\">are</span> <span data-cue-start=\"74.50\" data-cue-end=\"74.80\">four</span> <span data-cue-start=\"74.80\" data-cue-end=\"75.16\">main</span> <span data-cue-start=\"75.16\" data-cue-end=\"75.56\">stopping</span> <span data-cue-start=\"75.56\" data-cue-end=\"76.10\">points.</span> <span data-cue-start=\"76.82\" data-cue-end=\"77.00\">From</span> <span data-cue-start=\"77.00\" data-cue-end=\"77.34\">west</span> <span data-cue-start=\"77.34\" data-cue-end=\"77.66\">to</span> <span data-cue-start=\"77.66\" data-cue-end=\"78.10\">east,</span> stop <span data-cue-start=\"79.12\" data-cue-end=\"79.60\">A,</span> <span data-cue-start=\"80.24\" data-cue-end=\"80.68\">Greenbanks,</span> <span data-cue-start=\"81.76\" data-cue-end=\"81.92\">stop</span> <span data-cue-start=\"81.92\" data-cue-end=\"82.48\">B,</span> <span data-cue-start=\"83.00\" data-cue-end=\"83.24\">City</span> <span data-cue-start=\"83.24\" data-cue-end=\"83.56\">Bridge,</span> <span data-cue-start=\"84.49\" data-cue-end=\"84.81\">stop</span> <span data-cue-start=\"84.81\" data-cue-end=\"85.33\">C,</span> <span data-cue-start=\"86.21\" data-cue-end=\"86.35\">Roman</span> <span data-cue-start=\"86.35\" data-cue-end=\"86.81\">Landing,</span> <span data-cue-start=\"87.55\" data-cue-end=\"87.83\">and</span> <span data-cue-start=\"87.83\" data-cue-end=\"88.17\">stop</span> <span data-cue-start=\"88.17\" data-cue-end=\"88.65\">D,</span> <span data-cue-start=\"89.15\" data-cue-end=\"89.49\">Newtown.</span> <span data-cue-start=\"91.32\" data-cue-end=\"91.52\">You</span> <span data-cue-start=\"91.52\" data-cue-end=\"91.74\">can</span> <span data-cue-start=\"91.74\" data-cue-end=\"92.04\">find</span> <span data-cue-start=\"92.04\" data-cue-end=\"92.28\">the</span> <span data-cue-start=\"92.28\" data-cue-end=\"92.56\">main</span> <span data-cue-start=\"92.56\" data-cue-end=\"92.86\">booking</span> <span data-cue-start=\"92.86\" data-cue-end=\"93.26\">office</span> <span data-cue-start=\"93.26\" data-cue-end=\"93.66\">at</span> <span data-cue-start=\"93.66\" data-cue-end=\"93.98\">stop</span> <span data-cue-start=\"93.98\" data-cue-end=\"94.42\">A.</span> <span data-cue-start=\"95.67\" data-cue-end=\"95.91\">The</span> <span data-cue-start=\"95.91\" data-cue-end=\"96.19\">first</span> <span data-cue-start=\"96.19\" data-cue-end=\"96.57\">boat</span> <span data-cue-start=\"96.57\" data-cue-end=\"96.93\">leaves</span> <span data-cue-start=\"96.93\" data-cue-end=\"97.17\">at</span> <span data-cue-start=\"97.17\" data-cue-end=\"97.83\">8am,</span></span></p>\n<p><small>[01:38]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"98.33\" data-cue-end=\"98.67\">and</span> <span data-cue-start=\"98.67\" data-cue-end=\"98.81\">the</span> <span data-cue-start=\"98.81\" data-cue-end=\"99.07\">last</span> <span data-cue-start=\"99.07\" data-cue-end=\"99.41\">one</span> <span data-cue-start=\"99.41\" data-cue-end=\"99.71\">at</span> 6.30pm. <span data-cue-start=\"102.51\" data-cue-end=\"102.63\">There</span> <span data-cue-start=\"102.63\" data-cue-end=\"102.77\">are</span> <span data-cue-start=\"102.77\" data-cue-end=\"103.15\">also</span> <span data-cue-start=\"103.15\" data-cue-end=\"103.47\">many</span> <span data-cue-start=\"103.47\" data-cue-end=\"104.09\">attractions</span> <span data-cue-start=\"104.09\" data-cue-end=\"104.43\">you</span> <span data-cue-start=\"104.43\" data-cue-end=\"104.61\">can</span> <span data-cue-start=\"104.61\" data-cue-end=\"104.89\">visit</span> <span data-cue-start=\"104.89\" data-cue-end=\"105.21\">along</span> <span data-cue-start=\"105.21\" data-cue-end=\"105.43\">the</span> <span data-cue-start=\"105.43\" data-cue-end=\"105.67\">river.</span> <span data-cue-start=\"106.97\" data-cue-end=\"107.13\">At</span> <span data-cue-start=\"107.13\" data-cue-end=\"107.39\">stop</span> <span data-cue-start=\"107.39\" data-cue-end=\"107.77\">A,</span> <span data-cue-start=\"108.07\" data-cue-end=\"108.29\">if</span> <span data-cue-start=\"108.29\" data-cue-end=\"108.43\">you</span> <span data-cue-start=\"108.43\" data-cue-end=\"108.65\">have</span> <span data-cue-start=\"108.65\" data-cue-end=\"109.03\">time,</span> <span data-cue-start=\"109.73\" data-cue-end=\"109.99\">you</span> <span data-cue-start=\"109.99\" data-cue-end=\"110.21\">can</span> <span data-cue-start=\"110.21\" data-cue-end=\"110.49\">visit</span> <span data-cue-start=\"110.49\" data-cue-end=\"110.75\">the</span> <span data-cue-start=\"110.75\" data-cue-end=\"111.13\">fine</span> <span data-cue-start=\"111.13\" data-cue-end=\"112.37\">16th</span> century <span data-cue-start=\"112.37\" data-cue-end=\"112.73\">palace</span> <span data-cue-start=\"112.73\" data-cue-end=\"113.19\">here,</span> <span data-cue-start=\"113.63\" data-cue-end=\"113.79\">built</span> <span data-cue-start=\"113.79\" data-cue-end=\"114.05\">for</span> <span data-cue-start=\"114.05\" data-cue-end=\"114.19\">the</span> <span data-cue-start=\"114.19\" data-cue-end=\"114.45\">king</span> <span data-cue-start=\"114.45\" data-cue-end=\"115.07\">with</span> <span data-cue-start=\"115.07\" data-cue-end=\"115.25\">its</span> <span data-cue-start=\"115.25\" data-cue-end=\"115.71\">beautiful</span> <span data-cue-start=\"115.71\" data-cue-end=\"116.23\">formal</span> <span data-cue-start=\"116.23\" data-cue-end=\"116.79\">gardens.</span> <span data-cue-start=\"117.63\" data-cue-end=\"117.89\">It's</span> <span data-cue-start=\"117.89\" data-cue-end=\"118.17\">very</span> <span data-cue-start=\"118.17\" data-cue-end=\"118.45\">near</span> <span data-cue-start=\"118.45\" data-cue-end=\"118.63\">the</span> <span data-cue-start=\"118.63\" data-cue-end=\"118.87\">booking</span> <span data-cue-start=\"118.87\" data-cue-end=\"119.23\">office.</span> <span data-cue-start=\"120.44\" data-cue-end=\"120.72\">Now</span> <span data-cue-start=\"120.72\" data-cue-end=\"121.02\">you</span> <span data-cue-start=\"121.02\" data-cue-end=\"121.26\">can</span> <span data-cue-start=\"121.26\" data-cue-end=\"121.72\">enjoy</span> <span data-cue-start=\"121.72\" data-cue-end=\"122.14\">every</span> <span data-cue-start=\"122.14\" data-cue-end=\"122.54\">corner</span> <span data-cue-start=\"122.54\" data-cue-end=\"122.82\">of</span> <span data-cue-start=\"122.82\" data-cue-end=\"122.96\">this</span> <span data-cue-start=\"122.96\" data-cue-end=\"123.48\">superb</span> <span data-cue-start=\"123.48\" data-cue-end=\"124.00\">residence.</span> <span data-cue-start=\"126.03\" data-cue-end=\"126.09\">Stop</span> <span data-cue-start=\"126.09\" data-cue-end=\"126.49\">B.</span> <span data-cue-start=\"127.31\" data-cue-end=\"127.53\">Why</span> <span data-cue-start=\"127.53\" data-cue-end=\"127.79\">don't</span> <span data-cue-start=\"127.79\" data-cue-end=\"127.93\">you</span> <span data-cue-start=\"127.93\" data-cue-end=\"128.25\">visit</span> <span data-cue-start=\"128.25\" data-cue-end=\"128.61\">Tower</span> <span data-cue-start=\"128.61\" data-cue-end=\"129.11\">Restaurant?</span></span></p>\n<p><small>[02:09]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"129.50\" data-cue-end=\"129.76\">with</span> <span data-cue-start=\"129.76\" data-cue-end=\"129.94\">its</span> <span data-cue-start=\"129.94\" data-cue-end=\"130.28\">wide</span> <span data-cue-start=\"130.28\" data-cue-end=\"130.66\">range</span> <span data-cue-start=\"130.66\" data-cue-end=\"130.80\">of</span> <span data-cue-start=\"130.80\" data-cue-end=\"131.48\">refreshments.</span> <span data-cue-start=\"132.65\" data-cue-end=\"132.71\">This</span> <span data-cue-start=\"132.71\" data-cue-end=\"132.83\">is</span> <span data-cue-start=\"132.83\" data-cue-end=\"132.97\">a</span> <span data-cue-start=\"132.97\" data-cue-end=\"133.19\">place</span> <span data-cue-start=\"133.19\" data-cue-end=\"133.55\">where</span> <span data-cue-start=\"133.55\" data-cue-end=\"133.67\">you</span> <span data-cue-start=\"133.67\" data-cue-end=\"133.85\">can</span> <span data-cue-start=\"133.85\" data-cue-end=\"134.13\">sit</span> <span data-cue-start=\"134.13\" data-cue-end=\"134.35\">and</span> <span data-cue-start=\"134.35\" data-cue-end=\"134.75\">enjoy</span> <span data-cue-start=\"134.75\" data-cue-end=\"134.99\">the</span> <span data-cue-start=\"134.99\" data-cue-end=\"135.47\">wonderful</span> <span data-cue-start=\"135.47\" data-cue-end=\"135.95\">views</span> <span data-cue-start=\"135.95\" data-cue-end=\"136.35\">over</span> <span data-cue-start=\"136.35\" data-cue-end=\"136.49\">the</span> <span data-cue-start=\"136.49\" data-cue-end=\"136.77\">old</span> <span data-cue-start=\"136.77\" data-cue-end=\"137.31\">commercial</span> <span data-cue-start=\"137.31\" data-cue-end=\"137.79\">and</span> <span data-cue-start=\"137.79\" data-cue-end=\"138.15\">banking</span> <span data-cue-start=\"138.15\" data-cue-end=\"138.53\">center</span> <span data-cue-start=\"138.53\" data-cue-end=\"138.81\">of</span> <span data-cue-start=\"138.81\" data-cue-end=\"138.95\">the</span> <span data-cue-start=\"138.95\" data-cue-end=\"139.27\">city.</span> <span data-cue-start=\"141.45\" data-cue-end=\"141.51\">Stop</span> <span data-cue-start=\"141.51\" data-cue-end=\"141.87\">C</span> <span data-cue-start=\"141.87\" data-cue-end=\"142.59\">is</span> <span data-cue-start=\"142.59\" data-cue-end=\"142.75\">the</span> <span data-cue-start=\"142.75\" data-cue-end=\"143.07\">area</span> <span data-cue-start=\"143.07\" data-cue-end=\"143.41\">where</span> <span data-cue-start=\"143.41\" data-cue-end=\"143.63\">in</span> <span data-cue-start=\"143.63\" data-cue-end=\"143.79\">the</span> <span data-cue-start=\"143.79\" data-cue-end=\"144.07\">first</span> <span data-cue-start=\"144.07\" data-cue-end=\"144.67\">century</span> <span data-cue-start=\"144.67\" data-cue-end=\"145.19\">AD</span> <span data-cue-start=\"145.19\" data-cue-end=\"146.17\">invading</span> <span data-cue-start=\"146.17\" data-cue-end=\"146.83\">soldiers</span> <span data-cue-start=\"146.83\" data-cue-end=\"147.19\">crossed</span> <span data-cue-start=\"147.19\" data-cue-end=\"147.47\">the</span> <span data-cue-start=\"147.47\" data-cue-end=\"147.71\">river.</span> <span data-cue-start=\"148.53\" data-cue-end=\"148.79\">This</span> <span data-cue-start=\"148.79\" data-cue-end=\"148.99\">was</span> <span data-cue-start=\"148.99\" data-cue-end=\"149.25\">much</span> <span data-cue-start=\"149.25\" data-cue-end=\"149.77\">shallower</span> <span data-cue-start=\"149.77\" data-cue-end=\"149.97\">than</span> <span data-cue-start=\"149.97\" data-cue-end=\"150.11\">it</span> <span data-cue-start=\"150.11\" data-cue-end=\"150.27\">is</span> <span data-cue-start=\"150.27\" data-cue-end=\"150.71\">now.</span> <span data-cue-start=\"151.60\" data-cue-end=\"152.02\">That's</span> <span data-cue-start=\"152.02\" data-cue-end=\"152.24\">why</span> <span data-cue-start=\"152.24\" data-cue-end=\"152.48\">this</span> <span data-cue-start=\"152.48\" data-cue-end=\"152.84\">area</span> <span data-cue-start=\"152.84\" data-cue-end=\"153.12\">is</span> <span data-cue-start=\"153.12\" data-cue-end=\"153.54\">called</span> <span data-cue-start=\"153.54\" data-cue-end=\"153.96\">Roman</span> <span data-cue-start=\"153.96\" data-cue-end=\"154.42\">Landing.</span> <span data-cue-start=\"155.68\" data-cue-end=\"156.00\">There's</span> <span data-cue-start=\"156.00\" data-cue-end=\"156.12\">an</span> <span data-cue-start=\"156.12\" data-cue-end=\"156.66\">interactive</span> <span data-cue-start=\"156.66\" data-cue-end=\"157.20\">museum</span> <span data-cue-start=\"157.20\" data-cue-end=\"157.54\">to</span> <span data-cue-start=\"157.54\" data-cue-end=\"157.74\">visit</span> <span data-cue-start=\"157.74\" data-cue-end=\"158.22\">here</span> <span data-cue-start=\"158.22\" data-cue-end=\"158.88\">with</span> <span data-cue-start=\"158.88\" data-cue-end=\"159.02\">a</span> <span data-cue-start=\"159.02\" data-cue-end=\"159.30\">large</span> <span data-cue-start=\"159.30\" data-cue-end=\"159.70\">shop</span></span></p>\n<p><small>[02:40]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"160.00\" data-cue-end=\"160.36\">which</span> <span data-cue-start=\"160.36\" data-cue-end=\"160.58\">has</span> <span data-cue-start=\"160.58\" data-cue-end=\"160.76\">a</span> <span data-cue-start=\"160.76\" data-cue-end=\"160.94\">good</span> <span data-cue-start=\"160.94\" data-cue-end=\"161.32\">range</span> <span data-cue-start=\"161.32\" data-cue-end=\"161.56\">of</span> <span data-cue-start=\"161.56\" data-cue-end=\"161.84\">local</span> <span data-cue-start=\"161.84\" data-cue-end=\"162.16\">history</span> <span data-cue-start=\"162.16\" data-cue-end=\"162.58\">books.</span> <span data-cue-start=\"164.39\" data-cue-end=\"164.51\">At</span> <span data-cue-start=\"164.51\" data-cue-end=\"164.71\">the</span> <span data-cue-start=\"164.71\" data-cue-end=\"165.17\">furthest</span> <span data-cue-start=\"165.17\" data-cue-end=\"165.33\">point</span> <span data-cue-start=\"165.33\" data-cue-end=\"165.53\">of</span> <span data-cue-start=\"165.53\" data-cue-end=\"165.65\">the</span> <span data-cue-start=\"165.65\" data-cue-end=\"165.89\">trip,</span> <span data-cue-start=\"166.37\" data-cue-end=\"166.43\">Stop</span> <span data-cue-start=\"166.43\" data-cue-end=\"166.81\">D,</span> <span data-cue-start=\"167.21\" data-cue-end=\"167.59\">the</span> <span data-cue-start=\"167.59\" data-cue-end=\"167.81\">most</span> <span data-cue-start=\"167.81\" data-cue-end=\"168.37\">exciting</span> <span data-cue-start=\"168.37\" data-cue-end=\"168.75\">place</span> <span data-cue-start=\"168.75\" data-cue-end=\"168.99\">to</span> <span data-cue-start=\"168.99\" data-cue-end=\"169.23\">visit,</span> <span data-cue-start=\"169.57\" data-cue-end=\"169.83\">is</span> <span data-cue-start=\"169.83\" data-cue-end=\"170.01\">the</span> <span data-cue-start=\"170.01\" data-cue-end=\"170.23\">new</span> <span data-cue-start=\"170.23\" data-cue-end=\"170.85\">entertainment</span> <span data-cue-start=\"170.85\" data-cue-end=\"171.47\">complex</span> <span data-cue-start=\"171.47\" data-cue-end=\"172.13\">with</span> seven-screen <span data-cue-start=\"172.87\" data-cue-end=\"173.39\">cinema,</span> <span data-cue-start=\"173.89\" data-cue-end=\"174.05\">bowling</span> <span data-cue-start=\"174.05\" data-cue-end=\"174.37\">alley,</span> <span data-cue-start=\"174.99\" data-cue-end=\"175.09\">and</span> <span data-cue-start=\"175.09\" data-cue-end=\"175.47\">video</span> <span data-cue-start=\"175.47\" data-cue-end=\"175.85\">games</span> <span data-cue-start=\"175.85\" data-cue-end=\"176.33\">arcade.</span> <span data-cue-start=\"180.09\" data-cue-end=\"180.17\">Before</span> <span data-cue-start=\"180.17\" data-cue-end=\"180.35\">you</span> <span data-cue-start=\"180.35\" data-cue-end=\"180.57\">hear</span> <span data-cue-start=\"180.57\" data-cue-end=\"180.73\">the</span> <span data-cue-start=\"180.73\" data-cue-end=\"180.89\">rest</span> <span data-cue-start=\"180.89\" data-cue-end=\"181.09\">of</span> <span data-cue-start=\"181.09\" data-cue-end=\"181.21\">the</span> <span data-cue-start=\"181.21\" data-cue-end=\"181.69\">message,</span> <span data-cue-start=\"182.17\" data-cue-end=\"182.33\">you</span> <span data-cue-start=\"182.33\" data-cue-end=\"182.55\">have</span> <span data-cue-start=\"182.55\" data-cue-end=\"182.79\">some</span> <span data-cue-start=\"182.79\" data-cue-end=\"183.07\">time</span> <span data-cue-start=\"183.07\" data-cue-end=\"183.35\">to</span> <span data-cue-start=\"183.35\" data-cue-end=\"183.51\">look</span> <span data-cue-start=\"183.51\" data-cue-end=\"184.23\">at</span> questions <span data-cue-start=\"184.23\" data-cue-end=\"185.11\">19</span> <span data-cue-start=\"185.11\" data-cue-end=\"185.87\">and</span> <span data-cue-start=\"185.87\" data-cue-end=\"186.39\">20.</span> <span data-cue-start=\"201.63\" data-cue-end=\"201.89\">Now</span> <span data-cue-start=\"201.89\" data-cue-end=\"202.23\">listen</span> <span data-cue-start=\"202.23\" data-cue-end=\"202.85\">and</span> <span data-cue-start=\"202.85\" data-cue-end=\"203.19\">answer</span> <span data-cue-start=\"203.19\" data-cue-end=\"203.77\">questions</span> <span data-cue-start=\"203.77\" data-cue-end=\"204.49\">19</span> <span data-cue-start=\"204.49\" data-cue-end=\"205.09\">and</span> <span data-cue-start=\"205.09\" data-cue-end=\"205.59\">20.</span></span></p>\n<p><small>[03:29]</small> <em><span data-speaker=\"Speaker 1\">[Unclear — check the recording] <span data-cue-start=\"209.04\" data-cue-end=\"209.58\">Besides</span> <span data-cue-start=\"209.58\" data-cue-end=\"209.90\">the</span> <span data-cue-start=\"209.90\" data-cue-end=\"210.10\">boat</span> <span data-cue-start=\"210.10\" data-cue-end=\"210.56\">tours,</span> <span data-cue-start=\"211.10\" data-cue-end=\"211.34\">there</span> <span data-cue-start=\"211.34\" data-cue-end=\"211.54\">are</span> <span data-cue-start=\"211.54\" data-cue-end=\"211.86\">city</span> <span data-cue-start=\"211.86\" data-cue-end=\"212.28\">buses.</span> <span data-cue-start=\"213.64\" data-cue-end=\"213.84\">Two</span> <span data-cue-start=\"213.84\" data-cue-end=\"214.32\">companies</span> <span data-cue-start=\"214.32\" data-cue-end=\"214.76\">offer</span> <span data-cue-start=\"214.76\" data-cue-end=\"215.18\">special</span> <span data-cue-start=\"215.18\" data-cue-end=\"215.74\">services.</span> <span data-cue-start=\"217.06\" data-cue-end=\"217.28\">The</span> <span data-cue-start=\"217.28\" data-cue-end=\"217.52\">top</span> <span data-cue-start=\"217.52\" data-cue-end=\"217.90\">bus</span> <span data-cue-start=\"217.90\" data-cue-end=\"218.40\">company</span> <span data-cue-start=\"218.40\" data-cue-end=\"219.02\">runs</span> <span data-cue-start=\"219.02\" data-cue-end=\"219.40\">all</span> <span data-cue-start=\"219.40\" data-cue-end=\"219.62\">its</span> <span data-cue-start=\"219.62\" data-cue-end=\"219.94\">tours</span> <span data-cue-start=\"219.94\" data-cue-end=\"220.16\">with</span> <span data-cue-start=\"220.16\" data-cue-end=\"220.32\">a</span> <span data-cue-start=\"220.32\" data-cue-end=\"220.58\">live</span> <span data-cue-start=\"220.58\" data-cue-end=\"221.00\">commentary</span> <span data-cue-start=\"221.00\" data-cue-end=\"221.28\">in</span> <span data-cue-start=\"221.28\" data-cue-end=\"221.62\">English.</span> Tours <span data-cue-start=\"223.34\" data-cue-end=\"223.66\">leave</span> <span data-cue-start=\"223.66\" data-cue-end=\"224.02\">from</span> 8.30 a.m. <span data-cue-start=\"226.00\" data-cue-end=\"226.24\">every</span> <span data-cue-start=\"226.24\" data-cue-end=\"226.70\">20</span> <span data-cue-start=\"226.70\" data-cue-end=\"227.04\">minutes.</span> <span data-cue-start=\"228.47\" data-cue-end=\"228.67\">There</span> <span data-cue-start=\"228.67\" data-cue-end=\"228.83\">are</span> <span data-cue-start=\"228.83\" data-cue-end=\"229.31\">departures</span> <span data-cue-start=\"229.31\" data-cue-end=\"229.79\">from</span> <span data-cue-start=\"229.79\" data-cue-end=\"230.31\">Central</span> <span data-cue-start=\"230.31\" data-cue-end=\"230.85\">Station,</span> <span data-cue-start=\"231.95\" data-cue-end=\"232.01\">Castle</span> <span data-cue-start=\"232.01\" data-cue-end=\"232.43\">Hill</span> <span data-cue-start=\"232.43\" data-cue-end=\"233.35\">and</span> <span data-cue-start=\"233.35\" data-cue-end=\"233.65\">Long</span> <span data-cue-start=\"233.65\" data-cue-end=\"233.97\">Walk.</span> <span data-cue-start=\"235.48\" data-cue-end=\"235.68\">This</span> <span data-cue-start=\"235.68\" data-cue-end=\"235.84\">is</span> <span data-cue-start=\"235.84\" data-cue-end=\"236.08\">a</span> hop-on hop-off <span data-cue-start=\"237.10\" data-cue-end=\"237.58\">service</span> <span data-cue-start=\"237.58\" data-cue-end=\"238.66\">and</span> <span data-cue-start=\"238.66\" data-cue-end=\"239.00\">tickets</span> <span data-cue-start=\"239.00\" data-cue-end=\"239.34\">are</span> <span data-cue-start=\"239.34\" data-cue-end=\"239.66\">valid</span> <span data-cue-start=\"239.66\" data-cue-end=\"239.98\">for</span> <span data-cue-start=\"239.98\" data-cue-end=\"240.52\">24</span> <span data-cue-start=\"240.52\" data-cue-end=\"240.90\">hours.</span></span></em></p>\n<p><small>[04:01]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"241.93\" data-cue-end=\"242.45\">For</span> <span data-cue-start=\"242.45\" data-cue-end=\"242.79\">further</span> <span data-cue-start=\"242.79\" data-cue-end=\"243.35\">details</span> <span data-cue-start=\"243.35\" data-cue-end=\"243.87\">call</span> <span data-cue-start=\"243.87\" data-cue-end=\"244.21\">top</span> <span data-cue-start=\"244.21\" data-cue-end=\"244.59\">bus</span> <span data-cue-start=\"244.59\" data-cue-end=\"245.35\">on</span> <span data-cue-start=\"245.35\" data-cue-end=\"246.97\">0208</span> <span data-cue-start=\"246.97\" data-cue-end=\"248.95\">944</span> <span data-cue-start=\"248.95\" data-cue-end=\"251.15\">7810</span> <span data-cue-start=\"251.15\" data-cue-end=\"252.17\">The</span> <span data-cue-start=\"253.64\" data-cue-end=\"253.88\">number</span> <span data-cue-start=\"253.88\" data-cue-end=\"254.28\">one</span> <span data-cue-start=\"254.28\" data-cue-end=\"255.00\">sightseeing</span> <span data-cue-start=\"255.00\" data-cue-end=\"255.40\">tour</span> <span data-cue-start=\"255.40\" data-cue-end=\"256.02\">is</span> <span data-cue-start=\"256.02\" data-cue-end=\"256.32\">available</span> <span data-cue-start=\"256.32\" data-cue-end=\"256.72\">with</span> <span data-cue-start=\"256.72\" data-cue-end=\"256.82\">a</span> <span data-cue-start=\"256.82\" data-cue-end=\"257.24\">commentary</span> <span data-cue-start=\"257.24\" data-cue-end=\"257.64\">in</span> <span data-cue-start=\"257.64\" data-cue-end=\"257.94\">eight</span> <span data-cue-start=\"257.94\" data-cue-end=\"258.62\">languages</span> <span data-cue-start=\"259.14\" data-cue-end=\"260.34\">Buses</span> <span data-cue-start=\"260.34\" data-cue-end=\"260.78\">depart</span> <span data-cue-start=\"260.78\" data-cue-end=\"261.18\">from</span> <span data-cue-start=\"261.18\" data-cue-end=\"261.64\">Central</span> <span data-cue-start=\"261.64\" data-cue-end=\"262.16\">Station</span> <span data-cue-start=\"262.16\" data-cue-end=\"263.02\">every</span> <span data-cue-start=\"263.02\" data-cue-end=\"263.44\">five</span> <span data-cue-start=\"263.44\" data-cue-end=\"263.66\">to</span> <span data-cue-start=\"263.66\" data-cue-end=\"263.94\">six</span> <span data-cue-start=\"263.94\" data-cue-end=\"264.34\">minutes</span> <span data-cue-start=\"264.34\" data-cue-end=\"265.04\">from</span> <span data-cue-start=\"265.04\" data-cue-end=\"265.40\">about</span> <span data-cue-start=\"265.40\" data-cue-end=\"265.88\">9</span> a.m. <span data-cue-start=\"266.70\" data-cue-end=\"267.24\">With</span> <span data-cue-start=\"267.24\" data-cue-end=\"267.40\">the</span> <span data-cue-start=\"267.40\" data-cue-end=\"267.74\">last</span> <span data-cue-start=\"267.74\" data-cue-end=\"268.12\">bus</span> <span data-cue-start=\"268.12\" data-cue-end=\"268.66\">at</span> <span data-cue-start=\"268.66\" data-cue-end=\"269.06\">around</span> <span data-cue-start=\"269.06\" data-cue-end=\"269.54\">7</span> p.m. <span data-cue-start=\"271.05\" data-cue-end=\"271.67\">There</span> <span data-cue-start=\"271.67\" data-cue-end=\"271.79\">are</span> <span data-cue-start=\"271.79\" data-cue-end=\"272.21\">also</span> <span data-cue-start=\"272.21\" data-cue-end=\"272.53\">number</span> <span data-cue-start=\"272.53\" data-cue-end=\"272.87\">one</span> <span data-cue-start=\"272.87\" data-cue-end=\"273.47\">services</span></span></p>\n<p><small>[04:33]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"273.83\" data-cue-end=\"274.07\">with</span> <span data-cue-start=\"274.07\" data-cue-end=\"274.23\">an</span> <span data-cue-start=\"274.23\" data-cue-end=\"274.53\">English</span> <span data-cue-start=\"274.53\" data-cue-end=\"274.95\">speaking</span> <span data-cue-start=\"274.95\" data-cue-end=\"275.47\">guide.</span> <span data-cue-start=\"279.44\" data-cue-end=\"279.50\">That</span> <span data-cue-start=\"279.50\" data-cue-end=\"279.66\">is</span> <span data-cue-start=\"279.66\" data-cue-end=\"279.82\">the</span> <span data-cue-start=\"279.82\" data-cue-end=\"280.12\">end</span> <span data-cue-start=\"280.12\" data-cue-end=\"280.34\">of</span> <span data-cue-start=\"280.34\" data-cue-end=\"280.58\">section</span> <span data-cue-start=\"280.58\" data-cue-end=\"281.18\">2.</span> <span data-cue-start=\"282.02\" data-cue-end=\"282.28\">You</span> <span data-cue-start=\"282.28\" data-cue-end=\"282.50\">now</span> <span data-cue-start=\"282.50\" data-cue-end=\"282.78\">have</span> <span data-cue-start=\"282.78\" data-cue-end=\"283.08\">half</span> <span data-cue-start=\"283.08\" data-cue-end=\"283.26\">a</span> <span data-cue-start=\"283.26\" data-cue-end=\"283.50\">minute</span> <span data-cue-start=\"283.50\" data-cue-end=\"283.96\">to</span> <span data-cue-start=\"283.96\" data-cue-end=\"284.22\">check</span> <span data-cue-start=\"284.22\" data-cue-end=\"284.52\">your</span> <span data-cue-start=\"284.52\" data-cue-end=\"284.86\">answers.</span></span></p>",
+  "originalPassageSha256": "3ab06d71d277dc91f5618786f4a5002e12e75fa319010db18d2e10335822e2a5",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "b3dce9106a83466b2c95d65fff3363bec5109a3c83beb48d2ba39f1b4f065129",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 459,
+    "partWindow": {
+      "start": 0,
+      "end": 315.23
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 38 bounded acoustic windows with recording-specific controls. Uncertain source words remain untimed. No human auditory or exhaustive verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 0,
+        "end": 284.86,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-30-part-2.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "b3dce9106a83466b2c95d65fff3363bec5109a3c83beb48d2ba39f1b4f065129",
+    "matchedWords": 440,
+    "totalWords": 458
+  },
+  "originalTokenCount": 459,
+  "publishedTurnCount": 11,
+  "wordClockCount": 450,
+  "wordClocksSha256": "e18fa1ac431c490daaff0e2f9e878c3b99658b5346a57dc16946ceba63131683",
+  "timedWordCount": 454,
+  "totalSpokenWordCount": 454,
+  "untimedSourceWords": [],
+  "removedSourceIndices": [
+    322,
+    323,
+    324,
+    325,
+    326
+  ],
+  "textChanges": [],
+  "timingRepairs": {
+    "5": {
+      "start": 7.08,
+      "end": 8.41,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "Section 2."
+    },
+    "28": {
+      "start": 18.63,
+      "end": 19.39,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "at questions"
+    },
+    "88": {
+      "start": 78.72,
+      "end": 79.08,
+      "method": "contextual-recognition"
+    },
+    "124": {
+      "start": 99.71,
+      "end": 100.89,
+      "cacheWords": 2
+    },
+    "148": {
+      "start": 111.13,
+      "end": 112.37,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "16th century"
+    },
+    "287": {
+      "start": 172.13,
+      "end": 172.87,
+      "cacheWords": 2
+    },
+    "295": {
+      "start": 179.946,
+      "end": 180.17,
+      "method": "bounded-speech-onset"
+    },
+    "309": {
+      "start": 183.51,
+      "end": 184.23,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "at questions"
+    },
+    "354": {
+      "start": 223.09,
+      "end": 223.34,
+      "words": 1,
+      "method": "targeted-manual-repair"
+    },
+    "357": {
+      "start": 224.02,
+      "end": 224.88,
+      "cacheWords": 2
+    },
+    "358": {
+      "start": 224.88,
+      "end": 225.42,
+      "cacheWords": 2
+    },
+    "376": {
+      "start": 236.08,
+      "end": 236.54,
+      "cacheWords": 2
+    },
+    "377": {
+      "start": 236.54,
+      "end": 237.1,
+      "cacheWords": 2
+    },
+    "393": {
+      "start": 246.298,
+      "end": 246.97,
+      "method": "bounded-speech-onset"
+    },
+    "394": {
+      "start": 248.022,
+      "end": 248.95,
+      "method": "bounded-speech-onset"
+    },
+    "395": {
+      "start": 250.798,
+      "end": 251.15,
+      "method": "bounded-speech-onset"
+    },
+    "422": {
+      "start": 265.88,
+      "end": 266.36,
+      "cacheWords": 2
+    },
+    "430": {
+      "start": 269.54,
+      "end": 270.28,
+      "cacheWords": 2
+    },
+    "442": {
+      "start": 279.404,
+      "end": 279.5,
+      "method": "bounded-speech-onset"
+    }
+  },
+  "restoredSegments": [],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          7.08,
+          13.63
+        ],
+        [
+          179.946,
+          186.39
+        ],
+        [
+          279.404,
+          284.86
+        ]
+      ],
+      "Recorded guide": [
+        [
+          61.73,
+          66.75
+        ],
+        [
+          143.41,
+          150.27
+        ],
+        [
+          268.12,
+          273.47
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          7.08,
+          13.63
+        ],
+        "scores": {
+          "Narrator": 0.7977,
+          "Recorded guide": 0.4418
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          179.946,
+          186.39
+        ],
+        "scores": {
+          "Narrator": 0.8497,
+          "Recorded guide": 0.4229
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          279.404,
+          284.86
+        ],
+        "scores": {
+          "Narrator": 0.7689,
+          "Recorded guide": 0.4484
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Recorded guide",
+        "window": [
+          61.73,
+          66.75
+        ],
+        "scores": {
+          "Narrator": 0.4513,
+          "Recorded guide": 0.7509
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "label": "Recorded guide",
+        "window": [
+          143.41,
+          150.27
+        ],
+        "scores": {
+          "Narrator": 0.4797,
+          "Recorded guide": 0.7907
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "label": "Recorded guide",
+        "window": [
+          268.12,
+          273.47
+        ],
+        "scores": {
+          "Narrator": 0.353,
+          "Recorded guide": 0.7339
+        },
+        "chosen": "Recorded guide"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 0,
+        "end": 2.12,
+        "voiceWindow": [
+          0,
+          2.12
+        ],
+        "scores": {
+          "Narrator": 0.7674,
+          "Recorded guide": 0.47
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 5,
+        "speaker": "Narrator",
+        "start": 7.08,
+        "end": 13.63,
+        "voiceWindow": [
+          7.08,
+          13.63
+        ],
+        "scores": {
+          "Narrator": 0.9108,
+          "Recorded guide": 0.4418
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 17,
+        "speaker": "Narrator",
+        "start": 13.63,
+        "end": 20.25,
+        "voiceWindow": [
+          13.63,
+          20.25
+        ],
+        "scores": {
+          "Narrator": 0.8198,
+          "Recorded guide": 0.5522
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 31,
+        "speaker": "Narrator",
+        "start": 20.25,
+        "end": 21.43,
+        "voiceWindow": [
+          20.25,
+          21.43
+        ],
+        "scores": {
+          "Narrator": 0.6795,
+          "Recorded guide": 0.2283
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 33,
+        "speaker": "Narrator",
+        "start": 52.04,
+        "end": 56.72,
+        "voiceWindow": [
+          52.04,
+          56.72
+        ],
+        "scores": {
+          "Narrator": 0.8446,
+          "Recorded guide": 0.45
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 42,
+        "speaker": "Recorded guide",
+        "start": 61.73,
+        "end": 66.75,
+        "voiceWindow": [
+          61.73,
+          66.75
+        ],
+        "scores": {
+          "Narrator": 0.4513,
+          "Recorded guide": 0.8904
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 59,
+        "speaker": "Recorded guide",
+        "start": 67.23,
+        "end": 73.11,
+        "voiceWindow": [
+          67.23,
+          73.11
+        ],
+        "scores": {
+          "Narrator": 0.4891,
+          "Recorded guide": 0.7433
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 78,
+        "speaker": "Recorded guide",
+        "start": 74.06,
+        "end": 80.68,
+        "voiceWindow": [
+          74.06,
+          80.68
+        ],
+        "scores": {
+          "Narrator": 0.4488,
+          "Recorded guide": 0.7889
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 91,
+        "speaker": "Recorded guide",
+        "start": 81.76,
+        "end": 88.65,
+        "voiceWindow": [
+          81.76,
+          88.65
+        ],
+        "scores": {
+          "Narrator": 0.4511,
+          "Recorded guide": 0.6883
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 102,
+        "speaker": "Recorded guide",
+        "start": 89.15,
+        "end": 95.91,
+        "voiceWindow": [
+          89.15,
+          95.91
+        ],
+        "scores": {
+          "Narrator": 0.5023,
+          "Recorded guide": 0.7751
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 2,
+        "index": 114,
+        "speaker": "Recorded guide",
+        "start": 95.91,
+        "end": 97.83,
+        "voiceWindow": [
+          95.91,
+          97.83
+        ],
+        "scores": {
+          "Narrator": 0.4039,
+          "Recorded guide": 0.5645
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 119,
+        "speaker": "Recorded guide",
+        "start": 98.33,
+        "end": 105.21,
+        "voiceWindow": [
+          98.33,
+          105.21
+        ],
+        "scores": {
+          "Narrator": 0.4532,
+          "Recorded guide": 0.8256
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 134,
+        "speaker": "Recorded guide",
+        "start": 105.21,
+        "end": 111.13,
+        "voiceWindow": [
+          105.21,
+          111.13
+        ],
+        "scores": {
+          "Narrator": 0.4657,
+          "Recorded guide": 0.8337
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 148,
+        "speaker": "Recorded guide",
+        "start": 111.13,
+        "end": 117.89,
+        "voiceWindow": [
+          111.13,
+          117.89
+        ],
+        "scores": {
+          "Narrator": 0.4341,
+          "Recorded guide": 0.8137
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 162,
+        "speaker": "Recorded guide",
+        "start": 117.89,
+        "end": 124,
+        "voiceWindow": [
+          117.89,
+          124
+        ],
+        "scores": {
+          "Narrator": 0.3929,
+          "Recorded guide": 0.8335
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 3,
+        "index": 177,
+        "speaker": "Recorded guide",
+        "start": 126.03,
+        "end": 129.11,
+        "voiceWindow": [
+          126.03,
+          129.11
+        ],
+        "scores": {
+          "Narrator": 0.4118,
+          "Recorded guide": 0.6689
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 185,
+        "speaker": "Recorded guide",
+        "start": 129.5,
+        "end": 136.49,
+        "voiceWindow": [
+          129.5,
+          136.49
+        ],
+        "scores": {
+          "Narrator": 0.4017,
+          "Recorded guide": 0.819
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 206,
+        "speaker": "Recorded guide",
+        "start": 136.49,
+        "end": 143.41,
+        "voiceWindow": [
+          136.49,
+          143.41
+        ],
+        "scores": {
+          "Narrator": 0.4832,
+          "Recorded guide": 0.7895
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 220,
+        "speaker": "Recorded guide",
+        "start": 143.41,
+        "end": 150.27,
+        "voiceWindow": [
+          143.41,
+          150.27
+        ],
+        "scores": {
+          "Narrator": 0.4797,
+          "Recorded guide": 0.9096
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 237,
+        "speaker": "Recorded guide",
+        "start": 150.27,
+        "end": 157.2,
+        "voiceWindow": [
+          150.27,
+          157.2
+        ],
+        "scores": {
+          "Narrator": 0.5076,
+          "Recorded guide": 0.8148
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 4,
+        "index": 250,
+        "speaker": "Recorded guide",
+        "start": 157.2,
+        "end": 159.7,
+        "voiceWindow": [
+          157.2,
+          159.7
+        ],
+        "scores": {
+          "Narrator": 0.4386,
+          "Recorded guide": 0.7331
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 5,
+        "index": 257,
+        "speaker": "Recorded guide",
+        "start": 160,
+        "end": 166.81,
+        "voiceWindow": [
+          160,
+          166.81
+        ],
+        "scores": {
+          "Narrator": 0.4317,
+          "Recorded guide": 0.7118
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 5,
+        "index": 275,
+        "speaker": "Recorded guide",
+        "start": 167.21,
+        "end": 174.05,
+        "voiceWindow": [
+          167.21,
+          174.05
+        ],
+        "scores": {
+          "Narrator": 0.5006,
+          "Recorded guide": 0.8277
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 5,
+        "index": 290,
+        "speaker": "Recorded guide",
+        "start": 174.05,
+        "end": 176.33,
+        "voiceWindow": [
+          174.05,
+          176.33
+        ],
+        "scores": {
+          "Narrator": 0.2595,
+          "Recorded guide": 0.6808
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 6,
+        "index": 295,
+        "speaker": "Narrator",
+        "start": 179.946,
+        "end": 186.39,
+        "voiceWindow": [
+          179.946,
+          186.39
+        ],
+        "scores": {
+          "Narrator": 0.9352,
+          "Recorded guide": 0.4229
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 6,
+        "index": 314,
+        "speaker": "Narrator",
+        "start": 201.63,
+        "end": 205.59,
+        "voiceWindow": [
+          201.63,
+          205.59
+        ],
+        "scores": {
+          "Narrator": 0.8669,
+          "Recorded guide": 0.4564
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 7,
+        "index": 327,
+        "speaker": "Recorded guide",
+        "start": 209.04,
+        "end": 215.74,
+        "voiceWindow": [
+          209.04,
+          215.74
+        ],
+        "scores": {
+          "Narrator": 0.5749,
+          "Recorded guide": 0.8013
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 340,
+        "speaker": "Recorded guide",
+        "start": 217.06,
+        "end": 224.02,
+        "voiceWindow": [
+          217.06,
+          224.02
+        ],
+        "scores": {
+          "Narrator": 0.5053,
+          "Recorded guide": 0.8142
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 357,
+        "speaker": "Recorded guide",
+        "start": 224.02,
+        "end": 230.85,
+        "voiceWindow": [
+          224.02,
+          230.85
+        ],
+        "scores": {
+          "Narrator": 0.3703,
+          "Recorded guide": 0.7489
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 368,
+        "speaker": "Recorded guide",
+        "start": 231.95,
+        "end": 238.66,
+        "voiceWindow": [
+          231.95,
+          238.66
+        ],
+        "scores": {
+          "Narrator": 0.2765,
+          "Recorded guide": 0.7091
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 7,
+        "index": 380,
+        "speaker": "Recorded guide",
+        "start": 238.66,
+        "end": 240.9,
+        "voiceWindow": [
+          238.66,
+          240.9
+        ],
+        "scores": {
+          "Narrator": 0.4195,
+          "Recorded guide": 0.642
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 386,
+        "speaker": "Recorded guide",
+        "start": 241.93,
+        "end": 246.97,
+        "voiceWindow": [
+          241.93,
+          246.97
+        ],
+        "scores": {
+          "Narrator": 0.4573,
+          "Recorded guide": 0.6783
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 394,
+        "speaker": "Recorded guide",
+        "start": 248.022,
+        "end": 255,
+        "voiceWindow": [
+          248.022,
+          255
+        ],
+        "scores": {
+          "Narrator": 0.3305,
+          "Recorded guide": 0.7169
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 400,
+        "speaker": "Recorded guide",
+        "start": 255,
+        "end": 261.64,
+        "voiceWindow": [
+          255,
+          261.64
+        ],
+        "scores": {
+          "Narrator": 0.4126,
+          "Recorded guide": 0.8255
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 413,
+        "speaker": "Recorded guide",
+        "start": 261.64,
+        "end": 268.12,
+        "voiceWindow": [
+          261.64,
+          268.12
+        ],
+        "scores": {
+          "Narrator": 0.3839,
+          "Recorded guide": 0.7241
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 8,
+        "index": 427,
+        "speaker": "Recorded guide",
+        "start": 268.12,
+        "end": 273.47,
+        "voiceWindow": [
+          268.12,
+          273.47
+        ],
+        "scores": {
+          "Narrator": 0.353,
+          "Recorded guide": 0.882
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 9,
+        "index": 437,
+        "speaker": "Recorded guide",
+        "start": 273.83,
+        "end": 275.47,
+        "voiceWindow": [
+          273.83,
+          275.47
+        ],
+        "scores": {
+          "Narrator": 0.3673,
+          "Recorded guide": 0.6421
+        },
+        "chosen": "Recorded guide"
+      },
+      {
+        "paragraph": 10,
+        "index": 442,
+        "speaker": "Narrator",
+        "start": 279.404,
+        "end": 284.86,
+        "voiceWindow": [
+          279.404,
+          284.86
+        ],
+        "scores": {
+          "Narrator": 0.8968,
+          "Recorded guide": 0.4484
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "localRecognition": [
+    {
+      "single": 30,
+      "start": 5,
+      "end": 11,
+      "reason": "Section 2 title",
+      "words": [
+        {
+          "text": "Section",
+          "start": 7.08,
+          "end": 7.7
+        },
+        {
+          "text": "2.",
+          "start": 7.7,
+          "end": 8.3
+        },
+        {
+          "text": "You",
+          "start": 9.28,
+          "end": 9.52
+        },
+        {
+          "text": "will",
+          "start": 9.52,
+          "end": 9.66
+        },
+        {
+          "text": "hear",
+          "start": 9.66,
+          "end": 9.9
+        },
+        {
+          "text": "a",
+          "start": 9.9,
+          "end": 10.1
+        },
+        {
+          "text": "recorded",
+          "start": 10.1,
+          "end": 10.5
+        },
+        {
+          "text": "message.",
+          "start": 10.5,
+          "end": 10.88
+        }
+      ]
+    },
+    {
+      "single": 30,
+      "start": 76.1,
+      "end": 82.12,
+      "reason": "missing 88 stop",
+      "words": [
+        {
+          "text": "From",
+          "start": 76.1,
+          "end": 76.92
+        },
+        {
+          "text": "west",
+          "start": 76.92,
+          "end": 77.18
+        },
+        {
+          "text": "to",
+          "start": 77.18,
+          "end": 77.58
+        },
+        {
+          "text": "east,",
+          "start": 77.58,
+          "end": 77.9
+        },
+        {
+          "text": "stop",
+          "start": 78.72,
+          "end": 79.08
+        },
+        {
+          "text": "A,",
+          "start": 79.08,
+          "end": 79.44
+        },
+        {
+          "text": "green",
+          "start": 80.04,
+          "end": 80.26
+        },
+        {
+          "text": "banks,",
+          "start": 80.26,
+          "end": 80.58
+        },
+        {
+          "text": "stop.",
+          "start": 81.18,
+          "end": 81.86
+        }
+      ]
+    },
+    {
+      "single": 30,
+      "start": 110.37,
+      "end": 115.37,
+      "reason": "missing 149 century",
+      "words": [
+        {
+          "text": "it",
+          "start": 110.37,
+          "end": 110.55
+        },
+        {
+          "text": "the",
+          "start": 110.55,
+          "end": 110.67
+        },
+        {
+          "text": "fine",
+          "start": 110.67,
+          "end": 111.03
+        },
+        {
+          "text": "16th",
+          "start": 111.03,
+          "end": 111.89
+        },
+        {
+          "text": "century",
+          "start": 111.89,
+          "end": 112.29
+        },
+        {
+          "text": "palace",
+          "start": 112.29,
+          "end": 112.63
+        },
+        {
+          "text": "here,",
+          "start": 112.63,
+          "end": 113.11
+        },
+        {
+          "text": "built",
+          "start": 113.47,
+          "end": 113.75
+        },
+        {
+          "text": "for",
+          "start": 113.75,
+          "end": 113.99
+        },
+        {
+          "text": "the",
+          "start": 113.99,
+          "end": 114.11
+        },
+        {
+          "text": "king,",
+          "start": 114.11,
+          "end": 114.37
+        },
+        {
+          "text": "with",
+          "start": 114.89,
+          "end": 115.03
+        },
+        {
+          "text": "it",
+          "start": 115.03,
+          "end": 115.17
+        }
+      ]
+    },
+    {
+      "single": 30,
+      "start": 219.62,
+      "end": 226.34,
+      "reason": "missing 354 Tours",
+      "words": [
+        {
+          "text": "tours",
+          "start": 219.62,
+          "end": 219.86
+        },
+        {
+          "text": "with",
+          "start": 219.86,
+          "end": 220.12
+        },
+        {
+          "text": "a",
+          "start": 220.12,
+          "end": 220.24
+        },
+        {
+          "text": "live",
+          "start": 220.24,
+          "end": 220.48
+        },
+        {
+          "text": "commentary",
+          "start": 220.48,
+          "end": 220.8
+        },
+        {
+          "text": "in",
+          "start": 220.8,
+          "end": 221.26
+        },
+        {
+          "text": "English,",
+          "start": 221.26,
+          "end": 221.54
+        },
+        {
+          "text": "tours",
+          "start": 221.64,
+          "end": 223.22
+        },
+        {
+          "text": "leave",
+          "start": 223.22,
+          "end": 223.56
+        },
+        {
+          "text": "from",
+          "start": 223.56,
+          "end": 223.92
+        },
+        {
+          "text": "8",
+          "start": 223.92,
+          "end": 224.34
+        },
+        {
+          "text": ".30",
+          "start": 224.34,
+          "end": 224.82
+        },
+        {
+          "text": "a",
+          "start": 224.82,
+          "end": 225.08
+        },
+        {
+          "text": ".m.",
+          "start": 225.08,
+          "end": 225.44
+        },
+        {
+          "text": "every",
+          "start": 225.98,
+          "end": 226.08
+        }
+      ]
+    }
+  ],
+  "speechDetection": [
+    {
+      "single": 30,
+      "index": 148,
+      "text": "16th",
+      "crop": [
+        111.13,
+        112.62
+      ],
+      "speech": [
+        [
+          111.13,
+          112.62
+        ]
+      ],
+      "selected": [
+        111.13,
+        112.37
+      ]
+    },
+    {
+      "single": 30,
+      "index": 295,
+      "text": "Before",
+      "crop": [
+        178.57,
+        180.42
+      ],
+      "speech": [
+        [
+          179.946,
+          180.42
+        ]
+      ],
+      "selected": [
+        179.946,
+        180.17
+      ]
+    },
+    {
+      "single": 30,
+      "index": 393,
+      "text": "0208",
+      "crop": [
+        245.37,
+        247.22
+      ],
+      "speech": [
+        [
+          245.402,
+          245.498
+        ],
+        [
+          246.298,
+          247.22
+        ]
+      ],
+      "selected": [
+        246.298,
+        246.97
+      ]
+    },
+    {
+      "single": 30,
+      "index": 394,
+      "text": "944",
+      "crop": [
+        247.35,
+        249.2
+      ],
+      "speech": [
+        [
+          248.022,
+          249.2
+        ]
+      ],
+      "selected": [
+        248.022,
+        248.95
+      ]
+    },
+    {
+      "single": 30,
+      "index": 395,
+      "text": "7810",
+      "crop": [
+        249.55,
+        251.4
+      ],
+      "speech": [
+        [
+          249.934,
+          250.606
+        ],
+        [
+          250.798,
+          251.4
+        ]
+      ],
+      "selected": [
+        250.798,
+        251.15
+      ]
+    },
+    {
+      "single": 30,
+      "index": 442,
+      "text": "That",
+      "crop": [
+        277.9,
+        279.75
+      ],
+      "speech": [
+        [
+          279.404,
+          279.75
+        ]
+      ],
+      "selected": [
+        279.404,
+        279.5
+      ]
+    }
+  ],
+  "extraSpeechDetection": [
+    {
+      "single": 30,
+      "crop": [
+        220.5,
+        223.5
+      ],
+      "speech": [
+        [
+          220.532,
+          221.844
+        ],
+        [
+          223.092,
+          223.5
+        ]
+      ]
+    }
+  ],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "text": "Now turn to Section 2. Section 2. You will hear a recorded message giving tourists travel information in a large city. First, you have some time to look at questions 11 to 18. Now listen carefully and answer questions 11 to 18."
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "Thank you for calling the tourist line. There are many different ways of getting round the city."
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "And we'd like to suggest some you may not have thought of. How about a city trip by boat? There are four main stopping points. From west to east, stop A, Greenbanks, stop B, City Bridge, stop C, Roman Landing, and stop D, Newtown. You can find the main booking office at stop A. The first boat leaves at 8am,"
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "and the last one at 6.30pm. There are also many attractions you can visit along the river. At stop A, if you have time, you can visit the fine 16th century palace here, built for the king with its beautiful formal gardens. It's very near the booking office. Now you can enjoy every corner of this superb residence. Stop B. Why don't you visit Tower Restaurant?"
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "with its wide range of refreshments. This is a place where you can sit and enjoy the wonderful views over the old commercial and banking center of the city. Stop C is the area where in the first century AD invading soldiers crossed the river. This was much shallower than it is now. That's why this area is called Roman Landing. There's an interactive museum to visit here with a large shop"
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "which has a good range of local history books. At the furthest point of the trip, Stop D, the most exciting place to visit, is the new entertainment complex with seven-screen cinema, bowling alley, and video games arcade."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the message, you have some time to look at questions 19 and 20. Now listen and answer questions 19 and 20."
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "Besides the boat tours, there are city buses. Two companies offer special services. The top bus company runs all its tours with a live commentary in English. Tours leave from 8.30 a.m. every 20 minutes. There are departures from Central Station, Castle Hill and Long Walk. This is a hop-on hop-off service and tickets are valid for 24 hours."
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "For further details call top bus on 0208 944 7810 The number one sightseeing tour is available with a commentary in eight languages Buses depart from Central Station every five to six minutes from about 9 a.m. With the last bus at around 7 p.m. There are also number one services"
+    },
+    {
+      "speaker": "Recorded guide",
+      "text": "with an English speaking guide."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "That is the end of section 2. You now have half a minute to check your answers."
+    }
+  ],
+  "otherMetadataSha256": "c43b1bae6f138fe1d4045a822e57a6d7e235220f028f7171e232539df4bef049",
+  "questionsSha256": "7ece22dff5c5bd9e99007148df48f9a59e71be819be57891f2544097a27a7cb6",
+  "timingNotes": [
+    "Every cue has positive duration and belongs to this section recording timeline; no interpolation across reading pauses.",
+    "Printed speaker labels are untimed UI nodes, allowing evidence citations to cross original transcription segment breaks.",
+    "Uncertain source words remain visible without an invented word clock.",
+    "Tours moves away from the preceding pause to detected speech at 223.09.",
+    "A zero-duration source word shares a conservative phrase cue with its preceding word; no internal word boundary is invented."
+  ],
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 10,
+    "single": 30,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 147,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 146,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 10,
+    "explanationQuestions": 10,
+    "groupTranslations": false,
+    "pausedSpeakerSeeks": 5,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 11–18",
+      "Questions 19–20"
+    ]
+  }
+}

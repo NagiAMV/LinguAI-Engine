@@ -1,0 +1,735 @@
+{
+  "collectionsAreDistinct": true,
+  "reviewMeaning": "Speaker attribution and word/phrase cue review with documented source-context, recognition and acoustic checks. Audit files retain uncertainties; no human exhaustive verbatim verification is claimed.",
+  "fullTests": {
+    "1": {
+      "reviewedTests": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "pendingTests": []
+    },
+    "2": {
+      "reviewedTests": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "pendingTests": []
+    },
+    "3": {
+      "reviewedTests": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingTests": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "4": {
+      "reviewedTests": [],
+      "pendingTests": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    }
+  },
+  "singleExercises": {
+    "1": {
+      "reviewedExercises": [
+        19,
+        20
+      ],
+      "pendingExercises": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "2": {
+      "reviewedExercises": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "pendingExercises": []
+    },
+    "3": {
+      "reviewedExercises": [
+        4
+      ],
+      "pendingExercises": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "4": {
+      "reviewedExercises": [],
+      "pendingExercises": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "section2BrowserValidation": {
+    "exercises": 20,
+    "playbackRates": [
+      1,
+      1.5
+    ],
+    "evidenceButtons": 194,
+    "explanationQuestions": 200,
+    "timestampPlayback": true,
+    "results": [
+      {
+        "exercise": 1,
+        "single": 21,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 145,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 148,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–14",
+          "Questions 15–20"
+        ]
+      },
+      {
+        "exercise": 2,
+        "single": 22,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 144,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 148,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–17",
+          "Questions 18–20"
+        ]
+      },
+      {
+        "exercise": 3,
+        "single": 23,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 144,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 146,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–15",
+          "Questions 16–20"
+        ]
+      },
+      {
+        "exercise": 4,
+        "single": 24,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 142,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 141,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 8,
+        "explanationQuestions": 10,
+        "groupTranslations": true,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–14",
+          "Questions 15–20"
+        ]
+      },
+      {
+        "exercise": 5,
+        "single": 25,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 145,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 142,
+            "outside55ms": 1
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–15",
+          "Questions 16–20"
+        ]
+      },
+      {
+        "exercise": 6,
+        "single": 26,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 147,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 148,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–15",
+          "Questions 16–20"
+        ]
+      },
+      {
+        "exercise": 7,
+        "single": 27,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 147,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 143,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–16",
+          "Questions 17–20"
+        ]
+      },
+      {
+        "exercise": 8,
+        "single": 28,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 145,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 144,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–15",
+          "Questions 16–20"
+        ]
+      },
+      {
+        "exercise": 9,
+        "single": 29,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 144,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 141,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–16",
+          "Questions 17–20"
+        ]
+      },
+      {
+        "exercise": 10,
+        "single": 30,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 147,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 146,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–18",
+          "Questions 19–20"
+        ]
+      },
+      {
+        "exercise": 11,
+        "single": 31,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 144,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 143,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–16",
+          "Questions 17–20"
+        ]
+      },
+      {
+        "exercise": 12,
+        "single": 32,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 143,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 143,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–14",
+          "Questions 15–20"
+        ]
+      },
+      {
+        "exercise": 13,
+        "single": 33,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 139,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 143,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 7,
+        "explanationQuestions": 10,
+        "groupTranslations": true,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–15",
+          "Questions 16–20"
+        ]
+      },
+      {
+        "exercise": 14,
+        "single": 34,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 143,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 143,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–14",
+          "Questions 15–20"
+        ]
+      },
+      {
+        "exercise": 15,
+        "single": 35,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 144,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 142,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–16",
+          "Questions 17–20"
+        ]
+      },
+      {
+        "exercise": 16,
+        "single": 36,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 147,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 148,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 12,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–13",
+          "Questions 14–20"
+        ]
+      },
+      {
+        "exercise": 17,
+        "single": 37,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 138,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 142,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 9,
+        "explanationQuestions": 10,
+        "groupTranslations": true,
+        "pausedSpeakerSeeks": 6,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–16",
+          "Questions 17–20"
+        ]
+      },
+      {
+        "exercise": 18,
+        "single": 38,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 138,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 134,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 5,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–13",
+          "Questions 14–20"
+        ]
+      },
+      {
+        "exercise": 19,
+        "single": 39,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 147,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 143,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 8,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–13",
+          "Questions 14–20"
+        ]
+      },
+      {
+        "exercise": 20,
+        "single": 40,
+        "rates": [
+          {
+            "rate": 1,
+            "samples": 142,
+            "outside55ms": 0
+          },
+          {
+            "rate": 1.5,
+            "samples": 137,
+            "outside55ms": 0
+          }
+        ],
+        "evidenceLinks": 10,
+        "explanationQuestions": 10,
+        "groupTranslations": false,
+        "pausedSpeakerSeeks": 16,
+        "silentGaps": 2,
+        "timestampPlayback": true,
+        "dividers": [
+          "Questions 11–13",
+          "Questions 14–20"
+        ]
+      }
+    ]
+  }
+}

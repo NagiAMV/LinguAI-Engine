@@ -1,0 +1,2481 @@
+{
+  "test": "single-listening-36",
+  "part": 2,
+  "exercise": 16,
+  "audioSha256": "2dac01a6010ef1b2e7233ca95f952c4f02b094530934f9bec0da5b87dbc27a0b",
+  "scope": {
+    "start": 0,
+    "end": 339.08
+  },
+  "renderedSpeechScope": {
+    "start": 0.02,
+    "end": 308.8
+  },
+  "sourceScope": "All published Section 2 speech reviewed throughout in bounded acoustic windows with recording-specific leave-one-out controls. Automatic voice switches replaced by semantic speaker turns checked against recording-specific voices. Missing cues recovered from cached recognition, contextual base.en/small.en crops and bounded speech detection; unknown internal boundaries use shared phrase clocks or remain untimed. Unrelated book instructions, recording numbers, editorial warning notes and the next-section announcement are excluded from published speech. Supplied wording is retained except documented corrections and restored missing openings/closings. No human auditory or exhaustive verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:00]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"0.02\" data-cue-end=\"0.60\">Now</span> <span data-cue-start=\"0.60\" data-cue-end=\"0.92\">turn</span> <span data-cue-start=\"0.92\" data-cue-end=\"1.20\">to</span> <span data-cue-start=\"1.20\" data-cue-end=\"1.40\">section</span> <span data-cue-start=\"1.40\" data-cue-end=\"2.06\">2.</span> Section <span data-cue-start=\"7.66\" data-cue-end=\"8.24\">2.</span> <span data-cue-start=\"9.60\" data-cue-end=\"9.88\">You</span> <span data-cue-start=\"9.88\" data-cue-end=\"10.06\">will</span> <span data-cue-start=\"10.06\" data-cue-end=\"10.30\">hear</span> <span data-cue-start=\"10.30\" data-cue-end=\"10.54\">a</span> <span data-cue-start=\"10.54\" data-cue-end=\"10.80\">man</span> <span data-cue-start=\"10.80\" data-cue-end=\"11.10\">being</span> <span data-cue-start=\"11.10\" data-cue-end=\"11.54\">interviewed</span> <span data-cue-start=\"11.54\" data-cue-end=\"11.80\">on</span> <span data-cue-start=\"11.80\" data-cue-end=\"12.16\">local</span> <span data-cue-start=\"12.16\" data-cue-end=\"12.76\">radio</span> <span data-cue-start=\"12.76\" data-cue-end=\"13.66\">about</span> <span data-cue-start=\"13.66\" data-cue-end=\"13.88\">a</span> <span data-cue-start=\"13.88\" data-cue-end=\"14.18\">plan</span> <span data-cue-start=\"14.18\" data-cue-end=\"14.42\">to</span> <span data-cue-start=\"14.42\" data-cue-end=\"14.74\">improve</span> <span data-cue-start=\"14.74\" data-cue-end=\"14.94\">a</span> <span data-cue-start=\"14.94\" data-cue-end=\"15.28\">suburb</span> <span data-cue-start=\"15.28\" data-cue-end=\"15.78\">called</span> <span data-cue-start=\"15.78\" data-cue-end=\"16.06\">Red</span> <span data-cue-start=\"16.06\" data-cue-end=\"16.44\">Hill.</span> <span data-cue-start=\"18.18\" data-cue-end=\"18.46\">First,</span> <span data-cue-start=\"18.92\" data-cue-end=\"19.28\">you</span> <span data-cue-start=\"19.28\" data-cue-end=\"19.48\">have</span> <span data-cue-start=\"19.48\" data-cue-end=\"19.74\">some</span> <span data-cue-start=\"19.74\" data-cue-end=\"20.06\">time</span> <span data-cue-start=\"20.06\" data-cue-end=\"20.30\">to</span> <span data-cue-start=\"20.30\" data-cue-end=\"20.44\">look</span> <span data-cue-start=\"20.44\" data-cue-end=\"21.02\">at</span> questions <span data-cue-start=\"21.02\" data-cue-end=\"21.48\">11</span> <span data-cue-start=\"21.48\" data-cue-end=\"21.74\">to</span> <span data-cue-start=\"21.74\" data-cue-end=\"22.32\">13.</span> <span data-cue-start=\"47.79\" data-cue-end=\"48.09\">Now</span> <span data-cue-start=\"48.09\" data-cue-end=\"48.45\">listen</span> <span data-cue-start=\"48.45\" data-cue-end=\"49.07\">carefully</span> <span data-cue-start=\"49.07\" data-cue-end=\"50.07\">and</span> <span data-cue-start=\"50.07\" data-cue-end=\"50.41\">answer</span> <span data-cue-start=\"50.41\" data-cue-end=\"50.93\">questions</span> <span data-cue-start=\"50.93\" data-cue-end=\"51.37\">11</span> <span data-cue-start=\"51.37\" data-cue-end=\"51.67\">to</span> <span data-cue-start=\"51.67\" data-cue-end=\"52.33\">13.</span> <span data-cue-start=\"56.05\" data-cue-end=\"56.13\">Good</span> <span data-cue-start=\"56.13\" data-cue-end=\"56.45\">morning</span> <span data-cue-start=\"56.45\" data-cue-end=\"57.31\">and</span> <span data-cue-start=\"57.31\" data-cue-end=\"57.65\">welcome</span> <span data-cue-start=\"57.65\" data-cue-end=\"58.03\">again</span> <span data-cue-start=\"58.03\" data-cue-end=\"58.31\">to</span> <span data-cue-start=\"58.31\" data-cue-end=\"58.57\">your</span> <span data-cue-start=\"58.57\" data-cue-end=\"58.85\">city</span> <span data-cue-start=\"58.85\" data-cue-end=\"59.41\">today.</span> <span data-cue-start=\"60.58\" data-cue-end=\"60.78\">With</span> <span data-cue-start=\"60.78\" data-cue-end=\"61.00\">me</span> <span data-cue-start=\"61.00\" data-cue-end=\"61.32\">today</span> <span data-cue-start=\"61.32\" data-cue-end=\"61.58\">is</span> <span data-cue-start=\"61.58\" data-cue-end=\"61.94\">Graham</span> <span data-cue-start=\"61.94\" data-cue-end=\"62.44\">Campbell.</span></span></p>\n<p><small>[01:02]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"62.74\" data-cue-end=\"63.00\">a</span> <span data-cue-start=\"63.00\" data-cue-end=\"63.60\">Councillor</span> <span data-cue-start=\"63.60\" data-cue-end=\"63.84\">from</span> <span data-cue-start=\"63.84\" data-cue-end=\"63.98\">the</span> <span data-cue-start=\"63.98\" data-cue-end=\"64.14\">City</span> <span data-cue-start=\"64.14\" data-cue-end=\"64.68\">Council.</span> <span data-cue-start=\"65.44\" data-cue-end=\"65.70\">He'll</span> <span data-cue-start=\"65.70\" data-cue-end=\"65.82\">be</span> <span data-cue-start=\"65.82\" data-cue-end=\"66.04\">telling</span> <span data-cue-start=\"66.04\" data-cue-end=\"66.28\">us</span> <span data-cue-start=\"66.28\" data-cue-end=\"66.54\">about</span> <span data-cue-start=\"66.54\" data-cue-end=\"66.72\">the</span> <span data-cue-start=\"66.72\" data-cue-end=\"66.96\">plan</span> <span data-cue-start=\"66.96\" data-cue-end=\"67.18\">to</span> <span data-cue-start=\"67.18\" data-cue-end=\"67.58\">improve</span> <span data-cue-start=\"67.58\" data-cue-end=\"67.86\">the</span> fast-growing <span data-cue-start=\"68.52\" data-cue-end=\"68.96\">suburb</span> <span data-cue-start=\"68.96\" data-cue-end=\"69.42\">of</span> <span data-cue-start=\"69.42\" data-cue-end=\"69.66\">Red</span> <span data-cue-start=\"69.66\" data-cue-end=\"69.96\">Hill.</span> <span data-cue-start=\"70.54\" data-cue-end=\"70.64\">Good</span> <span data-cue-start=\"70.64\" data-cue-end=\"70.92\">morning</span> <span data-cue-start=\"70.92\" data-cue-end=\"71.16\">Graham</span> <span data-cue-start=\"71.16\" data-cue-end=\"71.42\">and</span> <span data-cue-start=\"71.42\" data-cue-end=\"71.60\">welcome</span> <span data-cue-start=\"71.60\" data-cue-end=\"71.84\">to</span> <span data-cue-start=\"71.84\" data-cue-end=\"71.94\">the</span> <span data-cue-start=\"71.94\" data-cue-end=\"72.24\">show.</span> Good </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"72.44\" data-cue-end=\"72.70\">morning</span> <span data-cue-start=\"72.70\" data-cue-end=\"72.94\">Carol.</span> <span data-cue-start=\"73.82\" data-cue-end=\"73.92\">Now</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"73.92\" data-cue-end=\"74.32\">Graham,</span> <span data-cue-start=\"74.98\" data-cue-end=\"75.28\">I</span> <span data-cue-start=\"75.28\" data-cue-end=\"75.70\">understand</span> <span data-cue-start=\"75.70\" data-cue-end=\"76.04\">that</span> <span data-cue-start=\"76.04\" data-cue-end=\"76.18\">there</span> <span data-cue-start=\"76.18\" data-cue-end=\"76.28\">has</span> <span data-cue-start=\"76.28\" data-cue-end=\"76.40\">been</span> <span data-cue-start=\"76.40\" data-cue-end=\"76.54\">a</span> <span data-cue-start=\"76.54\" data-cue-end=\"76.76\">lot</span> <span data-cue-start=\"76.76\" data-cue-end=\"76.90\">of</span> <span data-cue-start=\"76.90\" data-cue-end=\"77.38\">community</span> <span data-cue-start=\"77.38\" data-cue-end=\"77.98\">consultation</span> <span data-cue-start=\"77.98\" data-cue-end=\"78.56\">for</span> <span data-cue-start=\"78.56\" data-cue-end=\"78.66\">the</span> <span data-cue-start=\"78.66\" data-cue-end=\"78.84\">new</span> <span data-cue-start=\"78.84\" data-cue-end=\"79.16\">plan.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"79.68\" data-cue-end=\"79.86\">Yes,</span> <span data-cue-start=\"79.94\" data-cue-end=\"80.22\">we've</span> <span data-cue-start=\"80.22\" data-cue-end=\"80.64\">tried</span> <span data-cue-start=\"80.64\" data-cue-end=\"80.86\">to</span> <span data-cue-start=\"80.86\" data-cue-end=\"81.10\">address</span> <span data-cue-start=\"81.10\" data-cue-end=\"81.38\">some</span> <span data-cue-start=\"81.38\" data-cue-end=\"81.48\">of</span> <span data-cue-start=\"81.48\" data-cue-end=\"81.62\">the</span> <span data-cue-start=\"81.62\" data-cue-end=\"82.06\">concerns</span> <span data-cue-start=\"82.06\" data-cue-end=\"82.32\">that</span> <span data-cue-start=\"82.32\" data-cue-end=\"82.60\">local</span> <span data-cue-start=\"82.60\" data-cue-end=\"83.04\">groups</span> <span data-cue-start=\"83.04\" data-cue-end=\"83.32\">told</span> <span data-cue-start=\"83.32\" data-cue-end=\"83.48\">us</span> <span data-cue-start=\"83.48\" data-cue-end=\"83.80\">about.</span> <span data-cue-start=\"84.36\" data-cue-end=\"84.74\">People</span> <span data-cue-start=\"84.74\" data-cue-end=\"84.98\">we've</span> <span data-cue-start=\"84.98\" data-cue-end=\"85.18\">heard</span> <span data-cue-start=\"85.18\" data-cue-end=\"85.52\">from</span> <span data-cue-start=\"85.52\" data-cue-end=\"85.66\">are</span> <span data-cue-start=\"85.66\" data-cue-end=\"85.94\">mainly</span> <span data-cue-start=\"85.94\" data-cue-end=\"86.36\">worried</span> <span data-cue-start=\"86.36\" data-cue-end=\"86.62\">about</span> <span data-cue-start=\"86.62\" data-cue-end=\"86.96\">traffic</span> <span data-cue-start=\"86.96\" data-cue-end=\"87.20\">in</span> <span data-cue-start=\"87.20\" data-cue-end=\"87.30\">the</span> <span data-cue-start=\"87.30\" data-cue-end=\"87.54\">area</span> <span data-cue-start=\"87.54\" data-cue-end=\"88.16\">and</span> <span data-cue-start=\"88.16\" data-cue-end=\"88.42\">in</span> <span data-cue-start=\"88.42\" data-cue-end=\"88.92\">particular</span> <span data-cue-start=\"88.92\" data-cue-end=\"89.28\">the</span> <span data-cue-start=\"89.28\" data-cue-end=\"89.78\">increasing</span> <span data-cue-start=\"89.78\" data-cue-end=\"90.52\">speed</span> <span data-cue-start=\"90.52\" data-cue-end=\"90.76\">of</span> <span data-cue-start=\"90.76\" data-cue-end=\"91.10\">cars</span> <span data-cue-start=\"91.10\" data-cue-end=\"91.42\">near</span> <span data-cue-start=\"91.42\" data-cue-end=\"91.96\">schools.</span></span></p>\n<p><small>[01:32]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"92.75\" data-cue-end=\"93.23\">They</span> <span data-cue-start=\"93.23\" data-cue-end=\"93.53\">feel</span> <span data-cue-start=\"93.53\" data-cue-end=\"93.71\">that</span> <span data-cue-start=\"93.71\" data-cue-end=\"93.87\">it's</span> <span data-cue-start=\"93.87\" data-cue-end=\"94.11\">only</span> <span data-cue-start=\"94.11\" data-cue-end=\"94.29\">a</span> <span data-cue-start=\"94.29\" data-cue-end=\"94.39\">matter</span> <span data-cue-start=\"94.39\" data-cue-end=\"94.61\">of</span> <span data-cue-start=\"94.61\" data-cue-end=\"94.97\">time</span> <span data-cue-start=\"94.97\" data-cue-end=\"95.31\">before</span> <span data-cue-start=\"95.31\" data-cue-end=\"95.51\">there's</span> <span data-cue-start=\"95.51\" data-cue-end=\"95.59\">an</span> <span data-cue-start=\"95.59\" data-cue-end=\"95.95\">accident</span> <span data-cue-start=\"95.95\" data-cue-end=\"96.15\">as</span> <span data-cue-start=\"96.15\" data-cue-end=\"96.27\">a</span> <span data-cue-start=\"96.27\" data-cue-end=\"96.43\">lot</span> <span data-cue-start=\"96.43\" data-cue-end=\"96.57\">of</span> <span data-cue-start=\"96.57\" data-cue-end=\"96.89\">children</span> <span data-cue-start=\"96.89\" data-cue-end=\"97.21\">walk</span> <span data-cue-start=\"97.21\" data-cue-end=\"97.39\">to</span> <span data-cue-start=\"97.39\" data-cue-end=\"97.49\">the</span> <span data-cue-start=\"97.49\" data-cue-end=\"97.73\">school.</span> <span data-cue-start=\"98.55\" data-cue-end=\"98.63\">So,</span> <span data-cue-start=\"98.91\" data-cue-end=\"99.43\">we're</span> <span data-cue-start=\"99.43\" data-cue-end=\"99.77\">trying</span> <span data-cue-start=\"99.77\" data-cue-end=\"99.95\">to</span> <span data-cue-start=\"99.95\" data-cue-end=\"100.11\">do</span> <span data-cue-start=\"100.11\" data-cue-end=\"100.31\">something</span> <span data-cue-start=\"100.31\" data-cue-end=\"100.63\">about</span> <span data-cue-start=\"100.63\" data-cue-end=\"101.05\">that.</span> <span data-cue-start=\"102.15\" data-cue-end=\"102.45\">Another</span> <span data-cue-start=\"102.45\" data-cue-end=\"102.87\">area</span> <span data-cue-start=\"102.87\" data-cue-end=\"103.01\">of</span> <span data-cue-start=\"103.01\" data-cue-end=\"103.37\">concern</span> <span data-cue-start=\"103.37\" data-cue-end=\"103.63\">is</span> <span data-cue-start=\"103.63\" data-cue-end=\"103.75\">the</span> <span data-cue-start=\"103.75\" data-cue-end=\"104.21\">overhead</span> <span data-cue-start=\"104.21\" data-cue-end=\"104.57\">power</span> <span data-cue-start=\"104.57\" data-cue-end=\"105.01\">lines.</span> <span data-cue-start=\"105.51\" data-cue-end=\"105.69\">These</span> <span data-cue-start=\"105.69\" data-cue-end=\"105.79\">are</span> <span data-cue-start=\"105.79\" data-cue-end=\"105.99\">very</span> <span data-cue-start=\"105.99\" data-cue-end=\"106.45\">old</span> <span data-cue-start=\"106.45\" data-cue-end=\"106.77\">and</span> <span data-cue-start=\"106.77\" data-cue-end=\"107.39\">a</span> <span data-cue-start=\"107.39\" data-cue-end=\"107.49\">lot</span> <span data-cue-start=\"107.49\" data-cue-end=\"107.63\">of</span> <span data-cue-start=\"107.63\" data-cue-end=\"107.89\">people</span> <span data-cue-start=\"107.89\" data-cue-end=\"108.05\">we</span> <span data-cue-start=\"108.05\" data-cue-end=\"108.29\">spoke</span> <span data-cue-start=\"108.29\" data-cue-end=\"108.57\">to</span> <span data-cue-start=\"108.57\" data-cue-end=\"108.95\">asked</span> <span data-cue-start=\"108.95\" data-cue-end=\"109.13\">if</span> <span data-cue-start=\"109.13\" data-cue-end=\"109.37\">something</span> <span data-cue-start=\"109.37\" data-cue-end=\"109.57\">could</span> <span data-cue-start=\"109.57\" data-cue-end=\"109.69\">be</span> <span data-cue-start=\"109.69\" data-cue-end=\"109.85\">done</span> <span data-cue-start=\"109.85\" data-cue-end=\"110.07\">about</span> <span data-cue-start=\"110.07\" data-cue-end=\"110.37\">them.</span> <span data-cue-start=\"111.09\" data-cue-end=\"111.23\">Well,</span> <span data-cue-start=\"111.71\" data-cue-end=\"112.01\">I'm</span> <span data-cue-start=\"112.01\" data-cue-end=\"112.15\">happy</span> <span data-cue-start=\"112.15\" data-cue-end=\"112.33\">to</span> <span data-cue-start=\"112.33\" data-cue-end=\"112.69\">report</span> <span data-cue-start=\"112.69\" data-cue-end=\"113.23\">that</span> <span data-cue-start=\"113.23\" data-cue-end=\"113.37\">the</span> <span data-cue-start=\"113.37\" data-cue-end=\"113.61\">power</span> <span data-cue-start=\"113.61\" data-cue-end=\"114.05\">company</span> <span data-cue-start=\"114.05\" data-cue-end=\"114.51\">have</span> <span data-cue-start=\"114.51\" data-cue-end=\"114.77\">agreed</span> <span data-cue-start=\"114.77\" data-cue-end=\"114.95\">to</span> <span data-cue-start=\"114.95\" data-cue-end=\"115.17\">move</span> <span data-cue-start=\"115.17\" data-cue-end=\"115.37\">the</span> <span data-cue-start=\"115.37\" data-cue-end=\"115.63\">power</span> <span data-cue-start=\"115.63\" data-cue-end=\"115.97\">lines</span> <span data-cue-start=\"115.97\" data-cue-end=\"116.67\">underground</span> <span data-cue-start=\"116.67\" data-cue-end=\"117.05\">at</span> <span data-cue-start=\"117.05\" data-cue-end=\"117.13\">a</span> <span data-cue-start=\"117.13\" data-cue-end=\"117.29\">cost</span> <span data-cue-start=\"117.29\" data-cue-end=\"117.51\">of</span> $800,000. <span data-cue-start=\"119.90\" data-cue-end=\"120.38\">I</span> <span data-cue-start=\"120.38\" data-cue-end=\"120.52\">think</span> <span data-cue-start=\"120.52\" data-cue-end=\"120.66\">that</span> <span data-cue-start=\"120.66\" data-cue-end=\"120.80\">will</span> <span data-cue-start=\"120.80\" data-cue-end=\"121.12\">really</span> <span data-cue-start=\"121.12\" data-cue-end=\"121.60\">improve</span> <span data-cue-start=\"121.60\" data-cue-end=\"121.80\">the</span> <span data-cue-start=\"121.80\" data-cue-end=\"121.92\">look</span> <span data-cue-start=\"121.92\" data-cue-end=\"122.06\">of</span> <span data-cue-start=\"122.06\" data-cue-end=\"122.18\">the</span> <span data-cue-start=\"122.18\" data-cue-end=\"122.46\">area.</span></span></p>\n<p><small>[02:02]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"122.81\" data-cue-end=\"123.09\">as</span> <span data-cue-start=\"123.09\" data-cue-end=\"123.27\">well</span> <span data-cue-start=\"123.27\" data-cue-end=\"123.41\">as</span> <span data-cue-start=\"123.41\" data-cue-end=\"123.57\">being</span> <span data-cue-start=\"123.57\" data-cue-end=\"123.97\">safer.</span> <span data-cue-start=\"124.57\" data-cue-end=\"124.95\">That's</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"124.95\" data-cue-end=\"125.09\">good</span> <span data-cue-start=\"125.09\" data-cue-end=\"125.25\">to</span> <span data-cue-start=\"125.25\" data-cue-end=\"125.65\">know.</span> <span data-cue-start=\"126.47\" data-cue-end=\"126.69\">But</span> <span data-cue-start=\"126.69\" data-cue-end=\"126.93\">will</span> <span data-cue-start=\"126.93\" data-cue-end=\"127.15\">that</span> <span data-cue-start=\"127.15\" data-cue-end=\"127.43\">mean</span> <span data-cue-start=\"127.43\" data-cue-end=\"127.59\">an</span> <span data-cue-start=\"127.59\" data-cue-end=\"128.03\">increase</span> <span data-cue-start=\"128.03\" data-cue-end=\"128.37\">in</span> <span data-cue-start=\"128.37\" data-cue-end=\"128.65\">rates</span> <span data-cue-start=\"128.65\" data-cue-end=\"128.93\">for</span> <span data-cue-start=\"128.93\" data-cue-end=\"129.05\">the</span> <span data-cue-start=\"129.05\" data-cue-end=\"129.35\">local</span> <span data-cue-start=\"129.35\" data-cue-end=\"129.69\">businesses</span> <span data-cue-start=\"129.69\" data-cue-end=\"130.05\">in</span> <span data-cue-start=\"130.05\" data-cue-end=\"130.21\">that</span> <span data-cue-start=\"130.21\" data-cue-end=\"130.57\">area?</span> <span data-cue-start=\"131.27\" data-cue-end=\"131.45\">Well,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"131.89\" data-cue-end=\"132.19\">the</span> <span data-cue-start=\"132.19\" data-cue-end=\"132.39\">power</span> <span data-cue-start=\"132.39\" data-cue-end=\"132.75\">company</span> <span data-cue-start=\"132.75\" data-cue-end=\"132.95\">have</span> <span data-cue-start=\"132.95\" data-cue-end=\"133.21\">agreed</span> <span data-cue-start=\"133.21\" data-cue-end=\"133.39\">to</span> <span data-cue-start=\"133.39\" data-cue-end=\"133.61\">bear</span> <span data-cue-start=\"133.61\" data-cue-end=\"133.77\">the</span> <span data-cue-start=\"133.77\" data-cue-end=\"133.95\">cost</span> <span data-cue-start=\"133.95\" data-cue-end=\"134.11\">of</span> <span data-cue-start=\"134.11\" data-cue-end=\"134.29\">this</span> <span data-cue-start=\"134.29\" data-cue-end=\"134.85\">themselves</span> <span data-cue-start=\"134.85\" data-cue-end=\"135.37\">after</span> <span data-cue-start=\"135.37\" data-cue-end=\"135.53\">a</span> <span data-cue-start=\"135.53\" data-cue-end=\"135.67\">lot</span> <span data-cue-start=\"135.67\" data-cue-end=\"135.77\">of</span> <span data-cue-start=\"135.77\" data-cue-end=\"136.19\">discussion</span> <span data-cue-start=\"136.19\" data-cue-end=\"136.47\">with</span> <span data-cue-start=\"136.47\" data-cue-end=\"136.65\">the</span> <span data-cue-start=\"136.65\" data-cue-end=\"136.83\">Council.</span> <span data-cue-start=\"137.86\" data-cue-end=\"137.98\">This</span> <span data-cue-start=\"137.98\" data-cue-end=\"138.10\">is</span> <span data-cue-start=\"138.10\" data-cue-end=\"138.44\">wonderful</span> <span data-cue-start=\"138.44\" data-cue-end=\"138.92\">news</span> <span data-cue-start=\"138.92\" data-cue-end=\"139.48\">as</span> <span data-cue-start=\"139.48\" data-cue-end=\"139.62\">the</span> <span data-cue-start=\"139.62\" data-cue-end=\"139.80\">Council</span> <span data-cue-start=\"139.80\" data-cue-end=\"140.16\">now</span> <span data-cue-start=\"140.16\" data-cue-end=\"140.34\">has</span> <span data-cue-start=\"140.34\" data-cue-end=\"140.50\">some</span> <span data-cue-start=\"140.50\" data-cue-end=\"140.90\">extra</span> <span data-cue-start=\"140.90\" data-cue-end=\"141.24\">funds</span> <span data-cue-start=\"141.24\" data-cue-end=\"141.48\">for</span> <span data-cue-start=\"141.48\" data-cue-end=\"141.56\">us</span> <span data-cue-start=\"141.56\" data-cue-end=\"141.72\">to</span> <span data-cue-start=\"141.72\" data-cue-end=\"141.86\">put</span> <span data-cue-start=\"141.86\" data-cue-end=\"142.10\">into</span> <span data-cue-start=\"142.10\" data-cue-end=\"142.38\">other</span> <span data-cue-start=\"142.38\" data-cue-end=\"142.72\">things</span> <span data-cue-start=\"142.72\" data-cue-end=\"143.12\">like</span> <span data-cue-start=\"143.12\" data-cue-end=\"143.86\">tree</span> <span data-cue-start=\"143.86\" data-cue-end=\"144.34\">planting</span> <span data-cue-start=\"144.34\" data-cue-end=\"144.58\">and</span> <span data-cue-start=\"144.58\" data-cue-end=\"144.92\">artwork.</span> <span data-cue-start=\"148.79\" data-cue-end=\"149.07\">Before</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"149.07\" data-cue-end=\"149.31\">you</span> <span data-cue-start=\"149.31\" data-cue-end=\"149.57\">hear</span> <span data-cue-start=\"149.57\" data-cue-end=\"149.73\">the</span> <span data-cue-start=\"149.73\" data-cue-end=\"149.91\">rest</span> <span data-cue-start=\"149.91\" data-cue-end=\"150.13\">of</span> <span data-cue-start=\"150.13\" data-cue-end=\"150.27\">the</span> <span data-cue-start=\"150.27\" data-cue-end=\"150.71\">interview,</span> <span data-cue-start=\"151.29\" data-cue-end=\"151.69\">you</span> <span data-cue-start=\"151.69\" data-cue-end=\"151.87\">have</span> <span data-cue-start=\"151.87\" data-cue-end=\"152.13\">some</span> <span data-cue-start=\"152.13\" data-cue-end=\"152.47\">time</span> <span data-cue-start=\"152.47\" data-cue-end=\"152.71\">to</span> <span data-cue-start=\"152.71\" data-cue-end=\"152.83\">look</span> <span data-cue-start=\"152.83\" data-cue-end=\"153.45\">at</span> questions <span data-cue-start=\"153.45\" data-cue-end=\"154.07\">14</span> <span data-cue-start=\"154.07\" data-cue-end=\"154.35\">to</span> <span data-cue-start=\"154.35\" data-cue-end=\"154.83\">20.</span></span></p>\n<p><small>[03:09]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"189.89\" data-cue-end=\"190.45\">Now</span> <span data-cue-start=\"190.45\" data-cue-end=\"190.91\">listen</span> <span data-cue-start=\"190.91\" data-cue-end=\"191.83\">and</span> <span data-cue-start=\"191.83\" data-cue-end=\"192.19\">answer</span> <span data-cue-start=\"192.19\" data-cue-end=\"192.69\">questions</span> <span data-cue-start=\"192.69\" data-cue-end=\"193.43\">14</span> <span data-cue-start=\"193.43\" data-cue-end=\"193.67\">to</span> <span data-cue-start=\"193.67\" data-cue-end=\"194.15\">20.</span> <span data-cue-start=\"198.73\" data-cue-end=\"198.87\">We've</span> <span data-cue-start=\"198.87\" data-cue-end=\"199.15\">also</span> <span data-cue-start=\"199.15\" data-cue-end=\"199.35\">put</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"199.35\" data-cue-end=\"199.63\">together</span> <span data-cue-start=\"199.63\" data-cue-end=\"199.81\">a</span> <span data-cue-start=\"199.81\" data-cue-end=\"200.03\">map</span> <span data-cue-start=\"200.03\" data-cue-end=\"200.53\">which</span> <span data-cue-start=\"200.53\" data-cue-end=\"200.71\">we've</span> <span data-cue-start=\"200.71\" data-cue-end=\"200.85\">sent</span> <span data-cue-start=\"200.85\" data-cue-end=\"201.05\">out</span> <span data-cue-start=\"201.05\" data-cue-end=\"201.17\">to</span> <span data-cue-start=\"201.17\" data-cue-end=\"201.43\">all</span> <span data-cue-start=\"201.43\" data-cue-end=\"201.57\">the</span> <span data-cue-start=\"201.57\" data-cue-end=\"201.81\">residents</span> <span data-cue-start=\"201.81\" data-cue-end=\"202.09\">in</span> <span data-cue-start=\"202.09\" data-cue-end=\"202.17\">the</span> <span data-cue-start=\"202.17\" data-cue-end=\"202.47\">area</span> <span data-cue-start=\"202.47\" data-cue-end=\"203.31\">and</span> <span data-cue-start=\"203.31\" data-cue-end=\"203.49\">on</span> <span data-cue-start=\"203.49\" data-cue-end=\"203.63\">the</span> <span data-cue-start=\"203.63\" data-cue-end=\"203.77\">map</span> <span data-cue-start=\"203.77\" data-cue-end=\"204.01\">we've</span> <span data-cue-start=\"204.01\" data-cue-end=\"204.21\">marked</span> <span data-cue-start=\"204.21\" data-cue-end=\"204.59\">proposed</span> <span data-cue-start=\"204.59\" data-cue-end=\"205.19\">changes.</span> <span data-cue-start=\"206.17\" data-cue-end=\"206.53\">Firstly</span> <span data-cue-start=\"206.53\" data-cue-end=\"206.83\">we'll</span> <span data-cue-start=\"206.83\" data-cue-end=\"207.05\">plant</span> <span data-cue-start=\"207.05\" data-cue-end=\"207.37\">mature</span> <span data-cue-start=\"207.37\" data-cue-end=\"207.77\">pine</span> <span data-cue-start=\"207.77\" data-cue-end=\"208.11\">trees</span> <span data-cue-start=\"208.11\" data-cue-end=\"208.47\">to</span> <span data-cue-start=\"208.47\" data-cue-end=\"208.75\">provide</span> <span data-cue-start=\"208.75\" data-cue-end=\"209.17\">shelter</span> <span data-cue-start=\"209.17\" data-cue-end=\"209.39\">and</span> <span data-cue-start=\"209.39\" data-cue-end=\"209.61\">shade</span> <span data-cue-start=\"209.61\" data-cue-end=\"209.89\">just</span> <span data-cue-start=\"209.89\" data-cue-end=\"210.07\">to</span> <span data-cue-start=\"210.07\" data-cue-end=\"210.21\">the</span> <span data-cue-start=\"210.21\" data-cue-end=\"210.45\">right</span> <span data-cue-start=\"210.45\" data-cue-end=\"210.65\">of</span> <span data-cue-start=\"210.65\" data-cue-end=\"210.77\">the</span> <span data-cue-start=\"210.77\" data-cue-end=\"211.39\">supermarket</span> <span data-cue-start=\"211.39\" data-cue-end=\"212.01\">in</span> <span data-cue-start=\"212.01\" data-cue-end=\"212.27\">Days</span> <span data-cue-start=\"212.27\" data-cue-end=\"212.67\">Road.</span> <span data-cue-start=\"213.86\" data-cue-end=\"214.00\">In</span> <span data-cue-start=\"214.00\" data-cue-end=\"214.12\">order</span> <span data-cue-start=\"214.12\" data-cue-end=\"214.36\">to</span> <span data-cue-start=\"214.36\" data-cue-end=\"214.66\">address</span> <span data-cue-start=\"214.66\" data-cue-end=\"214.94\">the</span> <span data-cue-start=\"214.94\" data-cue-end=\"215.32\">traffic</span> <span data-cue-start=\"215.32\" data-cue-end=\"215.88\">problems</span> <span data-cue-start=\"215.88\" data-cue-end=\"216.38\">the</span> <span data-cue-start=\"216.38\" data-cue-end=\"216.78\">pavements</span> <span data-cue-start=\"216.78\" data-cue-end=\"216.94\">on</span> <span data-cue-start=\"216.94\" data-cue-end=\"217.06\">the</span> <span data-cue-start=\"217.06\" data-cue-end=\"217.28\">corner</span> <span data-cue-start=\"217.28\" data-cue-end=\"217.62\">of</span> <span data-cue-start=\"217.62\" data-cue-end=\"217.96\">Carbury</span> <span data-cue-start=\"217.96\" data-cue-end=\"218.24\">and</span> <span data-cue-start=\"218.24\" data-cue-end=\"218.54\">Thomas</span> <span data-cue-start=\"218.54\" data-cue-end=\"218.84\">Street</span> <span data-cue-start=\"218.84\" data-cue-end=\"219.10\">will</span> <span data-cue-start=\"219.10\" data-cue-end=\"219.24\">be</span> <span data-cue-start=\"219.24\" data-cue-end=\"219.60\">widened.</span></span></p>\n<p><small>[03:40]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"220.55\" data-cue-end=\"221.03\">This</span> <span data-cue-start=\"221.03\" data-cue-end=\"221.19\">will</span> <span data-cue-start=\"221.19\" data-cue-end=\"221.37\">help</span> <span data-cue-start=\"221.37\" data-cue-end=\"221.53\">to</span> <span data-cue-start=\"221.53\" data-cue-end=\"221.83\">reduce</span> <span data-cue-start=\"221.83\" data-cue-end=\"222.03\">the</span> <span data-cue-start=\"222.03\" data-cue-end=\"222.37\">speed</span> <span data-cue-start=\"222.37\" data-cue-end=\"222.55\">of</span> <span data-cue-start=\"222.55\" data-cue-end=\"222.89\">vehicles</span> <span data-cue-start=\"222.89\" data-cue-end=\"223.63\">entering</span> <span data-cue-start=\"223.63\" data-cue-end=\"223.91\">Thomas</span> <span data-cue-start=\"223.91\" data-cue-end=\"224.17\">Street.</span> <span data-cue-start=\"225.28\" data-cue-end=\"225.42\">We</span> <span data-cue-start=\"225.42\" data-cue-end=\"225.58\">think</span> <span data-cue-start=\"225.58\" data-cue-end=\"225.80\">it's</span> <span data-cue-start=\"225.80\" data-cue-end=\"226.14\">very</span> <span data-cue-start=\"226.14\" data-cue-end=\"226.58\">important</span> <span data-cue-start=\"226.58\" data-cue-end=\"226.86\">to</span> <span data-cue-start=\"226.86\" data-cue-end=\"227.12\">separate</span> <span data-cue-start=\"227.12\" data-cue-end=\"227.36\">the</span> <span data-cue-start=\"227.36\" data-cue-end=\"227.68\">local</span> <span data-cue-start=\"227.68\" data-cue-end=\"228.14\">residential</span> <span data-cue-start=\"228.14\" data-cue-end=\"228.52\">streets</span> <span data-cue-start=\"228.52\" data-cue-end=\"228.74\">from</span> <span data-cue-start=\"228.74\" data-cue-end=\"228.84\">the</span> <span data-cue-start=\"228.84\" data-cue-end=\"229.02\">main</span> <span data-cue-start=\"229.02\" data-cue-end=\"229.40\">road.</span> <span data-cue-start=\"230.06\" data-cue-end=\"230.14\">So,</span> <span data-cue-start=\"230.54\" data-cue-end=\"230.68\">the</span> <span data-cue-start=\"230.68\" data-cue-end=\"230.96\">roadway</span> <span data-cue-start=\"230.96\" data-cue-end=\"231.20\">at</span> <span data-cue-start=\"231.20\" data-cue-end=\"231.28\">the</span> <span data-cue-start=\"231.28\" data-cue-end=\"231.50\">entrance</span> <span data-cue-start=\"231.50\" data-cue-end=\"231.78\">to</span> <span data-cue-start=\"231.78\" data-cue-end=\"232.04\">Thomas</span> <span data-cue-start=\"232.04\" data-cue-end=\"232.34\">Street</span> <span data-cue-start=\"232.34\" data-cue-end=\"232.72\">from</span> <span data-cue-start=\"232.72\" data-cue-end=\"233.00\">Days</span> <span data-cue-start=\"233.00\" data-cue-end=\"233.38\">Road</span> <span data-cue-start=\"233.38\" data-cue-end=\"233.84\">will</span> <span data-cue-start=\"233.84\" data-cue-end=\"233.94\">be</span> <span data-cue-start=\"233.94\" data-cue-end=\"234.26\">painted</span> <span data-cue-start=\"234.26\" data-cue-end=\"234.60\">red.</span> <span data-cue-start=\"235.51\" data-cue-end=\"235.73\">This</span> <span data-cue-start=\"235.73\" data-cue-end=\"235.91\">should</span> <span data-cue-start=\"235.91\" data-cue-end=\"236.17\">mark</span> <span data-cue-start=\"236.17\" data-cue-end=\"236.33\">it</span> <span data-cue-start=\"236.33\" data-cue-end=\"236.55\">more</span> <span data-cue-start=\"236.55\" data-cue-end=\"237.01\">clearly</span> <span data-cue-start=\"237.01\" data-cue-end=\"237.55\">and</span> <span data-cue-start=\"237.55\" data-cue-end=\"237.75\">act</span> <span data-cue-start=\"237.75\" data-cue-end=\"237.91\">as</span> <span data-cue-start=\"237.91\" data-cue-end=\"238.05\">a</span> <span data-cue-start=\"238.05\" data-cue-end=\"238.23\">signal</span> <span data-cue-start=\"238.23\" data-cue-end=\"238.49\">for</span> <span data-cue-start=\"238.49\" data-cue-end=\"238.71\">traffic</span> <span data-cue-start=\"238.71\" data-cue-end=\"238.93\">to</span> <span data-cue-start=\"238.93\" data-cue-end=\"239.11\">slow</span> <span data-cue-start=\"239.11\" data-cue-end=\"239.47\">down.</span> <span data-cue-start=\"240.99\" data-cue-end=\"241.11\">One</span> <span data-cue-start=\"241.11\" data-cue-end=\"241.29\">way</span> <span data-cue-start=\"241.29\" data-cue-end=\"241.41\">of</span> <span data-cue-start=\"241.41\" data-cue-end=\"241.63\">making</span> <span data-cue-start=\"241.63\" data-cue-end=\"241.91\">sure</span> <span data-cue-start=\"241.91\" data-cue-end=\"242.09\">that</span> <span data-cue-start=\"242.09\" data-cue-end=\"242.23\">the</span> <span data-cue-start=\"242.23\" data-cue-end=\"242.63\">pedestrians</span> <span data-cue-start=\"242.63\" data-cue-end=\"243.07\">are</span> <span data-cue-start=\"243.07\" data-cue-end=\"243.33\">safe</span> <span data-cue-start=\"243.33\" data-cue-end=\"243.67\">is</span> <span data-cue-start=\"243.67\" data-cue-end=\"243.81\">to</span> <span data-cue-start=\"243.81\" data-cue-end=\"244.21\">increase</span> <span data-cue-start=\"244.21\" data-cue-end=\"244.71\">signage</span> <span data-cue-start=\"244.71\" data-cue-end=\"244.99\">at</span> <span data-cue-start=\"244.99\" data-cue-end=\"245.07\">the</span> <span data-cue-start=\"245.07\" data-cue-end=\"245.55\">intersections.</span> <span data-cue-start=\"246.81\" data-cue-end=\"246.85\">A</span> <span data-cue-start=\"246.85\" data-cue-end=\"246.99\">keep</span> <span data-cue-start=\"246.99\" data-cue-end=\"247.35\">clear</span> <span data-cue-start=\"247.35\" data-cue-end=\"247.67\">sign</span> <span data-cue-start=\"247.67\" data-cue-end=\"247.85\">will</span> <span data-cue-start=\"247.85\" data-cue-end=\"247.97\">be</span> <span data-cue-start=\"247.97\" data-cue-end=\"248.25\">erected</span> <span data-cue-start=\"248.25\" data-cue-end=\"248.47\">at</span> <span data-cue-start=\"248.47\" data-cue-end=\"248.59\">the</span> <span data-cue-start=\"248.59\" data-cue-end=\"248.81\">junction</span> <span data-cue-start=\"248.81\" data-cue-end=\"249.13\">of</span> <span data-cue-start=\"249.13\" data-cue-end=\"249.47\">Evelyn</span> <span data-cue-start=\"249.47\" data-cue-end=\"249.79\">Street</span> <span data-cue-start=\"249.79\" data-cue-end=\"250.35\">and</span> <span data-cue-start=\"250.35\" data-cue-end=\"250.57\">Hill</span> <span data-cue-start=\"250.57\" data-cue-end=\"250.93\">Street</span></span></p>\n<p><small>[04:11]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"251.22\" data-cue-end=\"251.44\">to</span> <span data-cue-start=\"251.44\" data-cue-end=\"251.66\">enable</span> <span data-cue-start=\"251.66\" data-cue-end=\"252.10\">traffic</span> <span data-cue-start=\"252.10\" data-cue-end=\"252.34\">to</span> <span data-cue-start=\"252.34\" data-cue-end=\"252.64\">exit</span> <span data-cue-start=\"252.64\" data-cue-end=\"252.92\">at</span> <span data-cue-start=\"252.92\" data-cue-end=\"253.22\">all</span> <span data-cue-start=\"253.22\" data-cue-end=\"253.68\">times.</span> Something <span data-cue-start=\"254.60\" data-cue-end=\"254.84\">we're</span> <span data-cue-start=\"254.84\" data-cue-end=\"255.06\">planning</span> <span data-cue-start=\"255.06\" data-cue-end=\"255.30\">to</span> <span data-cue-start=\"255.30\" data-cue-end=\"255.44\">do</span> <span data-cue-start=\"255.44\" data-cue-end=\"255.66\">to</span> <span data-cue-start=\"255.66\" data-cue-end=\"255.82\">help</span> <span data-cue-start=\"255.82\" data-cue-end=\"256.38\">control</span> <span data-cue-start=\"256.38\" data-cue-end=\"256.62\">the</span> <span data-cue-start=\"256.62\" data-cue-end=\"256.82\">flow</span> <span data-cue-start=\"256.82\" data-cue-end=\"256.96\">of</span> <span data-cue-start=\"256.96\" data-cue-end=\"257.26\">traffic</span> <span data-cue-start=\"257.26\" data-cue-end=\"257.48\">in</span> <span data-cue-start=\"257.48\" data-cue-end=\"257.62\">the</span> <span data-cue-start=\"257.62\" data-cue-end=\"257.88\">area</span> <span data-cue-start=\"257.88\" data-cue-end=\"258.34\">is</span> <span data-cue-start=\"258.34\" data-cue-end=\"258.52\">to</span> <span data-cue-start=\"258.52\" data-cue-end=\"258.78\">install</span> <span data-cue-start=\"258.78\" data-cue-end=\"259.18\">traffic</span> <span data-cue-start=\"259.18\" data-cue-end=\"259.54\">lights</span> <span data-cue-start=\"259.54\" data-cue-end=\"260.06\">halfway</span> <span data-cue-start=\"260.06\" data-cue-end=\"260.50\">down</span> <span data-cue-start=\"260.50\" data-cue-end=\"260.78\">Hill</span> <span data-cue-start=\"260.78\" data-cue-end=\"261.06\">Street</span> <span data-cue-start=\"261.06\" data-cue-end=\"261.48\">where</span> <span data-cue-start=\"261.48\" data-cue-end=\"261.62\">it</span> <span data-cue-start=\"261.62\" data-cue-end=\"261.88\">crosses</span> <span data-cue-start=\"261.88\" data-cue-end=\"262.32\">Days</span> <span data-cue-start=\"262.32\" data-cue-end=\"262.80\">Road.</span> <span data-cue-start=\"263.84\" data-cue-end=\"264.16\">Now,</span> <span data-cue-start=\"264.60\" data-cue-end=\"264.84\">we</span> <span data-cue-start=\"264.84\" data-cue-end=\"265.02\">haven't</span> <span data-cue-start=\"265.02\" data-cue-end=\"265.38\">only</span> <span data-cue-start=\"265.38\" data-cue-end=\"265.64\">thought</span> <span data-cue-start=\"265.64\" data-cue-end=\"265.84\">about</span> <span data-cue-start=\"265.84\" data-cue-end=\"266.02\">the</span> <span data-cue-start=\"266.02\" data-cue-end=\"266.42\">cars</span> <span data-cue-start=\"266.42\" data-cue-end=\"266.64\">and</span> <span data-cue-start=\"266.64\" data-cue-end=\"267.02\">traffic</span> <span data-cue-start=\"267.02\" data-cue-end=\"267.20\">of</span> <span data-cue-start=\"267.20\" data-cue-end=\"267.50\">course,</span> <span data-cue-start=\"268.00\" data-cue-end=\"268.30\">there's</span> <span data-cue-start=\"268.30\" data-cue-end=\"268.50\">also</span> <span data-cue-start=\"268.50\" data-cue-end=\"268.94\">something</span> <span data-cue-start=\"268.94\" data-cue-end=\"269.20\">for</span> <span data-cue-start=\"269.20\" data-cue-end=\"269.30\">the</span> <span data-cue-start=\"269.30\" data-cue-end=\"269.52\">children.</span> <span data-cue-start=\"270.28\" data-cue-end=\"270.46\">We're</span> <span data-cue-start=\"270.46\" data-cue-end=\"270.54\">going</span> <span data-cue-start=\"270.54\" data-cue-end=\"270.66\">to</span> <span data-cue-start=\"270.66\" data-cue-end=\"270.80\">get</span> <span data-cue-start=\"270.80\" data-cue-end=\"271.12\">school</span> <span data-cue-start=\"271.12\" data-cue-end=\"271.40\">children</span> <span data-cue-start=\"271.40\" data-cue-end=\"271.70\">in</span> <span data-cue-start=\"271.70\" data-cue-end=\"271.84\">the</span> <span data-cue-start=\"271.84\" data-cue-end=\"272.10\">area</span> <span data-cue-start=\"272.10\" data-cue-end=\"272.32\">to</span> <span data-cue-start=\"272.32\" data-cue-end=\"272.60\">research</span> <span data-cue-start=\"272.60\" data-cue-end=\"272.80\">a</span> <span data-cue-start=\"272.80\" data-cue-end=\"273.04\">local</span> <span data-cue-start=\"273.04\" data-cue-end=\"273.50\">story,</span> <span data-cue-start=\"273.82\" data-cue-end=\"273.86\">the</span> <span data-cue-start=\"273.86\" data-cue-end=\"274.74\">life</span> <span data-cue-start=\"274.74\" data-cue-end=\"274.92\">of</span> <span data-cue-start=\"274.92\" data-cue-end=\"275.02\">a</span> <span data-cue-start=\"275.02\" data-cue-end=\"275.36\">local</span> <span data-cue-start=\"275.36\" data-cue-end=\"275.70\">sport</span> <span data-cue-start=\"275.70\" data-cue-end=\"276.02\">hero</span> <span data-cue-start=\"276.02\" data-cue-end=\"276.38\">perhaps.</span></span></p>\n<p><small>[04:36]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"276.96\" data-cue-end=\"277.40\">and</span> <span data-cue-start=\"277.40\" data-cue-end=\"277.50\">an</span> <span data-cue-start=\"277.50\" data-cue-end=\"277.82\">artist</span> <span data-cue-start=\"277.82\" data-cue-end=\"278.04\">will</span> <span data-cue-start=\"278.04\" data-cue-end=\"278.46\">incorporate</span> <span data-cue-start=\"278.46\" data-cue-end=\"278.78\">that</span> <span data-cue-start=\"278.78\" data-cue-end=\"279.14\">story</span> <span data-cue-start=\"279.14\" data-cue-end=\"279.50\">into</span> <span data-cue-start=\"279.50\" data-cue-end=\"279.88\">paintings</span> <span data-cue-start=\"279.88\" data-cue-end=\"280.16\">on</span> <span data-cue-start=\"280.16\" data-cue-end=\"280.28\">the</span> <span data-cue-start=\"280.28\" data-cue-end=\"280.50\">wall</span> <span data-cue-start=\"280.50\" data-cue-end=\"280.64\">of</span> <span data-cue-start=\"280.64\" data-cue-end=\"280.76\">a</span> <span data-cue-start=\"280.76\" data-cue-end=\"281.06\">building</span> <span data-cue-start=\"281.06\" data-cue-end=\"281.34\">on</span> <span data-cue-start=\"281.34\" data-cue-end=\"281.44\">the</span> <span data-cue-start=\"281.44\" data-cue-end=\"281.68\">other</span> <span data-cue-start=\"281.68\" data-cue-end=\"281.96\">side</span> <span data-cue-start=\"281.96\" data-cue-end=\"282.12\">of</span> <span data-cue-start=\"282.12\" data-cue-end=\"282.32\">Hill</span> <span data-cue-start=\"282.32\" data-cue-end=\"282.60\">Street</span> <span data-cue-start=\"282.60\" data-cue-end=\"283.02\">from</span> <span data-cue-start=\"283.02\" data-cue-end=\"283.16\">the</span> <span data-cue-start=\"283.16\" data-cue-end=\"283.62\">supermarket.</span> <span data-cue-start=\"284.84\" data-cue-end=\"284.88\">And,</span> <span data-cue-start=\"285.02\" data-cue-end=\"285.66\">finally,</span> <span data-cue-start=\"286.14\" data-cue-end=\"286.48\">we've</span> <span data-cue-start=\"286.48\" data-cue-end=\"286.70\">agreed</span> <span data-cue-start=\"286.70\" data-cue-end=\"286.88\">to</span> <span data-cue-start=\"286.88\" data-cue-end=\"287.04\">build</span> <span data-cue-start=\"287.04\" data-cue-end=\"287.20\">a</span> <span data-cue-start=\"287.20\" data-cue-end=\"287.40\">new</span> <span data-cue-start=\"287.40\" data-cue-end=\"287.96\">children's</span> <span data-cue-start=\"287.96\" data-cue-end=\"288.40\">playground,</span> <span data-cue-start=\"288.88\" data-cue-end=\"288.98\">which</span> <span data-cue-start=\"288.98\" data-cue-end=\"289.12\">will</span> <span data-cue-start=\"289.12\" data-cue-end=\"289.24\">be</span> <span data-cue-start=\"289.24\" data-cue-end=\"289.32\">at</span> <span data-cue-start=\"289.32\" data-cue-end=\"289.42\">the</span> <span data-cue-start=\"289.42\" data-cue-end=\"289.66\">other</span> <span data-cue-start=\"289.66\" data-cue-end=\"289.84\">end</span> <span data-cue-start=\"289.84\" data-cue-end=\"289.96\">of</span> <span data-cue-start=\"289.96\" data-cue-end=\"290.14\">Hill</span> <span data-cue-start=\"290.14\" data-cue-end=\"290.44\">Street</span> <span data-cue-start=\"290.44\" data-cue-end=\"291.00\">close</span> <span data-cue-start=\"291.00\" data-cue-end=\"291.20\">to</span> <span data-cue-start=\"291.20\" data-cue-end=\"291.28\">the</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"291.28\" data-cue-end=\"291.72\">intersection</span> <span data-cue-start=\"291.72\" data-cue-end=\"292.08\">with</span> <span data-cue-start=\"292.08\" data-cue-end=\"292.50\">Carberry</span> <span data-cue-start=\"292.50\" data-cue-end=\"292.86\">Street.</span> <span data-cue-start=\"293.56\" data-cue-end=\"293.90\">Wonderful.</span> <span data-cue-start=\"294.88\" data-cue-end=\"295.20\">Now,</span> <span data-cue-start=\"295.66\" data-cue-end=\"296.20\">what's</span> <span data-cue-start=\"296.20\" data-cue-end=\"296.30\">the</span> <span data-cue-start=\"296.30\" data-cue-end=\"296.52\">next</span> <span data-cue-start=\"296.52\" data-cue-end=\"296.96\">stage?</span> <span data-cue-start=\"297.78\" data-cue-end=\"297.96\">Well,</span> <span data-cue-start=\"298.54\" data-cue-end=\"298.76\">the</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"298.76\" data-cue-end=\"299.06\">final</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"299.06\" data-cue-end=\"299.92\">plan...</span> <span data-cue-start=\"302.67\" data-cue-end=\"303.33\">That</span> <span data-cue-start=\"303.33\" data-cue-end=\"303.51\">is</span> <span data-cue-start=\"303.51\" data-cue-end=\"303.71\">the</span> <span data-cue-start=\"303.71\" data-cue-end=\"304.03\">end</span> <span data-cue-start=\"304.03\" data-cue-end=\"304.29\">of</span> <span data-cue-start=\"304.29\" data-cue-end=\"304.47\">Section</span> <span data-cue-start=\"304.47\" data-cue-end=\"304.99\">2.</span> <span data-cue-start=\"306.14\" data-cue-end=\"306.42\">You</span> <span data-cue-start=\"306.42\" data-cue-end=\"306.72\">now</span> <span data-cue-start=\"306.72\" data-cue-end=\"307.06\">have</span> <span data-cue-start=\"307.06\" data-cue-end=\"307.32\">half</span> <span data-cue-start=\"307.32\" data-cue-end=\"307.50\">a</span> <span data-cue-start=\"307.50\" data-cue-end=\"307.72\">minute</span> <span data-cue-start=\"307.72\" data-cue-end=\"308.00\">to</span> <span data-cue-start=\"308.00\" data-cue-end=\"308.20\">check</span> <span data-cue-start=\"308.20\" data-cue-end=\"308.46\">your</span> <span data-cue-start=\"308.46\" data-cue-end=\"308.80\">answers.</span></span></p>",
+  "originalPassageSha256": "52a838f96d8780e9c59b61043a184947d81665ab3410168f6b2ea5266d823755",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "2dac01a6010ef1b2e7233ca95f952c4f02b094530934f9bec0da5b87dbc27a0b",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 651,
+    "partWindow": {
+      "start": 0,
+      "end": 339.08
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 41 bounded acoustic windows with recording-specific controls. Uncertain source words remain untimed. No human auditory or exhaustive verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 0.02,
+        "end": 308.8,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-36-part-2.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "2dac01a6010ef1b2e7233ca95f952c4f02b094530934f9bec0da5b87dbc27a0b",
+    "matchedWords": 644,
+    "totalWords": 651
+  },
+  "originalTokenCount": 651,
+  "publishedTurnCount": 19,
+  "wordClockCount": 648,
+  "wordClocksSha256": "774f2c1adc72705500bedce3a80c77e66a069147c981e916736678468b05cea0",
+  "timedWordCount": 651,
+  "totalSpokenWordCount": 651,
+  "untimedSourceWords": [],
+  "removedSourceIndices": [],
+  "textChanges": [],
+  "timingRepairs": {
+    "5": {
+      "start": 7.468,
+      "end": 8.24,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "Section 2."
+    },
+    "34": {
+      "start": 20.44,
+      "end": 21.02,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "at questions"
+    },
+    "48": {
+      "start": 56.066,
+      "end": 56.13,
+      "method": "bounded-speech-onset"
+    },
+    "79": {
+      "start": 67.86,
+      "end": 68.52,
+      "cacheWords": 2
+    },
+    "92": {
+      "start": 72.38,
+      "end": 72.4,
+      "method": "contextual-recognition"
+    },
+    "229": {
+      "start": 117.51,
+      "end": 118.89,
+      "cacheWords": 2
+    },
+    "324": {
+      "start": 152.83,
+      "end": 153.45,
+      "words": 2,
+      "method": "targeted-manual-repair",
+      "text": "at questions"
+    },
+    "503": {
+      "start": 254.34,
+      "end": 254.58,
+      "method": "contextual-recognition"
+    }
+  },
+  "restoredSegments": [],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          9.6,
+          16.7
+        ],
+        [
+          148.79,
+          155
+        ],
+        [
+          302.67,
+          309
+        ]
+      ],
+      "Carol": [
+        [
+          56.05,
+          62.74
+        ],
+        [
+          73.82,
+          79.1
+        ],
+        [
+          124.57,
+          130.5
+        ]
+      ],
+      "Graham": [
+        [
+          79.68,
+          86.9
+        ],
+        [
+          111.09,
+          117.5
+        ],
+        [
+          260,
+          267
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          9.6,
+          16.7
+        ],
+        "scores": {
+          "Narrator": 0.8323,
+          "Carol": 0.4181,
+          "Graham": 0.2289
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          148.79,
+          155
+        ],
+        "scores": {
+          "Narrator": 0.8309,
+          "Carol": 0.5046,
+          "Graham": 0.2012
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          302.67,
+          309
+        ],
+        "scores": {
+          "Narrator": 0.8307,
+          "Carol": 0.4218,
+          "Graham": 0.2057
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          56.05,
+          62.74
+        ],
+        "scores": {
+          "Narrator": 0.5133,
+          "Carol": 0.6935,
+          "Graham": 0.2236
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          73.82,
+          79.1
+        ],
+        "scores": {
+          "Narrator": 0.3636,
+          "Carol": 0.7451,
+          "Graham": 0.2973
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          124.57,
+          130.5
+        ],
+        "scores": {
+          "Narrator": 0.4087,
+          "Carol": 0.777,
+          "Graham": 0.3147
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          79.68,
+          86.9
+        ],
+        "scores": {
+          "Narrator": 0.2074,
+          "Carol": 0.3008,
+          "Graham": 0.8587
+        },
+        "chosen": "Graham"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          111.09,
+          117.5
+        ],
+        "scores": {
+          "Narrator": 0.223,
+          "Carol": 0.3345,
+          "Graham": 0.8706
+        },
+        "chosen": "Graham"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          260,
+          267
+        ],
+        "scores": {
+          "Narrator": 0.2095,
+          "Carol": 0.2443,
+          "Graham": 0.807
+        },
+        "chosen": "Graham"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 0.02,
+        "end": 2.06,
+        "voiceWindow": [
+          0.02,
+          2.06
+        ],
+        "scores": {
+          "Narrator": 0.7497,
+          "Carol": 0.3739,
+          "Graham": 0.1709
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 5,
+        "speaker": "Narrator",
+        "start": 7.468,
+        "end": 14.42,
+        "voiceWindow": [
+          7.468,
+          14.42
+        ],
+        "scores": {
+          "Narrator": 0.916,
+          "Carol": 0.4465,
+          "Graham": 0.2475
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 21,
+        "speaker": "Narrator",
+        "start": 14.42,
+        "end": 21.02,
+        "voiceWindow": [
+          14.42,
+          21.02
+        ],
+        "scores": {
+          "Narrator": 0.857,
+          "Carol": 0.4367,
+          "Graham": 0.2226
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 36,
+        "speaker": "Narrator",
+        "start": 21.02,
+        "end": 22.32,
+        "voiceWindow": [
+          21.02,
+          22.32
+        ],
+        "scores": {
+          "Narrator": 0.7469,
+          "Carol": 0.4497,
+          "Graham": 0.1548
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 39,
+        "speaker": "Narrator",
+        "start": 47.79,
+        "end": 52.33,
+        "voiceWindow": [
+          47.79,
+          52.33
+        ],
+        "scores": {
+          "Narrator": 0.8214,
+          "Carol": 0.4739,
+          "Graham": 0.1826
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 48,
+        "speaker": "Carol",
+        "start": 56.066,
+        "end": 62.44,
+        "voiceWindow": [
+          56.066,
+          62.44
+        ],
+        "scores": {
+          "Narrator": 0.5131,
+          "Carol": 0.8697,
+          "Graham": 0.2513
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 2,
+        "index": 63,
+        "speaker": "Carol",
+        "start": 62.74,
+        "end": 69.66,
+        "voiceWindow": [
+          62.74,
+          69.66
+        ],
+        "scores": {
+          "Narrator": 0.5015,
+          "Carol": 0.7942,
+          "Graham": 0.3336
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 2,
+        "index": 83,
+        "speaker": "Carol",
+        "start": 69.66,
+        "end": 72.24,
+        "voiceWindow": [
+          69.66,
+          72.24
+        ],
+        "scores": {
+          "Narrator": 0.4576,
+          "Carol": 0.6786,
+          "Graham": 0.2839
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 3,
+        "index": 92,
+        "speaker": "Graham",
+        "start": 72.38,
+        "end": 72.94,
+        "voiceWindow": [
+          72.38,
+          72.94
+        ],
+        "scores": {
+          "Narrator": 0.1742,
+          "Carol": 0.2197,
+          "Graham": 0.5298
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 4,
+        "index": 95,
+        "speaker": "Carol",
+        "start": 73.82,
+        "end": 79.16,
+        "voiceWindow": [
+          73.82,
+          79.16
+        ],
+        "scores": {
+          "Narrator": 0.3645,
+          "Carol": 0.8875,
+          "Graham": 0.302
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 5,
+        "index": 112,
+        "speaker": "Graham",
+        "start": 79.68,
+        "end": 86.62,
+        "voiceWindow": [
+          79.68,
+          86.62
+        ],
+        "scores": {
+          "Narrator": 0.2228,
+          "Carol": 0.3129,
+          "Graham": 0.9376
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 5,
+        "index": 135,
+        "speaker": "Graham",
+        "start": 86.62,
+        "end": 91.96,
+        "voiceWindow": [
+          86.62,
+          91.96
+        ],
+        "scores": {
+          "Narrator": 0.2435,
+          "Carol": 0.2771,
+          "Graham": 0.8982
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 149,
+        "speaker": "Graham",
+        "start": 92.75,
+        "end": 99.43,
+        "voiceWindow": [
+          92.75,
+          99.43
+        ],
+        "scores": {
+          "Narrator": 0.2887,
+          "Carol": 0.2822,
+          "Graham": 0.9129
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 173,
+        "speaker": "Graham",
+        "start": 99.43,
+        "end": 105.99,
+        "voiceWindow": [
+          99.43,
+          105.99
+        ],
+        "scores": {
+          "Narrator": 0.2923,
+          "Carol": 0.3161,
+          "Graham": 0.8741
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 191,
+        "speaker": "Graham",
+        "start": 105.99,
+        "end": 112.69,
+        "voiceWindow": [
+          105.99,
+          112.69
+        ],
+        "scores": {
+          "Narrator": 0.2208,
+          "Carol": 0.29,
+          "Graham": 0.8806
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 213,
+        "speaker": "Graham",
+        "start": 112.69,
+        "end": 118.89,
+        "voiceWindow": [
+          112.69,
+          118.89
+        ],
+        "scores": {
+          "Narrator": 0.225,
+          "Carol": 0.314,
+          "Graham": 0.9414
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 230,
+        "speaker": "Graham",
+        "start": 119.9,
+        "end": 122.46,
+        "voiceWindow": [
+          119.9,
+          122.46
+        ],
+        "scores": {
+          "Narrator": 0.2086,
+          "Carol": 0.2927,
+          "Graham": 0.7847
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 7,
+        "index": 241,
+        "speaker": "Graham",
+        "start": 122.81,
+        "end": 123.97,
+        "voiceWindow": [
+          122.81,
+          123.97
+        ],
+        "scores": {
+          "Narrator": 0.2476,
+          "Carol": 0.2704,
+          "Graham": 0.6342
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 8,
+        "index": 246,
+        "speaker": "Carol",
+        "start": 124.57,
+        "end": 130.57,
+        "voiceWindow": [
+          124.57,
+          130.57
+        ],
+        "scores": {
+          "Narrator": 0.4079,
+          "Carol": 0.9074,
+          "Graham": 0.3056
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 9,
+        "index": 265,
+        "speaker": "Graham",
+        "start": 131.27,
+        "end": 138.1,
+        "voiceWindow": [
+          131.27,
+          138.1
+        ],
+        "scores": {
+          "Narrator": 0.2569,
+          "Carol": 0.3119,
+          "Graham": 0.8834
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 9,
+        "index": 288,
+        "speaker": "Graham",
+        "start": 138.1,
+        "end": 144.92,
+        "voiceWindow": [
+          138.1,
+          144.92
+        ],
+        "scores": {
+          "Narrator": 0.235,
+          "Carol": 0.257,
+          "Graham": 0.8671
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 10,
+        "index": 310,
+        "speaker": "Narrator",
+        "start": 148.79,
+        "end": 154.83,
+        "voiceWindow": [
+          148.79,
+          154.83
+        ],
+        "scores": {
+          "Narrator": 0.9243,
+          "Carol": 0.5056,
+          "Graham": 0.2048
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 11,
+        "index": 329,
+        "speaker": "Narrator",
+        "start": 189.89,
+        "end": 194.15,
+        "voiceWindow": [
+          189.89,
+          194.15
+        ],
+        "scores": {
+          "Narrator": 0.8246,
+          "Carol": 0.429,
+          "Graham": 0.1398
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 12,
+        "index": 337,
+        "speaker": "Graham",
+        "start": 198.73,
+        "end": 205.19,
+        "voiceWindow": [
+          198.73,
+          205.19
+        ],
+        "scores": {
+          "Narrator": 0.2209,
+          "Carol": 0.2695,
+          "Graham": 0.8826
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 12,
+        "index": 362,
+        "speaker": "Graham",
+        "start": 206.17,
+        "end": 212.67,
+        "voiceWindow": [
+          206.17,
+          212.67
+        ],
+        "scores": {
+          "Narrator": 0.2068,
+          "Carol": 0.2165,
+          "Graham": 0.8331
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 12,
+        "index": 383,
+        "speaker": "Graham",
+        "start": 213.86,
+        "end": 219.6,
+        "voiceWindow": [
+          213.86,
+          219.6
+        ],
+        "scores": {
+          "Narrator": 0.189,
+          "Carol": 0.3022,
+          "Graham": 0.8402
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 13,
+        "index": 403,
+        "speaker": "Graham",
+        "start": 220.55,
+        "end": 227.36,
+        "voiceWindow": [
+          220.55,
+          227.36
+        ],
+        "scores": {
+          "Narrator": 0.203,
+          "Carol": 0.3167,
+          "Graham": 0.8175
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 13,
+        "index": 423,
+        "speaker": "Graham",
+        "start": 227.36,
+        "end": 234.26,
+        "voiceWindow": [
+          227.36,
+          234.26
+        ],
+        "scores": {
+          "Narrator": 0.2059,
+          "Carol": 0.2685,
+          "Graham": 0.8826
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 13,
+        "index": 445,
+        "speaker": "Graham",
+        "start": 234.26,
+        "end": 241.11,
+        "voiceWindow": [
+          234.26,
+          241.11
+        ],
+        "scores": {
+          "Narrator": 0.2356,
+          "Carol": 0.2885,
+          "Graham": 0.7735
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 13,
+        "index": 463,
+        "speaker": "Graham",
+        "start": 241.11,
+        "end": 247.97,
+        "voiceWindow": [
+          241.11,
+          247.97
+        ],
+        "scores": {
+          "Narrator": 0.2169,
+          "Carol": 0.3015,
+          "Graham": 0.8655
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 13,
+        "index": 485,
+        "speaker": "Graham",
+        "start": 247.97,
+        "end": 250.93,
+        "voiceWindow": [
+          247.97,
+          250.93
+        ],
+        "scores": {
+          "Narrator": 0.1592,
+          "Carol": 0.1997,
+          "Graham": 0.6738
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 14,
+        "index": 495,
+        "speaker": "Graham",
+        "start": 251.22,
+        "end": 257.88,
+        "voiceWindow": [
+          251.22,
+          257.88
+        ],
+        "scores": {
+          "Narrator": 0.1958,
+          "Carol": 0.226,
+          "Graham": 0.8284
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 14,
+        "index": 518,
+        "speaker": "Graham",
+        "start": 257.88,
+        "end": 264.84,
+        "voiceWindow": [
+          257.88,
+          264.84
+        ],
+        "scores": {
+          "Narrator": 0.2137,
+          "Carol": 0.281,
+          "Graham": 0.8836
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 14,
+        "index": 534,
+        "speaker": "Graham",
+        "start": 264.84,
+        "end": 271.84,
+        "voiceWindow": [
+          264.84,
+          271.84
+        ],
+        "scores": {
+          "Narrator": 0.204,
+          "Carol": 0.2181,
+          "Graham": 0.884
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 14,
+        "index": 558,
+        "speaker": "Graham",
+        "start": 271.84,
+        "end": 276.38,
+        "voiceWindow": [
+          271.84,
+          276.38
+        ],
+        "scores": {
+          "Narrator": 0.1437,
+          "Carol": 0.2191,
+          "Graham": 0.6478
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 572,
+        "speaker": "Graham",
+        "start": 276.96,
+        "end": 283.62,
+        "voiceWindow": [
+          276.96,
+          283.62
+        ],
+        "scores": {
+          "Narrator": 0.232,
+          "Carol": 0.2481,
+          "Graham": 0.8364
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 597,
+        "speaker": "Graham",
+        "start": 284.84,
+        "end": 291.72,
+        "voiceWindow": [
+          284.84,
+          291.72
+        ],
+        "scores": {
+          "Narrator": 0.2307,
+          "Carol": 0.2933,
+          "Graham": 0.8434
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 621,
+        "speaker": "Graham",
+        "start": 291.72,
+        "end": 292.86,
+        "voiceWindow": [
+          291.72,
+          292.86
+        ],
+        "scores": {
+          "Narrator": 0.1222,
+          "Carol": 0.1659,
+          "Graham": 0.6626
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 16,
+        "index": 624,
+        "speaker": "Carol",
+        "start": 293.56,
+        "end": 296.96,
+        "voiceWindow": [
+          293.56,
+          296.96
+        ],
+        "scores": {
+          "Narrator": 0.4532,
+          "Carol": 0.6064,
+          "Graham": 0.1923
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 17,
+        "index": 630,
+        "speaker": "Graham",
+        "start": 297.78,
+        "end": 299.92,
+        "voiceWindow": [
+          297.78,
+          299.92
+        ],
+        "scores": {
+          "Narrator": 0.1978,
+          "Carol": 0.2318,
+          "Graham": 0.6825
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 18,
+        "index": 634,
+        "speaker": "Narrator",
+        "start": 302.67,
+        "end": 308.8,
+        "voiceWindow": [
+          302.67,
+          308.8
+        ],
+        "scores": {
+          "Narrator": 0.922,
+          "Carol": 0.4201,
+          "Graham": 0.2087
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "localRecognition": [
+    {
+      "single": 36,
+      "start": 5,
+      "end": 11,
+      "reason": "Section 2 title",
+      "words": [
+        {
+          "text": "2.",
+          "start": 7.6,
+          "end": 8.08
+        },
+        {
+          "text": "You",
+          "start": 9.34,
+          "end": 9.82
+        },
+        {
+          "text": "will",
+          "start": 9.82,
+          "end": 10
+        },
+        {
+          "text": "hear",
+          "start": 10,
+          "end": 10.22
+        },
+        {
+          "text": "a",
+          "start": 10.22,
+          "end": 10.46
+        },
+        {
+          "text": "man",
+          "start": 10.46,
+          "end": 10.68
+        },
+        {
+          "text": "be",
+          "start": 10.68,
+          "end": 10.68
+        }
+      ]
+    },
+    {
+      "single": 36,
+      "start": 70.24,
+      "end": 75.44,
+      "reason": "missing 92 Good",
+      "words": [
+        {
+          "text": "Good",
+          "start": 70.24,
+          "end": 70.62
+        },
+        {
+          "text": "morning,",
+          "start": 70.62,
+          "end": 70.86
+        },
+        {
+          "text": "Graham,",
+          "start": 71.06,
+          "end": 71.1
+        },
+        {
+          "text": "and",
+          "start": 71.38,
+          "end": 71.38
+        },
+        {
+          "text": "welcome",
+          "start": 71.38,
+          "end": 71.62
+        },
+        {
+          "text": "to",
+          "start": 71.62,
+          "end": 71.8
+        },
+        {
+          "text": "the",
+          "start": 71.8,
+          "end": 71.88
+        },
+        {
+          "text": "show.",
+          "start": 71.88,
+          "end": 72.1
+        },
+        {
+          "text": "Good",
+          "start": 72.38,
+          "end": 72.4
+        },
+        {
+          "text": "morning,",
+          "start": 72.4,
+          "end": 72.64
+        },
+        {
+          "text": "Carol.",
+          "start": 72.84,
+          "end": 72.92
+        },
+        {
+          "text": "Now,",
+          "start": 73.68,
+          "end": 73.86
+        },
+        {
+          "text": "Graham,",
+          "start": 74,
+          "end": 74.2
+        },
+        {
+          "text": "I",
+          "start": 74.98,
+          "end": 75.22
+        },
+        {
+          "text": "am...",
+          "start": 75.22,
+          "end": 75.42
+        }
+      ]
+    },
+    {
+      "single": 36,
+      "start": 251.68,
+      "end": 257.6,
+      "reason": "missing 503 Something",
+      "words": [
+        {
+          "text": "will",
+          "start": 251.68,
+          "end": 251.8
+        },
+        {
+          "text": "traffic",
+          "start": 251.8,
+          "end": 252.06
+        },
+        {
+          "text": "to",
+          "start": 252.06,
+          "end": 252.28
+        },
+        {
+          "text": "exit",
+          "start": 252.28,
+          "end": 252.5
+        },
+        {
+          "text": "at",
+          "start": 252.5,
+          "end": 252.86
+        },
+        {
+          "text": "all",
+          "start": 252.86,
+          "end": 253.1
+        },
+        {
+          "text": "times.",
+          "start": 253.1,
+          "end": 253.56
+        },
+        {
+          "text": "Something",
+          "start": 254.34,
+          "end": 254.58
+        },
+        {
+          "text": "they're",
+          "start": 254.58,
+          "end": 254.74
+        },
+        {
+          "text": "planning",
+          "start": 254.74,
+          "end": 255.04
+        },
+        {
+          "text": "to",
+          "start": 255.04,
+          "end": 255.24
+        },
+        {
+          "text": "do",
+          "start": 255.24,
+          "end": 255.38
+        },
+        {
+          "text": "to",
+          "start": 255.38,
+          "end": 255.54
+        },
+        {
+          "text": "help",
+          "start": 255.54,
+          "end": 255.76
+        },
+        {
+          "text": "control",
+          "start": 255.76,
+          "end": 256.12
+        },
+        {
+          "text": "the",
+          "start": 256.12,
+          "end": 256.56
+        },
+        {
+          "text": "flow",
+          "start": 256.56,
+          "end": 256.74
+        },
+        {
+          "text": "of",
+          "start": 256.74,
+          "end": 256.9
+        },
+        {
+          "text": "traffic",
+          "start": 256.9,
+          "end": 257.2
+        },
+        {
+          "text": "in",
+          "start": 257.2,
+          "end": 257.44
+        },
+        {
+          "text": "the",
+          "start": 257.44,
+          "end": 257.52
+        }
+      ]
+    }
+  ],
+  "speechDetection": [
+    {
+      "single": 36,
+      "index": 5,
+      "text": "Section",
+      "crop": [
+        6.0600000000000005,
+        7.91
+      ],
+      "speech": [
+        [
+          7.468,
+          7.91
+        ]
+      ],
+      "selected": [
+        7.468,
+        7.66
+      ]
+    },
+    {
+      "single": 36,
+      "index": 48,
+      "text": "Good",
+      "crop": [
+        54.53,
+        56.38
+      ],
+      "speech": [
+        [
+          56.066,
+          56.38
+        ]
+      ],
+      "selected": [
+        56.066,
+        56.13
+      ]
+    }
+  ],
+  "extraSpeechDetection": [],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "text": "Now turn to section 2. Section 2. You will hear a man being interviewed on local radio about a plan to improve a suburb called Red Hill. First, you have some time to look at questions 11 to 13. Now listen carefully and answer questions 11 to 13."
+    },
+    {
+      "speaker": "Carol",
+      "text": "Good morning and welcome again to your city today. With me today is Graham Campbell."
+    },
+    {
+      "speaker": "Carol",
+      "text": "a Councillor from the City Council. He'll be telling us about the plan to improve the fast-growing suburb of Red Hill. Good morning Graham and welcome to the show."
+    },
+    {
+      "speaker": "Graham",
+      "text": "Good morning Carol."
+    },
+    {
+      "speaker": "Carol",
+      "text": "Now Graham, I understand that there has been a lot of community consultation for the new plan."
+    },
+    {
+      "speaker": "Graham",
+      "text": "Yes, we've tried to address some of the concerns that local groups told us about. People we've heard from are mainly worried about traffic in the area and in particular the increasing speed of cars near schools."
+    },
+    {
+      "speaker": "Graham",
+      "text": "They feel that it's only a matter of time before there's an accident as a lot of children walk to the school. So, we're trying to do something about that. Another area of concern is the overhead power lines. These are very old and a lot of people we spoke to asked if something could be done about them. Well, I'm happy to report that the power company have agreed to move the power lines underground at a cost of $800,000. I think that will really improve the look of the area."
+    },
+    {
+      "speaker": "Graham",
+      "text": "as well as being safer."
+    },
+    {
+      "speaker": "Carol",
+      "text": "That's good to know. But will that mean an increase in rates for the local businesses in that area?"
+    },
+    {
+      "speaker": "Graham",
+      "text": "Well, the power company have agreed to bear the cost of this themselves after a lot of discussion with the Council. This is wonderful news as the Council now has some extra funds for us to put into other things like tree planting and artwork."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the interview, you have some time to look at questions 14 to 20."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Now listen and answer questions 14 to 20."
+    },
+    {
+      "speaker": "Graham",
+      "text": "We've also put together a map which we've sent out to all the residents in the area and on the map we've marked proposed changes. Firstly we'll plant mature pine trees to provide shelter and shade just to the right of the supermarket in Days Road. In order to address the traffic problems the pavements on the corner of Carbury and Thomas Street will be widened."
+    },
+    {
+      "speaker": "Graham",
+      "text": "This will help to reduce the speed of vehicles entering Thomas Street. We think it's very important to separate the local residential streets from the main road. So, the roadway at the entrance to Thomas Street from Days Road will be painted red. This should mark it more clearly and act as a signal for traffic to slow down. One way of making sure that the pedestrians are safe is to increase signage at the intersections. A keep clear sign will be erected at the junction of Evelyn Street and Hill Street"
+    },
+    {
+      "speaker": "Graham",
+      "text": "to enable traffic to exit at all times. Something we're planning to do to help control the flow of traffic in the area is to install traffic lights halfway down Hill Street where it crosses Days Road. Now, we haven't only thought about the cars and traffic of course, there's also something for the children. We're going to get school children in the area to research a local story, the life of a local sport hero perhaps."
+    },
+    {
+      "speaker": "Graham",
+      "text": "and an artist will incorporate that story into paintings on the wall of a building on the other side of Hill Street from the supermarket. And, finally, we've agreed to build a new children's playground, which will be at the other end of Hill Street close to the intersection with Carberry Street."
+    },
+    {
+      "speaker": "Carol",
+      "text": "Wonderful. Now, what's the next stage?"
+    },
+    {
+      "speaker": "Graham",
+      "text": "Well, the final plan..."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "That is the end of Section 2. You now have half a minute to check your answers."
+    }
+  ],
+  "otherMetadataSha256": "20cdcacb9bb530bef803517db2c2dbc9818123a068fab4c948ed3d8b0aeb6ec1",
+  "questionsSha256": "acde1132eced681f1e8ffda818f57cb91da6d44a5a9317954f4628e63b016d65",
+  "timingNotes": [
+    "Every cue has positive duration and belongs to this section recording timeline; no interpolation across reading pauses.",
+    "Printed speaker labels are untimed UI nodes, allowing evidence citations to cross original transcription segment breaks.",
+    "Uncertain source words remain visible without an invented word clock.",
+    "Both acoustic models attribute Another area of concern through could be done about them to Graham, continuing his previous turn."
+  ],
+  "secondaryVoiceComparison": {
+    "model": "wespeaker-en-independent-check",
+    "modelTrainingLanguage": "English; recording-specific leave-one-out controls",
+    "anchors": {
+      "Narrator": [
+        [
+          9.6,
+          16.7
+        ],
+        [
+          148.79,
+          155
+        ],
+        [
+          302.67,
+          309
+        ]
+      ],
+      "Carol": [
+        [
+          56.05,
+          62.74
+        ],
+        [
+          73.82,
+          79.1
+        ],
+        [
+          124.57,
+          130.5
+        ]
+      ],
+      "Graham": [
+        [
+          79.68,
+          86.9
+        ],
+        [
+          111.09,
+          117.5
+        ],
+        [
+          260,
+          267
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          9.6,
+          16.7
+        ],
+        "scores": {
+          "Narrator": 0.9661,
+          "Carol": 0.9387,
+          "Graham": 0.7888
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          148.79,
+          155
+        ],
+        "scores": {
+          "Narrator": 0.9459,
+          "Carol": 0.9063,
+          "Graham": 0.755
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          302.67,
+          309
+        ],
+        "scores": {
+          "Narrator": 0.943,
+          "Carol": 0.9188,
+          "Graham": 0.7588
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          56.05,
+          62.74
+        ],
+        "scores": {
+          "Narrator": 0.9457,
+          "Carol": 0.9625,
+          "Graham": 0.7819
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          73.82,
+          79.1
+        ],
+        "scores": {
+          "Narrator": 0.9227,
+          "Carol": 0.9553,
+          "Graham": 0.7703
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          124.57,
+          130.5
+        ],
+        "scores": {
+          "Narrator": 0.9032,
+          "Carol": 0.9559,
+          "Graham": 0.72
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          79.68,
+          86.9
+        ],
+        "scores": {
+          "Narrator": 0.7819,
+          "Carol": 0.7593,
+          "Graham": 0.967
+        },
+        "chosen": "Graham"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          111.09,
+          117.5
+        ],
+        "scores": {
+          "Narrator": 0.8164,
+          "Carol": 0.7884,
+          "Graham": 0.9459
+        },
+        "chosen": "Graham"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          260,
+          267
+        ],
+        "scores": {
+          "Narrator": 0.7024,
+          "Carol": 0.7161,
+          "Graham": 0.9365
+        },
+        "chosen": "Graham"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 7,
+        "index": 179,
+        "speaker": "Carol",
+        "start": 102.15,
+        "end": 109.13,
+        "voiceWindow": [
+          102.15,
+          109.13
+        ],
+        "scores": {
+          "Narrator": 0.7797,
+          "Carol": 0.7478,
+          "Graham": 0.9702
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 7,
+        "index": 202,
+        "speaker": "Carol",
+        "start": 109.13,
+        "end": 110.37,
+        "voiceWindow": [
+          109.13,
+          110.37
+        ],
+        "scores": {
+          "Narrator": 0.7008,
+          "Carol": 0.6841,
+          "Graham": 0.8661
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 8,
+        "index": 208,
+        "speaker": "Graham",
+        "start": 111.09,
+        "end": 117.51,
+        "voiceWindow": [
+          111.09,
+          117.51
+        ],
+        "scores": {
+          "Narrator": 0.8178,
+          "Carol": 0.7905,
+          "Graham": 0.9758
+        },
+        "chosen": "Graham"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "initialVoiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          9.6,
+          16.7
+        ],
+        [
+          148.79,
+          155
+        ],
+        [
+          302.67,
+          309
+        ]
+      ],
+      "Carol": [
+        [
+          56.05,
+          62.74
+        ],
+        [
+          73.82,
+          79.1
+        ],
+        [
+          124.57,
+          130.5
+        ]
+      ],
+      "Graham": [
+        [
+          79.68,
+          86.9
+        ],
+        [
+          111.09,
+          117.5
+        ],
+        [
+          260,
+          267
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          9.6,
+          16.7
+        ],
+        "scores": {
+          "Narrator": 0.8323,
+          "Carol": 0.4181,
+          "Graham": 0.2289
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          148.79,
+          155
+        ],
+        "scores": {
+          "Narrator": 0.8309,
+          "Carol": 0.5046,
+          "Graham": 0.2012
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          302.67,
+          309
+        ],
+        "scores": {
+          "Narrator": 0.8307,
+          "Carol": 0.4218,
+          "Graham": 0.2057
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          56.05,
+          62.74
+        ],
+        "scores": {
+          "Narrator": 0.5133,
+          "Carol": 0.6935,
+          "Graham": 0.2236
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          73.82,
+          79.1
+        ],
+        "scores": {
+          "Narrator": 0.3636,
+          "Carol": 0.7451,
+          "Graham": 0.2973
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Carol",
+        "window": [
+          124.57,
+          130.5
+        ],
+        "scores": {
+          "Narrator": 0.4087,
+          "Carol": 0.777,
+          "Graham": 0.3147
+        },
+        "chosen": "Carol"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          79.68,
+          86.9
+        ],
+        "scores": {
+          "Narrator": 0.2074,
+          "Carol": 0.3008,
+          "Graham": 0.8587
+        },
+        "chosen": "Graham"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          111.09,
+          117.5
+        ],
+        "scores": {
+          "Narrator": 0.223,
+          "Carol": 0.3345,
+          "Graham": 0.8706
+        },
+        "chosen": "Graham"
+      },
+      {
+        "label": "Graham",
+        "window": [
+          260,
+          267
+        ],
+        "scores": {
+          "Narrator": 0.2095,
+          "Carol": 0.2443,
+          "Graham": 0.807
+        },
+        "chosen": "Graham"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 0.02,
+        "end": 2.06,
+        "voiceWindow": [
+          0.02,
+          2.06
+        ],
+        "scores": {
+          "Narrator": 0.7497,
+          "Carol": 0.3739,
+          "Graham": 0.1709
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 5,
+        "speaker": "Narrator",
+        "start": 7.468,
+        "end": 14.42,
+        "voiceWindow": [
+          7.468,
+          14.42
+        ],
+        "scores": {
+          "Narrator": 0.916,
+          "Carol": 0.4465,
+          "Graham": 0.2475
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 21,
+        "speaker": "Narrator",
+        "start": 14.42,
+        "end": 21.02,
+        "voiceWindow": [
+          14.42,
+          21.02
+        ],
+        "scores": {
+          "Narrator": 0.857,
+          "Carol": 0.4367,
+          "Graham": 0.2226
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 36,
+        "speaker": "Narrator",
+        "start": 21.02,
+        "end": 22.32,
+        "voiceWindow": [
+          21.02,
+          22.32
+        ],
+        "scores": {
+          "Narrator": 0.7469,
+          "Carol": 0.4497,
+          "Graham": 0.1548
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 39,
+        "speaker": "Narrator",
+        "start": 47.79,
+        "end": 52.33,
+        "voiceWindow": [
+          47.79,
+          52.33
+        ],
+        "scores": {
+          "Narrator": 0.8214,
+          "Carol": 0.4739,
+          "Graham": 0.1826
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 48,
+        "speaker": "Carol",
+        "start": 56.066,
+        "end": 62.44,
+        "voiceWindow": [
+          56.066,
+          62.44
+        ],
+        "scores": {
+          "Narrator": 0.5131,
+          "Carol": 0.8697,
+          "Graham": 0.2513
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 2,
+        "index": 63,
+        "speaker": "Carol",
+        "start": 62.74,
+        "end": 69.66,
+        "voiceWindow": [
+          62.74,
+          69.66
+        ],
+        "scores": {
+          "Narrator": 0.5015,
+          "Carol": 0.7942,
+          "Graham": 0.3336
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 2,
+        "index": 83,
+        "speaker": "Carol",
+        "start": 69.66,
+        "end": 72.24,
+        "voiceWindow": [
+          69.66,
+          72.24
+        ],
+        "scores": {
+          "Narrator": 0.4576,
+          "Carol": 0.6786,
+          "Graham": 0.2839
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 3,
+        "index": 92,
+        "speaker": "Graham",
+        "start": 72.38,
+        "end": 72.94,
+        "voiceWindow": [
+          72.38,
+          72.94
+        ],
+        "scores": {
+          "Narrator": 0.1742,
+          "Carol": 0.2197,
+          "Graham": 0.5298
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 4,
+        "index": 95,
+        "speaker": "Carol",
+        "start": 73.82,
+        "end": 79.16,
+        "voiceWindow": [
+          73.82,
+          79.16
+        ],
+        "scores": {
+          "Narrator": 0.3645,
+          "Carol": 0.8875,
+          "Graham": 0.302
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 5,
+        "index": 112,
+        "speaker": "Graham",
+        "start": 79.68,
+        "end": 86.62,
+        "voiceWindow": [
+          79.68,
+          86.62
+        ],
+        "scores": {
+          "Narrator": 0.2228,
+          "Carol": 0.3129,
+          "Graham": 0.9376
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 5,
+        "index": 135,
+        "speaker": "Graham",
+        "start": 86.62,
+        "end": 91.96,
+        "voiceWindow": [
+          86.62,
+          91.96
+        ],
+        "scores": {
+          "Narrator": 0.2435,
+          "Carol": 0.2771,
+          "Graham": 0.8982
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 149,
+        "speaker": "Graham",
+        "start": 92.75,
+        "end": 99.43,
+        "voiceWindow": [
+          92.75,
+          99.43
+        ],
+        "scores": {
+          "Narrator": 0.2887,
+          "Carol": 0.2822,
+          "Graham": 0.9129
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 6,
+        "index": 173,
+        "speaker": "Graham",
+        "start": 99.43,
+        "end": 101.05,
+        "voiceWindow": [
+          99.43,
+          101.05
+        ],
+        "scores": {
+          "Narrator": 0.197,
+          "Carol": 0.1929,
+          "Graham": 0.8175
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 7,
+        "index": 179,
+        "speaker": "Carol",
+        "start": 102.15,
+        "end": 109.13,
+        "voiceWindow": [
+          102.15,
+          109.13
+        ],
+        "scores": {
+          "Narrator": 0.2612,
+          "Carol": 0.3333,
+          "Graham": 0.8671
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 7,
+        "index": 202,
+        "speaker": "Carol",
+        "start": 109.13,
+        "end": 110.37,
+        "voiceWindow": [
+          109.13,
+          110.37
+        ],
+        "scores": {
+          "Narrator": 0.1278,
+          "Carol": 0.1551,
+          "Graham": 0.7132
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 8,
+        "index": 208,
+        "speaker": "Graham",
+        "start": 111.09,
+        "end": 117.51,
+        "voiceWindow": [
+          111.09,
+          117.51
+        ],
+        "scores": {
+          "Narrator": 0.2224,
+          "Carol": 0.3337,
+          "Graham": 0.943
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 8,
+        "index": 229,
+        "speaker": "Graham",
+        "start": 117.51,
+        "end": 122.46,
+        "voiceWindow": [
+          117.51,
+          122.46
+        ],
+        "scores": {
+          "Narrator": 0.2815,
+          "Carol": 0.3381,
+          "Graham": 0.8419
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 9,
+        "index": 241,
+        "speaker": "Graham",
+        "start": 122.81,
+        "end": 123.97,
+        "voiceWindow": [
+          122.81,
+          123.97
+        ],
+        "scores": {
+          "Narrator": 0.2476,
+          "Carol": 0.2704,
+          "Graham": 0.6342
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 10,
+        "index": 246,
+        "speaker": "Carol",
+        "start": 124.57,
+        "end": 130.57,
+        "voiceWindow": [
+          124.57,
+          130.57
+        ],
+        "scores": {
+          "Narrator": 0.4079,
+          "Carol": 0.9074,
+          "Graham": 0.3056
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 11,
+        "index": 265,
+        "speaker": "Graham",
+        "start": 131.27,
+        "end": 138.1,
+        "voiceWindow": [
+          131.27,
+          138.1
+        ],
+        "scores": {
+          "Narrator": 0.2569,
+          "Carol": 0.3119,
+          "Graham": 0.8834
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 11,
+        "index": 288,
+        "speaker": "Graham",
+        "start": 138.1,
+        "end": 144.92,
+        "voiceWindow": [
+          138.1,
+          144.92
+        ],
+        "scores": {
+          "Narrator": 0.235,
+          "Carol": 0.257,
+          "Graham": 0.8671
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 12,
+        "index": 310,
+        "speaker": "Narrator",
+        "start": 148.79,
+        "end": 154.83,
+        "voiceWindow": [
+          148.79,
+          154.83
+        ],
+        "scores": {
+          "Narrator": 0.9243,
+          "Carol": 0.5056,
+          "Graham": 0.2048
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 13,
+        "index": 329,
+        "speaker": "Narrator",
+        "start": 189.89,
+        "end": 194.15,
+        "voiceWindow": [
+          189.89,
+          194.15
+        ],
+        "scores": {
+          "Narrator": 0.8246,
+          "Carol": 0.429,
+          "Graham": 0.1398
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 14,
+        "index": 337,
+        "speaker": "Graham",
+        "start": 198.73,
+        "end": 205.19,
+        "voiceWindow": [
+          198.73,
+          205.19
+        ],
+        "scores": {
+          "Narrator": 0.2209,
+          "Carol": 0.2695,
+          "Graham": 0.8826
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 14,
+        "index": 362,
+        "speaker": "Graham",
+        "start": 206.17,
+        "end": 212.67,
+        "voiceWindow": [
+          206.17,
+          212.67
+        ],
+        "scores": {
+          "Narrator": 0.2068,
+          "Carol": 0.2165,
+          "Graham": 0.8331
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 14,
+        "index": 383,
+        "speaker": "Graham",
+        "start": 213.86,
+        "end": 219.6,
+        "voiceWindow": [
+          213.86,
+          219.6
+        ],
+        "scores": {
+          "Narrator": 0.189,
+          "Carol": 0.3022,
+          "Graham": 0.8402
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 403,
+        "speaker": "Graham",
+        "start": 220.55,
+        "end": 227.36,
+        "voiceWindow": [
+          220.55,
+          227.36
+        ],
+        "scores": {
+          "Narrator": 0.203,
+          "Carol": 0.3167,
+          "Graham": 0.8175
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 423,
+        "speaker": "Graham",
+        "start": 227.36,
+        "end": 234.26,
+        "voiceWindow": [
+          227.36,
+          234.26
+        ],
+        "scores": {
+          "Narrator": 0.2059,
+          "Carol": 0.2685,
+          "Graham": 0.8826
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 445,
+        "speaker": "Graham",
+        "start": 234.26,
+        "end": 241.11,
+        "voiceWindow": [
+          234.26,
+          241.11
+        ],
+        "scores": {
+          "Narrator": 0.2356,
+          "Carol": 0.2885,
+          "Graham": 0.7735
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 463,
+        "speaker": "Graham",
+        "start": 241.11,
+        "end": 247.97,
+        "voiceWindow": [
+          241.11,
+          247.97
+        ],
+        "scores": {
+          "Narrator": 0.2169,
+          "Carol": 0.3015,
+          "Graham": 0.8655
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 15,
+        "index": 485,
+        "speaker": "Graham",
+        "start": 247.97,
+        "end": 250.93,
+        "voiceWindow": [
+          247.97,
+          250.93
+        ],
+        "scores": {
+          "Narrator": 0.1592,
+          "Carol": 0.1997,
+          "Graham": 0.6738
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 16,
+        "index": 495,
+        "speaker": "Graham",
+        "start": 251.22,
+        "end": 257.88,
+        "voiceWindow": [
+          251.22,
+          257.88
+        ],
+        "scores": {
+          "Narrator": 0.1958,
+          "Carol": 0.226,
+          "Graham": 0.8284
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 16,
+        "index": 518,
+        "speaker": "Graham",
+        "start": 257.88,
+        "end": 264.84,
+        "voiceWindow": [
+          257.88,
+          264.84
+        ],
+        "scores": {
+          "Narrator": 0.2137,
+          "Carol": 0.281,
+          "Graham": 0.8836
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 16,
+        "index": 534,
+        "speaker": "Graham",
+        "start": 264.84,
+        "end": 271.84,
+        "voiceWindow": [
+          264.84,
+          271.84
+        ],
+        "scores": {
+          "Narrator": 0.204,
+          "Carol": 0.2181,
+          "Graham": 0.884
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 16,
+        "index": 558,
+        "speaker": "Graham",
+        "start": 271.84,
+        "end": 276.38,
+        "voiceWindow": [
+          271.84,
+          276.38
+        ],
+        "scores": {
+          "Narrator": 0.1437,
+          "Carol": 0.2191,
+          "Graham": 0.6478
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 17,
+        "index": 572,
+        "speaker": "Graham",
+        "start": 276.96,
+        "end": 283.62,
+        "voiceWindow": [
+          276.96,
+          283.62
+        ],
+        "scores": {
+          "Narrator": 0.232,
+          "Carol": 0.2481,
+          "Graham": 0.8364
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 17,
+        "index": 597,
+        "speaker": "Graham",
+        "start": 284.84,
+        "end": 291.72,
+        "voiceWindow": [
+          284.84,
+          291.72
+        ],
+        "scores": {
+          "Narrator": 0.2307,
+          "Carol": 0.2933,
+          "Graham": 0.8434
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 17,
+        "index": 621,
+        "speaker": "Graham",
+        "start": 291.72,
+        "end": 292.86,
+        "voiceWindow": [
+          291.72,
+          292.86
+        ],
+        "scores": {
+          "Narrator": 0.1222,
+          "Carol": 0.1659,
+          "Graham": 0.6626
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 18,
+        "index": 624,
+        "speaker": "Carol",
+        "start": 293.56,
+        "end": 296.96,
+        "voiceWindow": [
+          293.56,
+          296.96
+        ],
+        "scores": {
+          "Narrator": 0.4532,
+          "Carol": 0.6064,
+          "Graham": 0.1923
+        },
+        "chosen": "Carol"
+      },
+      {
+        "paragraph": 19,
+        "index": 630,
+        "speaker": "Graham",
+        "start": 297.78,
+        "end": 299.92,
+        "voiceWindow": [
+          297.78,
+          299.92
+        ],
+        "scores": {
+          "Narrator": 0.1978,
+          "Carol": 0.2318,
+          "Graham": 0.6825
+        },
+        "chosen": "Graham"
+      },
+      {
+        "paragraph": 20,
+        "index": 634,
+        "speaker": "Narrator",
+        "start": 302.67,
+        "end": 308.8,
+        "voiceWindow": [
+          302.67,
+          308.8
+        ],
+        "scores": {
+          "Narrator": 0.922,
+          "Carol": 0.4201,
+          "Graham": 0.2087
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 16,
+    "single": 36,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 147,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 148,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 10,
+    "explanationQuestions": 10,
+    "groupTranslations": false,
+    "pausedSpeakerSeeks": 12,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 11–13",
+      "Questions 14–20"
+    ]
+  }
+}
