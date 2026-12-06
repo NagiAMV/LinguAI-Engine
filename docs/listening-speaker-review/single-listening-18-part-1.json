@@ -1,0 +1,4800 @@
+{
+  "test": "single-listening-18",
+  "part": 1,
+  "exercise": 18,
+  "audioSha256": "47d5338393795393f0a244d3d1472a98b869709d92bba7dbf2c0c27123bb3dc2",
+  "scope": {
+    "start": 0,
+    "end": 437.02
+  },
+  "renderedSpeechScope": {
+    "start": 2.9,
+    "end": 406.81
+  },
+  "sourceScope": "All published Section 1 speech reviewed throughout in bounded acoustic windows with recording-specific leave-one-out controls. Automatic voice switches replaced by semantic speaker turns checked against recording-specific voices; documented role resolutions retain model disagreements on short dialogue greetings. Missing cues recovered from cached recognition, contextual base.en/small.en crops and bounded speech detection; unknown internal boundaries use shared phrase clocks or remain untimed. Unrelated book instructions, recording numbers, editorial warning notes and the next-section announcement are excluded from published speech. Supplied wording is retained except documented corrections and restored missing openings/closings. No full human auditory or exhaustive verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:00]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"0.62\" data-cue-end=\"0.74\">Test</span> <span data-cue-start=\"0.74\" data-cue-end=\"1.30\">2.</span> <span data-cue-start=\"2.90\" data-cue-end=\"3.08\">You</span> <span data-cue-start=\"3.08\" data-cue-end=\"3.22\">will</span> <span data-cue-start=\"3.22\" data-cue-end=\"3.46\">hear</span> <span data-cue-start=\"3.46\" data-cue-end=\"3.66\">a</span> <span data-cue-start=\"3.66\" data-cue-end=\"3.88\">number</span> <span data-cue-start=\"3.88\" data-cue-end=\"4.14\">of</span> <span data-cue-start=\"4.14\" data-cue-end=\"4.50\">different</span> <span data-cue-start=\"4.50\" data-cue-end=\"5.14\">recordings,</span> <span data-cue-start=\"5.90\" data-cue-end=\"6.16\">and</span> <span data-cue-start=\"6.16\" data-cue-end=\"6.26\">you</span> <span data-cue-start=\"6.26\" data-cue-end=\"6.38\">will</span> <span data-cue-start=\"6.38\" data-cue-end=\"6.56\">have</span> <span data-cue-start=\"6.56\" data-cue-end=\"6.74\">to</span> <span data-cue-start=\"6.74\" data-cue-end=\"7.08\">answer</span> <span data-cue-start=\"7.08\" data-cue-end=\"7.82\">questions</span> <span data-cue-start=\"7.82\" data-cue-end=\"8.28\">on</span> <span data-cue-start=\"8.28\" data-cue-end=\"8.46\">what</span> <span data-cue-start=\"8.46\" data-cue-end=\"8.66\">you</span> <span data-cue-start=\"8.66\" data-cue-end=\"9.04\">hear.</span> <span data-cue-start=\"10.22\" data-cue-end=\"10.42\">There</span> <span data-cue-start=\"10.42\" data-cue-end=\"10.54\">will</span> <span data-cue-start=\"10.54\" data-cue-end=\"10.72\">be</span> <span data-cue-start=\"10.72\" data-cue-end=\"11.06\">time</span> <span data-cue-start=\"11.06\" data-cue-end=\"11.40\">for</span> <span data-cue-start=\"11.40\" data-cue-end=\"11.52\">you</span> <span data-cue-start=\"11.52\" data-cue-end=\"11.76\">to</span> <span data-cue-start=\"11.76\" data-cue-end=\"11.98\">read</span> <span data-cue-start=\"11.98\" data-cue-end=\"12.30\">the</span> <span data-cue-start=\"12.30\" data-cue-end=\"12.84\">instructions</span> <span data-cue-start=\"12.84\" data-cue-end=\"13.30\">and</span> <span data-cue-start=\"13.30\" data-cue-end=\"13.86\">questions,</span> <span data-cue-start=\"14.44\" data-cue-end=\"14.68\">and</span> <span data-cue-start=\"14.68\" data-cue-end=\"14.80\">you</span> <span data-cue-start=\"14.80\" data-cue-end=\"14.92\">will</span> <span data-cue-start=\"14.92\" data-cue-end=\"15.08\">have</span> <span data-cue-start=\"15.08\" data-cue-end=\"15.28\">a</span> <span data-cue-start=\"15.28\" data-cue-end=\"15.48\">chance</span> <span data-cue-start=\"15.48\" data-cue-end=\"15.80\">to</span> <span data-cue-start=\"15.80\" data-cue-end=\"16.10\">check</span> <span data-cue-start=\"16.10\" data-cue-end=\"16.38\">your</span> <span data-cue-start=\"16.38\" data-cue-end=\"16.74\">work.</span> <span data-cue-start=\"18.30\" data-cue-end=\"18.56\">All</span> <span data-cue-start=\"18.56\" data-cue-end=\"18.70\">the</span> <span data-cue-start=\"18.70\" data-cue-end=\"19.22\">recordings</span> <span data-cue-start=\"19.22\" data-cue-end=\"19.78\">will</span> <span data-cue-start=\"19.78\" data-cue-end=\"19.92\">be</span> <span data-cue-start=\"19.92\" data-cue-end=\"20.20\">played</span> <span data-cue-start=\"20.20\" data-cue-end=\"20.70\">once</span> <span data-cue-start=\"20.70\" data-cue-end=\"21.34\">only.</span> <span data-cue-start=\"22.77\" data-cue-end=\"22.93\">The</span> <span data-cue-start=\"22.93\" data-cue-end=\"23.31\">test</span> <span data-cue-start=\"23.31\" data-cue-end=\"23.77\">is</span> <span data-cue-start=\"23.77\" data-cue-end=\"24.03\">in</span> <span data-cue-start=\"24.03\" data-cue-end=\"24.31\">four</span> <span data-cue-start=\"24.31\" data-cue-end=\"24.89\">sections.</span> <span data-cue-start=\"26.36\" data-cue-end=\"26.58\">At</span> <span data-cue-start=\"26.58\" data-cue-end=\"26.72\">the</span> <span data-cue-start=\"26.72\" data-cue-end=\"27.00\">end</span> <span data-cue-start=\"27.00\" data-cue-end=\"27.14\">of</span> <span data-cue-start=\"27.14\" data-cue-end=\"27.30\">the</span> <span data-cue-start=\"27.30\" data-cue-end=\"27.68\">test,</span> <span data-cue-start=\"28.14\" data-cue-end=\"28.34\">you</span> <span data-cue-start=\"28.34\" data-cue-end=\"28.46\">will</span> <span data-cue-start=\"28.46\" data-cue-end=\"28.62\">be</span> <span data-cue-start=\"28.62\" data-cue-end=\"28.86\">given</span> <span data-cue-start=\"28.86\" data-cue-end=\"29.26\">ten</span> <span data-cue-start=\"29.26\" data-cue-end=\"29.72\">minutes</span> <span data-cue-start=\"29.72\" data-cue-end=\"30.22\">to</span> <span data-cue-start=\"30.22\" data-cue-end=\"30.60\">transfer</span> <span data-cue-start=\"30.60\" data-cue-end=\"30.96\">your</span> <span data-cue-start=\"30.96\" data-cue-end=\"31.40\">answers</span> <span data-cue-start=\"31.40\" data-cue-end=\"31.98\">to</span> <span data-cue-start=\"31.98\" data-cue-end=\"32.16\">an</span> <span data-cue-start=\"32.16\" data-cue-end=\"32.50\">answer</span> <span data-cue-start=\"32.50\" data-cue-end=\"32.88\">sheet.</span></span></p>\n<p><small>[00:34]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"34.74\" data-cue-end=\"35.32\">Now</span> <span data-cue-start=\"35.32\" data-cue-end=\"35.58\">turn</span> <span data-cue-start=\"35.58\" data-cue-end=\"35.86\">to</span> <span data-cue-start=\"35.86\" data-cue-end=\"36.04\">section</span> <span data-cue-start=\"36.04\" data-cue-end=\"36.72\">one.</span> Section <span data-cue-start=\"40.56\" data-cue-end=\"41.16\">one.</span> <span data-cue-start=\"42.96\" data-cue-end=\"43.18\">You</span> <span data-cue-start=\"43.18\" data-cue-end=\"43.34\">will</span> <span data-cue-start=\"43.34\" data-cue-end=\"43.54\">hear</span> <span data-cue-start=\"43.54\" data-cue-end=\"43.76\">a</span> <span data-cue-start=\"43.76\" data-cue-end=\"44.22\">student</span> <span data-cue-start=\"44.22\" data-cue-end=\"45.02\">talking</span> <span data-cue-start=\"45.02\" data-cue-end=\"45.38\">to</span> <span data-cue-start=\"45.38\" data-cue-end=\"45.54\">the</span> <span data-cue-start=\"45.54\" data-cue-end=\"45.98\">student</span> <span data-cue-start=\"45.98\" data-cue-end=\"46.54\">accommodation</span> <span data-cue-start=\"46.54\" data-cue-end=\"47.18\">officer</span> <span data-cue-start=\"47.18\" data-cue-end=\"47.58\">at</span> <span data-cue-start=\"47.58\" data-cue-end=\"47.72\">a</span> <span data-cue-start=\"47.72\" data-cue-end=\"48.04\">college.</span> <span data-cue-start=\"49.58\" data-cue-end=\"49.98\">First,</span> <span data-cue-start=\"50.44\" data-cue-end=\"50.72\">you</span> <span data-cue-start=\"50.72\" data-cue-end=\"50.88\">have</span> <span data-cue-start=\"50.88\" data-cue-end=\"51.12\">some</span> <span data-cue-start=\"51.12\" data-cue-end=\"51.48\">time</span> <span data-cue-start=\"51.48\" data-cue-end=\"51.80\">to</span> <span data-cue-start=\"51.80\" data-cue-end=\"51.96\">look</span> <span data-cue-start=\"51.96\" data-cue-end=\"52.12\">at</span> <span data-cue-start=\"52.12\" data-cue-end=\"52.58\">questions</span> <span data-cue-start=\"52.58\" data-cue-end=\"53.12\">one</span> <span data-cue-start=\"53.12\" data-cue-end=\"53.60\">to</span> <span data-cue-start=\"53.60\" data-cue-end=\"54.02\">five.</span> <span data-cue-start=\"84.61\" data-cue-end=\"84.75\">You</span> <span data-cue-start=\"84.75\" data-cue-end=\"84.91\">will</span> <span data-cue-start=\"84.91\" data-cue-end=\"85.21\">see</span> <span data-cue-start=\"85.21\" data-cue-end=\"85.59\">that</span> <span data-cue-start=\"85.59\" data-cue-end=\"85.73\">there</span> <span data-cue-start=\"85.73\" data-cue-end=\"85.89\">is</span> <span data-cue-start=\"85.89\" data-cue-end=\"86.01\">an</span> <span data-cue-start=\"86.01\" data-cue-end=\"86.53\">example</span> <span data-cue-start=\"86.53\" data-cue-end=\"86.87\">that</span> <span data-cue-start=\"86.87\" data-cue-end=\"87.03\">has</span> <span data-cue-start=\"87.03\" data-cue-end=\"87.23\">been</span> <span data-cue-start=\"87.23\" data-cue-end=\"87.47\">done</span> <span data-cue-start=\"87.47\" data-cue-end=\"87.81\">for</span> <span data-cue-start=\"87.81\" data-cue-end=\"88.13\">you.</span> <span data-cue-start=\"89.06\" data-cue-end=\"89.20\">On</span> <span data-cue-start=\"89.20\" data-cue-end=\"89.42\">this</span> <span data-cue-start=\"89.42\" data-cue-end=\"89.84\">occasion</span> <span data-cue-start=\"89.84\" data-cue-end=\"90.44\">only,</span> <span data-cue-start=\"90.92\" data-cue-end=\"91.08\">the</span> <span data-cue-start=\"91.08\" data-cue-end=\"91.60\">conversation</span> <span data-cue-start=\"91.60\" data-cue-end=\"92.12\">relating</span> <span data-cue-start=\"92.12\" data-cue-end=\"92.42\">to</span> <span data-cue-start=\"92.42\" data-cue-end=\"92.72\">this</span> <span data-cue-start=\"92.72\" data-cue-end=\"93.22\">will</span> <span data-cue-start=\"93.22\" data-cue-end=\"93.38\">be</span> <span data-cue-start=\"93.38\" data-cue-end=\"93.64\">played</span> <span data-cue-start=\"93.64\" data-cue-end=\"94.10\">first.</span> <span data-cue-start=\"97.78\" data-cue-end=\"97.88\">Good</span> <span data-cue-start=\"97.88\" data-cue-end=\"98.06\">morning.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"98.56\" data-cue-end=\"98.62\">Can</span> <span data-cue-start=\"98.62\" data-cue-end=\"98.74\">I</span> <span data-cue-start=\"98.74\" data-cue-end=\"98.88\">help</span> <span data-cue-start=\"98.88\" data-cue-end=\"99.04\">you?</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"99.58\" data-cue-end=\"99.88\">Yes.</span></span></p>\n<p><small>[01:40]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"100.24\" data-cue-end=\"100.72\">I've</span> <span data-cue-start=\"100.72\" data-cue-end=\"100.94\">just</span> <span data-cue-start=\"100.94\" data-cue-end=\"101.18\">been</span> <span data-cue-start=\"101.18\" data-cue-end=\"101.56\">accepted</span> <span data-cue-start=\"101.56\" data-cue-end=\"101.88\">on</span> <span data-cue-start=\"101.88\" data-cue-end=\"102.00\">a</span> <span data-cue-start=\"102.00\" data-cue-end=\"102.20\">course</span> <span data-cue-start=\"102.20\" data-cue-end=\"102.42\">at</span> <span data-cue-start=\"102.42\" data-cue-end=\"102.54\">the</span> <span data-cue-start=\"102.54\" data-cue-end=\"103.04\">University,</span> <span data-cue-start=\"103.60\" data-cue-end=\"103.82\">and</span> <span data-cue-start=\"103.82\" data-cue-end=\"104.04\">I'd</span> <span data-cue-start=\"104.04\" data-cue-end=\"104.20\">like</span> <span data-cue-start=\"104.20\" data-cue-end=\"104.40\">to</span> <span data-cue-start=\"104.40\" data-cue-end=\"104.64\">try</span> <span data-cue-start=\"104.64\" data-cue-end=\"104.76\">and</span> <span data-cue-start=\"104.76\" data-cue-end=\"105.06\">arrange</span> <span data-cue-start=\"105.06\" data-cue-end=\"105.68\">accommodation</span> <span data-cue-start=\"105.68\" data-cue-end=\"106.24\">in</span> <span data-cue-start=\"106.24\" data-cue-end=\"106.44\">the</span> <span data-cue-start=\"106.44\" data-cue-end=\"106.58\">Hall</span> <span data-cue-start=\"106.58\" data-cue-end=\"106.74\">of</span> <span data-cue-start=\"106.74\" data-cue-end=\"107.20\">Residence.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"107.68\" data-cue-end=\"107.84\">Yes,</span> <span data-cue-start=\"107.92\" data-cue-end=\"108.22\">certainly.</span> <span data-cue-start=\"108.88\" data-cue-end=\"109.34\">Please</span> <span data-cue-start=\"109.34\" data-cue-end=\"109.52\">sit</span> <span data-cue-start=\"109.52\" data-cue-end=\"109.76\">down.</span> <span data-cue-start=\"110.55\" data-cue-end=\"110.75\">What</span> <span data-cue-start=\"110.75\" data-cue-end=\"110.93\">I'll</span> <span data-cue-start=\"110.93\" data-cue-end=\"111.07\">do</span> <span data-cue-start=\"111.07\" data-cue-end=\"111.23\">is</span> <span data-cue-start=\"111.23\" data-cue-end=\"111.39\">fill</span> <span data-cue-start=\"111.39\" data-cue-end=\"111.53\">in</span> <span data-cue-start=\"111.53\" data-cue-end=\"111.67\">a</span> <span data-cue-start=\"111.67\" data-cue-end=\"111.89\">form</span> <span data-cue-start=\"111.89\" data-cue-end=\"112.07\">with</span> <span data-cue-start=\"112.07\" data-cue-end=\"112.19\">you</span> <span data-cue-start=\"112.19\" data-cue-end=\"112.29\">to</span> <span data-cue-start=\"112.29\" data-cue-end=\"112.47\">find</span> <span data-cue-start=\"112.47\" data-cue-end=\"112.67\">out</span> <span data-cue-start=\"112.67\" data-cue-end=\"112.77\">a</span> <span data-cue-start=\"112.77\" data-cue-end=\"112.89\">little</span> <span data-cue-start=\"112.89\" data-cue-end=\"113.13\">more</span> <span data-cue-start=\"113.13\" data-cue-end=\"113.37\">about</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"113.37\" data-cue-end=\"113.71\">your</span> <span data-cue-start=\"113.71\" data-cue-end=\"114.17\">preferences</span> <span data-cue-start=\"114.17\" data-cue-end=\"114.49\">and</span> <span data-cue-start=\"114.49\" data-cue-end=\"114.67\">so</span> <span data-cue-start=\"114.67\" data-cue-end=\"114.95\">forth.</span> <span data-cue-start=\"115.35\" data-cue-end=\"115.55\">Thank</span> <span data-cue-start=\"115.55\" data-cue-end=\"115.85\">you.</span> <span data-cue-start=\"120.26\" data-cue-end=\"120.32\">The</span> <span data-cue-start=\"120.32\" data-cue-end=\"120.64\">student</span> <span data-cue-start=\"120.64\" data-cue-end=\"121.32\">wishes</span> <span data-cue-start=\"121.32\" data-cue-end=\"121.64\">to</span> <span data-cue-start=\"121.64\" data-cue-end=\"121.98\">arrange</span> <span data-cue-start=\"121.98\" data-cue-end=\"122.54\">accommodation</span> <span data-cue-start=\"122.54\" data-cue-end=\"123.28\">in</span> <span data-cue-start=\"123.28\" data-cue-end=\"123.44\">a</span> <span data-cue-start=\"123.44\" data-cue-end=\"123.68\">Hall</span> <span data-cue-start=\"123.68\" data-cue-end=\"123.94\">of</span> <span data-cue-start=\"123.94\" data-cue-end=\"124.50\">Residence,</span> <span data-cue-start=\"124.88\" data-cue-end=\"125.40\">so</span> <span data-cue-start=\"125.40\" data-cue-end=\"126.16\">Hall</span> <span data-cue-start=\"126.16\" data-cue-end=\"126.88\">has</span> <span data-cue-start=\"126.88\" data-cue-end=\"127.06\">been</span> <span data-cue-start=\"127.06\" data-cue-end=\"127.28\">written</span> <span data-cue-start=\"127.28\" data-cue-end=\"127.52\">in</span> <span data-cue-start=\"127.52\" data-cue-end=\"127.66\">the</span> <span data-cue-start=\"127.66\" data-cue-end=\"128.02\">space.</span> <span data-cue-start=\"129.76\" data-cue-end=\"129.98\">Now</span> <span data-cue-start=\"129.98\" data-cue-end=\"130.16\">we</span> <span data-cue-start=\"130.16\" data-cue-end=\"130.34\">shall</span> <span data-cue-start=\"130.34\" data-cue-end=\"130.72\">begin.</span> <span data-cue-start=\"131.88\" data-cue-end=\"132.08\">You</span> <span data-cue-start=\"132.08\" data-cue-end=\"132.24\">should</span> <span data-cue-start=\"132.24\" data-cue-end=\"132.54\">answer</span> <span data-cue-start=\"132.54\" data-cue-end=\"132.82\">the</span> <span data-cue-start=\"132.82\" data-cue-end=\"133.30\">questions</span> <span data-cue-start=\"133.30\" data-cue-end=\"133.78\">as</span> <span data-cue-start=\"133.78\" data-cue-end=\"134.02\">you</span> <span data-cue-start=\"134.02\" data-cue-end=\"134.38\">listen.</span></span></p>\n<p><small>[02:14]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"134.94\" data-cue-end=\"135.42\">because</span> <span data-cue-start=\"135.42\" data-cue-end=\"135.60\">you</span> <span data-cue-start=\"135.60\" data-cue-end=\"135.76\">will</span> <span data-cue-start=\"135.76\" data-cue-end=\"135.94\">not</span> <span data-cue-start=\"135.94\" data-cue-end=\"136.18\">hear</span> <span data-cue-start=\"136.18\" data-cue-end=\"136.30\">the</span> <span data-cue-start=\"136.30\" data-cue-end=\"136.80\">recording</span> <span data-cue-start=\"136.80\" data-cue-end=\"137.18\">a</span> <span data-cue-start=\"137.18\" data-cue-end=\"137.46\">second</span> <span data-cue-start=\"137.46\" data-cue-end=\"138.16\">time.</span> <span data-cue-start=\"139.73\" data-cue-end=\"140.07\">Listen</span> <span data-cue-start=\"140.07\" data-cue-end=\"140.69\">carefully</span> <span data-cue-start=\"140.69\" data-cue-end=\"141.33\">and</span> <span data-cue-start=\"141.33\" data-cue-end=\"141.71\">answer</span> <span data-cue-start=\"141.71\" data-cue-end=\"142.25\">questions</span> <span data-cue-start=\"142.25\" data-cue-end=\"142.87\">one</span> <span data-cue-start=\"142.87\" data-cue-end=\"143.33\">to</span> <span data-cue-start=\"143.33\" data-cue-end=\"143.87\">five.</span> <span data-cue-start=\"147.67\" data-cue-end=\"147.85\">Good</span> <span data-cue-start=\"147.85\" data-cue-end=\"148.03\">morning.</span> <span data-cue-start=\"148.55\" data-cue-end=\"148.57\">Can</span> <span data-cue-start=\"148.57\" data-cue-end=\"148.69\">I</span> <span data-cue-start=\"148.69\" data-cue-end=\"148.85\">help</span> <span data-cue-start=\"148.85\" data-cue-end=\"149.01\">you?</span> <span data-cue-start=\"149.65\" data-cue-end=\"149.85\">Yes.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"150.37\" data-cue-end=\"150.65\">I've</span> <span data-cue-start=\"150.65\" data-cue-end=\"150.89\">just</span> <span data-cue-start=\"150.89\" data-cue-end=\"151.13\">been</span> <span data-cue-start=\"151.13\" data-cue-end=\"151.55\">accepted</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"151.55\" data-cue-end=\"151.83\">on</span> <span data-cue-start=\"151.83\" data-cue-end=\"151.97\">a</span> <span data-cue-start=\"151.97\" data-cue-end=\"152.17\">course</span> <span data-cue-start=\"152.17\" data-cue-end=\"152.39\">at</span> <span data-cue-start=\"152.39\" data-cue-end=\"152.51\">the</span> <span data-cue-start=\"152.51\" data-cue-end=\"152.91\">University</span> <span data-cue-start=\"152.91\" data-cue-end=\"153.79\">and</span> <span data-cue-start=\"153.79\" data-cue-end=\"154.01\">I'd</span> <span data-cue-start=\"154.01\" data-cue-end=\"154.15\">like</span> <span data-cue-start=\"154.15\" data-cue-end=\"154.37\">to</span> <span data-cue-start=\"154.37\" data-cue-end=\"154.61\">try</span> <span data-cue-start=\"154.61\" data-cue-end=\"154.73\">and</span> <span data-cue-start=\"154.73\" data-cue-end=\"155.05\">arrange</span> <span data-cue-start=\"155.05\" data-cue-end=\"155.63\">accommodation</span> <span data-cue-start=\"155.63\" data-cue-end=\"156.19\">in</span> <span data-cue-start=\"156.19\" data-cue-end=\"156.37\">the</span> <span data-cue-start=\"156.37\" data-cue-end=\"156.55\">Hall</span> <span data-cue-start=\"156.55\" data-cue-end=\"156.71\">of</span> <span data-cue-start=\"156.71\" data-cue-end=\"157.13\">Residence.</span> <span data-cue-start=\"157.67\" data-cue-end=\"157.81\">Yes,</span> <span data-cue-start=\"157.93\" data-cue-end=\"158.19\">certainly.</span> <span data-cue-start=\"158.93\" data-cue-end=\"159.31\">Please</span> <span data-cue-start=\"159.31\" data-cue-end=\"159.49\">sit</span> <span data-cue-start=\"159.49\" data-cue-end=\"159.73\">down.</span> <span data-cue-start=\"160.55\" data-cue-end=\"160.71\">What</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"160.71\" data-cue-end=\"160.89\">I'll</span> <span data-cue-start=\"160.89\" data-cue-end=\"161.03\">do</span> <span data-cue-start=\"161.03\" data-cue-end=\"161.21\">is</span> <span data-cue-start=\"161.21\" data-cue-end=\"161.37\">fill</span> <span data-cue-start=\"161.37\" data-cue-end=\"161.49\">in</span> <span data-cue-start=\"161.49\" data-cue-end=\"161.61\">a</span> <span data-cue-start=\"161.61\" data-cue-end=\"161.85\">form</span> <span data-cue-start=\"161.85\" data-cue-end=\"162.03\">with</span> <span data-cue-start=\"162.03\" data-cue-end=\"162.15\">you</span> <span data-cue-start=\"162.15\" data-cue-end=\"162.27\">to</span> <span data-cue-start=\"162.27\" data-cue-end=\"162.43\">find</span> <span data-cue-start=\"162.43\" data-cue-end=\"162.63\">out</span> <span data-cue-start=\"162.63\" data-cue-end=\"162.73\">a</span> <span data-cue-start=\"162.73\" data-cue-end=\"162.85\">little</span> <span data-cue-start=\"162.85\" data-cue-end=\"163.09\">more</span> <span data-cue-start=\"163.09\" data-cue-end=\"163.35\">about</span> <span data-cue-start=\"163.35\" data-cue-end=\"163.69\">your</span> <span data-cue-start=\"163.69\" data-cue-end=\"164.13\">preferences</span> <span data-cue-start=\"164.13\" data-cue-end=\"164.45\">and</span> <span data-cue-start=\"164.45\" data-cue-end=\"164.65\">so</span> <span data-cue-start=\"164.65\" data-cue-end=\"164.89\">forth.</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"165.31\" data-cue-end=\"165.51\">Thank</span> <span data-cue-start=\"165.51\" data-cue-end=\"165.79\">you.</span></span></p>\n<p><small>[02:46]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"166.34\" data-cue-end=\"166.80\">So,</span> <span data-cue-start=\"166.88\" data-cue-end=\"167.28\">first</span> <span data-cue-start=\"167.28\" data-cue-end=\"167.52\">of</span> <span data-cue-start=\"167.52\" data-cue-end=\"167.66\">all,</span> <span data-cue-start=\"168.02\" data-cue-end=\"168.36\">can</span> <span data-cue-start=\"168.36\" data-cue-end=\"168.46\">I</span> <span data-cue-start=\"168.46\" data-cue-end=\"168.58\">take</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"168.58\" data-cue-end=\"168.74\">your</span> <span data-cue-start=\"168.74\" data-cue-end=\"168.92\">name?</span> <span data-cue-start=\"169.56\" data-cue-end=\"169.78\">It's</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"169.78\" data-cue-end=\"170.12\">Anu</span> <span data-cue-start=\"170.12\" data-cue-end=\"170.36\">Bat.</span> <span data-cue-start=\"171.02\" data-cue-end=\"171.16\">Could</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"171.16\" data-cue-end=\"171.28\">you</span> <span data-cue-start=\"171.28\" data-cue-end=\"171.54\">spell</span> <span data-cue-start=\"171.54\" data-cue-end=\"171.70\">your</span> <span data-cue-start=\"171.70\" data-cue-end=\"171.88\">name,</span> <span data-cue-start=\"171.94\" data-cue-end=\"172.08\">please?</span> Yes. A-N-U-B-H-A-T. <span data-cue-start=\"179.00\" data-cue-end=\"179.46\">Thanks.</span> <span data-cue-start=\"180.00\" data-cue-end=\"180.20\">And</span> <span data-cue-start=\"180.20\" data-cue-end=\"180.42\">could</span> <span data-cue-start=\"180.42\" data-cue-end=\"180.56\">I</span> <span data-cue-start=\"180.56\" data-cue-end=\"180.72\">ask</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"180.72\" data-cue-end=\"180.88\">your</span> <span data-cue-start=\"180.88\" data-cue-end=\"181.00\">date</span> <span data-cue-start=\"181.00\" data-cue-end=\"181.14\">of</span> <span data-cue-start=\"181.14\" data-cue-end=\"181.36\">birth?</span> <span data-cue-start=\"181.88\" data-cue-end=\"182.06\">The</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"182.06\" data-cue-end=\"182.70\">31st</span> <span data-cue-start=\"182.70\" data-cue-end=\"182.90\">of</span> <span data-cue-start=\"182.90\" data-cue-end=\"183.30\">March,</span> <span data-cue-start=\"183.70\" data-cue-end=\"184.58\">1972.</span> <span data-cue-start=\"185.28\" data-cue-end=\"185.50\">Thank</span> <span data-cue-start=\"185.50\" data-cue-end=\"185.68\">you.</span> <span data-cue-start=\"186.34\" data-cue-end=\"186.56\">And</span> <span data-cue-start=\"186.56\" data-cue-end=\"186.72\">where</span> <span data-cue-start=\"186.72\" data-cue-end=\"186.82\">are</span> <span data-cue-start=\"186.82\" data-cue-end=\"186.92\">you</span> <span data-cue-start=\"186.92\" data-cue-end=\"187.12\">from?</span> <span data-cue-start=\"187.50\" data-cue-end=\"187.82\">India.</span> <span data-cue-start=\"188.36\" data-cue-end=\"188.52\">Oh,</span> <span data-cue-start=\"188.54\" data-cue-end=\"188.80\">right.</span> <span data-cue-start=\"189.60\" data-cue-end=\"189.96\">And</span> <span data-cue-start=\"189.96\" data-cue-end=\"190.52\">what</span> <span data-cue-start=\"190.52\" data-cue-end=\"190.68\">will</span> <span data-cue-start=\"190.68\" data-cue-end=\"190.78\">you</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"190.78\" data-cue-end=\"190.88\">be</span> <span data-cue-start=\"190.88\" data-cue-end=\"191.12\">studying?</span> <span data-cue-start=\"191.80\" data-cue-end=\"192.18\">I'm</span> <span data-cue-start=\"192.18\" data-cue-end=\"192.36\">doing</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"192.36\" data-cue-end=\"192.54\">a</span> <span data-cue-start=\"192.54\" data-cue-end=\"192.76\">course</span> <span data-cue-start=\"192.76\" data-cue-end=\"193.04\">in</span> <span data-cue-start=\"193.04\" data-cue-end=\"193.32\">nursing.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"193.94\" data-cue-end=\"194.16\">Right.</span> <span data-cue-start=\"194.38\" data-cue-end=\"194.60\">Thank</span> <span data-cue-start=\"194.60\" data-cue-end=\"194.80\">you.</span></span></p>\n<p><small>[03:15]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"195.67\" data-cue-end=\"196.15\">And</span> <span data-cue-start=\"196.15\" data-cue-end=\"196.45\">how</span> <span data-cue-start=\"196.45\" data-cue-end=\"196.61\">long</span> <span data-cue-start=\"196.61\" data-cue-end=\"196.77\">would</span> <span data-cue-start=\"196.77\" data-cue-end=\"196.87\">you</span> <span data-cue-start=\"196.87\" data-cue-end=\"197.01\">want</span> <span data-cue-start=\"197.01\" data-cue-end=\"197.17\">to</span> <span data-cue-start=\"197.17\" data-cue-end=\"197.37\">stay</span> <span data-cue-start=\"197.37\" data-cue-end=\"197.55\">in</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"197.55\" data-cue-end=\"197.67\">Hall,</span> do <span data-cue-start=\"197.89\" data-cue-end=\"197.95\">you</span> <span data-cue-start=\"197.95\" data-cue-end=\"198.11\">think?</span> <span data-cue-start=\"198.97\" data-cue-end=\"199.21\">Well,</span> <span data-cue-start=\"199.43\" data-cue-end=\"199.87\">it'll</span> <span data-cue-start=\"199.87\" data-cue-end=\"200.15\">take</span> <span data-cue-start=\"200.15\" data-cue-end=\"200.65\">three</span> <span data-cue-start=\"200.65\" data-cue-end=\"201.09\">years,</span> <span data-cue-start=\"201.29\" data-cue-end=\"202.03\">but</span> <span data-cue-start=\"202.03\" data-cue-end=\"202.35\">I'd</span> <span data-cue-start=\"202.35\" data-cue-end=\"202.51\">only</span> <span data-cue-start=\"202.51\" data-cue-end=\"202.77\">like</span> <span data-cue-start=\"202.77\" data-cue-end=\"202.91\">to</span> <span data-cue-start=\"202.91\" data-cue-end=\"203.17\">stay</span> <span data-cue-start=\"203.17\" data-cue-end=\"203.33\">in</span> <span data-cue-start=\"203.33\" data-cue-end=\"203.49\">Hall</span> <span data-cue-start=\"203.49\" data-cue-end=\"203.75\">for</span> <span data-cue-start=\"203.75\" data-cue-end=\"204.01\">two.</span> <span data-cue-start=\"204.83\" data-cue-end=\"205.25\">I'd</span> <span data-cue-start=\"205.25\" data-cue-end=\"205.39\">like</span> <span data-cue-start=\"205.39\" data-cue-end=\"205.55\">to</span> <span data-cue-start=\"205.55\" data-cue-end=\"205.69\">think</span> <span data-cue-start=\"205.69\" data-cue-end=\"205.95\">about</span> <span data-cue-start=\"205.95\" data-cue-end=\"206.37\">living</span> <span data-cue-start=\"206.37\" data-cue-end=\"206.87\">outside</span> <span data-cue-start=\"206.87\" data-cue-end=\"207.39\">for</span> <span data-cue-start=\"207.39\" data-cue-end=\"207.53\">the</span> <span data-cue-start=\"207.53\" data-cue-end=\"207.73\">third</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"207.73\" data-cue-end=\"207.97\">year.</span> <span data-cue-start=\"208.43\" data-cue-end=\"208.59\">Fine.</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"209.23\" data-cue-end=\"209.57\">And</span> <span data-cue-start=\"209.57\" data-cue-end=\"209.79\">what</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"209.79\" data-cue-end=\"209.93\">did</span> <span data-cue-start=\"209.93\" data-cue-end=\"210.07\">you</span> <span data-cue-start=\"210.07\" data-cue-end=\"210.21\">have</span> <span data-cue-start=\"210.21\" data-cue-end=\"210.33\">in</span> <span data-cue-start=\"210.33\" data-cue-end=\"210.53\">mind</span> <span data-cue-start=\"210.53\" data-cue-end=\"210.81\">for</span> <span data-cue-start=\"210.81\" data-cue-end=\"211.09\">catering?</span> <span data-cue-start=\"212.08\" data-cue-end=\"212.34\">Do</span> <span data-cue-start=\"212.34\" data-cue-end=\"212.42\">you</span> <span data-cue-start=\"212.42\" data-cue-end=\"212.54\">want</span> <span data-cue-start=\"212.54\" data-cue-end=\"212.68\">to</span> <span data-cue-start=\"212.68\" data-cue-end=\"212.82\">cook</span> <span data-cue-start=\"212.82\" data-cue-end=\"213.02\">for</span> <span data-cue-start=\"213.02\" data-cue-end=\"213.36\">yourself</span> <span data-cue-start=\"213.36\" data-cue-end=\"213.82\">or</span> <span data-cue-start=\"213.82\" data-cue-end=\"214.12\">have</span> <span data-cue-start=\"214.12\" data-cue-end=\"214.26\">all</span> <span data-cue-start=\"214.26\" data-cue-end=\"214.40\">your</span> <span data-cue-start=\"214.40\" data-cue-end=\"214.52\">meals</span> <span data-cue-start=\"214.52\" data-cue-end=\"215.02\">provided?</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"215.46\" data-cue-end=\"215.68\">That's</span> <span data-cue-start=\"215.68\" data-cue-end=\"215.88\">full</span> <span data-cue-start=\"215.88\" data-cue-end=\"216.08\">board.</span> <span data-cue-start=\"216.66\" data-cue-end=\"217.04\">Is</span> <span data-cue-start=\"217.04\" data-cue-end=\"217.34\">there</span> <span data-cue-start=\"217.34\" data-cue-end=\"217.72\">something</span> <span data-cue-start=\"217.72\" data-cue-end=\"218.20\">in</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"218.20\" data-cue-end=\"218.52\">between?</span> <span data-cue-start=\"218.96\" data-cue-end=\"219.24\">Yes,</span> <span data-cue-start=\"219.54\" data-cue-end=\"219.74\">you</span> <span data-cue-start=\"219.74\" data-cue-end=\"219.86\">can</span> <span data-cue-start=\"219.86\" data-cue-end=\"220.04\">just</span> <span data-cue-start=\"220.04\" data-cue-end=\"220.24\">have</span> <span data-cue-start=\"220.24\" data-cue-end=\"220.56\">evening</span> <span data-cue-start=\"220.56\" data-cue-end=\"220.78\">meal</span> <span data-cue-start=\"220.78\" data-cue-end=\"221.22\">provided,</span> <span data-cue-start=\"221.42\" data-cue-end=\"221.58\">which</span> <span data-cue-start=\"221.58\" data-cue-end=\"221.78\">is</span> <span data-cue-start=\"221.78\" data-cue-end=\"222.04\">half</span> <span data-cue-start=\"222.04\" data-cue-end=\"222.32\">board.</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"222.94\" data-cue-end=\"223.42\">That's</span> <span data-cue-start=\"223.42\" data-cue-end=\"223.58\">what</span> <span data-cue-start=\"223.58\" data-cue-end=\"223.82\">I'd</span> <span data-cue-start=\"223.82\" data-cue-end=\"224.10\">prefer.</span></span></p>\n<p><small>[03:44]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"224.45\" data-cue-end=\"224.87\">Yes,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"225.09\" data-cue-end=\"225.35\">a</span> <span data-cue-start=\"225.35\" data-cue-end=\"225.43\">lot</span> <span data-cue-start=\"225.43\" data-cue-end=\"225.57\">of</span> <span data-cue-start=\"225.57\" data-cue-end=\"225.89\">students</span> <span data-cue-start=\"225.89\" data-cue-end=\"226.45\">opt</span> <span data-cue-start=\"226.45\" data-cue-end=\"226.65\">for</span> <span data-cue-start=\"226.65\" data-cue-end=\"226.81\">that.</span> Now, <span data-cue-start=\"227.65\" data-cue-end=\"227.89\">with</span> <span data-cue-start=\"227.89\" data-cue-end=\"228.05\">that</span> <span data-cue-start=\"228.05\" data-cue-end=\"228.21\">in</span> <span data-cue-start=\"228.21\" data-cue-end=\"228.57\">mind,</span> <span data-cue-start=\"229.05\" data-cue-end=\"229.19\">do</span> <span data-cue-start=\"229.19\" data-cue-end=\"229.27\">you</span> <span data-cue-start=\"229.27\" data-cue-end=\"229.43\">have</span> <span data-cue-start=\"229.43\" data-cue-end=\"229.59\">any</span> <span data-cue-start=\"229.59\" data-cue-end=\"230.01\">special</span> <span data-cue-start=\"230.01\" data-cue-end=\"230.41\">diet,</span> <span data-cue-start=\"230.59\" data-cue-end=\"230.77\">anything</span> <span data-cue-start=\"230.77\" data-cue-end=\"231.19\">we</span> <span data-cue-start=\"231.19\" data-cue-end=\"231.31\">should</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"231.31\" data-cue-end=\"231.47\">know</span> <span data-cue-start=\"231.47\" data-cue-end=\"231.67\">about?</span> <span data-cue-start=\"232.15\" data-cue-end=\"232.53\">Yes,</span> <span data-cue-start=\"232.85\" data-cue-end=\"233.03\">I</span> <span data-cue-start=\"233.03\" data-cue-end=\"233.55\">don't</span> <span data-cue-start=\"233.55\" data-cue-end=\"233.77\">take</span> <span data-cue-start=\"233.77\" data-cue-end=\"234.13\">red</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"234.13\" data-cue-end=\"234.47\">meat.</span> <span data-cue-start=\"234.97\" data-cue-end=\"235.23\">No</span> <span data-cue-start=\"235.23\" data-cue-end=\"235.51\">red</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"235.51\" data-cue-end=\"236.01\">meat.</span> <span data-cue-start=\"239.47\" data-cue-end=\"239.75\">Before</span> <span data-cue-start=\"239.75\" data-cue-end=\"239.95\">you</span> <span data-cue-start=\"239.95\" data-cue-end=\"240.17\">hear</span> <span data-cue-start=\"240.17\" data-cue-end=\"240.39\">the</span> <span data-cue-start=\"240.39\" data-cue-end=\"240.63\">rest</span> <span data-cue-start=\"240.63\" data-cue-end=\"240.91\">of</span> <span data-cue-start=\"240.91\" data-cue-end=\"241.03\">the</span> <span data-cue-start=\"241.03\" data-cue-end=\"241.59\">conversation,</span> <span data-cue-start=\"242.35\" data-cue-end=\"242.57\">you</span> <span data-cue-start=\"242.57\" data-cue-end=\"242.75\">have</span> <span data-cue-start=\"242.75\" data-cue-end=\"242.99\">some</span> <span data-cue-start=\"242.99\" data-cue-end=\"243.39\">time</span> <span data-cue-start=\"243.39\" data-cue-end=\"243.71\">to</span> <span data-cue-start=\"243.71\" data-cue-end=\"243.83\">look</span> <span data-cue-start=\"243.83\" data-cue-end=\"244.53\">at</span> questions <span data-cue-start=\"244.53\" data-cue-end=\"245.13\">six</span> <span data-cue-start=\"245.13\" data-cue-end=\"245.59\">to</span> <span data-cue-start=\"245.59\" data-cue-end=\"245.93\">ten.</span> <span data-cue-start=\"276.52\" data-cue-end=\"276.80\">Now</span> <span data-cue-start=\"276.80\" data-cue-end=\"277.24\">listen,</span> <span data-cue-start=\"277.76\" data-cue-end=\"278.02\">and</span> <span data-cue-start=\"278.02\" data-cue-end=\"278.46\">answer</span> <span data-cue-start=\"278.46\" data-cue-end=\"279.12\">questions</span> <span data-cue-start=\"279.12\" data-cue-end=\"279.70\">six</span> <span data-cue-start=\"279.70\" data-cue-end=\"280.20\">to</span> <span data-cue-start=\"280.20\" data-cue-end=\"280.56\">ten.</span> <span data-cue-start=\"284.16\" data-cue-end=\"284.48\">Now,</span> <span data-cue-start=\"284.82\" data-cue-end=\"285.10\">thinking</span> <span data-cue-start=\"285.10\" data-cue-end=\"285.34\">about</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"285.34\" data-cue-end=\"285.46\">the</span> <span data-cue-start=\"285.46\" data-cue-end=\"285.62\">room</span> <span data-cue-start=\"285.62\" data-cue-end=\"286.06\">itself,</span> <span data-cue-start=\"286.66\" data-cue-end=\"286.98\">we</span> <span data-cue-start=\"286.98\" data-cue-end=\"287.10\">have</span> <span data-cue-start=\"287.10\" data-cue-end=\"287.20\">a</span> <span data-cue-start=\"287.20\" data-cue-end=\"287.34\">number</span> <span data-cue-start=\"287.34\" data-cue-end=\"287.52\">of</span> <span data-cue-start=\"287.52\" data-cue-end=\"287.88\">options.</span></span></p>\n<p><small>[04:48]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"288.32\" data-cue-end=\"288.74\">You</span> <span data-cue-start=\"288.74\" data-cue-end=\"288.86\">can</span> <span data-cue-start=\"288.86\" data-cue-end=\"288.98\">have</span> <span data-cue-start=\"288.98\" data-cue-end=\"289.14\">a</span> <span data-cue-start=\"289.14\" data-cue-end=\"289.42\">single</span> <span data-cue-start=\"289.42\" data-cue-end=\"289.74\">study</span> <span data-cue-start=\"289.74\" data-cue-end=\"290.14\">bedroom,</span> <span data-cue-start=\"290.56\" data-cue-end=\"290.62\">or</span> <span data-cue-start=\"290.62\" data-cue-end=\"290.78\">you</span> <span data-cue-start=\"290.78\" data-cue-end=\"290.92\">can</span> <span data-cue-start=\"290.92\" data-cue-end=\"291.06\">have</span> <span data-cue-start=\"291.06\" data-cue-end=\"291.14\">a</span> <span data-cue-start=\"291.14\" data-cue-end=\"291.34\">shared</span> <span data-cue-start=\"291.34\" data-cue-end=\"291.60\">one.</span> <span data-cue-start=\"292.26\" data-cue-end=\"292.42\">These</span> <span data-cue-start=\"292.42\" data-cue-end=\"292.54\">are</span> <span data-cue-start=\"292.54\" data-cue-end=\"292.72\">both</span> <span data-cue-start=\"292.72\" data-cue-end=\"292.88\">what</span> <span data-cue-start=\"292.88\" data-cue-end=\"293.08\">we</span> <span data-cue-start=\"293.08\" data-cue-end=\"293.30\">call</span> <span data-cue-start=\"293.30\" data-cue-end=\"293.72\">simple</span> <span data-cue-start=\"293.72\" data-cue-end=\"294.12\">rooms.</span> <span data-cue-start=\"295.22\" data-cue-end=\"295.48\">The</span> <span data-cue-start=\"295.48\" data-cue-end=\"295.74\">other</span> <span data-cue-start=\"295.74\" data-cue-end=\"296.14\">alternative</span> <span data-cue-start=\"296.14\" data-cue-end=\"296.56\">is</span> <span data-cue-start=\"296.56\" data-cue-end=\"296.78\">to</span> <span data-cue-start=\"296.78\" data-cue-end=\"296.90\">opt</span> <span data-cue-start=\"296.90\" data-cue-end=\"297.10\">for</span> <span data-cue-start=\"297.10\" data-cue-end=\"297.24\">a</span> <span data-cue-start=\"297.24\" data-cue-end=\"297.56\">single</span> <span data-cue-start=\"297.56\" data-cue-end=\"298.06\">bedsit,</span> <span data-cue-start=\"298.42\" data-cue-end=\"298.70\">which</span> <span data-cue-start=\"298.70\" data-cue-end=\"299.20\">actually</span> <span data-cue-start=\"299.20\" data-cue-end=\"299.38\">has</span> <span data-cue-start=\"299.38\" data-cue-end=\"299.58\">more</span> <span data-cue-start=\"299.58\" data-cue-end=\"299.92\">space</span> <span data-cue-start=\"299.92\" data-cue-end=\"300.32\">and</span> <span data-cue-start=\"300.32\" data-cue-end=\"300.58\">better</span> <span data-cue-start=\"300.58\" data-cue-end=\"301.06\">facilities.</span> <span data-cue-start=\"301.88\" data-cue-end=\"302.12\">There's</span> <span data-cue-start=\"302.12\" data-cue-end=\"302.32\">about</span> <span data-cue-start=\"302.32\" data-cue-end=\"302.70\">£20</span> <span data-cue-start=\"302.70\" data-cue-end=\"303.08\">a</span> <span data-cue-start=\"303.08\" data-cue-end=\"303.22\">week</span> <span data-cue-start=\"303.22\" data-cue-end=\"303.62\">difference</span> <span data-cue-start=\"303.62\" data-cue-end=\"303.96\">between</span> <span data-cue-start=\"303.96\" data-cue-end=\"304.22\">them.</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"305.35\" data-cue-end=\"305.49\">Well,</span> <span data-cue-start=\"305.92\" data-cue-end=\"306.52\">actually</span> <span data-cue-start=\"306.52\" data-cue-end=\"306.78\">my</span> <span data-cue-start=\"306.78\" data-cue-end=\"307.08\">grant</span> <span data-cue-start=\"307.08\" data-cue-end=\"307.30\">is</span> <span data-cue-start=\"307.30\" data-cue-end=\"307.48\">quite</span> <span data-cue-start=\"307.48\" data-cue-end=\"307.92\">generous,</span> <span data-cue-start=\"308.08\" data-cue-end=\"308.32\">and</span> <span data-cue-start=\"308.32\" data-cue-end=\"308.50\">I</span> <span data-cue-start=\"308.50\" data-cue-end=\"308.72\">think</span> <span data-cue-start=\"308.72\" data-cue-end=\"308.96\">the</span> <span data-cue-start=\"308.96\" data-cue-end=\"309.46\">bedsit</span> <span data-cue-start=\"309.46\" data-cue-end=\"309.86\">sounds</span> <span data-cue-start=\"309.86\" data-cue-end=\"310.12\">the</span> <span data-cue-start=\"310.12\" data-cue-end=\"310.32\">best</span> <span data-cue-start=\"310.32\" data-cue-end=\"310.72\">option.</span> <span data-cue-start=\"311.24\" data-cue-end=\"311.44\">Lovely.</span> <span data-cue-start=\"312.06\" data-cue-end=\"312.34\">I'll</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"312.34\" data-cue-end=\"312.44\">put</span> <span data-cue-start=\"312.44\" data-cue-end=\"312.56\">you</span> <span data-cue-start=\"312.56\" data-cue-end=\"312.68\">down</span> <span data-cue-start=\"312.68\" data-cue-end=\"312.82\">for</span> <span data-cue-start=\"312.82\" data-cue-end=\"312.98\">that,</span> <span data-cue-start=\"313.04\" data-cue-end=\"313.26\">and</span> <span data-cue-start=\"313.26\" data-cue-end=\"313.48\">we'll</span> <span data-cue-start=\"313.48\" data-cue-end=\"313.68\">see</span> <span data-cue-start=\"313.68\" data-cue-end=\"313.88\">what</span> <span data-cue-start=\"313.88\" data-cue-end=\"314.16\">availability</span> <span data-cue-start=\"314.16\" data-cue-end=\"314.56\">is</span> <span data-cue-start=\"314.56\" data-cue-end=\"314.76\">like.</span></span></p>\n<p><small>[05:15]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"315.48\" data-cue-end=\"315.96\">Now,</span> <span data-cue-start=\"316.12\" data-cue-end=\"316.26\">can</span> <span data-cue-start=\"316.26\" data-cue-end=\"316.42\">I</span> <span data-cue-start=\"316.42\" data-cue-end=\"316.66\">ask</span> <span data-cue-start=\"316.66\" data-cue-end=\"316.90\">some</span> <span data-cue-start=\"316.90\" data-cue-end=\"317.08\">other</span> <span data-cue-start=\"317.08\" data-cue-end=\"317.40\">personal</span> <span data-cue-start=\"317.40\" data-cue-end=\"317.80\">details</span> <span data-cue-start=\"317.80\" data-cue-end=\"318.06\">which</span> <span data-cue-start=\"318.06\" data-cue-end=\"318.30\">we'd</span> <span data-cue-start=\"318.30\" data-cue-end=\"318.44\">like</span> <span data-cue-start=\"318.44\" data-cue-end=\"318.54\">to</span> <span data-cue-start=\"318.54\" data-cue-end=\"318.64\">have</span> <span data-cue-start=\"318.64\" data-cue-end=\"318.82\">on</span> <span data-cue-start=\"318.82\" data-cue-end=\"319.00\">record?</span> <span data-cue-start=\"319.66\" data-cue-end=\"319.78\">Yes,</span> <span data-cue-start=\"319.80\" data-cue-end=\"319.96\">of</span> <span data-cue-start=\"319.96\" data-cue-end=\"320.16\">course.</span> <span data-cue-start=\"320.98\" data-cue-end=\"321.02\">I</span> <span data-cue-start=\"321.02\" data-cue-end=\"321.18\">wonder</span> <span data-cue-start=\"321.18\" data-cue-end=\"321.36\">if</span> <span data-cue-start=\"321.36\" data-cue-end=\"321.44\">you</span> <span data-cue-start=\"321.44\" data-cue-end=\"321.58\">could</span> <span data-cue-start=\"321.58\" data-cue-end=\"321.74\">let</span> <span data-cue-start=\"321.74\" data-cue-end=\"321.88\">us</span> <span data-cue-start=\"321.88\" data-cue-end=\"322.10\">know</span> <span data-cue-start=\"322.10\" data-cue-end=\"322.34\">what</span> <span data-cue-start=\"322.34\" data-cue-end=\"322.54\">your</span> <span data-cue-start=\"322.54\" data-cue-end=\"323.00\">interests</span> <span data-cue-start=\"323.00\" data-cue-end=\"323.48\">are.</span> <span data-cue-start=\"324.00\" data-cue-end=\"324.16\">This</span> <span data-cue-start=\"324.16\" data-cue-end=\"324.30\">might</span> <span data-cue-start=\"324.30\" data-cue-end=\"324.50\">help</span> <span data-cue-start=\"324.50\" data-cue-end=\"324.72\">us</span> <span data-cue-start=\"324.72\" data-cue-end=\"324.86\">get</span> <span data-cue-start=\"324.86\" data-cue-end=\"325.00\">a</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"325.00\" data-cue-end=\"325.22\">closer</span> <span data-cue-start=\"325.22\" data-cue-end=\"325.48\">match</span> <span data-cue-start=\"325.48\" data-cue-end=\"325.72\">for</span> <span data-cue-start=\"325.72\" data-cue-end=\"325.98\">placing</span> <span data-cue-start=\"325.98\" data-cue-end=\"326.28\">you</span> <span data-cue-start=\"326.28\" data-cue-end=\"326.42\">in</span> <span data-cue-start=\"326.42\" data-cue-end=\"326.62\">a</span> <span data-cue-start=\"326.62\" data-cue-end=\"327.04\">particular</span> <span data-cue-start=\"327.04\" data-cue-end=\"327.34\">hall.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"328.50\" data-cue-end=\"328.64\">Well,</span> <span data-cue-start=\"328.67\" data-cue-end=\"330.23\">I</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"330.23\" data-cue-end=\"330.55\">love</span> <span data-cue-start=\"330.55\" data-cue-end=\"330.81\">the</span> <span data-cue-start=\"330.81\" data-cue-end=\"331.09\">theatre.</span> <span data-cue-start=\"331.91\" data-cue-end=\"332.23\">Right.</span> <span data-cue-start=\"332.69\" data-cue-end=\"333.03\">And</span> <span data-cue-start=\"333.03\" data-cue-end=\"333.27\">I</span> <span data-cue-start=\"333.27\" data-cue-end=\"333.55\">enjoy</span> <span data-cue-start=\"333.55\" data-cue-end=\"334.07\">sports,</span> <span data-cue-start=\"334.75\" data-cue-end=\"335.39\">particularly</span> <span data-cue-start=\"335.39\" data-cue-end=\"336.19\">badminton.</span> <span data-cue-start=\"336.73\" data-cue-end=\"336.85\">Ah,</span> <span data-cue-start=\"336.99\" data-cue-end=\"337.35\">that's</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"337.35\" data-cue-end=\"337.49\">worth</span> <span data-cue-start=\"337.49\" data-cue-end=\"337.77\">knowing.</span> <span data-cue-start=\"338.29\" data-cue-end=\"338.59\">Now,</span> <span data-cue-start=\"338.81\" data-cue-end=\"339.13\">what</span> <span data-cue-start=\"339.13\" data-cue-end=\"339.29\">we</span> <span data-cue-start=\"339.29\" data-cue-end=\"339.59\">finish</span> <span data-cue-start=\"339.59\" data-cue-end=\"339.85\">with</span> <span data-cue-start=\"339.85\" data-cue-end=\"339.97\">on</span> <span data-cue-start=\"339.97\" data-cue-end=\"340.11\">the</span> <span data-cue-start=\"340.11\" data-cue-end=\"340.31\">form</span> <span data-cue-start=\"340.31\" data-cue-end=\"340.55\">is</span> <span data-cue-start=\"340.55\" data-cue-end=\"340.79\">really</span> <span data-cue-start=\"340.79\" data-cue-end=\"340.95\">a</span> <span data-cue-start=\"340.95\" data-cue-end=\"341.11\">list</span> <span data-cue-start=\"341.11\" data-cue-end=\"341.37\">from</span> <span data-cue-start=\"341.37\" data-cue-end=\"341.69\">you</span> <span data-cue-start=\"341.69\" data-cue-end=\"341.91\">of</span> <span data-cue-start=\"341.91\" data-cue-end=\"342.11\">what</span> <span data-cue-start=\"342.11\" data-cue-end=\"342.35\">your</span> <span data-cue-start=\"342.35\" data-cue-end=\"342.83\">priorities</span> <span data-cue-start=\"342.83\" data-cue-end=\"343.15\">are</span> <span data-cue-start=\"343.15\" data-cue-end=\"343.27\">in</span> <span data-cue-start=\"343.27\" data-cue-end=\"343.49\">choosing</span> <span data-cue-start=\"343.49\" data-cue-end=\"343.73\">a</span> <span data-cue-start=\"343.73\" data-cue-end=\"343.87\">hall.</span></span></p>\n<p><small>[05:44]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"344.29\" data-cue-end=\"344.81\">And</span> <span data-cue-start=\"344.81\" data-cue-end=\"345.09\">we'll</span> <span data-cue-start=\"345.09\" data-cue-end=\"345.19\">do</span> <span data-cue-start=\"345.19\" data-cue-end=\"345.31\">our</span> <span data-cue-start=\"345.31\" data-cue-end=\"345.47\">best</span> <span data-cue-start=\"345.47\" data-cue-end=\"345.65\">to</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"345.65\" data-cue-end=\"345.77\">take</span> <span data-cue-start=\"345.77\" data-cue-end=\"345.99\">these</span> <span data-cue-start=\"345.99\" data-cue-end=\"346.17\">into</span> <span data-cue-start=\"346.17\" data-cue-end=\"346.53\">account.</span> <span data-cue-start=\"348.23\" data-cue-end=\"348.29\">Well,</span> <span data-cue-start=\"348.59\" data-cue-end=\"348.85\">the</span> <span data-cue-start=\"348.85\" data-cue-end=\"349.19\">first</span> <span data-cue-start=\"349.19\" data-cue-end=\"349.47\">thing</span> <span data-cue-start=\"349.47\" data-cue-end=\"349.67\">is,</span> <span data-cue-start=\"349.77\" data-cue-end=\"350.03\">I'd</span> <span data-cue-start=\"350.03\" data-cue-end=\"350.39\">prefer</span> <span data-cue-start=\"350.39\" data-cue-end=\"350.71\">a</span> <span data-cue-start=\"350.71\" data-cue-end=\"350.93\">hall</span> <span data-cue-start=\"350.93\" data-cue-end=\"351.23\">where</span> <span data-cue-start=\"351.23\" data-cue-end=\"351.37\">there</span> <span data-cue-start=\"351.37\" data-cue-end=\"351.55\">are</span> <span data-cue-start=\"351.55\" data-cue-end=\"351.79\">other</span> <span data-cue-start=\"351.79\" data-cue-end=\"352.15\">mature</span> <span data-cue-start=\"352.15\" data-cue-end=\"352.73\">students,</span> <span data-cue-start=\"353.03\" data-cue-end=\"353.21\">if</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"353.21\" data-cue-end=\"353.77\">possible.</span> <span data-cue-start=\"354.27\" data-cue-end=\"354.43\">Yes,</span> <span data-cue-start=\"354.63\" data-cue-end=\"354.73\">we</span> <span data-cue-start=\"354.73\" data-cue-end=\"354.87\">do</span> <span data-cue-start=\"354.87\" data-cue-end=\"355.07\">have</span> <span data-cue-start=\"355.07\" data-cue-end=\"355.27\">halls</span> <span data-cue-start=\"355.27\" data-cue-end=\"355.51\">which</span> <span data-cue-start=\"355.51\" data-cue-end=\"355.81\">tend</span> <span data-cue-start=\"355.81\" data-cue-end=\"355.97\">to</span> <span data-cue-start=\"355.97\" data-cue-end=\"356.15\">cater</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"356.15\" data-cue-end=\"356.37\">for</span> <span data-cue-start=\"356.37\" data-cue-end=\"356.61\">slightly</span> <span data-cue-start=\"356.61\" data-cue-end=\"356.99\">older</span> <span data-cue-start=\"356.99\" data-cue-end=\"357.41\">students.</span> <span data-cue-start=\"358.51\" data-cue-end=\"358.87\">And</span> <span data-cue-start=\"358.87\" data-cue-end=\"360.61\">I'd</span> <span data-cue-start=\"360.61\" data-cue-end=\"361.21\">prefer</span> <span data-cue-start=\"361.21\" data-cue-end=\"361.45\">to</span> <span data-cue-start=\"361.45\" data-cue-end=\"361.59\">be</span> <span data-cue-start=\"361.59\" data-cue-end=\"361.87\">out</span> <span data-cue-start=\"361.87\" data-cue-end=\"362.05\">of</span> <span data-cue-start=\"362.05\" data-cue-end=\"362.41\">town.</span> <span data-cue-start=\"363.25\" data-cue-end=\"363.57\">That's</span> <span data-cue-start=\"363.57\" data-cue-end=\"363.77\">actually</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"363.77\" data-cue-end=\"363.95\">very</span> <span data-cue-start=\"363.95\" data-cue-end=\"364.11\">good</span> <span data-cue-start=\"364.11\" data-cue-end=\"364.29\">for</span> <span data-cue-start=\"364.29\" data-cue-end=\"364.41\">you,</span> <span data-cue-start=\"364.49\" data-cue-end=\"364.67\">because</span> <span data-cue-start=\"364.67\" data-cue-end=\"364.91\">we</span> <span data-cue-start=\"364.91\" data-cue-end=\"365.09\">tend</span> <span data-cue-start=\"365.09\" data-cue-end=\"365.23\">to</span> <span data-cue-start=\"365.23\" data-cue-end=\"365.33\">have</span> <span data-cue-start=\"365.33\" data-cue-end=\"365.59\">more</span> <span data-cue-start=\"365.59\" data-cue-end=\"366.03\">vacancies</span> <span data-cue-start=\"366.03\" data-cue-end=\"366.41\">in</span> out-of-town </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"367.03\" data-cue-end=\"367.31\">halls.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"368.01\" data-cue-end=\"368.21\">Lucky.</span> <span data-cue-start=\"369.01\" data-cue-end=\"369.27\">Yes.</span> <span data-cue-start=\"370.29\" data-cue-end=\"370.45\">Anything</span> <span data-cue-start=\"370.45\" data-cue-end=\"370.75\">else?</span></span></p>\n<p><small>[06:11]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"371.26\" data-cue-end=\"371.86\">Well,</span> <span data-cue-start=\"371.98\" data-cue-end=\"372.12\">I</span> <span data-cue-start=\"372.12\" data-cue-end=\"372.28\">would</span> <span data-cue-start=\"372.28\" data-cue-end=\"372.48\">like</span> <span data-cue-start=\"372.48\" data-cue-end=\"372.76\">somewhere</span> <span data-cue-start=\"372.76\" data-cue-end=\"373.04\">with</span> <span data-cue-start=\"373.04\" data-cue-end=\"373.18\">a</span> <span data-cue-start=\"373.18\" data-cue-end=\"373.54\">shared</span> <span data-cue-start=\"373.54\" data-cue-end=\"374.04\">area,</span> a <span data-cue-start=\"374.60\" data-cue-end=\"375.00\">TV</span> <span data-cue-start=\"375.00\" data-cue-end=\"375.38\">room,</span> <span data-cue-start=\"375.52\" data-cue-end=\"375.62\">for</span> <span data-cue-start=\"375.62\" data-cue-end=\"375.96\">example,</span> <span data-cue-start=\"376.16\" data-cue-end=\"376.36\">or</span> <span data-cue-start=\"376.36\" data-cue-end=\"376.70\">something</span> <span data-cue-start=\"376.70\" data-cue-end=\"377.04\">like</span> <span data-cue-start=\"377.04\" data-cue-end=\"377.32\">that.</span> <span data-cue-start=\"377.68\" data-cue-end=\"378.04\">It's</span> <span data-cue-start=\"378.04\" data-cue-end=\"378.18\">a</span> <span data-cue-start=\"378.18\" data-cue-end=\"378.32\">good</span> <span data-cue-start=\"378.32\" data-cue-end=\"378.52\">way</span> <span data-cue-start=\"378.52\" data-cue-end=\"378.76\">to</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"378.76\" data-cue-end=\"379.44\">socialize.</span> <span data-cue-start=\"379.94\" data-cue-end=\"380.02\">Certainly</span> <span data-cue-start=\"380.02\" data-cue-end=\"380.36\">is.</span> <span data-cue-start=\"380.84\" data-cue-end=\"381.20\">That's</span> <span data-cue-start=\"381.20\" data-cue-end=\"381.36\">it.</span> <span data-cue-start=\"382.12\" data-cue-end=\"382.42\">Now,</span> <span data-cue-start=\"382.56\" data-cue-end=\"382.72\">we</span> <span data-cue-start=\"382.72\" data-cue-end=\"382.92\">just</span> <span data-cue-start=\"382.92\" data-cue-end=\"383.16\">need</span> <span data-cue-start=\"383.16\" data-cue-end=\"383.72\">a</span> contact <span data-cue-start=\"383.72\" data-cue-end=\"384.10\">telephone</span> <span data-cue-start=\"384.10\" data-cue-end=\"384.40\">number</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"384.40\" data-cue-end=\"384.62\">for</span> <span data-cue-start=\"384.62\" data-cue-end=\"384.78\">you.</span> <span data-cue-start=\"385.26\" data-cue-end=\"385.32\">Oh,</span> <span data-cue-start=\"385.82\" data-cue-end=\"386.46\">sure,</span> <span data-cue-start=\"386.68\" data-cue-end=\"386.80\">I'll</span> <span data-cue-start=\"386.80\" data-cue-end=\"386.96\">just</span> <span data-cue-start=\"386.96\" data-cue-end=\"387.72\">find</span> <span data-cue-start=\"387.72\" data-cue-end=\"387.96\">it.</span> <span data-cue-start=\"388.80\" data-cue-end=\"389.28\">It's,</span> <span data-cue-start=\"389.28\" data-cue-end=\"389.50\">uh,</span> double <span data-cue-start=\"390.44\" data-cue-end=\"391.04\">six,</span> <span data-cue-start=\"391.50\" data-cue-end=\"391.86\">seven</span> <span data-cue-start=\"391.86\" data-cue-end=\"392.38\">five,</span> <span data-cue-start=\"392.88\" data-cue-end=\"393.18\">four</span> <span data-cue-start=\"393.18\" data-cue-end=\"393.46\">nine.</span> <span data-cue-start=\"394.24\" data-cue-end=\"394.50\">Great.</span> <span data-cue-start=\"394.94\" data-cue-end=\"395.18\">So</span> <span data-cue-start=\"395.18\" data-cue-end=\"395.36\">we'll</span> <span data-cue-start=\"395.36\" data-cue-end=\"395.48\">be</span> <span data-cue-start=\"395.48\" data-cue-end=\"395.58\">in</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"395.58\" data-cue-end=\"395.82\">contact</span> <span data-cue-start=\"395.82\" data-cue-end=\"395.98\">with</span> <span data-cue-start=\"395.98\" data-cue-end=\"396.16\">you</span> <span data-cue-start=\"396.16\" data-cue-end=\"396.32\">as</span> <span data-cue-start=\"396.32\" data-cue-end=\"396.44\">soon</span> <span data-cue-start=\"396.44\" data-cue-end=\"396.58\">as</span> <span data-cue-start=\"396.58\" data-cue-end=\"396.86\">possible.</span> <span data-cue-start=\"400.29\" data-cue-end=\"400.45\">That</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"400.45\" data-cue-end=\"400.63\">is</span> <span data-cue-start=\"400.63\" data-cue-end=\"400.83\">the</span> <span data-cue-start=\"400.83\" data-cue-end=\"401.13\">end</span> <span data-cue-start=\"401.13\" data-cue-end=\"401.45\">of</span> <span data-cue-start=\"401.45\" data-cue-end=\"401.61\">section</span> <span data-cue-start=\"401.61\" data-cue-end=\"402.19\">one.</span></span></p>\n<p><small>[06:43]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"403.37\" data-cue-end=\"403.87\">You</span> <span data-cue-start=\"403.87\" data-cue-end=\"404.09\">now</span> <span data-cue-start=\"404.09\" data-cue-end=\"404.35\">have</span> <span data-cue-start=\"404.35\" data-cue-end=\"404.69\">half</span> <span data-cue-start=\"404.69\" data-cue-end=\"404.91\">a</span> <span data-cue-start=\"404.91\" data-cue-end=\"405.19\">minute</span> <span data-cue-start=\"405.19\" data-cue-end=\"405.69\">to</span> <span data-cue-start=\"405.69\" data-cue-end=\"406.05\">check</span> <span data-cue-start=\"406.05\" data-cue-end=\"406.33\">your</span> <span data-cue-start=\"406.33\" data-cue-end=\"406.81\">answers.</span></span></p>",
+  "originalPassageSha256": "8cca18a0c69af71516b17e533d063983727ccc7cf15e2c089165dc0b0690cfe8",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "47d5338393795393f0a244d3d1472a98b869709d92bba7dbf2c0c27123bb3dc2",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 832,
+    "partWindow": {
+      "start": 0,
+      "end": 437.02
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 77 bounded acoustic windows with recording-specific controls. Uncertain source words remain untimed. No full human auditory or exhaustive verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 2.9,
+        "end": 406.81,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-18-part-1.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "47d5338393795393f0a244d3d1472a98b869709d92bba7dbf2c0c27123bb3dc2",
+    "matchedWords": 822,
+    "totalWords": 832
+  },
+  "originalTokenCount": 832,
+  "publishedTurnCount": 52,
+  "wordClockCount": 828,
+  "wordClocksSha256": "7c3d9cbccac77996c027691410a3bf1c49941d4021997dc600e9fdcc8a12d3a2",
+  "timedWordCount": 830,
+  "totalSpokenWordCount": 830,
+  "untimedSourceWords": [],
+  "removedSourceIndices": [
+    0,
+    1
+  ],
+  "textChanges": [
+    {
+      "index": 315,
+      "from": "Bat.",
+      "to": "Bhatt."
+    },
+    {
+      "index": 323,
+      "from": "A-N-U-B-H-A-T.",
+      "to": "A-N-U-B-H-A-T-T."
+    }
+  ],
+  "timingRepairs": {
+    "82": {
+      "start": 40.432,
+      "end": 40.56,
+      "method": "bounded-speech-onset"
+    },
+    "137": {
+      "start": 97.816,
+      "end": 97.88,
+      "method": "bounded-speech-onset"
+    },
+    "196": {
+      "start": 120.288,
+      "end": 120.32,
+      "method": "bounded-speech-onset"
+    },
+    "322": {
+      "start": 172.08,
+      "end": 172.78,
+      "method": "contextual-recognition"
+    },
+    "323": {
+      "start": 173.18,
+      "end": 178.48,
+      "words": 1,
+      "method": "contextual-recognition",
+      "text": "A-N-U-B-H-A-T-T."
+    },
+    "373": {
+      "start": 197.67,
+      "end": 197.85,
+      "method": "contextual-recognition"
+    },
+    "457": {
+      "start": 227.13,
+      "end": 227.25,
+      "method": "contextual-recognition"
+    },
+    "496": {
+      "start": 243.83,
+      "end": 244.53,
+      "words": 2,
+      "method": "contextual-recognition-phrase",
+      "text": "at questions"
+    },
+    "617": {
+      "start": 320.96,
+      "end": 321.02,
+      "method": "bounded-speech-onset"
+    },
+    "645": {
+      "start": 329.472,
+      "end": 330.23,
+      "method": "bounded-speech-onset"
+    },
+    "693": {
+      "start": 348.046,
+      "end": 348.29,
+      "method": "bounded-speech-onset"
+    },
+    "724": {
+      "start": 360.066,
+      "end": 360.61,
+      "method": "bounded-speech-onset"
+    },
+    "745": {
+      "start": 366.41,
+      "end": 367.03,
+      "cacheWords": 3
+    },
+    "760": {
+      "start": 374.24,
+      "end": 374.3,
+      "method": "contextual-recognition"
+    },
+    "775": {
+      "start": 379.856,
+      "end": 380.02,
+      "method": "bounded-speech-onset"
+    },
+    "783": {
+      "start": 383.16,
+      "end": 383.72,
+      "words": 2,
+      "method": "contextual-recognition-phrase",
+      "text": "a contact"
+    },
+    "789": {
+      "start": 385.164,
+      "end": 385.32,
+      "method": "bounded-speech-onset"
+    },
+    "797": {
+      "start": 389.72,
+      "end": 390.26,
+      "method": "contextual-recognition"
+    }
+  },
+  "restoredSegments": [],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          2.9,
+          9.04
+        ],
+        [
+          120.288,
+          127.28
+        ],
+        [
+          400.29,
+          406.81
+        ]
+      ],
+      "Housing officer": [
+        [
+          107.68,
+          114.67
+        ],
+        [
+          291.14,
+          298.06
+        ],
+        [
+          363.25,
+          367.31
+        ]
+      ],
+      "Anu": [
+        [
+          99.58,
+          106.58
+        ],
+        [
+          332.69,
+          336.19
+        ],
+        [
+          385.164,
+          391.86
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          2.9,
+          9.04
+        ],
+        "scores": {
+          "Narrator": 0.8077,
+          "Housing officer": 0.2927,
+          "Anu": 0.6793
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          120.288,
+          127.28
+        ],
+        "scores": {
+          "Narrator": 0.7359,
+          "Housing officer": 0.1898,
+          "Anu": 0.6444
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          400.29,
+          406.81
+        ],
+        "scores": {
+          "Narrator": 0.7243,
+          "Housing officer": 0.186,
+          "Anu": 0.5477
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Housing officer",
+        "window": [
+          107.68,
+          114.67
+        ],
+        "scores": {
+          "Narrator": 0.2545,
+          "Housing officer": 0.7295,
+          "Anu": 0.2772
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "label": "Housing officer",
+        "window": [
+          291.14,
+          298.06
+        ],
+        "scores": {
+          "Narrator": 0.2603,
+          "Housing officer": 0.7092,
+          "Anu": 0.3227
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "label": "Housing officer",
+        "window": [
+          363.25,
+          367.31
+        ],
+        "scores": {
+          "Narrator": 0.1402,
+          "Housing officer": 0.7023,
+          "Anu": 0.2005
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "label": "Anu",
+        "window": [
+          99.58,
+          106.58
+        ],
+        "scores": {
+          "Narrator": 0.5796,
+          "Housing officer": 0.287,
+          "Anu": 0.737
+        },
+        "chosen": "Anu"
+      },
+      {
+        "label": "Anu",
+        "window": [
+          332.69,
+          336.19
+        ],
+        "scores": {
+          "Narrator": 0.5932,
+          "Housing officer": 0.2343,
+          "Anu": 0.7192
+        },
+        "chosen": "Anu"
+      },
+      {
+        "label": "Anu",
+        "window": [
+          385.164,
+          391.86
+        ],
+        "scores": {
+          "Narrator": 0.6514,
+          "Housing officer": 0.2749,
+          "Anu": 0.655
+        },
+        "chosen": "Anu"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 2,
+        "speaker": "Narrator",
+        "start": 2.9,
+        "end": 9.04,
+        "voiceWindow": [
+          2.9,
+          9.04
+        ],
+        "scores": {
+          "Narrator": 0.9177,
+          "Housing officer": 0.2927,
+          "Anu": 0.6793
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 21,
+        "speaker": "Narrator",
+        "start": 10.22,
+        "end": 16.74,
+        "voiceWindow": [
+          10.22,
+          16.74
+        ],
+        "scores": {
+          "Narrator": 0.8312,
+          "Housing officer": 0.2267,
+          "Anu": 0.6615
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 43,
+        "speaker": "Narrator",
+        "start": 18.3,
+        "end": 24.89,
+        "voiceWindow": [
+          18.3,
+          24.89
+        ],
+        "scores": {
+          "Narrator": 0.8407,
+          "Housing officer": 0.2247,
+          "Anu": 0.5767
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 57,
+        "speaker": "Narrator",
+        "start": 26.36,
+        "end": 32.88,
+        "voiceWindow": [
+          26.36,
+          32.88
+        ],
+        "scores": {
+          "Narrator": 0.8514,
+          "Housing officer": 0.2158,
+          "Anu": 0.6775
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 77,
+        "speaker": "Narrator",
+        "start": 34.74,
+        "end": 36.72,
+        "voiceWindow": [
+          34.74,
+          36.72
+        ],
+        "scores": {
+          "Narrator": 0.7039,
+          "Housing officer": 0.2416,
+          "Anu": 0.5491
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 82,
+        "speaker": "Narrator",
+        "start": 40.432,
+        "end": 47.18,
+        "voiceWindow": [
+          40.432,
+          47.18
+        ],
+        "scores": {
+          "Narrator": 0.8257,
+          "Housing officer": 0.2091,
+          "Anu": 0.5885
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 95,
+        "speaker": "Narrator",
+        "start": 47.18,
+        "end": 54.02,
+        "voiceWindow": [
+          47.18,
+          54.02
+        ],
+        "scores": {
+          "Narrator": 0.8026,
+          "Housing officer": 0.199,
+          "Anu": 0.5784
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 110,
+        "speaker": "Narrator",
+        "start": 84.61,
+        "end": 91.6,
+        "voiceWindow": [
+          84.61,
+          91.6
+        ],
+        "scores": {
+          "Narrator": 0.7978,
+          "Housing officer": 0.0982,
+          "Anu": 0.6143
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 130,
+        "speaker": "Narrator",
+        "start": 91.6,
+        "end": 94.1,
+        "voiceWindow": [
+          91.6,
+          94.1
+        ],
+        "scores": {
+          "Narrator": 0.6976,
+          "Housing officer": 0.1317,
+          "Anu": 0.5959
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 137,
+        "speaker": "Housing officer",
+        "start": 97.816,
+        "end": 99.04,
+        "voiceWindow": [
+          97.816,
+          99.04
+        ],
+        "scores": {
+          "Narrator": 0.1294,
+          "Housing officer": 0.587,
+          "Anu": 0.1895
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 143,
+        "speaker": "Anu",
+        "start": 99.58,
+        "end": 106.58,
+        "voiceWindow": [
+          99.58,
+          106.58
+        ],
+        "scores": {
+          "Narrator": 0.5796,
+          "Housing officer": 0.287,
+          "Anu": 0.8869
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 2,
+        "index": 165,
+        "speaker": "Anu",
+        "start": 106.58,
+        "end": 107.2,
+        "voiceWindow": [
+          102.7,
+          107.2
+        ],
+        "scores": {
+          "Narrator": 0.4746,
+          "Housing officer": 0.2648,
+          "Anu": 0.7958
+        },
+        "chosen": "Anu",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2264,
+            "Housing officer": 0.1657,
+            "Anu": 0.3007
+          },
+          "chosen": "Anu"
+        }
+      },
+      {
+        "paragraph": 3,
+        "index": 167,
+        "speaker": "Housing officer",
+        "start": 107.68,
+        "end": 114.67,
+        "voiceWindow": [
+          107.68,
+          114.67
+        ],
+        "scores": {
+          "Narrator": 0.2545,
+          "Housing officer": 0.8825,
+          "Anu": 0.2772
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 3,
+        "index": 193,
+        "speaker": "Housing officer",
+        "start": 114.67,
+        "end": 114.95,
+        "voiceWindow": [
+          110.45,
+          114.95
+        ],
+        "scores": {
+          "Narrator": 0.2236,
+          "Housing officer": 0.769,
+          "Anu": 0.2128
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0649,
+            "Housing officer": 0.1101,
+            "Anu": 0.0269
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 4,
+        "index": 194,
+        "speaker": "Anu",
+        "start": 115.35,
+        "end": 115.85,
+        "voiceWindow": [
+          115.35,
+          115.85
+        ],
+        "scores": {
+          "Narrator": 0.3831,
+          "Housing officer": 0.1415,
+          "Anu": 0.5201
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 5,
+        "index": 196,
+        "speaker": "Narrator",
+        "start": 120.288,
+        "end": 127.28,
+        "voiceWindow": [
+          120.288,
+          127.28
+        ],
+        "scores": {
+          "Narrator": 0.8832,
+          "Housing officer": 0.1898,
+          "Anu": 0.6444
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 212,
+        "speaker": "Narrator",
+        "start": 127.28,
+        "end": 134.02,
+        "voiceWindow": [
+          127.28,
+          134.02
+        ],
+        "scores": {
+          "Narrator": 0.7976,
+          "Housing officer": 0.2073,
+          "Anu": 0.5939
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 226,
+        "speaker": "Narrator",
+        "start": 134.02,
+        "end": 140.69,
+        "voiceWindow": [
+          134.02,
+          140.69
+        ],
+        "scores": {
+          "Narrator": 0.8071,
+          "Housing officer": 0.2101,
+          "Anu": 0.55
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 239,
+        "speaker": "Narrator",
+        "start": 140.69,
+        "end": 143.87,
+        "voiceWindow": [
+          140.69,
+          143.87
+        ],
+        "scores": {
+          "Narrator": 0.7893,
+          "Housing officer": 0.2448,
+          "Anu": 0.5926
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 6,
+        "index": 245,
+        "speaker": "Housing officer",
+        "start": 147.67,
+        "end": 149.01,
+        "voiceWindow": [
+          147.67,
+          149.01
+        ],
+        "scores": {
+          "Narrator": 0.1104,
+          "Housing officer": 0.5753,
+          "Anu": 0.17
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 7,
+        "index": 251,
+        "speaker": "Anu",
+        "start": 149.65,
+        "end": 156.55,
+        "voiceWindow": [
+          149.65,
+          156.55
+        ],
+        "scores": {
+          "Narrator": 0.5339,
+          "Housing officer": 0.2698,
+          "Anu": 0.8541
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 7,
+        "index": 273,
+        "speaker": "Anu",
+        "start": 156.55,
+        "end": 157.13,
+        "voiceWindow": [
+          152.63,
+          157.13
+        ],
+        "scores": {
+          "Narrator": 0.4075,
+          "Housing officer": 0.2566,
+          "Anu": 0.7419
+        },
+        "chosen": "Anu",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0675,
+            "Housing officer": 0.1451,
+            "Anu": 0.242
+          },
+          "chosen": "Anu"
+        }
+      },
+      {
+        "paragraph": 8,
+        "index": 275,
+        "speaker": "Housing officer",
+        "start": 157.67,
+        "end": 164.65,
+        "voiceWindow": [
+          157.67,
+          164.65
+        ],
+        "scores": {
+          "Narrator": 0.2507,
+          "Housing officer": 0.8953,
+          "Anu": 0.2343
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 8,
+        "index": 301,
+        "speaker": "Housing officer",
+        "start": 164.65,
+        "end": 164.89,
+        "voiceWindow": [
+          160.39,
+          164.89
+        ],
+        "scores": {
+          "Narrator": 0.1957,
+          "Housing officer": 0.7685,
+          "Anu": 0.1729
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0854,
+            "Housing officer": 0.1958,
+            "Anu": 0.0754
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 9,
+        "index": 302,
+        "speaker": "Anu",
+        "start": 165.31,
+        "end": 165.79,
+        "voiceWindow": [
+          165.31,
+          165.79
+        ],
+        "scores": {
+          "Narrator": 0.3587,
+          "Housing officer": 0.1568,
+          "Anu": 0.4275
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 10,
+        "index": 304,
+        "speaker": "Housing officer",
+        "start": 166.34,
+        "end": 168.92,
+        "voiceWindow": [
+          166.34,
+          168.92
+        ],
+        "scores": {
+          "Narrator": 0.2441,
+          "Housing officer": 0.6761,
+          "Anu": 0.2475
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 11,
+        "index": 313,
+        "speaker": "Anu",
+        "start": 169.56,
+        "end": 170.36,
+        "voiceWindow": [
+          169.56,
+          170.36
+        ],
+        "scores": {
+          "Narrator": 0.4211,
+          "Housing officer": 0.2613,
+          "Anu": 0.5928
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 12,
+        "index": 316,
+        "speaker": "Housing officer",
+        "start": 171.02,
+        "end": 172.08,
+        "voiceWindow": [
+          171.02,
+          172.08
+        ],
+        "scores": {
+          "Narrator": 0.3282,
+          "Housing officer": 0.6523,
+          "Anu": 0.2915
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 13,
+        "index": 322,
+        "speaker": "Anu",
+        "start": 172.08,
+        "end": 178.48,
+        "voiceWindow": [
+          172.08,
+          178.48
+        ],
+        "scores": {
+          "Narrator": 0.4532,
+          "Housing officer": 0.2368,
+          "Anu": 0.6457
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 14,
+        "index": 324,
+        "speaker": "Housing officer",
+        "start": 179,
+        "end": 181.36,
+        "voiceWindow": [
+          179,
+          181.36
+        ],
+        "scores": {
+          "Narrator": 0.3484,
+          "Housing officer": 0.5501,
+          "Anu": 0.3101
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 15,
+        "index": 333,
+        "speaker": "Anu",
+        "start": 181.88,
+        "end": 184.58,
+        "voiceWindow": [
+          181.88,
+          184.58
+        ],
+        "scores": {
+          "Narrator": 0.5084,
+          "Housing officer": 0.2592,
+          "Anu": 0.7528
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 16,
+        "index": 338,
+        "speaker": "Housing officer",
+        "start": 185.28,
+        "end": 187.12,
+        "voiceWindow": [
+          185.28,
+          187.12
+        ],
+        "scores": {
+          "Narrator": 0.2686,
+          "Housing officer": 0.5686,
+          "Anu": 0.2106
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 17,
+        "index": 345,
+        "speaker": "Anu",
+        "start": 187.5,
+        "end": 187.82,
+        "voiceWindow": [
+          187.5,
+          187.82
+        ],
+        "scores": {
+          "Narrator": 0.7331,
+          "Housing officer": 0.6677,
+          "Anu": 0.7606
+        },
+        "chosen": "Anu",
+        "previousComparison": [
+          {
+            "paragraph": 17,
+            "index": 345,
+            "speaker": "Anu",
+            "start": 187.5,
+            "end": 187.82,
+            "voiceWindow": [
+              187.5,
+              187.82
+            ],
+            "scores": {
+              "Narrator": -0.0016,
+              "Housing officer": 0.2096,
+              "Anu": 0.1013
+            },
+            "chosen": "Housing officer"
+          }
+        ],
+        "primaryComparison": {
+          "scores": {
+            "Narrator": -0.0016,
+            "Housing officer": 0.2096,
+            "Anu": 0.1013
+          },
+          "chosen": "Housing officer",
+          "voiceWindow": [
+            187.5,
+            187.82
+          ]
+        },
+        "comparisonMethod": "independent-English-speaker-comparison"
+      },
+      {
+        "paragraph": 18,
+        "index": 346,
+        "speaker": "Housing officer",
+        "start": 188.36,
+        "end": 191.12,
+        "voiceWindow": [
+          188.36,
+          191.12
+        ],
+        "scores": {
+          "Narrator": 0.3921,
+          "Housing officer": 0.5399,
+          "Anu": 0.3785
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 19,
+        "index": 354,
+        "speaker": "Anu",
+        "start": 191.8,
+        "end": 193.32,
+        "voiceWindow": [
+          191.8,
+          193.32
+        ],
+        "scores": {
+          "Narrator": 0.4602,
+          "Housing officer": 0.2793,
+          "Anu": 0.7119
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 20,
+        "index": 360,
+        "speaker": "Housing officer",
+        "start": 193.94,
+        "end": 198.11,
+        "voiceWindow": [
+          193.94,
+          198.11
+        ],
+        "scores": {
+          "Narrator": 0.279,
+          "Housing officer": 0.7305,
+          "Anu": 0.2835
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 21,
+        "index": 376,
+        "speaker": "Anu",
+        "start": 198.97,
+        "end": 205.95,
+        "voiceWindow": [
+          198.97,
+          205.95
+        ],
+        "scores": {
+          "Narrator": 0.5391,
+          "Housing officer": 0.3555,
+          "Anu": 0.7862
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 21,
+        "index": 396,
+        "speaker": "Anu",
+        "start": 205.95,
+        "end": 207.97,
+        "voiceWindow": [
+          205.95,
+          207.97
+        ],
+        "scores": {
+          "Narrator": 0.4036,
+          "Housing officer": 0.1905,
+          "Anu": 0.4927
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 22,
+        "index": 402,
+        "speaker": "Housing officer",
+        "start": 208.43,
+        "end": 215.02,
+        "voiceWindow": [
+          208.43,
+          215.02
+        ],
+        "scores": {
+          "Narrator": 0.2225,
+          "Housing officer": 0.7715,
+          "Anu": 0.2765
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 22,
+        "index": 425,
+        "speaker": "Housing officer",
+        "start": 215.46,
+        "end": 216.08,
+        "voiceWindow": [
+          211.58,
+          216.08
+        ],
+        "scores": {
+          "Narrator": 0.1698,
+          "Housing officer": 0.635,
+          "Anu": 0.277
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0788,
+            "Housing officer": 0.346,
+            "Anu": 0.1812
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 23,
+        "index": 428,
+        "speaker": "Anu",
+        "start": 216.66,
+        "end": 218.52,
+        "voiceWindow": [
+          216.66,
+          218.52
+        ],
+        "scores": {
+          "Narrator": 0.4768,
+          "Housing officer": 0.2552,
+          "Anu": 0.5605
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 24,
+        "index": 433,
+        "speaker": "Housing officer",
+        "start": 218.96,
+        "end": 222.32,
+        "voiceWindow": [
+          218.96,
+          222.32
+        ],
+        "scores": {
+          "Narrator": 0.2271,
+          "Housing officer": 0.73,
+          "Anu": 0.2183
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 25,
+        "index": 445,
+        "speaker": "Anu",
+        "start": 222.94,
+        "end": 224.1,
+        "voiceWindow": [
+          222.94,
+          224.1
+        ],
+        "scores": {
+          "Narrator": 0.4868,
+          "Housing officer": 0.3063,
+          "Anu": 0.5923
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 26,
+        "index": 449,
+        "speaker": "Housing officer",
+        "start": 224.45,
+        "end": 231.31,
+        "voiceWindow": [
+          224.45,
+          231.31
+        ],
+        "scores": {
+          "Narrator": 0.3151,
+          "Housing officer": 0.7792,
+          "Anu": 0.3312
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 26,
+        "index": 471,
+        "speaker": "Housing officer",
+        "start": 231.31,
+        "end": 231.67,
+        "voiceWindow": [
+          227.17,
+          231.67
+        ],
+        "scores": {
+          "Narrator": 0.2845,
+          "Housing officer": 0.7333,
+          "Anu": 0.2957
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0519,
+            "Housing officer": 0.176,
+            "Anu": 0.0971
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 27,
+        "index": 473,
+        "speaker": "Anu",
+        "start": 232.15,
+        "end": 234.47,
+        "voiceWindow": [
+          232.15,
+          234.47
+        ],
+        "scores": {
+          "Narrator": 0.5187,
+          "Housing officer": 0.258,
+          "Anu": 0.6387
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 28,
+        "index": 479,
+        "speaker": "Housing officer",
+        "start": 234.97,
+        "end": 236.01,
+        "voiceWindow": [
+          234.97,
+          236.01
+        ],
+        "scores": {
+          "Narrator": 0.6954,
+          "Housing officer": 0.8075,
+          "Anu": 0.682
+        },
+        "chosen": "Housing officer",
+        "previousComparison": [
+          {
+            "paragraph": 28,
+            "index": 479,
+            "speaker": "Housing officer",
+            "start": 234.97,
+            "end": 236.01,
+            "voiceWindow": [
+              234.97,
+              236.01
+            ],
+            "scores": {
+              "Narrator": 0.1573,
+              "Housing officer": 0.1853,
+              "Anu": 0.2643
+            },
+            "chosen": "Anu"
+          }
+        ],
+        "primaryComparison": {
+          "scores": {
+            "Narrator": 0.1573,
+            "Housing officer": 0.1853,
+            "Anu": 0.2643
+          },
+          "chosen": "Anu",
+          "voiceWindow": [
+            234.97,
+            236.01
+          ]
+        },
+        "comparisonMethod": "independent-English-speaker-comparison"
+      },
+      {
+        "paragraph": 29,
+        "index": 482,
+        "speaker": "Narrator",
+        "start": 239.47,
+        "end": 245.93,
+        "voiceWindow": [
+          239.47,
+          245.93
+        ],
+        "scores": {
+          "Narrator": 0.8476,
+          "Housing officer": 0.2098,
+          "Anu": 0.6351
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 29,
+        "index": 501,
+        "speaker": "Narrator",
+        "start": 276.52,
+        "end": 280.56,
+        "voiceWindow": [
+          276.52,
+          280.56
+        ],
+        "scores": {
+          "Narrator": 0.7908,
+          "Housing officer": 0.2786,
+          "Anu": 0.6472
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 30,
+        "index": 509,
+        "speaker": "Housing officer",
+        "start": 284.16,
+        "end": 291.14,
+        "voiceWindow": [
+          284.16,
+          291.14
+        ],
+        "scores": {
+          "Narrator": 0.281,
+          "Housing officer": 0.7927,
+          "Anu": 0.3352
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 30,
+        "index": 533,
+        "speaker": "Housing officer",
+        "start": 291.14,
+        "end": 298.06,
+        "voiceWindow": [
+          291.14,
+          298.06
+        ],
+        "scores": {
+          "Narrator": 0.2603,
+          "Housing officer": 0.8726,
+          "Anu": 0.3227
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 30,
+        "index": 553,
+        "speaker": "Housing officer",
+        "start": 298.42,
+        "end": 304.22,
+        "voiceWindow": [
+          298.42,
+          304.22
+        ],
+        "scores": {
+          "Narrator": 0.2668,
+          "Housing officer": 0.7814,
+          "Anu": 0.3104
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 31,
+        "index": 569,
+        "speaker": "Anu",
+        "start": 305.35,
+        "end": 310.72,
+        "voiceWindow": [
+          305.35,
+          310.72
+        ],
+        "scores": {
+          "Narrator": 0.5523,
+          "Housing officer": 0.359,
+          "Anu": 0.8027
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 32,
+        "index": 585,
+        "speaker": "Housing officer",
+        "start": 311.24,
+        "end": 318.06,
+        "voiceWindow": [
+          311.24,
+          318.06
+        ],
+        "scores": {
+          "Narrator": 0.2954,
+          "Housing officer": 0.7871,
+          "Anu": 0.3029
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 32,
+        "index": 608,
+        "speaker": "Housing officer",
+        "start": 318.06,
+        "end": 319,
+        "voiceWindow": [
+          314.5,
+          319
+        ],
+        "scores": {
+          "Narrator": 0.2766,
+          "Housing officer": 0.7347,
+          "Anu": 0.3189
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2257,
+            "Housing officer": 0.4586,
+            "Anu": 0.2062
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 33,
+        "index": 614,
+        "speaker": "Anu",
+        "start": 319.66,
+        "end": 320.16,
+        "voiceWindow": [
+          319.66,
+          320.16
+        ],
+        "scores": {
+          "Narrator": 0.3615,
+          "Housing officer": 0.1364,
+          "Anu": 0.4365
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 34,
+        "index": 617,
+        "speaker": "Housing officer",
+        "start": 320.96,
+        "end": 327.34,
+        "voiceWindow": [
+          320.96,
+          327.34
+        ],
+        "scores": {
+          "Narrator": 0.2657,
+          "Housing officer": 0.6763,
+          "Anu": 0.2746
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 35,
+        "index": 644,
+        "speaker": "Anu",
+        "start": 328.5,
+        "end": 331.09,
+        "voiceWindow": [
+          328.5,
+          331.09
+        ],
+        "scores": {
+          "Narrator": 0.3424,
+          "Housing officer": 0.1715,
+          "Anu": 0.4618
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 36,
+        "index": 649,
+        "speaker": "Housing officer",
+        "start": 331.91,
+        "end": 332.23,
+        "voiceWindow": [
+          331.91,
+          332.23
+        ],
+        "scores": {
+          "Narrator": 0.0542,
+          "Housing officer": 0.1864,
+          "Anu": 0.0623
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 37,
+        "index": 650,
+        "speaker": "Anu",
+        "start": 332.69,
+        "end": 336.19,
+        "voiceWindow": [
+          332.69,
+          336.19
+        ],
+        "scores": {
+          "Narrator": 0.5932,
+          "Housing officer": 0.2343,
+          "Anu": 0.8782
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 38,
+        "index": 656,
+        "speaker": "Housing officer",
+        "start": 336.73,
+        "end": 343.73,
+        "voiceWindow": [
+          336.73,
+          343.73
+        ],
+        "scores": {
+          "Narrator": 0.3246,
+          "Housing officer": 0.7483,
+          "Anu": 0.3427
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 38,
+        "index": 682,
+        "speaker": "Housing officer",
+        "start": 343.73,
+        "end": 346.53,
+        "voiceWindow": [
+          343.73,
+          346.53
+        ],
+        "scores": {
+          "Narrator": 0.2788,
+          "Housing officer": 0.5674,
+          "Anu": 0.3536
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 39,
+        "index": 693,
+        "speaker": "Anu",
+        "start": 348.046,
+        "end": 353.77,
+        "voiceWindow": [
+          348.046,
+          353.77
+        ],
+        "scores": {
+          "Narrator": 0.6248,
+          "Housing officer": 0.3523,
+          "Anu": 0.805
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 40,
+        "index": 710,
+        "speaker": "Housing officer",
+        "start": 354.27,
+        "end": 357.41,
+        "voiceWindow": [
+          354.27,
+          357.41
+        ],
+        "scores": {
+          "Narrator": 0.2557,
+          "Housing officer": 0.692,
+          "Anu": 0.2586
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 41,
+        "index": 723,
+        "speaker": "Anu",
+        "start": 358.51,
+        "end": 362.41,
+        "voiceWindow": [
+          358.51,
+          362.41
+        ],
+        "scores": {
+          "Narrator": 0.5857,
+          "Housing officer": 0.1883,
+          "Anu": 0.7209
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 42,
+        "index": 731,
+        "speaker": "Housing officer",
+        "start": 363.25,
+        "end": 367.31,
+        "voiceWindow": [
+          363.25,
+          367.31
+        ],
+        "scores": {
+          "Narrator": 0.1402,
+          "Housing officer": 0.8691,
+          "Anu": 0.2005
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 43,
+        "index": 747,
+        "speaker": "Anu",
+        "start": 368.01,
+        "end": 368.21,
+        "voiceWindow": [
+          368.01,
+          368.21
+        ],
+        "scores": {
+          "Narrator": 0.2013,
+          "Housing officer": 0.1483,
+          "Anu": 0.2371
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 44,
+        "index": 748,
+        "speaker": "Housing officer",
+        "start": 369.01,
+        "end": 370.75,
+        "voiceWindow": [
+          369.01,
+          370.75
+        ],
+        "scores": {
+          "Narrator": 0.2368,
+          "Housing officer": 0.3497,
+          "Anu": 0.3206
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 45,
+        "index": 751,
+        "speaker": "Anu",
+        "start": 371.26,
+        "end": 378.18,
+        "voiceWindow": [
+          371.26,
+          378.18
+        ],
+        "scores": {
+          "Narrator": 0.4837,
+          "Housing officer": 0.3121,
+          "Anu": 0.8147
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 45,
+        "index": 771,
+        "speaker": "Anu",
+        "start": 378.18,
+        "end": 379.44,
+        "voiceWindow": [
+          374.94,
+          379.44
+        ],
+        "scores": {
+          "Narrator": 0.532,
+          "Housing officer": 0.2247,
+          "Anu": 0.7732
+        },
+        "chosen": "Anu",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.3546,
+            "Housing officer": 0.1014,
+            "Anu": 0.5472
+          },
+          "chosen": "Anu"
+        }
+      },
+      {
+        "paragraph": 46,
+        "index": 775,
+        "speaker": "Housing officer",
+        "start": 379.856,
+        "end": 380.36,
+        "voiceWindow": [
+          379.856,
+          380.36
+        ],
+        "scores": {
+          "Narrator": 0.1855,
+          "Housing officer": 0.4118,
+          "Anu": 0.3073
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 47,
+        "index": 777,
+        "speaker": "Anu",
+        "start": 380.84,
+        "end": 381.36,
+        "voiceWindow": [
+          380.84,
+          381.36
+        ],
+        "scores": {
+          "Narrator": 0.305,
+          "Housing officer": 0.2541,
+          "Anu": 0.4305
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 48,
+        "index": 779,
+        "speaker": "Housing officer",
+        "start": 382.12,
+        "end": 384.78,
+        "voiceWindow": [
+          382.12,
+          384.78
+        ],
+        "scores": {
+          "Narrator": 0.1587,
+          "Housing officer": 0.7328,
+          "Anu": 0.1884
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 49,
+        "index": 789,
+        "speaker": "Anu",
+        "start": 385.164,
+        "end": 391.86,
+        "voiceWindow": [
+          385.164,
+          391.86
+        ],
+        "scores": {
+          "Narrator": 0.6514,
+          "Housing officer": 0.2749,
+          "Anu": 0.8456
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 49,
+        "index": 800,
+        "speaker": "Anu",
+        "start": 391.86,
+        "end": 393.46,
+        "voiceWindow": [
+          391.86,
+          393.46
+        ],
+        "scores": {
+          "Narrator": 0.547,
+          "Housing officer": 0.2325,
+          "Anu": 0.5817
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 50,
+        "index": 803,
+        "speaker": "Housing officer",
+        "start": 394.24,
+        "end": 396.86,
+        "voiceWindow": [
+          394.24,
+          396.86
+        ],
+        "scores": {
+          "Narrator": 0.2776,
+          "Housing officer": 0.6455,
+          "Anu": 0.3537
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 51,
+        "index": 815,
+        "speaker": "Narrator",
+        "start": 400.29,
+        "end": 406.81,
+        "voiceWindow": [
+          400.29,
+          406.81
+        ],
+        "scores": {
+          "Narrator": 0.8774,
+          "Housing officer": 0.186,
+          "Anu": 0.5477
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "localRecognition": [
+    {
+      "single": 18,
+      "start": 170.08,
+      "end": 182,
+      "reason": "missing 322 Yes.",
+      "words": [
+        {
+          "text": "but",
+          "start": 170.08,
+          "end": 170.38
+        },
+        {
+          "text": "could",
+          "start": 170.38,
+          "end": 171.12
+        },
+        {
+          "text": "you",
+          "start": 171.12,
+          "end": 171.22
+        },
+        {
+          "text": "spell",
+          "start": 171.22,
+          "end": 171.48
+        },
+        {
+          "text": "your",
+          "start": 171.48,
+          "end": 171.68
+        },
+        {
+          "text": "name",
+          "start": 171.68,
+          "end": 171.84
+        },
+        {
+          "text": "please",
+          "start": 171.84,
+          "end": 172.06
+        },
+        {
+          "text": "yes",
+          "start": 172.06,
+          "end": 172.78
+        },
+        {
+          "text": "a",
+          "start": 172.78,
+          "end": 173.68
+        },
+        {
+          "text": "n",
+          "start": 173.68,
+          "end": 174.14
+        },
+        {
+          "text": "u",
+          "start": 174.14,
+          "end": 174.74
+        },
+        {
+          "text": "b",
+          "start": 174.74,
+          "end": 175.78
+        },
+        {
+          "text": "h",
+          "start": 175.78,
+          "end": 176.42
+        },
+        {
+          "text": "a",
+          "start": 176.42,
+          "end": 177.02
+        },
+        {
+          "text": "double",
+          "start": 177.02,
+          "end": 178.22
+        },
+        {
+          "text": "t",
+          "start": 178.22,
+          "end": 178.52
+        },
+        {
+          "text": "thanks",
+          "start": 178.52,
+          "end": 179.5
+        },
+        {
+          "text": "and",
+          "start": 179.5,
+          "end": 180.16
+        },
+        {
+          "text": "could",
+          "start": 180.16,
+          "end": 180.36
+        },
+        {
+          "text": "i",
+          "start": 180.36,
+          "end": 180.54
+        },
+        {
+          "text": "ask",
+          "start": 180.54,
+          "end": 180.72
+        },
+        {
+          "text": "your",
+          "start": 180.72,
+          "end": 180.84
+        },
+        {
+          "text": "date",
+          "start": 180.84,
+          "end": 181
+        },
+        {
+          "text": "of",
+          "start": 181,
+          "end": 181.1
+        },
+        {
+          "text": "birth",
+          "start": 181.1,
+          "end": 181.32
+        }
+      ]
+    },
+    {
+      "single": 18,
+      "start": 195.67,
+      "end": 200.89,
+      "reason": "missing 373 do",
+      "words": [
+        {
+          "text": "And",
+          "start": 195.67,
+          "end": 196.19
+        },
+        {
+          "text": "how",
+          "start": 196.19,
+          "end": 196.43
+        },
+        {
+          "text": "long",
+          "start": 196.43,
+          "end": 196.57
+        },
+        {
+          "text": "would",
+          "start": 196.57,
+          "end": 196.77
+        },
+        {
+          "text": "you",
+          "start": 196.77,
+          "end": 196.83
+        },
+        {
+          "text": "want",
+          "start": 196.83,
+          "end": 196.97
+        },
+        {
+          "text": "to",
+          "start": 196.97,
+          "end": 197.09
+        },
+        {
+          "text": "stay",
+          "start": 197.09,
+          "end": 197.33
+        },
+        {
+          "text": "in",
+          "start": 197.33,
+          "end": 197.45
+        },
+        {
+          "text": "hall",
+          "start": 197.45,
+          "end": 197.61
+        },
+        {
+          "text": "do",
+          "start": 197.61,
+          "end": 197.85
+        },
+        {
+          "text": "you",
+          "start": 197.85,
+          "end": 197.89
+        },
+        {
+          "text": "think?",
+          "start": 197.89,
+          "end": 198.05
+        },
+        {
+          "text": "Well,",
+          "start": 198.69,
+          "end": 199.17
+        },
+        {
+          "text": "it'll",
+          "start": 199.53,
+          "end": 199.81
+        },
+        {
+          "text": "take",
+          "start": 199.81,
+          "end": 200.11
+        },
+        {
+          "text": "three",
+          "start": 200.11,
+          "end": 200.59
+        },
+        {
+          "text": "years...",
+          "start": 200.59,
+          "end": 200.87
+        }
+      ]
+    },
+    {
+      "single": 18,
+      "start": 224.81,
+      "end": 230.65,
+      "reason": "missing 457 Now,",
+      "words": [
+        {
+          "text": "A",
+          "start": 224.81,
+          "end": 225.27
+        },
+        {
+          "text": "lot",
+          "start": 225.27,
+          "end": 225.41
+        },
+        {
+          "text": "of",
+          "start": 225.41,
+          "end": 225.51
+        },
+        {
+          "text": "students",
+          "start": 225.51,
+          "end": 225.85
+        },
+        {
+          "text": "are",
+          "start": 225.85,
+          "end": 226.09
+        },
+        {
+          "text": "opt",
+          "start": 226.09,
+          "end": 226.43
+        },
+        {
+          "text": "for",
+          "start": 226.43,
+          "end": 226.61
+        },
+        {
+          "text": "that.",
+          "start": 226.61,
+          "end": 226.77
+        },
+        {
+          "text": "Now,",
+          "start": 227.13,
+          "end": 227.25
+        },
+        {
+          "text": "with",
+          "start": 227.61,
+          "end": 227.85
+        },
+        {
+          "text": "that",
+          "start": 227.85,
+          "end": 228.01
+        },
+        {
+          "text": "in",
+          "start": 228.01,
+          "end": 228.13
+        },
+        {
+          "text": "mind,",
+          "start": 228.13,
+          "end": 228.41
+        },
+        {
+          "text": "do",
+          "start": 228.41,
+          "end": 229.15
+        },
+        {
+          "text": "you",
+          "start": 229.15,
+          "end": 229.23
+        },
+        {
+          "text": "have",
+          "start": 229.23,
+          "end": 229.41
+        },
+        {
+          "text": "any",
+          "start": 229.41,
+          "end": 229.49
+        },
+        {
+          "text": "special",
+          "start": 229.49,
+          "end": 229.87
+        },
+        {
+          "text": "diet",
+          "start": 229.87,
+          "end": 230.31
+        },
+        {
+          "text": "and",
+          "start": 230.31,
+          "end": 230.59
+        }
+      ]
+    },
+    {
+      "single": 18,
+      "start": 372.04,
+      "end": 377.6,
+      "reason": "missing 760 a",
+      "words": [
+        {
+          "text": "I",
+          "start": 372.04,
+          "end": 372.1
+        },
+        {
+          "text": "would",
+          "start": 372.1,
+          "end": 372.24
+        },
+        {
+          "text": "like",
+          "start": 372.24,
+          "end": 372.42
+        },
+        {
+          "text": "somewhere",
+          "start": 372.42,
+          "end": 372.7
+        },
+        {
+          "text": "with",
+          "start": 372.7,
+          "end": 373
+        },
+        {
+          "text": "a",
+          "start": 373,
+          "end": 373.1
+        },
+        {
+          "text": "shared",
+          "start": 373.1,
+          "end": 373.46
+        },
+        {
+          "text": "area,",
+          "start": 373.46,
+          "end": 373.88
+        },
+        {
+          "text": "a",
+          "start": 374.24,
+          "end": 374.3
+        },
+        {
+          "text": "TV",
+          "start": 374.3,
+          "end": 374.92
+        },
+        {
+          "text": "room,",
+          "start": 374.92,
+          "end": 375.3
+        },
+        {
+          "text": "for",
+          "start": 375.52,
+          "end": 375.58
+        },
+        {
+          "text": "example,",
+          "start": 375.58,
+          "end": 375.88
+        },
+        {
+          "text": "or",
+          "start": 376.16,
+          "end": 376.26
+        },
+        {
+          "text": "something",
+          "start": 376.26,
+          "end": 376.62
+        },
+        {
+          "text": "like",
+          "start": 376.62,
+          "end": 377.02
+        },
+        {
+          "text": "that.",
+          "start": 377.02,
+          "end": 377.24
+        }
+      ]
+    },
+    {
+      "single": 18,
+      "start": 381.72,
+      "end": 393.44,
+      "reason": "missing 784 contact; missing 797 double",
+      "words": [
+        {
+          "text": "Now",
+          "start": 381.72,
+          "end": 382.38
+        },
+        {
+          "text": "we",
+          "start": 382.38,
+          "end": 382.64
+        },
+        {
+          "text": "just",
+          "start": 382.64,
+          "end": 382.86
+        },
+        {
+          "text": "need",
+          "start": 382.86,
+          "end": 383.1
+        },
+        {
+          "text": "a",
+          "start": 383.1,
+          "end": 383.24
+        },
+        {
+          "text": "contact",
+          "start": 383.24,
+          "end": 383.58
+        },
+        {
+          "text": "telephone",
+          "start": 383.58,
+          "end": 383.98
+        },
+        {
+          "text": "number",
+          "start": 383.98,
+          "end": 384.36
+        },
+        {
+          "text": "for",
+          "start": 384.36,
+          "end": 384.58
+        },
+        {
+          "text": "you.",
+          "start": 384.58,
+          "end": 384.76
+        },
+        {
+          "text": "Oh,",
+          "start": 385.04,
+          "end": 385.28
+        },
+        {
+          "text": "sure,",
+          "start": 385.64,
+          "end": 386.28
+        },
+        {
+          "text": "I'll",
+          "start": 386.64,
+          "end": 386.7
+        },
+        {
+          "text": "just",
+          "start": 386.7,
+          "end": 386.92
+        },
+        {
+          "text": "find",
+          "start": 386.92,
+          "end": 387.64
+        },
+        {
+          "text": "it.",
+          "start": 387.64,
+          "end": 387.88
+        },
+        {
+          "text": "It's",
+          "start": 389.18,
+          "end": 389.72
+        },
+        {
+          "text": "double",
+          "start": 389.72,
+          "end": 390.26
+        },
+        {
+          "text": "six,",
+          "start": 390.26,
+          "end": 390.92
+        },
+        {
+          "text": "seven,",
+          "start": 391.36,
+          "end": 391.76
+        },
+        {
+          "text": "five,",
+          "start": 392.02,
+          "end": 392.28
+        },
+        {
+          "text": "four,",
+          "start": 392.8,
+          "end": 393.1
+        },
+        {
+          "text": "nine.",
+          "start": 393.26,
+          "end": 393.34
+        }
+      ]
+    }
+  ],
+  "speechDetection": [
+    {
+      "single": 18,
+      "index": 82,
+      "text": "Section",
+      "crop": [
+        38.96,
+        40.81
+      ],
+      "speech": [
+        [
+          40.432,
+          40.81
+        ]
+      ],
+      "selected": [
+        40.432,
+        40.56
+      ]
+    },
+    {
+      "single": 18,
+      "index": 137,
+      "text": "Good",
+      "crop": [
+        96.28,
+        98.13
+      ],
+      "speech": [
+        [
+          97.816,
+          98.13
+        ]
+      ],
+      "selected": [
+        97.816,
+        97.88
+      ]
+    },
+    {
+      "single": 18,
+      "index": 196,
+      "text": "The",
+      "crop": [
+        118.72,
+        120.57
+      ],
+      "speech": [
+        [
+          120,
+          120.096
+        ],
+        [
+          120.288,
+          120.57
+        ]
+      ],
+      "selected": [
+        120.288,
+        120.32
+      ]
+    },
+    {
+      "single": 18,
+      "index": 617,
+      "text": "I",
+      "crop": [
+        320.16,
+        321.27
+      ],
+      "speech": [
+        [
+          320.192,
+          320.416
+        ],
+        [
+          320.96,
+          321.27
+        ]
+      ],
+      "selected": [
+        320.96,
+        321.02
+      ]
+    },
+    {
+      "single": 18,
+      "index": 645,
+      "text": "I",
+      "crop": [
+        328.64,
+        330.48
+      ],
+      "speech": [
+        [
+          329.472,
+          330.48
+        ]
+      ],
+      "selected": [
+        329.472,
+        330.23
+      ]
+    },
+    {
+      "single": 18,
+      "index": 693,
+      "text": "Well,",
+      "crop": [
+        346.98999999999995,
+        348.84
+      ],
+      "speech": [
+        [
+          348.046,
+          348.398
+        ],
+        [
+          348.622,
+          348.84
+        ]
+      ],
+      "selected": [
+        348.046,
+        348.29
+      ]
+    },
+    {
+      "single": 18,
+      "index": 724,
+      "text": "I'd",
+      "crop": [
+        359.01,
+        360.86
+      ],
+      "speech": [
+        [
+          359.426,
+          359.906
+        ],
+        [
+          360.066,
+          360.674
+        ]
+      ],
+      "selected": [
+        360.066,
+        360.61
+      ]
+    },
+    {
+      "single": 18,
+      "index": 775,
+      "text": "Certainly",
+      "crop": [
+        379.44,
+        380.27
+      ],
+      "speech": [
+        [
+          379.856,
+          380.27
+        ]
+      ],
+      "selected": [
+        379.856,
+        380.02
+      ]
+    },
+    {
+      "single": 18,
+      "index": 789,
+      "text": "Oh,",
+      "crop": [
+        384.78,
+        386.07
+      ],
+      "speech": [
+        [
+          385.164,
+          385.484
+        ]
+      ],
+      "selected": [
+        385.164,
+        385.32
+      ]
+    }
+  ],
+  "extraSpeechDetection": [],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "text": "You will hear a number of different recordings, and you will have to answer questions on what you hear. There will be time for you to read the instructions and questions, and you will have a chance to check your work. All the recordings will be played once only. The test is in four sections. At the end of the test, you will be given ten minutes to transfer your answers to an answer sheet. Now turn to section one. Section one. You will hear a student talking to the student accommodation officer at a college. First, you have some time to look at questions one to five. You will see that there is an example that has been done for you. On this occasion only, the conversation relating to this will be played first."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Good morning. Can I help you?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Yes. I've just been accepted on a course at the University, and I'd like to try and arrange accommodation in the Hall of Residence."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Yes, certainly. Please sit down. What I'll do is fill in a form with you to find out a little more about your preferences and so forth."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Thank you."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "The student wishes to arrange accommodation in a Hall of Residence, so Hall has been written in the space. Now we shall begin. You should answer the questions as you listen. because you will not hear the recording a second time. Listen carefully and answer questions one to five."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Good morning. Can I help you?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Yes. I've just been accepted on a course at the University and I'd like to try and arrange accommodation in the Hall of Residence."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Yes, certainly. Please sit down. What I'll do is fill in a form with you to find out a little more about your preferences and so forth."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Thank you."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "So, first of all, can I take your name?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "It's Anu Bhatt."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Could you spell your name, please?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Yes. A-N-U-B-H-A-T-T."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Thanks. And could I ask your date of birth?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "The 31st of March, 1972."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Thank you. And where are you from?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "India."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Oh, right. And what will you be studying?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "I'm doing a course in nursing."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Right. Thank you. And how long would you want to stay in Hall, do you think?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Well, it'll take three years, but I'd only like to stay in Hall for two. I'd like to think about living outside for the third year."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Fine. And what did you have in mind for catering? Do you want to cook for yourself or have all your meals provided? That's full board."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Is there something in between?"
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Yes, you can just have evening meal provided, which is half board."
+    },
+    {
+      "speaker": "Anu",
+      "text": "That's what I'd prefer."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Yes, a lot of students opt for that. Now, with that in mind, do you have any special diet, anything we should know about?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Yes, I don't take red meat."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "No red meat."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the conversation, you have some time to look at questions six to ten. Now listen, and answer questions six to ten."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Now, thinking about the room itself, we have a number of options. You can have a single study bedroom, or you can have a shared one. These are both what we call simple rooms. The other alternative is to opt for a single bedsit, which actually has more space and better facilities. There's about £20 a week difference between them."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Well, actually my grant is quite generous, and I think the bedsit sounds the best option."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Lovely. I'll put you down for that, and we'll see what availability is like. Now, can I ask some other personal details which we'd like to have on record?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Yes, of course."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "I wonder if you could let us know what your interests are. This might help us get a closer match for placing you in a particular hall."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Well, I love the theatre."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Right."
+    },
+    {
+      "speaker": "Anu",
+      "text": "And I enjoy sports, particularly badminton."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Ah, that's worth knowing. Now, what we finish with on the form is really a list from you of what your priorities are in choosing a hall. And we'll do our best to take these into account."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Well, the first thing is, I'd prefer a hall where there are other mature students, if possible."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Yes, we do have halls which tend to cater for slightly older students."
+    },
+    {
+      "speaker": "Anu",
+      "text": "And I'd prefer to be out of town."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "That's actually very good for you, because we tend to have more vacancies in out-of-town halls."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Lucky."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Yes. Anything else?"
+    },
+    {
+      "speaker": "Anu",
+      "text": "Well, I would like somewhere with a shared area, a TV room, for example, or something like that. It's a good way to socialize."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Certainly is."
+    },
+    {
+      "speaker": "Anu",
+      "text": "That's it."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Now, we just need a contact telephone number for you."
+    },
+    {
+      "speaker": "Anu",
+      "text": "Oh, sure, I'll just find it. It's, uh, double six, seven five, four nine."
+    },
+    {
+      "speaker": "Housing officer",
+      "text": "Great. So we'll be in contact with you as soon as possible."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "That is the end of section one. You now have half a minute to check your answers."
+    }
+  ],
+  "otherMetadataSha256": "c9a21de4147ee4dd3a8b61374aacc0408bdddec73658db0ca078ad5983e07fa0",
+  "questionsSha256": "c37e32504e0b3fad4625c4fc8bc107d674e00b84d7bdbf4704dde2c46ed9d6da",
+  "timingNotes": [
+    "Every cue has positive duration and belongs to this section recording timeline; no interpolation across reading pauses.",
+    "Printed speaker labels are untimed UI nodes, allowing evidence citations to cross original transcription segment breaks.",
+    "Uncertain source words remain visible without an invented word clock.",
+    "The user separately listened to 171.5–179 seconds and confirmed two final T letters in Bhatt. This verifies this spelling excerpt only. The complete dictated name retains one phrase clock because internal repeated-letter boundaries are uncertain."
+  ],
+  "openingRecognition": [
+    {
+      "single": 18,
+      "start": 165,
+      "end": 189,
+      "words": [
+        {
+          "text": "Thank",
+          "start": 165,
+          "end": 165.52
+        },
+        {
+          "text": "you.",
+          "start": 165.52,
+          "end": 165.84
+        },
+        {
+          "text": "So",
+          "start": 166.64,
+          "end": 166.8
+        },
+        {
+          "text": "first",
+          "start": 166.8,
+          "end": 167.28
+        },
+        {
+          "text": "of",
+          "start": 167.28,
+          "end": 167.5
+        },
+        {
+          "text": "all,",
+          "start": 167.5,
+          "end": 167.7
+        },
+        {
+          "text": "um,",
+          "start": 167.76,
+          "end": 168.02
+        },
+        {
+          "text": "can",
+          "start": 168.22,
+          "end": 168.36
+        },
+        {
+          "text": "I",
+          "start": 168.36,
+          "end": 168.48
+        },
+        {
+          "text": "take",
+          "start": 168.48,
+          "end": 168.6
+        },
+        {
+          "text": "your",
+          "start": 168.6,
+          "end": 168.74
+        },
+        {
+          "text": "name?",
+          "start": 168.74,
+          "end": 168.96
+        },
+        {
+          "text": "It's",
+          "start": 169.52,
+          "end": 169.78
+        },
+        {
+          "text": "Anu",
+          "start": 169.78,
+          "end": 170.12
+        },
+        {
+          "text": "Bat.",
+          "start": 170.12,
+          "end": 170.38
+        },
+        {
+          "text": "Could",
+          "start": 171.04,
+          "end": 171.16
+        },
+        {
+          "text": "you",
+          "start": 171.16,
+          "end": 171.28
+        },
+        {
+          "text": "spell",
+          "start": 171.28,
+          "end": 171.54
+        },
+        {
+          "text": "your",
+          "start": 171.54,
+          "end": 171.7
+        },
+        {
+          "text": "name,",
+          "start": 171.7,
+          "end": 171.88
+        },
+        {
+          "text": "please?",
+          "start": 171.92,
+          "end": 172.08
+        },
+        {
+          "text": "Yes,",
+          "start": 172.84,
+          "end": 172.84
+        },
+        {
+          "text": "A",
+          "start": 173.78,
+          "end": 173.78
+        },
+        {
+          "text": "-N",
+          "start": 173.78,
+          "end": 174.22
+        },
+        {
+          "text": "-U",
+          "start": 174.22,
+          "end": 174.94
+        },
+        {
+          "text": "-B",
+          "start": 174.94,
+          "end": 175.88
+        },
+        {
+          "text": "-H",
+          "start": 175.88,
+          "end": 176.54
+        },
+        {
+          "text": "-A",
+          "start": 176.54,
+          "end": 178
+        },
+        {
+          "text": "-T.",
+          "start": 178,
+          "end": 178.44
+        },
+        {
+          "text": "Thanks.",
+          "start": 178.98,
+          "end": 179.46
+        },
+        {
+          "text": "And",
+          "start": 179.96,
+          "end": 180.2
+        },
+        {
+          "text": "could",
+          "start": 180.2,
+          "end": 180.42
+        },
+        {
+          "text": "I",
+          "start": 180.42,
+          "end": 180.56
+        },
+        {
+          "text": "ask",
+          "start": 180.56,
+          "end": 180.74
+        },
+        {
+          "text": "your",
+          "start": 180.74,
+          "end": 180.88
+        },
+        {
+          "text": "date",
+          "start": 180.88,
+          "end": 181.02
+        },
+        {
+          "text": "of",
+          "start": 181.02,
+          "end": 181.14
+        },
+        {
+          "text": "birth?",
+          "start": 181.14,
+          "end": 181.36
+        },
+        {
+          "text": "The",
+          "start": 181.88,
+          "end": 182.06
+        },
+        {
+          "text": "31st",
+          "start": 182.06,
+          "end": 182.7
+        },
+        {
+          "text": "of",
+          "start": 182.7,
+          "end": 182.88
+        },
+        {
+          "text": "March,",
+          "start": 182.88,
+          "end": 183.36
+        },
+        {
+          "text": "1972.",
+          "start": 183.72,
+          "end": 184.58
+        },
+        {
+          "text": "Thank",
+          "start": 185.3,
+          "end": 185.5
+        },
+        {
+          "text": "you.",
+          "start": 185.5,
+          "end": 185.7
+        },
+        {
+          "text": "And",
+          "start": 186.34,
+          "end": 186.56
+        },
+        {
+          "text": "where",
+          "start": 186.56,
+          "end": 186.72
+        },
+        {
+          "text": "are",
+          "start": 186.72,
+          "end": 186.82
+        },
+        {
+          "text": "you",
+          "start": 186.82,
+          "end": 186.92
+        },
+        {
+          "text": "from?",
+          "start": 186.92,
+          "end": 187.12
+        },
+        {
+          "text": "India.",
+          "start": 187.54,
+          "end": 187.8
+        },
+        {
+          "text": "Oh,",
+          "start": 187.8,
+          "end": 188.52
+        },
+        {
+          "text": "right.",
+          "start": 188.54,
+          "end": 188.76
+        }
+      ]
+    }
+  ],
+  "independentRecognition": [
+    {
+      "single": 18,
+      "start": 172,
+      "end": 179,
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 172,
+          "end": 172.78
+        },
+        {
+          "text": "A",
+          "start": 173.18,
+          "end": 173.7
+        },
+        {
+          "text": "-N",
+          "start": 173.7,
+          "end": 174.24
+        },
+        {
+          "text": "-U",
+          "start": 174.24,
+          "end": 174.76
+        },
+        {
+          "text": "-B",
+          "start": 174.76,
+          "end": 175.78
+        },
+        {
+          "text": "-H",
+          "start": 175.78,
+          "end": 176.4
+        },
+        {
+          "text": "-A",
+          "start": 176.4,
+          "end": 177.04
+        },
+        {
+          "text": "-T",
+          "start": 177.04,
+          "end": 178
+        }
+      ]
+    },
+    {
+      "single": 18,
+      "start": 175,
+      "end": 179,
+      "words": [
+        {
+          "text": "B",
+          "start": 175,
+          "end": 175.78
+        },
+        {
+          "text": "-H",
+          "start": 175.78,
+          "end": 176.36
+        },
+        {
+          "text": "-A",
+          "start": 176.36,
+          "end": 177.02
+        },
+        {
+          "text": "-T.",
+          "start": 177.02,
+          "end": 178.48
+        }
+      ]
+    }
+  ],
+  "initialVoiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          2.9,
+          9.04
+        ],
+        [
+          120.288,
+          127.28
+        ],
+        [
+          400.29,
+          406.81
+        ]
+      ],
+      "Housing officer": [
+        [
+          107.68,
+          114.67
+        ],
+        [
+          291.14,
+          298.06
+        ],
+        [
+          363.25,
+          367.31
+        ]
+      ],
+      "Anu": [
+        [
+          99.58,
+          106.58
+        ],
+        [
+          332.69,
+          336.19
+        ],
+        [
+          385.164,
+          391.86
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          2.9,
+          9.04
+        ],
+        "scores": {
+          "Narrator": 0.8077,
+          "Housing officer": 0.2927,
+          "Anu": 0.6793
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          120.288,
+          127.28
+        ],
+        "scores": {
+          "Narrator": 0.7359,
+          "Housing officer": 0.1898,
+          "Anu": 0.6444
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          400.29,
+          406.81
+        ],
+        "scores": {
+          "Narrator": 0.7243,
+          "Housing officer": 0.186,
+          "Anu": 0.5477
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Housing officer",
+        "window": [
+          107.68,
+          114.67
+        ],
+        "scores": {
+          "Narrator": 0.2545,
+          "Housing officer": 0.7295,
+          "Anu": 0.2772
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "label": "Housing officer",
+        "window": [
+          291.14,
+          298.06
+        ],
+        "scores": {
+          "Narrator": 0.2603,
+          "Housing officer": 0.7092,
+          "Anu": 0.3227
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "label": "Housing officer",
+        "window": [
+          363.25,
+          367.31
+        ],
+        "scores": {
+          "Narrator": 0.1402,
+          "Housing officer": 0.7023,
+          "Anu": 0.2005
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "label": "Anu",
+        "window": [
+          99.58,
+          106.58
+        ],
+        "scores": {
+          "Narrator": 0.5796,
+          "Housing officer": 0.287,
+          "Anu": 0.737
+        },
+        "chosen": "Anu"
+      },
+      {
+        "label": "Anu",
+        "window": [
+          332.69,
+          336.19
+        ],
+        "scores": {
+          "Narrator": 0.5932,
+          "Housing officer": 0.2343,
+          "Anu": 0.7192
+        },
+        "chosen": "Anu"
+      },
+      {
+        "label": "Anu",
+        "window": [
+          385.164,
+          391.86
+        ],
+        "scores": {
+          "Narrator": 0.6514,
+          "Housing officer": 0.2749,
+          "Anu": 0.655
+        },
+        "chosen": "Anu"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 2,
+        "speaker": "Narrator",
+        "start": 2.9,
+        "end": 9.04,
+        "voiceWindow": [
+          2.9,
+          9.04
+        ],
+        "scores": {
+          "Narrator": 0.9177,
+          "Housing officer": 0.2927,
+          "Anu": 0.6793
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 21,
+        "speaker": "Narrator",
+        "start": 10.22,
+        "end": 16.74,
+        "voiceWindow": [
+          10.22,
+          16.74
+        ],
+        "scores": {
+          "Narrator": 0.8312,
+          "Housing officer": 0.2267,
+          "Anu": 0.6615
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 43,
+        "speaker": "Narrator",
+        "start": 18.3,
+        "end": 24.89,
+        "voiceWindow": [
+          18.3,
+          24.89
+        ],
+        "scores": {
+          "Narrator": 0.8407,
+          "Housing officer": 0.2247,
+          "Anu": 0.5767
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 57,
+        "speaker": "Narrator",
+        "start": 26.36,
+        "end": 32.88,
+        "voiceWindow": [
+          26.36,
+          32.88
+        ],
+        "scores": {
+          "Narrator": 0.8514,
+          "Housing officer": 0.2158,
+          "Anu": 0.6775
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 77,
+        "speaker": "Narrator",
+        "start": 34.74,
+        "end": 36.72,
+        "voiceWindow": [
+          34.74,
+          36.72
+        ],
+        "scores": {
+          "Narrator": 0.7039,
+          "Housing officer": 0.2416,
+          "Anu": 0.5491
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 82,
+        "speaker": "Narrator",
+        "start": 40.432,
+        "end": 47.18,
+        "voiceWindow": [
+          40.432,
+          47.18
+        ],
+        "scores": {
+          "Narrator": 0.8257,
+          "Housing officer": 0.2091,
+          "Anu": 0.5885
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 95,
+        "speaker": "Narrator",
+        "start": 47.18,
+        "end": 54.02,
+        "voiceWindow": [
+          47.18,
+          54.02
+        ],
+        "scores": {
+          "Narrator": 0.8026,
+          "Housing officer": 0.199,
+          "Anu": 0.5784
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 110,
+        "speaker": "Narrator",
+        "start": 84.61,
+        "end": 91.6,
+        "voiceWindow": [
+          84.61,
+          91.6
+        ],
+        "scores": {
+          "Narrator": 0.7978,
+          "Housing officer": 0.0982,
+          "Anu": 0.6143
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 130,
+        "speaker": "Narrator",
+        "start": 91.6,
+        "end": 94.1,
+        "voiceWindow": [
+          91.6,
+          94.1
+        ],
+        "scores": {
+          "Narrator": 0.6976,
+          "Housing officer": 0.1317,
+          "Anu": 0.5959
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 137,
+        "speaker": "Housing officer",
+        "start": 97.816,
+        "end": 99.04,
+        "voiceWindow": [
+          97.816,
+          99.04
+        ],
+        "scores": {
+          "Narrator": 0.1294,
+          "Housing officer": 0.587,
+          "Anu": 0.1895
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 2,
+        "index": 143,
+        "speaker": "Anu",
+        "start": 99.58,
+        "end": 106.58,
+        "voiceWindow": [
+          99.58,
+          106.58
+        ],
+        "scores": {
+          "Narrator": 0.5796,
+          "Housing officer": 0.287,
+          "Anu": 0.8869
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 2,
+        "index": 165,
+        "speaker": "Anu",
+        "start": 106.58,
+        "end": 107.2,
+        "voiceWindow": [
+          102.7,
+          107.2
+        ],
+        "scores": {
+          "Narrator": 0.4746,
+          "Housing officer": 0.2648,
+          "Anu": 0.7958
+        },
+        "chosen": "Anu",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2264,
+            "Housing officer": 0.1657,
+            "Anu": 0.3007
+          },
+          "chosen": "Anu"
+        }
+      },
+      {
+        "paragraph": 3,
+        "index": 167,
+        "speaker": "Housing officer",
+        "start": 107.68,
+        "end": 114.67,
+        "voiceWindow": [
+          107.68,
+          114.67
+        ],
+        "scores": {
+          "Narrator": 0.2545,
+          "Housing officer": 0.8825,
+          "Anu": 0.2772
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 3,
+        "index": 193,
+        "speaker": "Housing officer",
+        "start": 114.67,
+        "end": 114.95,
+        "voiceWindow": [
+          110.45,
+          114.95
+        ],
+        "scores": {
+          "Narrator": 0.2236,
+          "Housing officer": 0.769,
+          "Anu": 0.2128
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0649,
+            "Housing officer": 0.1101,
+            "Anu": 0.0269
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 4,
+        "index": 194,
+        "speaker": "Anu",
+        "start": 115.35,
+        "end": 115.85,
+        "voiceWindow": [
+          115.35,
+          115.85
+        ],
+        "scores": {
+          "Narrator": 0.3831,
+          "Housing officer": 0.1415,
+          "Anu": 0.5201
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 5,
+        "index": 196,
+        "speaker": "Narrator",
+        "start": 120.288,
+        "end": 127.28,
+        "voiceWindow": [
+          120.288,
+          127.28
+        ],
+        "scores": {
+          "Narrator": 0.8832,
+          "Housing officer": 0.1898,
+          "Anu": 0.6444
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 212,
+        "speaker": "Narrator",
+        "start": 127.28,
+        "end": 134.02,
+        "voiceWindow": [
+          127.28,
+          134.02
+        ],
+        "scores": {
+          "Narrator": 0.7976,
+          "Housing officer": 0.2073,
+          "Anu": 0.5939
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 226,
+        "speaker": "Narrator",
+        "start": 134.02,
+        "end": 140.69,
+        "voiceWindow": [
+          134.02,
+          140.69
+        ],
+        "scores": {
+          "Narrator": 0.8071,
+          "Housing officer": 0.2101,
+          "Anu": 0.55
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 239,
+        "speaker": "Narrator",
+        "start": 140.69,
+        "end": 143.87,
+        "voiceWindow": [
+          140.69,
+          143.87
+        ],
+        "scores": {
+          "Narrator": 0.7893,
+          "Housing officer": 0.2448,
+          "Anu": 0.5926
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 6,
+        "index": 245,
+        "speaker": "Housing officer",
+        "start": 147.67,
+        "end": 149.01,
+        "voiceWindow": [
+          147.67,
+          149.01
+        ],
+        "scores": {
+          "Narrator": 0.1104,
+          "Housing officer": 0.5753,
+          "Anu": 0.17
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 7,
+        "index": 251,
+        "speaker": "Anu",
+        "start": 149.65,
+        "end": 156.55,
+        "voiceWindow": [
+          149.65,
+          156.55
+        ],
+        "scores": {
+          "Narrator": 0.5339,
+          "Housing officer": 0.2698,
+          "Anu": 0.8541
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 7,
+        "index": 273,
+        "speaker": "Anu",
+        "start": 156.55,
+        "end": 157.13,
+        "voiceWindow": [
+          152.63,
+          157.13
+        ],
+        "scores": {
+          "Narrator": 0.4075,
+          "Housing officer": 0.2566,
+          "Anu": 0.7419
+        },
+        "chosen": "Anu",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0675,
+            "Housing officer": 0.1451,
+            "Anu": 0.242
+          },
+          "chosen": "Anu"
+        }
+      },
+      {
+        "paragraph": 8,
+        "index": 275,
+        "speaker": "Housing officer",
+        "start": 157.67,
+        "end": 164.65,
+        "voiceWindow": [
+          157.67,
+          164.65
+        ],
+        "scores": {
+          "Narrator": 0.2507,
+          "Housing officer": 0.8953,
+          "Anu": 0.2343
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 8,
+        "index": 301,
+        "speaker": "Housing officer",
+        "start": 164.65,
+        "end": 164.89,
+        "voiceWindow": [
+          160.39,
+          164.89
+        ],
+        "scores": {
+          "Narrator": 0.1957,
+          "Housing officer": 0.7685,
+          "Anu": 0.1729
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0854,
+            "Housing officer": 0.1958,
+            "Anu": 0.0754
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 9,
+        "index": 302,
+        "speaker": "Anu",
+        "start": 165.31,
+        "end": 165.79,
+        "voiceWindow": [
+          165.31,
+          165.79
+        ],
+        "scores": {
+          "Narrator": 0.3587,
+          "Housing officer": 0.1568,
+          "Anu": 0.4275
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 10,
+        "index": 304,
+        "speaker": "Housing officer",
+        "start": 166.34,
+        "end": 168.92,
+        "voiceWindow": [
+          166.34,
+          168.92
+        ],
+        "scores": {
+          "Narrator": 0.2441,
+          "Housing officer": 0.6761,
+          "Anu": 0.2475
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 11,
+        "index": 313,
+        "speaker": "Anu",
+        "start": 169.56,
+        "end": 170.36,
+        "voiceWindow": [
+          169.56,
+          170.36
+        ],
+        "scores": {
+          "Narrator": 0.4211,
+          "Housing officer": 0.2613,
+          "Anu": 0.5928
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 12,
+        "index": 316,
+        "speaker": "Housing officer",
+        "start": 171.02,
+        "end": 172.08,
+        "voiceWindow": [
+          171.02,
+          172.08
+        ],
+        "scores": {
+          "Narrator": 0.3282,
+          "Housing officer": 0.6523,
+          "Anu": 0.2915
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 13,
+        "index": 322,
+        "speaker": "Anu",
+        "start": 172.08,
+        "end": 178.48,
+        "voiceWindow": [
+          172.08,
+          178.48
+        ],
+        "scores": {
+          "Narrator": 0.4532,
+          "Housing officer": 0.2368,
+          "Anu": 0.6457
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 14,
+        "index": 324,
+        "speaker": "Housing officer",
+        "start": 179,
+        "end": 181.36,
+        "voiceWindow": [
+          179,
+          181.36
+        ],
+        "scores": {
+          "Narrator": 0.3484,
+          "Housing officer": 0.5501,
+          "Anu": 0.3101
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 15,
+        "index": 333,
+        "speaker": "Anu",
+        "start": 181.88,
+        "end": 184.58,
+        "voiceWindow": [
+          181.88,
+          184.58
+        ],
+        "scores": {
+          "Narrator": 0.5084,
+          "Housing officer": 0.2592,
+          "Anu": 0.7528
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 16,
+        "index": 338,
+        "speaker": "Housing officer",
+        "start": 185.28,
+        "end": 187.12,
+        "voiceWindow": [
+          185.28,
+          187.12
+        ],
+        "scores": {
+          "Narrator": 0.2686,
+          "Housing officer": 0.5686,
+          "Anu": 0.2106
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 17,
+        "index": 345,
+        "speaker": "Anu",
+        "start": 187.5,
+        "end": 187.82,
+        "voiceWindow": [
+          187.5,
+          187.82
+        ],
+        "scores": {
+          "Narrator": -0.0016,
+          "Housing officer": 0.2096,
+          "Anu": 0.1013
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 18,
+        "index": 346,
+        "speaker": "Housing officer",
+        "start": 188.36,
+        "end": 191.12,
+        "voiceWindow": [
+          188.36,
+          191.12
+        ],
+        "scores": {
+          "Narrator": 0.3921,
+          "Housing officer": 0.5399,
+          "Anu": 0.3785
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 19,
+        "index": 354,
+        "speaker": "Anu",
+        "start": 191.8,
+        "end": 193.32,
+        "voiceWindow": [
+          191.8,
+          193.32
+        ],
+        "scores": {
+          "Narrator": 0.4602,
+          "Housing officer": 0.2793,
+          "Anu": 0.7119
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 20,
+        "index": 360,
+        "speaker": "Housing officer",
+        "start": 193.94,
+        "end": 198.11,
+        "voiceWindow": [
+          193.94,
+          198.11
+        ],
+        "scores": {
+          "Narrator": 0.279,
+          "Housing officer": 0.7305,
+          "Anu": 0.2835
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 21,
+        "index": 376,
+        "speaker": "Anu",
+        "start": 198.97,
+        "end": 205.95,
+        "voiceWindow": [
+          198.97,
+          205.95
+        ],
+        "scores": {
+          "Narrator": 0.5391,
+          "Housing officer": 0.3555,
+          "Anu": 0.7862
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 21,
+        "index": 396,
+        "speaker": "Anu",
+        "start": 205.95,
+        "end": 207.97,
+        "voiceWindow": [
+          205.95,
+          207.97
+        ],
+        "scores": {
+          "Narrator": 0.4036,
+          "Housing officer": 0.1905,
+          "Anu": 0.4927
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 22,
+        "index": 402,
+        "speaker": "Housing officer",
+        "start": 208.43,
+        "end": 215.02,
+        "voiceWindow": [
+          208.43,
+          215.02
+        ],
+        "scores": {
+          "Narrator": 0.2225,
+          "Housing officer": 0.7715,
+          "Anu": 0.2765
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 22,
+        "index": 425,
+        "speaker": "Housing officer",
+        "start": 215.46,
+        "end": 216.08,
+        "voiceWindow": [
+          211.58,
+          216.08
+        ],
+        "scores": {
+          "Narrator": 0.1698,
+          "Housing officer": 0.635,
+          "Anu": 0.277
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0788,
+            "Housing officer": 0.346,
+            "Anu": 0.1812
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 23,
+        "index": 428,
+        "speaker": "Anu",
+        "start": 216.66,
+        "end": 218.52,
+        "voiceWindow": [
+          216.66,
+          218.52
+        ],
+        "scores": {
+          "Narrator": 0.4768,
+          "Housing officer": 0.2552,
+          "Anu": 0.5605
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 24,
+        "index": 433,
+        "speaker": "Housing officer",
+        "start": 218.96,
+        "end": 222.32,
+        "voiceWindow": [
+          218.96,
+          222.32
+        ],
+        "scores": {
+          "Narrator": 0.2271,
+          "Housing officer": 0.73,
+          "Anu": 0.2183
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 25,
+        "index": 445,
+        "speaker": "Anu",
+        "start": 222.94,
+        "end": 224.1,
+        "voiceWindow": [
+          222.94,
+          224.1
+        ],
+        "scores": {
+          "Narrator": 0.4868,
+          "Housing officer": 0.3063,
+          "Anu": 0.5923
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 26,
+        "index": 449,
+        "speaker": "Housing officer",
+        "start": 224.45,
+        "end": 231.31,
+        "voiceWindow": [
+          224.45,
+          231.31
+        ],
+        "scores": {
+          "Narrator": 0.3151,
+          "Housing officer": 0.7792,
+          "Anu": 0.3312
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 26,
+        "index": 471,
+        "speaker": "Housing officer",
+        "start": 231.31,
+        "end": 231.67,
+        "voiceWindow": [
+          227.17,
+          231.67
+        ],
+        "scores": {
+          "Narrator": 0.2845,
+          "Housing officer": 0.7333,
+          "Anu": 0.2957
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.0519,
+            "Housing officer": 0.176,
+            "Anu": 0.0971
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 27,
+        "index": 473,
+        "speaker": "Anu",
+        "start": 232.15,
+        "end": 234.47,
+        "voiceWindow": [
+          232.15,
+          234.47
+        ],
+        "scores": {
+          "Narrator": 0.5187,
+          "Housing officer": 0.258,
+          "Anu": 0.6387
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 28,
+        "index": 479,
+        "speaker": "Housing officer",
+        "start": 234.97,
+        "end": 236.01,
+        "voiceWindow": [
+          234.97,
+          236.01
+        ],
+        "scores": {
+          "Narrator": 0.1573,
+          "Housing officer": 0.1853,
+          "Anu": 0.2643
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 29,
+        "index": 482,
+        "speaker": "Narrator",
+        "start": 239.47,
+        "end": 245.93,
+        "voiceWindow": [
+          239.47,
+          245.93
+        ],
+        "scores": {
+          "Narrator": 0.8476,
+          "Housing officer": 0.2098,
+          "Anu": 0.6351
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 29,
+        "index": 501,
+        "speaker": "Narrator",
+        "start": 276.52,
+        "end": 280.56,
+        "voiceWindow": [
+          276.52,
+          280.56
+        ],
+        "scores": {
+          "Narrator": 0.7908,
+          "Housing officer": 0.2786,
+          "Anu": 0.6472
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 30,
+        "index": 509,
+        "speaker": "Housing officer",
+        "start": 284.16,
+        "end": 291.14,
+        "voiceWindow": [
+          284.16,
+          291.14
+        ],
+        "scores": {
+          "Narrator": 0.281,
+          "Housing officer": 0.7927,
+          "Anu": 0.3352
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 30,
+        "index": 533,
+        "speaker": "Housing officer",
+        "start": 291.14,
+        "end": 298.06,
+        "voiceWindow": [
+          291.14,
+          298.06
+        ],
+        "scores": {
+          "Narrator": 0.2603,
+          "Housing officer": 0.8726,
+          "Anu": 0.3227
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 30,
+        "index": 553,
+        "speaker": "Housing officer",
+        "start": 298.42,
+        "end": 304.22,
+        "voiceWindow": [
+          298.42,
+          304.22
+        ],
+        "scores": {
+          "Narrator": 0.2668,
+          "Housing officer": 0.7814,
+          "Anu": 0.3104
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 31,
+        "index": 569,
+        "speaker": "Anu",
+        "start": 305.35,
+        "end": 310.72,
+        "voiceWindow": [
+          305.35,
+          310.72
+        ],
+        "scores": {
+          "Narrator": 0.5523,
+          "Housing officer": 0.359,
+          "Anu": 0.8027
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 32,
+        "index": 585,
+        "speaker": "Housing officer",
+        "start": 311.24,
+        "end": 318.06,
+        "voiceWindow": [
+          311.24,
+          318.06
+        ],
+        "scores": {
+          "Narrator": 0.2954,
+          "Housing officer": 0.7871,
+          "Anu": 0.3029
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 32,
+        "index": 608,
+        "speaker": "Housing officer",
+        "start": 318.06,
+        "end": 319,
+        "voiceWindow": [
+          314.5,
+          319
+        ],
+        "scores": {
+          "Narrator": 0.2766,
+          "Housing officer": 0.7347,
+          "Anu": 0.3189
+        },
+        "chosen": "Housing officer",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2257,
+            "Housing officer": 0.4586,
+            "Anu": 0.2062
+          },
+          "chosen": "Housing officer"
+        }
+      },
+      {
+        "paragraph": 33,
+        "index": 614,
+        "speaker": "Anu",
+        "start": 319.66,
+        "end": 320.16,
+        "voiceWindow": [
+          319.66,
+          320.16
+        ],
+        "scores": {
+          "Narrator": 0.3615,
+          "Housing officer": 0.1364,
+          "Anu": 0.4365
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 34,
+        "index": 617,
+        "speaker": "Housing officer",
+        "start": 320.96,
+        "end": 327.34,
+        "voiceWindow": [
+          320.96,
+          327.34
+        ],
+        "scores": {
+          "Narrator": 0.2657,
+          "Housing officer": 0.6763,
+          "Anu": 0.2746
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 35,
+        "index": 644,
+        "speaker": "Anu",
+        "start": 328.5,
+        "end": 331.09,
+        "voiceWindow": [
+          328.5,
+          331.09
+        ],
+        "scores": {
+          "Narrator": 0.3424,
+          "Housing officer": 0.1715,
+          "Anu": 0.4618
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 36,
+        "index": 649,
+        "speaker": "Housing officer",
+        "start": 331.91,
+        "end": 332.23,
+        "voiceWindow": [
+          331.91,
+          332.23
+        ],
+        "scores": {
+          "Narrator": 0.0542,
+          "Housing officer": 0.1864,
+          "Anu": 0.0623
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 37,
+        "index": 650,
+        "speaker": "Anu",
+        "start": 332.69,
+        "end": 336.19,
+        "voiceWindow": [
+          332.69,
+          336.19
+        ],
+        "scores": {
+          "Narrator": 0.5932,
+          "Housing officer": 0.2343,
+          "Anu": 0.8782
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 38,
+        "index": 656,
+        "speaker": "Housing officer",
+        "start": 336.73,
+        "end": 343.73,
+        "voiceWindow": [
+          336.73,
+          343.73
+        ],
+        "scores": {
+          "Narrator": 0.3246,
+          "Housing officer": 0.7483,
+          "Anu": 0.3427
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 38,
+        "index": 682,
+        "speaker": "Housing officer",
+        "start": 343.73,
+        "end": 346.53,
+        "voiceWindow": [
+          343.73,
+          346.53
+        ],
+        "scores": {
+          "Narrator": 0.2788,
+          "Housing officer": 0.5674,
+          "Anu": 0.3536
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 39,
+        "index": 693,
+        "speaker": "Anu",
+        "start": 348.046,
+        "end": 353.77,
+        "voiceWindow": [
+          348.046,
+          353.77
+        ],
+        "scores": {
+          "Narrator": 0.6248,
+          "Housing officer": 0.3523,
+          "Anu": 0.805
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 40,
+        "index": 710,
+        "speaker": "Housing officer",
+        "start": 354.27,
+        "end": 357.41,
+        "voiceWindow": [
+          354.27,
+          357.41
+        ],
+        "scores": {
+          "Narrator": 0.2557,
+          "Housing officer": 0.692,
+          "Anu": 0.2586
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 41,
+        "index": 723,
+        "speaker": "Anu",
+        "start": 358.51,
+        "end": 362.41,
+        "voiceWindow": [
+          358.51,
+          362.41
+        ],
+        "scores": {
+          "Narrator": 0.5857,
+          "Housing officer": 0.1883,
+          "Anu": 0.7209
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 42,
+        "index": 731,
+        "speaker": "Housing officer",
+        "start": 363.25,
+        "end": 367.31,
+        "voiceWindow": [
+          363.25,
+          367.31
+        ],
+        "scores": {
+          "Narrator": 0.1402,
+          "Housing officer": 0.8691,
+          "Anu": 0.2005
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 43,
+        "index": 747,
+        "speaker": "Anu",
+        "start": 368.01,
+        "end": 368.21,
+        "voiceWindow": [
+          368.01,
+          368.21
+        ],
+        "scores": {
+          "Narrator": 0.2013,
+          "Housing officer": 0.1483,
+          "Anu": 0.2371
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 44,
+        "index": 748,
+        "speaker": "Housing officer",
+        "start": 369.01,
+        "end": 370.75,
+        "voiceWindow": [
+          369.01,
+          370.75
+        ],
+        "scores": {
+          "Narrator": 0.2368,
+          "Housing officer": 0.3497,
+          "Anu": 0.3206
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 45,
+        "index": 751,
+        "speaker": "Anu",
+        "start": 371.26,
+        "end": 378.18,
+        "voiceWindow": [
+          371.26,
+          378.18
+        ],
+        "scores": {
+          "Narrator": 0.4837,
+          "Housing officer": 0.3121,
+          "Anu": 0.8147
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 45,
+        "index": 771,
+        "speaker": "Anu",
+        "start": 378.18,
+        "end": 379.44,
+        "voiceWindow": [
+          374.94,
+          379.44
+        ],
+        "scores": {
+          "Narrator": 0.532,
+          "Housing officer": 0.2247,
+          "Anu": 0.7732
+        },
+        "chosen": "Anu",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.3546,
+            "Housing officer": 0.1014,
+            "Anu": 0.5472
+          },
+          "chosen": "Anu"
+        }
+      },
+      {
+        "paragraph": 46,
+        "index": 775,
+        "speaker": "Housing officer",
+        "start": 379.856,
+        "end": 380.36,
+        "voiceWindow": [
+          379.856,
+          380.36
+        ],
+        "scores": {
+          "Narrator": 0.1855,
+          "Housing officer": 0.4118,
+          "Anu": 0.3073
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 47,
+        "index": 777,
+        "speaker": "Anu",
+        "start": 380.84,
+        "end": 381.36,
+        "voiceWindow": [
+          380.84,
+          381.36
+        ],
+        "scores": {
+          "Narrator": 0.305,
+          "Housing officer": 0.2541,
+          "Anu": 0.4305
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 48,
+        "index": 779,
+        "speaker": "Housing officer",
+        "start": 382.12,
+        "end": 384.78,
+        "voiceWindow": [
+          382.12,
+          384.78
+        ],
+        "scores": {
+          "Narrator": 0.1587,
+          "Housing officer": 0.7328,
+          "Anu": 0.1884
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 49,
+        "index": 789,
+        "speaker": "Anu",
+        "start": 385.164,
+        "end": 391.86,
+        "voiceWindow": [
+          385.164,
+          391.86
+        ],
+        "scores": {
+          "Narrator": 0.6514,
+          "Housing officer": 0.2749,
+          "Anu": 0.8456
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 49,
+        "index": 800,
+        "speaker": "Anu",
+        "start": 391.86,
+        "end": 393.46,
+        "voiceWindow": [
+          391.86,
+          393.46
+        ],
+        "scores": {
+          "Narrator": 0.547,
+          "Housing officer": 0.2325,
+          "Anu": 0.5817
+        },
+        "chosen": "Anu"
+      },
+      {
+        "paragraph": 50,
+        "index": 803,
+        "speaker": "Housing officer",
+        "start": 394.24,
+        "end": 396.86,
+        "voiceWindow": [
+          394.24,
+          396.86
+        ],
+        "scores": {
+          "Narrator": 0.2776,
+          "Housing officer": 0.6455,
+          "Anu": 0.3537
+        },
+        "chosen": "Housing officer"
+      },
+      {
+        "paragraph": 51,
+        "index": 815,
+        "speaker": "Narrator",
+        "start": 400.29,
+        "end": 406.81,
+        "voiceWindow": [
+          400.29,
+          406.81
+        ],
+        "scores": {
+          "Narrator": 0.8774,
+          "Housing officer": 0.186,
+          "Anu": 0.5477
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "secondaryVoiceComparison": {
+    "model": "wespeaker-English",
+    "anchors": {
+      "Narrator": [
+        [
+          2.9,
+          9.04
+        ],
+        [
+          120.288,
+          127.28
+        ],
+        [
+          400.29,
+          406.81
+        ]
+      ],
+      "Housing officer": [
+        [
+          107.68,
+          114.67
+        ],
+        [
+          291.14,
+          298.06
+        ],
+        [
+          363.25,
+          367.31
+        ]
+      ],
+      "Anu": [
+        [
+          99.58,
+          106.58
+        ],
+        [
+          332.69,
+          336.19
+        ],
+        [
+          385.164,
+          391.86
+        ]
+      ]
+    },
+    "checks": [
+      {
+        "paragraph": 17,
+        "index": 345,
+        "speaker": "Anu",
+        "start": 187.5,
+        "end": 187.82,
+        "voiceWindow": [
+          187.5,
+          187.82
+        ],
+        "scores": {
+          "Narrator": 0.7331,
+          "Housing officer": 0.6677,
+          "Anu": 0.7606
+        },
+        "chosen": "Anu",
+        "previousComparison": [
+          {
+            "paragraph": 17,
+            "index": 345,
+            "speaker": "Anu",
+            "start": 187.5,
+            "end": 187.82,
+            "voiceWindow": [
+              187.5,
+              187.82
+            ],
+            "scores": {
+              "Narrator": -0.0016,
+              "Housing officer": 0.2096,
+              "Anu": 0.1013
+            },
+            "chosen": "Housing officer"
+          }
+        ]
+      },
+      {
+        "paragraph": 28,
+        "index": 479,
+        "speaker": "Housing officer",
+        "start": 234.97,
+        "end": 236.01,
+        "voiceWindow": [
+          234.97,
+          236.01
+        ],
+        "scores": {
+          "Narrator": 0.6954,
+          "Housing officer": 0.8075,
+          "Anu": 0.682
+        },
+        "chosen": "Housing officer",
+        "previousComparison": [
+          {
+            "paragraph": 28,
+            "index": 479,
+            "speaker": "Housing officer",
+            "start": 234.97,
+            "end": 236.01,
+            "voiceWindow": [
+              234.97,
+              236.01
+            ],
+            "scores": {
+              "Narrator": 0.1573,
+              "Housing officer": 0.1853,
+              "Anu": 0.2643
+            },
+            "chosen": "Anu"
+          }
+        ]
+      }
+    ]
+  },
+  "humanSpellingCheck": {
+    "single": 18,
+    "crop": [
+      171.5,
+      179
+    ],
+    "confirmation": "Two final T letters / double T",
+    "source": "User listened to the shared audio excerpt and explicitly confirmed two T letters",
+    "scope": "Surname spelling only; not a full human review of this recording"
+  },
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 18,
+    "single": 18,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 116,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 113,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 10,
+    "explanationQuestions": 10,
+    "groupTranslations": false,
+    "pausedSpeakerSeeks": 52,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 1–5",
+      "Questions 6–10"
+    ]
+  }
+}

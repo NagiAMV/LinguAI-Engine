@@ -46,6 +46,18 @@ export function uncoveredHighlights(selection, highlights) {
  return segments.map(([start,end])=>({...selection,start,end,text:selection.text.slice(start-selection.start,end-selection.start)})).filter(s=>s.text.trim());
 }
 
+// Replace colour only inside the new selection, retaining the outside fragments.
+export function recolorHighlights(selection, highlights, color, makeId = annotationId) {
+ const retained = highlights.flatMap(item => {
+  if (item.part !== selection.part || item.area !== selection.area || item.end <= selection.start || item.start >= selection.end) return [item];
+  const pieces = [];
+  if (item.start < selection.start) pieces.push({...item, end: selection.start, text: item.text.slice(0, selection.start - item.start)});
+  if (item.end > selection.end) pieces.push({...item, id: pieces.length ? makeId() : item.id, start: selection.end, text: item.text.slice(selection.end - item.start)});
+  return pieces;
+ });
+ return [...retained, {id: makeId(), part: selection.part, area: selection.area, start: selection.start, end: selection.end, text: selection.text, color}];
+}
+
 export function withoutSelectedHighlights(highlights, selection) {
  return highlights.filter(h=>h.part!==selection.part||h.area!==selection.area||h.end<=selection.start||h.start>=selection.end);
 }

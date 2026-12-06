@@ -23,7 +23,7 @@ export default function HighlightTools({enabled,locked,color,fontSize,eraseMode,
    <div className="highlight-action-modes" role="group" aria-label="Marker action"><button type="button" aria-label="Highlight text" aria-pressed={enabled&&!eraseMode} onClick={()=>chooseAction(false)}>Mark</button><button type="button" aria-label="Erase highlight" aria-pressed={enabled&&eraseMode} onClick={()=>chooseAction(true)}>⌫ Erase</button></div>
    <fieldset><legend>Highlight colour</legend><div className="highlight-palette">{HIGHLIGHT_COLORS.map(value=><button type="button" key={value} className={'highlight-dot '+value} aria-label={value+' highlight'} aria-pressed={color===value} title={value[0].toUpperCase()+value.slice(1)} onClick={()=>onColor(value)}/>)}</div></fieldset>
    <fieldset><legend>Text size</legend><div className="highlight-text-sizes">{[16,18,20].map((value,i)=><button type="button" key={value} aria-label={['Normal','Large','Extra large'][i]+' text'} aria-pressed={fontSize===value} onClick={()=>onFontSize(value)} style={{fontSize:value-2}}>Aa</button>)}</div></fieldset>
-   <p>{eraseMode?'Tap an existing highlight to erase it.':'Select a phrase to mark it. Existing colours stay unchanged.'}</p>
+   <p>{eraseMode?'Tap an existing highlight to erase it.':'Select text to highlight it. Select it again with another colour to recolour it.'}</p>
   </div>}
  </div>;
 }

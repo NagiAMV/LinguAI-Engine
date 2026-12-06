@@ -1,0 +1,5680 @@
+{
+  "test": "single-listening-15",
+  "part": 1,
+  "exercise": 15,
+  "audioSha256": "7bd2826b458edf81439a24191720a5edce0ddc52dbf8d0820a25c3ccf083d17d",
+  "scope": {
+    "start": 0,
+    "end": 435.41
+  },
+  "renderedSpeechScope": {
+    "start": 7.47,
+    "end": 405.13
+  },
+  "sourceScope": "All published Section 1 speech reviewed throughout in bounded acoustic windows with recording-specific leave-one-out controls. Automatic voice switches replaced by semantic speaker turns checked against recording-specific voices. Missing cues recovered from cached recognition, contextual base.en/small.en crops and bounded speech detection; unknown internal boundaries use shared phrase clocks or remain untimed. Unrelated book instructions, recording numbers, editorial warning notes and the next-section announcement are excluded from published speech. Supplied wording is retained except documented corrections and restored missing openings/closings. No human auditory or exhaustive verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:07]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"7.47\" data-cue-end=\"7.91\">You</span> <span data-cue-start=\"8.17\" data-cue-end=\"8.61\">will</span> <span data-cue-start=\"8.61\" data-cue-end=\"8.83\">hear</span> <span data-cue-start=\"8.83\" data-cue-end=\"8.99\">a</span> <span data-cue-start=\"8.99\" data-cue-end=\"9.21\">number</span> <span data-cue-start=\"9.21\" data-cue-end=\"9.49\">of</span> <span data-cue-start=\"9.49\" data-cue-end=\"9.77\">different</span> <span data-cue-start=\"9.77\" data-cue-end=\"10.41\">recordings,</span> <span data-cue-start=\"11.15\" data-cue-end=\"11.19\">and</span> <span data-cue-start=\"11.19\" data-cue-end=\"11.33\">you</span> <span data-cue-start=\"11.33\" data-cue-end=\"11.43\">will</span> <span data-cue-start=\"11.43\" data-cue-end=\"11.59\">have</span> <span data-cue-start=\"11.59\" data-cue-end=\"11.77\">to</span> <span data-cue-start=\"11.77\" data-cue-end=\"11.97\">answer</span> <span data-cue-start=\"11.97\" data-cue-end=\"12.47\">questions</span> <span data-cue-start=\"12.47\" data-cue-end=\"12.71\">on</span> <span data-cue-start=\"12.71\" data-cue-end=\"12.89\">what</span> <span data-cue-start=\"12.89\" data-cue-end=\"13.09\">you</span> <span data-cue-start=\"13.09\" data-cue-end=\"13.45\">hear.</span> <span data-cue-start=\"14.75\" data-cue-end=\"14.85\">There</span> <span data-cue-start=\"14.85\" data-cue-end=\"14.99\">will</span> <span data-cue-start=\"14.99\" data-cue-end=\"15.15\">be</span> <span data-cue-start=\"15.15\" data-cue-end=\"15.33\">time</span> <span data-cue-start=\"15.33\" data-cue-end=\"15.57\">for</span> <span data-cue-start=\"15.57\" data-cue-end=\"15.67\">you</span> <span data-cue-start=\"15.67\" data-cue-end=\"15.83\">to</span> <span data-cue-start=\"15.83\" data-cue-end=\"16.03\">read</span> <span data-cue-start=\"16.03\" data-cue-end=\"16.21\">the</span> <span data-cue-start=\"16.21\" data-cue-end=\"16.69\">instructions</span> <span data-cue-start=\"16.69\" data-cue-end=\"17.21\">and</span> <span data-cue-start=\"17.21\" data-cue-end=\"17.71\">questions,</span> <span data-cue-start=\"18.35\" data-cue-end=\"18.71\">and</span> <span data-cue-start=\"18.71\" data-cue-end=\"18.85\">you</span> <span data-cue-start=\"18.85\" data-cue-end=\"18.93\">will</span> <span data-cue-start=\"18.93\" data-cue-end=\"19.07\">have</span> <span data-cue-start=\"19.07\" data-cue-end=\"19.19\">a</span> <span data-cue-start=\"19.19\" data-cue-end=\"19.41\">chance</span> <span data-cue-start=\"19.41\" data-cue-end=\"19.63\">to</span> <span data-cue-start=\"19.63\" data-cue-end=\"19.83\">check</span> <span data-cue-start=\"19.83\" data-cue-end=\"20.05\">your</span> <span data-cue-start=\"20.05\" data-cue-end=\"20.37\">work.</span> <span data-cue-start=\"21.71\" data-cue-end=\"21.89\">All</span> <span data-cue-start=\"21.89\" data-cue-end=\"22.01\">the</span> <span data-cue-start=\"22.01\" data-cue-end=\"22.45\">recordings</span> <span data-cue-start=\"22.45\" data-cue-end=\"22.65\">will</span> <span data-cue-start=\"22.65\" data-cue-end=\"22.79\">be</span> <span data-cue-start=\"22.79\" data-cue-end=\"23.03\">played</span> <span data-cue-start=\"23.03\" data-cue-end=\"23.45\">once</span> <span data-cue-start=\"23.45\" data-cue-end=\"23.97\">only.</span> <span data-cue-start=\"25.08\" data-cue-end=\"25.20\">The</span> <span data-cue-start=\"25.20\" data-cue-end=\"25.46\">test</span> <span data-cue-start=\"25.46\" data-cue-end=\"25.70\">is</span> <span data-cue-start=\"25.70\" data-cue-end=\"25.86\">in</span> <span data-cue-start=\"25.86\" data-cue-end=\"26.16\">four</span> <span data-cue-start=\"26.16\" data-cue-end=\"26.68\">sections.</span> <span data-cue-start=\"28.14\" data-cue-end=\"28.28\">At</span> <span data-cue-start=\"28.28\" data-cue-end=\"28.42\">the</span> <span data-cue-start=\"28.42\" data-cue-end=\"28.66\">end</span> <span data-cue-start=\"28.66\" data-cue-end=\"28.78\">of</span> <span data-cue-start=\"28.78\" data-cue-end=\"28.90\">the</span> <span data-cue-start=\"28.90\" data-cue-end=\"29.24\">test,</span> <span data-cue-start=\"29.88\" data-cue-end=\"29.96\">you</span> <span data-cue-start=\"29.96\" data-cue-end=\"30.06\">will</span> <span data-cue-start=\"30.06\" data-cue-end=\"30.20\">be</span> <span data-cue-start=\"30.20\" data-cue-end=\"30.42\">given</span> <span data-cue-start=\"30.42\" data-cue-end=\"30.74\">10</span> <span data-cue-start=\"30.74\" data-cue-end=\"31.06\">minutes</span> <span data-cue-start=\"31.06\" data-cue-end=\"31.30\">to</span> <span data-cue-start=\"31.30\" data-cue-end=\"31.60\">transfer</span> <span data-cue-start=\"31.60\" data-cue-end=\"31.90\">your</span> <span data-cue-start=\"31.90\" data-cue-end=\"32.16\">answers</span> <span data-cue-start=\"32.16\" data-cue-end=\"32.50\">to</span> <span data-cue-start=\"32.50\" data-cue-end=\"32.66\">an</span> <span data-cue-start=\"32.66\" data-cue-end=\"32.86\">answer</span> <span data-cue-start=\"32.86\" data-cue-end=\"33.24\">sheet.</span> <span data-cue-start=\"35.55\" data-cue-end=\"35.77\">Now</span> <span data-cue-start=\"35.77\" data-cue-end=\"36.05\">turn</span> <span data-cue-start=\"36.05\" data-cue-end=\"36.29\">to</span> <span data-cue-start=\"36.29\" data-cue-end=\"36.51\">section</span> <span data-cue-start=\"36.51\" data-cue-end=\"36.99\">1.</span></span></p>\n<p><small>[00:40]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"40.36\" data-cue-end=\"40.90\">Section</span> <span data-cue-start=\"40.90\" data-cue-end=\"41.42\">1.</span> <span data-cue-start=\"42.30\" data-cue-end=\"42.62\">You</span> <span data-cue-start=\"42.62\" data-cue-end=\"42.78\">will</span> <span data-cue-start=\"42.78\" data-cue-end=\"43.02\">hear</span> <span data-cue-start=\"43.02\" data-cue-end=\"43.28\">an</span> <span data-cue-start=\"43.28\" data-cue-end=\"43.60\">estate</span> <span data-cue-start=\"43.60\" data-cue-end=\"44.04\">agent</span> <span data-cue-start=\"44.04\" data-cue-end=\"44.44\">talking</span> <span data-cue-start=\"44.44\" data-cue-end=\"44.68\">to</span> <span data-cue-start=\"44.68\" data-cue-end=\"44.82\">a</span> <span data-cue-start=\"44.82\" data-cue-end=\"45.20\">customer</span> <span data-cue-start=\"45.20\" data-cue-end=\"45.50\">who</span> <span data-cue-start=\"45.50\" data-cue-end=\"45.70\">wants</span> <span data-cue-start=\"45.70\" data-cue-end=\"45.94\">to</span> <span data-cue-start=\"45.94\" data-cue-end=\"46.10\">rent</span> <span data-cue-start=\"46.10\" data-cue-end=\"46.30\">a</span> <span data-cue-start=\"46.30\" data-cue-end=\"46.66\">house.</span> <span data-cue-start=\"47.78\" data-cue-end=\"48.12\">First,</span> <span data-cue-start=\"48.56\" data-cue-end=\"48.84\">you</span> <span data-cue-start=\"48.84\" data-cue-end=\"49.02\">have</span> <span data-cue-start=\"49.02\" data-cue-end=\"49.26\">some</span> <span data-cue-start=\"49.26\" data-cue-end=\"49.56\">time</span> <span data-cue-start=\"49.56\" data-cue-end=\"49.78\">to</span> <span data-cue-start=\"49.78\" data-cue-end=\"49.90\">look</span> <span data-cue-start=\"49.90\" data-cue-end=\"50.44\">at</span> questions <span data-cue-start=\"50.44\" data-cue-end=\"50.96\">1</span> <span data-cue-start=\"50.96\" data-cue-end=\"51.22\">to</span> <span data-cue-start=\"51.22\" data-cue-end=\"51.54\">8.</span> <span data-cue-start=\"91.85\" data-cue-end=\"92.13\">You</span> <span data-cue-start=\"92.13\" data-cue-end=\"92.27\">will</span> <span data-cue-start=\"92.27\" data-cue-end=\"92.57\">see</span> <span data-cue-start=\"92.57\" data-cue-end=\"92.79\">that</span> <span data-cue-start=\"92.79\" data-cue-end=\"92.99\">there</span> <span data-cue-start=\"92.99\" data-cue-end=\"93.17\">is</span> <span data-cue-start=\"93.17\" data-cue-end=\"93.31\">an</span> <span data-cue-start=\"93.31\" data-cue-end=\"93.75\">example</span> <span data-cue-start=\"93.75\" data-cue-end=\"94.33\">that</span> <span data-cue-start=\"94.33\" data-cue-end=\"94.45\">has</span> <span data-cue-start=\"94.45\" data-cue-end=\"94.65\">been</span> <span data-cue-start=\"94.65\" data-cue-end=\"94.85\">done</span> <span data-cue-start=\"94.85\" data-cue-end=\"95.19\">for</span> <span data-cue-start=\"95.19\" data-cue-end=\"95.55\">you.</span> <span data-cue-start=\"96.68\" data-cue-end=\"96.90\">On</span> <span data-cue-start=\"96.90\" data-cue-end=\"97.14\">this</span> <span data-cue-start=\"97.14\" data-cue-end=\"97.46\">occasion</span> <span data-cue-start=\"97.46\" data-cue-end=\"98.00\">only,</span> <span data-cue-start=\"98.58\" data-cue-end=\"98.78\">the</span> <span data-cue-start=\"98.78\" data-cue-end=\"99.30\">conversation</span> <span data-cue-start=\"99.30\" data-cue-end=\"99.86\">relating</span> <span data-cue-start=\"99.86\" data-cue-end=\"100.16\">to</span> <span data-cue-start=\"100.16\" data-cue-end=\"100.44\">this</span> <span data-cue-start=\"100.44\" data-cue-end=\"100.90\">will</span> <span data-cue-start=\"100.90\" data-cue-end=\"101.04\">be</span> <span data-cue-start=\"101.04\" data-cue-end=\"101.32\">played</span> <span data-cue-start=\"101.32\" data-cue-end=\"101.76\">first.</span> <span data-cue-start=\"105.43\" data-cue-end=\"105.55\">Good</span> <span data-cue-start=\"105.55\" data-cue-end=\"105.81\">morning.</span> <span data-cue-start=\"106.17\" data-cue-end=\"106.31\">How</span> <span data-cue-start=\"106.31\" data-cue-end=\"106.39\">can</span> <span data-cue-start=\"106.39\" data-cue-end=\"106.51\">I</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"106.51\" data-cue-end=\"106.69\">help</span> <span data-cue-start=\"106.69\" data-cue-end=\"106.93\">you?</span> <span data-cue-start=\"107.43\" data-cue-end=\"107.65\">Hello.</span> <span data-cue-start=\"108.03\" data-cue-end=\"108.41\">I'm</span> <span data-cue-start=\"108.41\" data-cue-end=\"108.67\">interested</span> <span data-cue-start=\"108.67\" data-cue-end=\"109.01\">in</span> <span data-cue-start=\"109.01\" data-cue-end=\"109.21\">renting</span> <span data-cue-start=\"109.21\" data-cue-end=\"109.49\">a</span> <span data-cue-start=\"109.49\" data-cue-end=\"109.67\">house</span> <span data-cue-start=\"109.67\" data-cue-end=\"110.03\">somewhere</span> <span data-cue-start=\"110.03\" data-cue-end=\"110.29\">in</span> <span data-cue-start=\"110.29\" data-cue-end=\"110.41\">the</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"110.41\" data-cue-end=\"110.75\">town.</span> <span data-cue-start=\"111.29\" data-cue-end=\"111.57\">Right.</span></span></p>\n<p><small>[01:52]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"112.67\" data-cue-end=\"112.83\">Could</span> <span data-cue-start=\"112.83\" data-cue-end=\"113.09\">I</span> <span data-cue-start=\"113.09\" data-cue-end=\"113.31\">have</span> <span data-cue-start=\"113.31\" data-cue-end=\"113.45\">your</span> <span data-cue-start=\"113.45\" data-cue-end=\"113.65\">name,</span> <span data-cue-start=\"113.85\" data-cue-end=\"113.97\">please?</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"114.41\" data-cue-end=\"114.57\">Yes,</span> <span data-cue-start=\"114.79\" data-cue-end=\"115.09\">it's</span> <span data-cue-start=\"115.09\" data-cue-end=\"115.43\">Stephen</span> <span data-cue-start=\"115.43\" data-cue-end=\"115.95\">Godfrey.</span> <span data-cue-start=\"117.29\" data-cue-end=\"117.63\">And</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"117.63\" data-cue-end=\"118.01\">tell</span> <span data-cue-start=\"118.01\" data-cue-end=\"118.23\">me</span> <span data-cue-start=\"118.23\" data-cue-end=\"118.53\">how</span> <span data-cue-start=\"118.53\" data-cue-end=\"118.73\">many</span> <span data-cue-start=\"118.73\" data-cue-end=\"119.09\">bedrooms</span> <span data-cue-start=\"119.09\" data-cue-end=\"119.43\">you're</span> <span data-cue-start=\"119.43\" data-cue-end=\"119.65\">looking</span> <span data-cue-start=\"119.65\" data-cue-end=\"119.99\">for.</span> <span data-cue-start=\"120.53\" data-cue-end=\"120.75\">Well,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"121.11\" data-cue-end=\"121.47\">we</span> <span data-cue-start=\"121.47\" data-cue-end=\"121.73\">need</span> <span data-cue-start=\"121.73\" data-cue-end=\"122.27\">four,</span> <span data-cue-start=\"122.61\" data-cue-end=\"122.87\">because</span> <span data-cue-start=\"122.87\" data-cue-end=\"123.09\">I'm</span> <span data-cue-start=\"123.09\" data-cue-end=\"123.21\">going</span> <span data-cue-start=\"123.21\" data-cue-end=\"123.39\">to</span> <span data-cue-start=\"123.39\" data-cue-end=\"123.55\">share</span> <span data-cue-start=\"123.55\" data-cue-end=\"123.71\">the</span> <span data-cue-start=\"123.71\" data-cue-end=\"123.93\">house</span> <span data-cue-start=\"123.93\" data-cue-end=\"124.17\">with</span> <span data-cue-start=\"124.17\" data-cue-end=\"124.37\">three</span> <span data-cue-start=\"124.37\" data-cue-end=\"124.73\">friends.</span> <span data-cue-start=\"128.58\" data-cue-end=\"128.70\">The</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"128.70\" data-cue-end=\"128.92\">number</span> <span data-cue-start=\"128.92\" data-cue-end=\"129.20\">of</span> <span data-cue-start=\"129.20\" data-cue-end=\"129.56\">bedrooms</span> <span data-cue-start=\"129.56\" data-cue-end=\"130.08\">needed</span> <span data-cue-start=\"130.08\" data-cue-end=\"130.40\">is</span> <span data-cue-start=\"130.40\" data-cue-end=\"130.84\">four.</span> <span data-cue-start=\"131.52\" data-cue-end=\"131.96\">So</span> <span data-cue-start=\"131.96\" data-cue-end=\"132.44\">four</span> <span data-cue-start=\"132.44\" data-cue-end=\"132.96\">has</span> <span data-cue-start=\"132.96\" data-cue-end=\"133.12\">been</span> <span data-cue-start=\"133.12\" data-cue-end=\"133.38\">written</span> <span data-cue-start=\"133.38\" data-cue-end=\"133.60\">in</span> <span data-cue-start=\"133.60\" data-cue-end=\"133.74\">the</span> <span data-cue-start=\"133.74\" data-cue-end=\"134.10\">space.</span> <span data-cue-start=\"135.82\" data-cue-end=\"136.02\">Now</span> <span data-cue-start=\"136.02\" data-cue-end=\"136.20\">we</span> <span data-cue-start=\"136.20\" data-cue-end=\"136.34\">shall</span> <span data-cue-start=\"136.34\" data-cue-end=\"136.68\">begin.</span> <span data-cue-start=\"137.71\" data-cue-end=\"137.93\">You</span> <span data-cue-start=\"137.93\" data-cue-end=\"138.09\">should</span> <span data-cue-start=\"138.09\" data-cue-end=\"138.37\">answer</span> <span data-cue-start=\"138.37\" data-cue-end=\"138.63\">the</span> <span data-cue-start=\"138.63\" data-cue-end=\"139.01\">questions</span> <span data-cue-start=\"139.01\" data-cue-end=\"139.29\">as</span> <span data-cue-start=\"139.29\" data-cue-end=\"139.49\">you</span> <span data-cue-start=\"139.49\" data-cue-end=\"139.87\">listen,</span> <span data-cue-start=\"140.07\" data-cue-end=\"140.67\">because</span> <span data-cue-start=\"140.67\" data-cue-end=\"140.83\">you</span> <span data-cue-start=\"140.83\" data-cue-end=\"140.95\">will</span> <span data-cue-start=\"140.95\" data-cue-end=\"141.13\">not</span> <span data-cue-start=\"141.13\" data-cue-end=\"141.35\">hear</span> <span data-cue-start=\"141.35\" data-cue-end=\"141.49\">the</span> <span data-cue-start=\"141.49\" data-cue-end=\"141.85\">recording</span> <span data-cue-start=\"141.85\" data-cue-end=\"142.09\">a</span> <span data-cue-start=\"142.09\" data-cue-end=\"142.31\">second</span> <span data-cue-start=\"142.31\" data-cue-end=\"142.83\">time.</span> <span data-cue-start=\"144.38\" data-cue-end=\"144.68\">Listen</span> <span data-cue-start=\"144.68\" data-cue-end=\"145.14\">carefully.</span></span></p>\n<p><small>[02:25]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"145.68\" data-cue-end=\"145.98\">and</span> <span data-cue-start=\"145.98\" data-cue-end=\"146.32\">answer</span> <span data-cue-start=\"146.32\" data-cue-end=\"146.76\">questions</span> <span data-cue-start=\"146.76\" data-cue-end=\"147.20\">one</span> <span data-cue-start=\"147.20\" data-cue-end=\"147.48\">to</span> <span data-cue-start=\"147.48\" data-cue-end=\"147.82\">eight.</span> <span data-cue-start=\"151.48\" data-cue-end=\"151.56\">Good</span> <span data-cue-start=\"151.56\" data-cue-end=\"151.86\">morning.</span> <span data-cue-start=\"152.22\" data-cue-end=\"152.30\">How</span> <span data-cue-start=\"152.30\" data-cue-end=\"152.40\">can</span> <span data-cue-start=\"152.40\" data-cue-end=\"152.52\">I</span> <span data-cue-start=\"152.52\" data-cue-end=\"152.70\">help</span> <span data-cue-start=\"152.70\" data-cue-end=\"152.94\">you?</span> <span data-cue-start=\"153.46\" data-cue-end=\"153.64\">Hello.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"154.10\" data-cue-end=\"154.42\">I'm</span> <span data-cue-start=\"154.42\" data-cue-end=\"154.66\">interested</span> <span data-cue-start=\"154.66\" data-cue-end=\"155.02\">in</span> <span data-cue-start=\"155.02\" data-cue-end=\"155.22\">renting</span> <span data-cue-start=\"155.22\" data-cue-end=\"155.50\">a</span> <span data-cue-start=\"155.50\" data-cue-end=\"155.70\">house</span> <span data-cue-start=\"155.70\" data-cue-end=\"156.04\">somewhere</span> <span data-cue-start=\"156.04\" data-cue-end=\"156.28\">in</span> <span data-cue-start=\"156.28\" data-cue-end=\"156.40\">the</span> <span data-cue-start=\"156.40\" data-cue-end=\"156.76\">town.</span> <span data-cue-start=\"157.38\" data-cue-end=\"157.58\">Right.</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"158.34\" data-cue-end=\"158.82\">Could</span> <span data-cue-start=\"158.82\" data-cue-end=\"159.04\">I</span> <span data-cue-start=\"159.04\" data-cue-end=\"159.30\">have</span> <span data-cue-start=\"159.30\" data-cue-end=\"159.44\">your</span> <span data-cue-start=\"159.44\" data-cue-end=\"159.64\">name,</span> <span data-cue-start=\"159.78\" data-cue-end=\"159.94\">please?</span> <span data-cue-start=\"160.38\" data-cue-end=\"160.58\">Yes,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"160.74\" data-cue-end=\"161.08\">it's</span> <span data-cue-start=\"161.08\" data-cue-end=\"161.42\">Stephen</span> <span data-cue-start=\"161.42\" data-cue-end=\"161.94\">Godfrey.</span> <span data-cue-start=\"163.32\" data-cue-end=\"163.64\">And</span> <span data-cue-start=\"163.64\" data-cue-end=\"164.02\">tell</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"164.02\" data-cue-end=\"164.22\">me</span> <span data-cue-start=\"164.22\" data-cue-end=\"164.52\">how</span> <span data-cue-start=\"164.52\" data-cue-end=\"164.70\">many</span> <span data-cue-start=\"164.70\" data-cue-end=\"165.08\">bedrooms</span> <span data-cue-start=\"165.08\" data-cue-end=\"165.44\">you're</span> <span data-cue-start=\"165.44\" data-cue-end=\"165.64\">looking</span> <span data-cue-start=\"165.64\" data-cue-end=\"165.98\">for.</span> <span data-cue-start=\"166.48\" data-cue-end=\"166.76\">Well,</span> <span data-cue-start=\"167.12\" data-cue-end=\"167.54\">we'd</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"167.54\" data-cue-end=\"167.76\">need</span> <span data-cue-start=\"167.76\" data-cue-end=\"168.30\">four</span> <span data-cue-start=\"168.30\" data-cue-end=\"168.86\">because</span> <span data-cue-start=\"168.86\" data-cue-end=\"169.10\">I'm</span> <span data-cue-start=\"169.10\" data-cue-end=\"169.20\">going</span> <span data-cue-start=\"169.20\" data-cue-end=\"169.40\">to</span> <span data-cue-start=\"169.40\" data-cue-end=\"169.56\">share</span> <span data-cue-start=\"169.56\" data-cue-end=\"169.70\">the</span> <span data-cue-start=\"169.70\" data-cue-end=\"169.96\">house</span> <span data-cue-start=\"169.96\" data-cue-end=\"170.16\">with</span> <span data-cue-start=\"170.16\" data-cue-end=\"170.36\">three</span> <span data-cue-start=\"170.36\" data-cue-end=\"170.74\">friends.</span> <span data-cue-start=\"171.50\" data-cue-end=\"172.04\">Okay.</span> <span data-cue-start=\"172.60\" data-cue-end=\"172.82\">There</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"172.82\" data-cue-end=\"172.92\">are</span> <span data-cue-start=\"172.92\" data-cue-end=\"173.24\">several</span> <span data-cue-start=\"173.24\" data-cue-end=\"173.44\">of</span> <span data-cue-start=\"173.44\" data-cue-end=\"173.58\">that</span> <span data-cue-start=\"173.58\" data-cue-end=\"173.92\">size</span> <span data-cue-start=\"173.92\" data-cue-end=\"174.12\">on</span> <span data-cue-start=\"174.12\" data-cue-end=\"174.30\">our</span> <span data-cue-start=\"174.30\" data-cue-end=\"174.54\">books.</span> <span data-cue-start=\"174.98\" data-cue-end=\"175.14\">They</span> <span data-cue-start=\"175.14\" data-cue-end=\"175.40\">mostly</span> <span data-cue-start=\"175.40\" data-cue-end=\"175.78\">belong</span> <span data-cue-start=\"175.78\" data-cue-end=\"175.96\">to</span> <span data-cue-start=\"175.96\" data-cue-end=\"176.30\">families</span> <span data-cue-start=\"176.30\" data-cue-end=\"176.50\">who</span> <span data-cue-start=\"176.50\" data-cue-end=\"176.56\">are</span> <span data-cue-start=\"176.56\" data-cue-end=\"176.84\">working</span> <span data-cue-start=\"176.84\" data-cue-end=\"177.22\">abroad</span> <span data-cue-start=\"177.22\" data-cue-end=\"177.40\">at</span> <span data-cue-start=\"177.40\" data-cue-end=\"177.52\">the</span> <span data-cue-start=\"177.52\" data-cue-end=\"177.76\">moment.</span></span></p>\n<p><small>[02:58]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"178.52\" data-cue-end=\"178.96\">What</span> <span data-cue-start=\"178.96\" data-cue-end=\"179.16\">about</span> <span data-cue-start=\"179.16\" data-cue-end=\"179.28\">the</span> <span data-cue-start=\"179.28\" data-cue-end=\"179.64\">location?</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"180.54\" data-cue-end=\"180.62\">It'd</span> <span data-cue-start=\"180.62\" data-cue-end=\"180.76\">be</span> <span data-cue-start=\"180.76\" data-cue-end=\"181.04\">nice</span> <span data-cue-start=\"181.04\" data-cue-end=\"181.52\">to</span> <span data-cue-start=\"181.52\" data-cue-end=\"181.68\">be</span> <span data-cue-start=\"181.68\" data-cue-end=\"182.30\">central.</span> <span data-cue-start=\"183.32\" data-cue-end=\"183.34\">That</span> <span data-cue-start=\"183.34\" data-cue-end=\"183.48\">might</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"183.48\" data-cue-end=\"183.64\">be</span> <span data-cue-start=\"183.64\" data-cue-end=\"184.14\">difficult,</span> <span data-cue-start=\"184.36\" data-cue-end=\"184.58\">as</span> <span data-cue-start=\"184.58\" data-cue-end=\"184.94\">most</span> <span data-cue-start=\"184.94\" data-cue-end=\"185.40\">houses</span> <span data-cue-start=\"185.40\" data-cue-end=\"185.58\">of</span> <span data-cue-start=\"185.58\" data-cue-end=\"185.74\">that</span> <span data-cue-start=\"185.74\" data-cue-end=\"186.10\">size</span> <span data-cue-start=\"186.10\" data-cue-end=\"186.28\">are</span> <span data-cue-start=\"186.28\" data-cue-end=\"186.38\">in</span> <span data-cue-start=\"186.38\" data-cue-end=\"186.50\">the</span> <span data-cue-start=\"186.50\" data-cue-end=\"186.86\">suburbs.</span> <span data-cue-start=\"187.78\" data-cue-end=\"188.00\">Still,</span> <span data-cue-start=\"188.08\" data-cue-end=\"188.32\">there</span> <span data-cue-start=\"188.32\" data-cue-end=\"188.46\">are</span> <span data-cue-start=\"188.46\" data-cue-end=\"188.60\">a</span> <span data-cue-start=\"188.60\" data-cue-end=\"188.92\">few.</span> <span data-cue-start=\"189.74\" data-cue-end=\"190.18\">What's</span> <span data-cue-start=\"190.18\" data-cue-end=\"190.44\">your</span> <span data-cue-start=\"190.44\" data-cue-end=\"190.84\">upper</span> <span data-cue-start=\"190.84\" data-cue-end=\"191.14\">limit</span> <span data-cue-start=\"191.14\" data-cue-end=\"191.36\">for</span> <span data-cue-start=\"191.36\" data-cue-end=\"191.48\">the</span> <span data-cue-start=\"191.48\" data-cue-end=\"191.66\">rent?</span> <span data-cue-start=\"192.28\" data-cue-end=\"192.66\">We'd</span> <span data-cue-start=\"192.66\" data-cue-end=\"192.82\">like</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"192.82\" data-cue-end=\"193.18\">something</span> <span data-cue-start=\"193.18\" data-cue-end=\"193.70\">around</span> <span data-cue-start=\"193.70\" data-cue-end=\"194.50\">£500</span> <span data-cue-start=\"194.50\" data-cue-end=\"195.10\">a</span> <span data-cue-start=\"195.10\" data-cue-end=\"195.46\">month,</span> <span data-cue-start=\"195.56\" data-cue-end=\"196.08\">but</span> <span data-cue-start=\"196.08\" data-cue-end=\"196.32\">we</span> <span data-cue-start=\"196.32\" data-cue-end=\"196.52\">could</span> <span data-cue-start=\"196.52\" data-cue-end=\"196.70\">go</span> <span data-cue-start=\"196.70\" data-cue-end=\"196.88\">up</span> <span data-cue-start=\"196.88\" data-cue-end=\"197.02\">to</span> <span data-cue-start=\"197.02\" data-cue-end=\"197.50\">£600</span> <span data-cue-start=\"197.50\" data-cue-end=\"198.12\">if</span> <span data-cue-start=\"198.12\" data-cue-end=\"198.24\">we</span> <span data-cue-start=\"198.24\" data-cue-end=\"198.46\">have</span> <span data-cue-start=\"198.46\" data-cue-end=\"198.72\">to.</span> <span data-cue-start=\"199.34\" data-cue-end=\"199.52\">But</span> <span data-cue-start=\"199.52\" data-cue-end=\"199.64\">we</span> <span data-cue-start=\"199.64\" data-cue-end=\"199.84\">can't</span> <span data-cue-start=\"199.84\" data-cue-end=\"199.98\">go</span> <span data-cue-start=\"199.98\" data-cue-end=\"200.22\">beyond</span> <span data-cue-start=\"200.22\" data-cue-end=\"200.52\">that.</span> <span data-cue-start=\"201.71\" data-cue-end=\"202.11\">Do</span> <span data-cue-start=\"202.11\" data-cue-end=\"202.25\">you</span> <span data-cue-start=\"202.25\" data-cue-end=\"202.47\">know</span> <span data-cue-start=\"202.47\" data-cue-end=\"202.79\">how</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"202.79\" data-cue-end=\"202.97\">long</span> <span data-cue-start=\"202.97\" data-cue-end=\"203.13\">you</span> <span data-cue-start=\"203.13\" data-cue-end=\"203.27\">want</span> <span data-cue-start=\"203.27\" data-cue-end=\"203.41\">to</span> <span data-cue-start=\"203.41\" data-cue-end=\"203.53\">rent</span> <span data-cue-start=\"203.53\" data-cue-end=\"203.67\">the</span> <span data-cue-start=\"203.67\" data-cue-end=\"203.81\">house</span> <span data-cue-start=\"203.81\" data-cue-end=\"204.27\">for?</span> <span data-cue-start=\"204.69\" data-cue-end=\"204.91\">The</span> <span data-cue-start=\"204.91\" data-cue-end=\"205.19\">minimum</span> <span data-cue-start=\"205.19\" data-cue-end=\"205.45\">length</span> <span data-cue-start=\"205.45\" data-cue-end=\"205.67\">is</span> <span data-cue-start=\"205.67\" data-cue-end=\"205.93\">six</span> <span data-cue-start=\"205.93\" data-cue-end=\"206.23\">months,</span> <span data-cue-start=\"206.33\" data-cue-end=\"206.47\">as</span> <span data-cue-start=\"206.47\" data-cue-end=\"206.65\">you'd</span> <span data-cue-start=\"206.65\" data-cue-end=\"206.89\">probably</span> <span data-cue-start=\"206.89\" data-cue-end=\"207.31\">realise.</span></span></p>\n<p><small>[03:27]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"207.92\" data-cue-end=\"208.36\">We're</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"208.36\" data-cue-end=\"208.52\">at</span> <span data-cue-start=\"208.52\" data-cue-end=\"208.74\">college</span> <span data-cue-start=\"208.74\" data-cue-end=\"209.06\">here</span> <span data-cue-start=\"209.06\" data-cue-end=\"209.24\">for</span> <span data-cue-start=\"209.24\" data-cue-end=\"209.52\">two</span> <span data-cue-start=\"209.52\" data-cue-end=\"209.86\">years,</span> <span data-cue-start=\"209.86\" data-cue-end=\"210.42\">and</span> <span data-cue-start=\"210.42\" data-cue-end=\"210.68\">we</span> <span data-cue-start=\"210.68\" data-cue-end=\"210.86\">don't</span> <span data-cue-start=\"210.86\" data-cue-end=\"211.02\">want</span> <span data-cue-start=\"211.02\" data-cue-end=\"211.14\">to</span> <span data-cue-start=\"211.14\" data-cue-end=\"211.28\">have</span> <span data-cue-start=\"211.28\" data-cue-end=\"211.48\">to</span> <span data-cue-start=\"211.48\" data-cue-end=\"211.72\">move</span> <span data-cue-start=\"211.72\" data-cue-end=\"212.06\">during</span> <span data-cue-start=\"212.06\" data-cue-end=\"212.26\">that</span> <span data-cue-start=\"212.26\" data-cue-end=\"212.54\">time</span> <span data-cue-start=\"212.54\" data-cue-end=\"212.68\">if</span> <span data-cue-start=\"212.68\" data-cue-end=\"212.80\">we</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"212.80\" data-cue-end=\"212.92\">can</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"212.92\" data-cue-end=\"213.22\">avoid</span> <span data-cue-start=\"213.22\" data-cue-end=\"213.74\">it.</span> <span data-cue-start=\"214.16\" data-cue-end=\"214.28\">Right.</span> <span data-cue-start=\"215.10\" data-cue-end=\"215.40\">And</span> <span data-cue-start=\"215.40\" data-cue-end=\"215.68\">how</span> <span data-cue-start=\"215.68\" data-cue-end=\"216.04\">soon</span> <span data-cue-start=\"216.04\" data-cue-end=\"216.22\">do</span> <span data-cue-start=\"216.22\" data-cue-end=\"216.28\">you</span> <span data-cue-start=\"216.28\" data-cue-end=\"216.38\">want</span> <span data-cue-start=\"216.38\" data-cue-end=\"216.54\">to</span> <span data-cue-start=\"216.54\" data-cue-end=\"216.70\">move</span> <span data-cue-start=\"216.70\" data-cue-end=\"216.98\">in?</span> <span data-cue-start=\"217.48\" data-cue-end=\"217.68\">All</span> <span data-cue-start=\"217.68\" data-cue-end=\"217.88\">our</span> <span data-cue-start=\"217.88\" data-cue-end=\"218.10\">lets</span> <span data-cue-start=\"218.10\" data-cue-end=\"218.48\">start</span> <span data-cue-start=\"218.48\" data-cue-end=\"218.72\">on</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"218.72\" data-cue-end=\"218.84\">the</span> <span data-cue-start=\"218.84\" data-cue-end=\"219.02\">first</span> <span data-cue-start=\"219.02\" data-cue-end=\"219.20\">of</span> <span data-cue-start=\"219.20\" data-cue-end=\"219.28\">the</span> <span data-cue-start=\"219.28\" data-cue-end=\"219.50\">month.</span> <span data-cue-start=\"219.96\" data-cue-end=\"220.18\">Well,</span> <span data-cue-start=\"220.54\" data-cue-end=\"220.96\">as</span> <span data-cue-start=\"220.96\" data-cue-end=\"221.12\">soon</span> <span data-cue-start=\"221.12\" data-cue-end=\"221.30\">as</span> <span data-cue-start=\"221.30\" data-cue-end=\"221.70\">possible,</span> <span data-cue-start=\"221.84\" data-cue-end=\"222.02\">really.</span> <span data-cue-start=\"222.36\" data-cue-end=\"222.48\">So</span> <span data-cue-start=\"222.48\" data-cue-end=\"222.64\">that</span> <span data-cue-start=\"222.64\" data-cue-end=\"222.96\">means</span> <span data-cue-start=\"222.96\" data-cue-end=\"223.46\">September</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"223.46\" data-cue-end=\"224.20\">1st.</span> <span data-cue-start=\"224.50\" data-cue-end=\"224.90\">Okay.</span> <span data-cue-start=\"225.36\" data-cue-end=\"225.54\">Let</span> <span data-cue-start=\"225.54\" data-cue-end=\"225.66\">me</span> <span data-cue-start=\"225.66\" data-cue-end=\"225.78\">have</span> <span data-cue-start=\"225.78\" data-cue-end=\"225.88\">a</span> <span data-cue-start=\"225.88\" data-cue-end=\"225.96\">look</span> <span data-cue-start=\"225.96\" data-cue-end=\"226.06\">at</span> <span data-cue-start=\"226.06\" data-cue-end=\"226.18\">what</span> <span data-cue-start=\"226.18\" data-cue-end=\"226.36\">we've</span> <span data-cue-start=\"226.36\" data-cue-end=\"226.54\">got.</span> <span data-cue-start=\"227.22\" data-cue-end=\"227.52\">We</span> <span data-cue-start=\"227.52\" data-cue-end=\"227.74\">have</span> <span data-cue-start=\"227.74\" data-cue-end=\"228.06\">photographs</span> <span data-cue-start=\"228.06\" data-cue-end=\"228.48\">of</span> <span data-cue-start=\"228.48\" data-cue-end=\"228.72\">all</span> <span data-cue-start=\"228.72\" data-cue-end=\"228.84\">the</span> <span data-cue-start=\"228.84\" data-cue-end=\"229.16\">houses</span> <span data-cue-start=\"229.16\" data-cue-end=\"229.48\">on</span> <span data-cue-start=\"229.48\" data-cue-end=\"229.66\">our</span> <span data-cue-start=\"229.66\" data-cue-end=\"229.82\">books,</span> <span data-cue-start=\"229.82\" data-cue-end=\"230.14\">so</span> <span data-cue-start=\"230.14\" data-cue-end=\"230.32\">you</span> <span data-cue-start=\"230.32\" data-cue-end=\"230.44\">can</span> <span data-cue-start=\"230.44\" data-cue-end=\"230.58\">get</span> <span data-cue-start=\"230.58\" data-cue-end=\"230.72\">an</span> <span data-cue-start=\"230.72\" data-cue-end=\"230.94\">idea</span> <span data-cue-start=\"230.94\" data-cue-end=\"231.12\">of</span> <span data-cue-start=\"231.12\" data-cue-end=\"231.22\">what</span> <span data-cue-start=\"231.22\" data-cue-end=\"231.42\">they're</span> <span data-cue-start=\"231.42\" data-cue-end=\"231.64\">like.</span> <span data-cue-start=\"233.13\" data-cue-end=\"233.51\">There's</span> <span data-cue-start=\"233.51\" data-cue-end=\"233.85\">this</span> <span data-cue-start=\"233.85\" data-cue-end=\"234.23\">one</span> <span data-cue-start=\"234.23\" data-cue-end=\"234.51\">in</span> <span data-cue-start=\"234.51\" data-cue-end=\"234.91\">Oakington</span> <span data-cue-start=\"234.91\" data-cue-end=\"235.35\">Avenue</span> <span data-cue-start=\"235.35\" data-cue-end=\"235.83\">at</span> <span data-cue-start=\"235.83\" data-cue-end=\"236.91\">£550</span> <span data-cue-start=\"236.91\" data-cue-end=\"237.51\">a</span> <span data-cue-start=\"237.51\" data-cue-end=\"237.77\">month.</span></span></p>\n<p><small>[03:58]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"238.19\" data-cue-end=\"238.87\">Combined</span> <span data-cue-start=\"238.87\" data-cue-end=\"239.15\">living</span> <span data-cue-start=\"239.15\" data-cue-end=\"239.35\">room</span> <span data-cue-start=\"239.35\" data-cue-end=\"239.53\">and</span> <span data-cue-start=\"239.53\" data-cue-end=\"239.77\">dining</span> <span data-cue-start=\"239.77\" data-cue-end=\"240.09\">room</span> <span data-cue-start=\"240.09\" data-cue-end=\"240.41\">with</span> <span data-cue-start=\"240.41\" data-cue-end=\"240.57\">a</span> <span data-cue-start=\"240.57\" data-cue-end=\"240.87\">separate</span> <span data-cue-start=\"240.87\" data-cue-end=\"241.29\">kitchen.</span> <span data-cue-start=\"241.77\" data-cue-end=\"242.27\">It</span> <span data-cue-start=\"242.27\" data-cue-end=\"242.59\">doesn't</span> <span data-cue-start=\"242.59\" data-cue-end=\"242.77\">have</span> <span data-cue-start=\"242.77\" data-cue-end=\"242.87\">a</span> <span data-cue-start=\"242.87\" data-cue-end=\"243.23\">garage</span> <span data-cue-start=\"243.23\" data-cue-end=\"243.79\">though</span> <span data-cue-start=\"243.79\" data-cue-end=\"244.05\">you</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"244.05\" data-cue-end=\"244.27\">can</span> <span data-cue-start=\"244.27\" data-cue-end=\"244.53\">park</span> <span data-cue-start=\"244.53\" data-cue-end=\"244.69\">in</span> <span data-cue-start=\"244.69\" data-cue-end=\"244.79\">the</span> <span data-cue-start=\"244.79\" data-cue-end=\"245.17\">road.</span> <span data-cue-start=\"246.03\" data-cue-end=\"246.63\">We'd</span> <span data-cue-start=\"246.63\" data-cue-end=\"246.83\">prefer</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"246.83\" data-cue-end=\"247.01\">to</span> <span data-cue-start=\"247.01\" data-cue-end=\"247.19\">have</span> <span data-cue-start=\"247.19\" data-cue-end=\"247.43\">one</span> <span data-cue-start=\"247.43\" data-cue-end=\"247.57\">if</span> <span data-cue-start=\"247.57\" data-cue-end=\"247.97\">possible.</span> <span data-cue-start=\"248.59\" data-cue-end=\"248.69\">Right.</span> <span data-cue-start=\"249.35\" data-cue-end=\"249.77\">Then</span> <span data-cue-start=\"249.77\" data-cue-end=\"250.65\">have</span> <span data-cue-start=\"250.65\" data-cue-end=\"250.73\">a</span> <span data-cue-start=\"250.73\" data-cue-end=\"250.83\">look</span> <span data-cue-start=\"250.83\" data-cue-end=\"250.93\">at</span> <span data-cue-start=\"250.93\" data-cue-end=\"251.11\">this</span> <span data-cue-start=\"251.11\" data-cue-end=\"251.39\">house</span> <span data-cue-start=\"251.39\" data-cue-end=\"251.61\">in</span> <span data-cue-start=\"251.61\" data-cue-end=\"251.97\">Mead</span> <span data-cue-start=\"251.97\" data-cue-end=\"252.47\">Street.</span> <span data-cue-start=\"253.09\" data-cue-end=\"253.37\">It's</span> <span data-cue-start=\"253.37\" data-cue-end=\"253.47\">got</span> <span data-cue-start=\"253.47\" data-cue-end=\"253.59\">a</span> <span data-cue-start=\"253.59\" data-cue-end=\"253.93\">very</span> <span data-cue-start=\"253.93\" data-cue-end=\"254.23\">large</span> <span data-cue-start=\"254.23\" data-cue-end=\"254.47\">living</span> <span data-cue-start=\"254.47\" data-cue-end=\"254.75\">room</span> <span data-cue-start=\"254.75\" data-cue-end=\"255.09\">and</span> <span data-cue-start=\"255.09\" data-cue-end=\"255.53\">kitchen,</span> <span data-cue-start=\"255.97\" data-cue-end=\"256.33\">bathroom,</span> <span data-cue-start=\"256.73\" data-cue-end=\"257.17\">cloakroom.</span> <span data-cue-start=\"257.39\" data-cue-end=\"257.53\">How</span> <span data-cue-start=\"257.53\" data-cue-end=\"257.69\">much</span> <span data-cue-start=\"257.69\" data-cue-end=\"257.85\">is</span> <span data-cue-start=\"257.85\" data-cue-end=\"258.01\">it?</span> <span data-cue-start=\"258.45\" data-cue-end=\"258.67\">That</span> <span data-cue-start=\"258.67\" data-cue-end=\"259.09\">one's</span> <span data-cue-start=\"259.09\" data-cue-end=\"259.69\">580.</span> <span data-cue-start=\"260.63\" data-cue-end=\"261.15\">It's</span> <span data-cue-start=\"261.15\" data-cue-end=\"261.41\">very</span> <span data-cue-start=\"261.41\" data-cue-end=\"261.65\">well</span> <span data-cue-start=\"261.65\" data-cue-end=\"261.97\">furnished</span> <span data-cue-start=\"261.97\" data-cue-end=\"262.27\">and</span> <span data-cue-start=\"262.27\" data-cue-end=\"262.63\">equipped.</span></span></p>\n<p><small>[04:23]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"263.01\" data-cue-end=\"263.29\">It</span> <span data-cue-start=\"263.29\" data-cue-end=\"263.49\">also</span> <span data-cue-start=\"263.49\" data-cue-end=\"263.71\">has</span> <span data-cue-start=\"263.71\" data-cue-end=\"263.93\">plenty</span> <span data-cue-start=\"263.93\" data-cue-end=\"264.21\">of</span> <span data-cue-start=\"264.21\" data-cue-end=\"264.43\">space</span> <span data-cue-start=\"264.43\" data-cue-end=\"264.67\">for</span> <span data-cue-start=\"264.67\" data-cue-end=\"265.13\">parking,</span> <span data-cue-start=\"265.37\" data-cue-end=\"265.55\">and</span> <span data-cue-start=\"265.55\" data-cue-end=\"265.81\">it's</span> <span data-cue-start=\"265.81\" data-cue-end=\"266.17\">available</span> <span data-cue-start=\"266.17\" data-cue-end=\"266.57\">for</span> <span data-cue-start=\"266.57\" data-cue-end=\"266.73\">a</span> <span data-cue-start=\"266.73\" data-cue-end=\"266.95\">minimum</span> <span data-cue-start=\"266.95\" data-cue-end=\"267.29\">of</span> <span data-cue-start=\"267.29\" data-cue-end=\"267.47\">a</span> <span data-cue-start=\"267.47\" data-cue-end=\"267.77\">year.</span> <span data-cue-start=\"268.67\" data-cue-end=\"268.71\">Oh,</span> <span data-cue-start=\"268.73\" data-cue-end=\"269.05\">and</span> <span data-cue-start=\"269.05\" data-cue-end=\"269.29\">there's</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"269.29\" data-cue-end=\"269.39\">a</span> <span data-cue-start=\"269.39\" data-cue-end=\"269.55\">big</span> <span data-cue-start=\"269.55\" data-cue-end=\"269.95\">garden.</span> <span data-cue-start=\"270.69\" data-cue-end=\"270.91\">I</span> <span data-cue-start=\"270.91\" data-cue-end=\"271.09\">don't</span> <span data-cue-start=\"271.09\" data-cue-end=\"271.25\">think</span> <span data-cue-start=\"271.25\" data-cue-end=\"271.43\">we</span> <span data-cue-start=\"271.43\" data-cue-end=\"271.57\">could</span> <span data-cue-start=\"271.57\" data-cue-end=\"271.75\">cope</span> <span data-cue-start=\"271.75\" data-cue-end=\"271.97\">with</span> <span data-cue-start=\"271.97\" data-cue-end=\"272.21\">that,</span> <span data-cue-start=\"272.31\" data-cue-end=\"272.35\">to</span> <span data-cue-start=\"272.35\" data-cue-end=\"272.49\">be</span> <span data-cue-start=\"272.49\" data-cue-end=\"272.77\">honest.</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"273.37\" data-cue-end=\"273.57\">We'll</span> <span data-cue-start=\"273.57\" data-cue-end=\"273.69\">be</span> <span data-cue-start=\"273.69\" data-cue-end=\"273.85\">too</span> <span data-cue-start=\"273.85\" data-cue-end=\"274.07\">busy</span> <span data-cue-start=\"274.07\" data-cue-end=\"274.23\">to</span> <span data-cue-start=\"274.23\" data-cue-end=\"274.35\">look</span> <span data-cue-start=\"274.35\" data-cue-end=\"274.59\">after</span> <span data-cue-start=\"274.59\" data-cue-end=\"274.99\">it.</span> <span data-cue-start=\"275.55\" data-cue-end=\"276.03\">Okay.</span> <span data-cue-start=\"277.36\" data-cue-end=\"277.76\">Then</span> <span data-cue-start=\"277.76\" data-cue-end=\"278.04\">there's</span> <span data-cue-start=\"278.04\" data-cue-end=\"278.26\">this</span> <span data-cue-start=\"278.26\" data-cue-end=\"278.70\">older</span> <span data-cue-start=\"278.70\" data-cue-end=\"279.08\">house</span> <span data-cue-start=\"279.08\" data-cue-end=\"279.26\">in</span> <span data-cue-start=\"279.26\" data-cue-end=\"279.56\">Hamilton</span> <span data-cue-start=\"279.56\" data-cue-end=\"279.94\">Road.</span> <span data-cue-start=\"280.50\" data-cue-end=\"280.62\">Living</span> <span data-cue-start=\"280.62\" data-cue-end=\"280.84\">room,</span> <span data-cue-start=\"281.06\" data-cue-end=\"281.28\">kitchen,</span> <span data-cue-start=\"281.52\" data-cue-end=\"281.72\">diner,</span> <span data-cue-start=\"281.98\" data-cue-end=\"282.24\">and</span> <span data-cue-start=\"282.24\" data-cue-end=\"282.40\">it</span> <span data-cue-start=\"282.40\" data-cue-end=\"282.54\">has</span> <span data-cue-start=\"282.54\" data-cue-end=\"282.72\">a</span> <span data-cue-start=\"282.72\" data-cue-end=\"282.98\">study.</span> <span data-cue-start=\"283.82\" data-cue-end=\"284.30\">550</span> <span data-cue-start=\"284.30\" data-cue-end=\"284.98\">a</span> <span data-cue-start=\"284.98\" data-cue-end=\"285.16\">month.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"285.64\" data-cue-end=\"286.00\">That</span> <span data-cue-start=\"286.00\" data-cue-end=\"286.18\">looks</span> <span data-cue-start=\"286.18\" data-cue-end=\"286.40\">rather</span> <span data-cue-start=\"286.40\" data-cue-end=\"286.74\">nice.</span> <span data-cue-start=\"287.42\" data-cue-end=\"287.66\">But</span> <span data-cue-start=\"287.66\" data-cue-end=\"287.90\">where</span> <span data-cue-start=\"287.90\" data-cue-end=\"288.28\">abouts</span> <span data-cue-start=\"288.28\" data-cue-end=\"288.48\">in</span> <span data-cue-start=\"288.48\" data-cue-end=\"288.86\">Hamilton</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"288.86\" data-cue-end=\"289.22\">Road?</span> <span data-cue-start=\"290.00\" data-cue-end=\"290.34\">Towards</span> <span data-cue-start=\"290.34\" data-cue-end=\"290.66\">the</span> <span data-cue-start=\"290.66\" data-cue-end=\"290.98\">western</span> <span data-cue-start=\"290.98\" data-cue-end=\"291.36\">end.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"291.64\" data-cue-end=\"292.02\">Oh.</span></span></p>\n<p><small>[04:52]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"292.27\" data-cue-end=\"292.59\">That'll</span> <span data-cue-start=\"292.59\" data-cue-end=\"292.71\">be</span> <span data-cue-start=\"292.71\" data-cue-end=\"292.89\">very</span> <span data-cue-start=\"292.89\" data-cue-end=\"293.37\">noisy.</span> <span data-cue-start=\"293.75\" data-cue-end=\"293.81\">I</span> <span data-cue-start=\"293.81\" data-cue-end=\"294.03\">know</span> <span data-cue-start=\"294.03\" data-cue-end=\"294.19\">the</span> <span data-cue-start=\"294.19\" data-cue-end=\"294.49\">area.</span> </span><span data-speaker=\"Speaker 1\">Yes, <span data-cue-start=\"295.13\" data-cue-end=\"295.47\">it's</span> <span data-cue-start=\"295.47\" data-cue-end=\"295.69\">pretty</span> <span data-cue-start=\"295.69\" data-cue-end=\"296.15\">lively.</span> <span data-cue-start=\"296.63\" data-cue-end=\"296.69\">But</span> <span data-cue-start=\"296.69\" data-cue-end=\"296.85\">some</span> <span data-cue-start=\"296.85\" data-cue-end=\"297.13\">people</span> <span data-cue-start=\"297.13\" data-cue-end=\"297.37\">like</span> <span data-cue-start=\"297.37\" data-cue-end=\"297.57\">it,</span> <span data-cue-start=\"297.59\" data-cue-end=\"297.77\">though.</span> <span data-cue-start=\"298.88\" data-cue-end=\"299.40\">Well,</span> <span data-cue-start=\"299.76\" data-cue-end=\"300.02\">what</span> <span data-cue-start=\"300.02\" data-cue-end=\"300.22\">about</span> <span data-cue-start=\"300.22\" data-cue-end=\"300.56\">this</span> <span data-cue-start=\"300.56\" data-cue-end=\"300.92\">house</span> <span data-cue-start=\"300.92\" data-cue-end=\"301.30\">in</span> <span data-cue-start=\"301.30\" data-cue-end=\"301.68\">Devon</span> <span data-cue-start=\"301.68\" data-cue-end=\"302.12\">Close?</span> <span data-cue-start=\"303.00\" data-cue-end=\"303.34\">That</span> <span data-cue-start=\"303.34\" data-cue-end=\"303.56\">looks</span> <span data-cue-start=\"303.56\" data-cue-end=\"304.04\">lovely.</span> <span data-cue-start=\"304.56\" data-cue-end=\"305.00\">There's</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"305.00\" data-cue-end=\"305.08\">a</span> <span data-cue-start=\"305.08\" data-cue-end=\"305.26\">big</span> <span data-cue-start=\"305.26\" data-cue-end=\"305.62\">demand</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"305.62\" data-cue-end=\"305.94\">for</span> <span data-cue-start=\"305.94\" data-cue-end=\"306.10\">houses</span> <span data-cue-start=\"306.10\" data-cue-end=\"306.32\">in</span> <span data-cue-start=\"306.32\" data-cue-end=\"306.46\">that</span> <span data-cue-start=\"306.46\" data-cue-end=\"306.72\">area,</span> <span data-cue-start=\"306.74\" data-cue-end=\"306.94\">so</span> <span data-cue-start=\"306.94\" data-cue-end=\"307.20\">prices</span> <span data-cue-start=\"307.20\" data-cue-end=\"307.44\">tend</span> <span data-cue-start=\"307.44\" data-cue-end=\"307.60\">to</span> <span data-cue-start=\"307.60\" data-cue-end=\"307.74\">be</span> <span data-cue-start=\"307.74\" data-cue-end=\"307.94\">quite</span> <span data-cue-start=\"307.94\" data-cue-end=\"308.40\">high.</span> <span data-cue-start=\"308.72\" data-cue-end=\"308.90\">But</span> <span data-cue-start=\"308.90\" data-cue-end=\"309.28\">this</span> <span data-cue-start=\"309.28\" data-cue-end=\"309.50\">one</span> <span data-cue-start=\"309.50\" data-cue-end=\"309.82\">hasn't</span> <span data-cue-start=\"309.82\" data-cue-end=\"310.00\">been</span> <span data-cue-start=\"310.00\" data-cue-end=\"310.58\">decorated</span> <span data-cue-start=\"310.58\" data-cue-end=\"310.90\">for</span> <span data-cue-start=\"310.90\" data-cue-end=\"311.02\">a</span> <span data-cue-start=\"311.02\" data-cue-end=\"311.18\">few</span> <span data-cue-start=\"311.18\" data-cue-end=\"311.44\">years,</span> <span data-cue-start=\"311.44\" data-cue-end=\"311.60\">which</span> <span data-cue-start=\"311.60\" data-cue-end=\"311.74\">has</span> <span data-cue-start=\"311.74\" data-cue-end=\"311.90\">kept</span> <span data-cue-start=\"311.90\" data-cue-end=\"312.04\">the</span> <span data-cue-start=\"312.04\" data-cue-end=\"312.18\">rent</span> <span data-cue-start=\"312.18\" data-cue-end=\"312.42\">down</span> <span data-cue-start=\"312.42\" data-cue-end=\"312.56\">a</span> <span data-cue-start=\"312.56\" data-cue-end=\"312.68\">bit.</span> <span data-cue-start=\"313.32\" data-cue-end=\"313.70\">It's</span> <span data-cue-start=\"313.70\" data-cue-end=\"313.80\">got</span> <span data-cue-start=\"313.80\" data-cue-end=\"313.94\">a</span> <span data-cue-start=\"313.94\" data-cue-end=\"314.10\">living</span> <span data-cue-start=\"314.10\" data-cue-end=\"314.40\">room,</span> <span data-cue-start=\"314.78\" data-cue-end=\"315.00\">dining</span> <span data-cue-start=\"315.00\" data-cue-end=\"315.34\">room,</span> <span data-cue-start=\"315.46\" data-cue-end=\"315.82\">and</span> <span data-cue-start=\"315.82\" data-cue-end=\"316.26\">small</span> <span data-cue-start=\"316.26\" data-cue-end=\"316.64\">kitchen,</span> <span data-cue-start=\"316.92\" data-cue-end=\"317.20\">and</span> <span data-cue-start=\"317.20\" data-cue-end=\"317.78\">it's</span> <span data-cue-start=\"317.78\" data-cue-end=\"318.78\">595</span> <span data-cue-start=\"318.78\" data-cue-end=\"319.22\">a</span> <span data-cue-start=\"319.22\" data-cue-end=\"319.44\">month.</span></span></p>\n<p><small>[05:19]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"319.93\" data-cue-end=\"320.43\">I</span> <span data-cue-start=\"320.43\" data-cue-end=\"320.69\">think</span> <span data-cue-start=\"320.69\" data-cue-end=\"320.83\">it</span> <span data-cue-start=\"320.83\" data-cue-end=\"320.95\">would</span> <span data-cue-start=\"320.95\" data-cue-end=\"321.25\">suit</span> <span data-cue-start=\"321.25\" data-cue-end=\"321.53\">you</span> <span data-cue-start=\"321.53\" data-cue-end=\"321.73\">from</span> <span data-cue-start=\"321.73\" data-cue-end=\"321.87\">what</span> <span data-cue-start=\"321.87\" data-cue-end=\"322.01\">you've</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"322.01\" data-cue-end=\"322.29\">said.</span> Hmm, <span data-cue-start=\"322.97\" data-cue-end=\"323.11\">it</span> <span data-cue-start=\"323.11\" data-cue-end=\"323.33\">sounds</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"323.33\" data-cue-end=\"323.71\">fine.</span> <span data-cue-start=\"327.47\" data-cue-end=\"327.71\">Before</span> <span data-cue-start=\"327.71\" data-cue-end=\"327.89\">you</span> <span data-cue-start=\"327.89\" data-cue-end=\"328.07\">hear</span> <span data-cue-start=\"328.07\" data-cue-end=\"328.23\">the</span> <span data-cue-start=\"328.23\" data-cue-end=\"328.39\">rest</span> <span data-cue-start=\"328.39\" data-cue-end=\"328.59\">of</span> <span data-cue-start=\"328.59\" data-cue-end=\"328.69\">the</span> <span data-cue-start=\"328.69\" data-cue-end=\"329.19\">conversation,</span> <span data-cue-start=\"329.85\" data-cue-end=\"330.17\">you</span> <span data-cue-start=\"330.17\" data-cue-end=\"330.37\">have</span> <span data-cue-start=\"330.37\" data-cue-end=\"330.61\">some</span> <span data-cue-start=\"330.61\" data-cue-end=\"330.95\">time</span> <span data-cue-start=\"330.95\" data-cue-end=\"331.21\">to</span> <span data-cue-start=\"331.21\" data-cue-end=\"331.33\">look</span> <span data-cue-start=\"331.33\" data-cue-end=\"331.93\">at</span> questions <span data-cue-start=\"331.93\" data-cue-end=\"332.47\">9</span> <span data-cue-start=\"332.47\" data-cue-end=\"332.79\">and</span> <span data-cue-start=\"332.79\" data-cue-end=\"333.17\">10.</span> <span data-cue-start=\"343.40\" data-cue-end=\"343.64\">Now</span> <span data-cue-start=\"343.64\" data-cue-end=\"344.02\">listen,</span> <span data-cue-start=\"344.60\" data-cue-end=\"344.82\">and</span> <span data-cue-start=\"344.82\" data-cue-end=\"345.08\">answer</span> <span data-cue-start=\"345.08\" data-cue-end=\"345.60\">questions</span> <span data-cue-start=\"345.60\" data-cue-end=\"346.12\">9</span> <span data-cue-start=\"346.12\" data-cue-end=\"346.48\">and</span> <span data-cue-start=\"346.48\" data-cue-end=\"346.82\">10.</span> <span data-cue-start=\"350.42\" data-cue-end=\"350.68\">Why</span> <span data-cue-start=\"350.68\" data-cue-end=\"350.82\">is</span> <span data-cue-start=\"350.82\" data-cue-end=\"351.00\">that</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"351.00\" data-cue-end=\"351.20\">part</span> <span data-cue-start=\"351.20\" data-cue-end=\"351.56\">of</span> town <span data-cue-start=\"351.56\" data-cue-end=\"351.92\">so</span> <span data-cue-start=\"351.92\" data-cue-end=\"352.34\">popular?</span> <span data-cue-start=\"352.92\" data-cue-end=\"353.24\">Well,</span> <span data-cue-start=\"353.30\" data-cue-end=\"353.48\">there's</span> <span data-cue-start=\"353.48\" data-cue-end=\"353.62\">a</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"353.62\" data-cue-end=\"353.76\">big</span> <span data-cue-start=\"353.76\" data-cue-end=\"354.12\">scheme</span> <span data-cue-start=\"354.12\" data-cue-end=\"354.30\">to</span> <span data-cue-start=\"354.30\" data-cue-end=\"354.62\">improve</span> <span data-cue-start=\"354.62\" data-cue-end=\"354.82\">the</span> <span data-cue-start=\"354.82\" data-cue-end=\"355.16\">district,</span> <span data-cue-start=\"355.32\" data-cue-end=\"355.38\">and</span> <span data-cue-start=\"355.38\" data-cue-end=\"355.58\">it'll</span> <span data-cue-start=\"355.58\" data-cue-end=\"355.78\">soon</span> <span data-cue-start=\"355.78\" data-cue-end=\"355.94\">have</span> <span data-cue-start=\"355.94\" data-cue-end=\"356.10\">the</span> <span data-cue-start=\"356.10\" data-cue-end=\"356.32\">best</span> <span data-cue-start=\"356.32\" data-cue-end=\"356.76\">facilities</span> <span data-cue-start=\"356.76\" data-cue-end=\"357.12\">for</span> <span data-cue-start=\"357.12\" data-cue-end=\"357.40\">miles</span> <span data-cue-start=\"357.40\" data-cue-end=\"357.74\">around.</span> <span data-cue-start=\"358.02\" data-cue-end=\"358.40\">What</span> <span data-cue-start=\"358.40\" data-cue-end=\"358.62\">sort</span> <span data-cue-start=\"358.62\" data-cue-end=\"358.76\">of</span> <span data-cue-start=\"358.76\" data-cue-end=\"358.94\">thing?</span> <span data-cue-start=\"359.42\" data-cue-end=\"359.62\">There's</span> <span data-cue-start=\"359.62\" data-cue-end=\"359.68\">a</span> <span data-cue-start=\"359.68\" data-cue-end=\"359.80\">big</span> <span data-cue-start=\"359.80\" data-cue-end=\"360.14\">sports</span> <span data-cue-start=\"360.14\" data-cue-end=\"360.54\">centre</span> <span data-cue-start=\"360.54\" data-cue-end=\"360.84\">under</span> <span data-cue-start=\"360.84\" data-cue-end=\"361.30\">construction,</span> <span data-cue-start=\"361.30\" data-cue-end=\"361.76\">which</span> <span data-cue-start=\"361.76\" data-cue-end=\"361.90\">will</span> <span data-cue-start=\"361.90\" data-cue-end=\"362.04\">be</span> <span data-cue-start=\"362.04\" data-cue-end=\"362.28\">very</span> <span data-cue-start=\"362.28\" data-cue-end=\"362.68\">impressive</span> <span data-cue-start=\"362.68\" data-cue-end=\"362.92\">when</span> <span data-cue-start=\"362.92\" data-cue-end=\"363.06\">it's</span> <span data-cue-start=\"363.06\" data-cue-end=\"363.40\">finished.</span></span></p>\n<p><small>[06:03]</small> <span data-speaker=\"Speaker 1\"><span data-cue-start=\"363.77\" data-cue-end=\"364.19\">In</span> <span data-cue-start=\"364.19\" data-cue-end=\"364.39\">fact,</span> <span data-cue-start=\"364.59\" data-cue-end=\"364.61\">the</span> <span data-cue-start=\"364.61\" data-cue-end=\"364.93\">swimming</span> <span data-cue-start=\"364.93\" data-cue-end=\"365.27\">pools</span> <span data-cue-start=\"365.27\" data-cue-end=\"365.63\">already</span> <span data-cue-start=\"365.63\" data-cue-end=\"366.25\">opened</span> <span data-cue-start=\"366.25\" data-cue-end=\"366.63\">ahead</span> <span data-cue-start=\"366.63\" data-cue-end=\"366.85\">of</span> <span data-cue-start=\"366.85\" data-cue-end=\"367.19\">schedule,</span> <span data-cue-start=\"367.59\" data-cue-end=\"367.71\">and</span> <span data-cue-start=\"367.71\" data-cue-end=\"367.91\">it's</span> <span data-cue-start=\"367.91\" data-cue-end=\"368.33\">attracting</span> <span data-cue-start=\"368.33\" data-cue-end=\"368.49\">a</span> <span data-cue-start=\"368.49\" data-cue-end=\"368.61\">lot</span> <span data-cue-start=\"368.61\" data-cue-end=\"368.75\">of</span> <span data-cue-start=\"368.75\" data-cue-end=\"369.11\">people.</span> <span data-cue-start=\"369.67\" data-cue-end=\"369.99\">What</span> <span data-cue-start=\"369.99\" data-cue-end=\"370.23\">about</span> <span data-cue-start=\"370.23\" data-cue-end=\"370.71\">cinemas?</span> <span data-cue-start=\"371.01\" data-cue-end=\"371.21\">Are</span> <span data-cue-start=\"371.21\" data-cue-end=\"371.43\">there</span> <span data-cue-start=\"371.43\" data-cue-end=\"371.61\">any</span> <span data-cue-start=\"371.61\" data-cue-end=\"371.75\">in</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"371.75\" data-cue-end=\"371.85\">the</span> <span data-cue-start=\"371.85\" data-cue-end=\"372.07\">area?</span> <span data-cue-start=\"372.69\" data-cue-end=\"372.89\">The</span> <span data-cue-start=\"372.89\" data-cue-end=\"373.15\">only</span> <span data-cue-start=\"373.15\" data-cue-end=\"373.45\">one</span> <span data-cue-start=\"373.45\" data-cue-end=\"373.75\">closed</span> <span data-cue-start=\"373.75\" data-cue-end=\"374.13\">down</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"374.13\" data-cue-end=\"374.41\">last</span> <span data-cue-start=\"374.41\" data-cue-end=\"374.75\">year,</span> <span data-cue-start=\"374.91\" data-cue-end=\"375.15\">and</span> <span data-cue-start=\"375.15\" data-cue-end=\"375.29\">it's</span> <span data-cue-start=\"375.29\" data-cue-end=\"375.45\">now</span> <span data-cue-start=\"375.45\" data-cue-end=\"375.55\">in</span> <span data-cue-start=\"375.55\" data-cue-end=\"375.65\">the</span> <span data-cue-start=\"375.65\" data-cue-end=\"375.91\">process</span> <span data-cue-start=\"375.91\" data-cue-end=\"376.15\">of</span> <span data-cue-start=\"376.15\" data-cue-end=\"376.31\">being</span> <span data-cue-start=\"376.31\" data-cue-end=\"376.71\">converted</span> <span data-cue-start=\"376.71\" data-cue-end=\"377.05\">into</span> <span data-cue-start=\"377.05\" data-cue-end=\"377.21\">a</span> <span data-cue-start=\"377.21\" data-cue-end=\"377.37\">film</span> <span data-cue-start=\"377.37\" data-cue-end=\"377.75\">museum.</span> <span data-cue-start=\"378.47\" data-cue-end=\"378.71\">The</span> <span data-cue-start=\"378.71\" data-cue-end=\"378.91\">local</span> <span data-cue-start=\"378.91\" data-cue-end=\"379.19\">people</span> <span data-cue-start=\"379.19\" data-cue-end=\"379.41\">are</span> <span data-cue-start=\"379.41\" data-cue-end=\"379.75\">trying</span> <span data-cue-start=\"379.75\" data-cue-end=\"379.91\">to</span> <span data-cue-start=\"379.91\" data-cue-end=\"380.03\">get</span> <span data-cue-start=\"380.03\" data-cue-end=\"380.17\">a</span> <span data-cue-start=\"380.17\" data-cue-end=\"380.31\">new</span> <span data-cue-start=\"380.31\" data-cue-end=\"380.59\">cinema</span> <span data-cue-start=\"380.59\" data-cue-end=\"380.93\">added</span> <span data-cue-start=\"380.93\" data-cue-end=\"381.15\">to</span> <span data-cue-start=\"381.15\" data-cue-end=\"381.27\">the</span> <span data-cue-start=\"381.27\" data-cue-end=\"381.53\">scheme.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"382.34\" data-cue-end=\"382.62\">I</span> <span data-cue-start=\"382.62\" data-cue-end=\"382.80\">think</span> <span data-cue-start=\"382.80\" data-cue-end=\"382.96\">I</span> <span data-cue-start=\"382.96\" data-cue-end=\"383.12\">heard</span> <span data-cue-start=\"383.12\" data-cue-end=\"383.44\">something</span> <span data-cue-start=\"383.44\" data-cue-end=\"383.80\">about</span> <span data-cue-start=\"383.80\" data-cue-end=\"384.00\">a</span> <span data-cue-start=\"384.00\" data-cue-end=\"384.36\">plan</span> <span data-cue-start=\"384.36\" data-cue-end=\"384.66\">to</span> <span data-cue-start=\"384.66\" data-cue-end=\"385.10\">replace</span> <span data-cue-start=\"385.10\" data-cue-end=\"385.34\">the</span> <span data-cue-start=\"385.34\" data-cue-end=\"385.74\">existing</span> <span data-cue-start=\"385.74\" data-cue-end=\"386.22\">concert</span> <span data-cue-start=\"386.22\" data-cue-end=\"386.54\">hall</span> <span data-cue-start=\"386.54\" data-cue-end=\"386.76\">with</span> <span data-cue-start=\"386.76\" data-cue-end=\"386.90\">a</span> <span data-cue-start=\"386.90\" data-cue-end=\"387.20\">larger</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"387.20\" data-cue-end=\"387.48\">one.</span> <span data-cue-start=\"388.04\" data-cue-end=\"388.42\">Ah,</span> <span data-cue-start=\"388.44\" data-cue-end=\"388.82\">that's</span> <span data-cue-start=\"388.82\" data-cue-end=\"389.00\">due</span> <span data-cue-start=\"389.00\" data-cue-end=\"389.14\">to</span> <span data-cue-start=\"389.14\" data-cue-end=\"389.34\">start</span> <span data-cue-start=\"389.34\" data-cue-end=\"389.56\">next</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"389.56\" data-cue-end=\"389.98\">year.</span> <span data-cue-start=\"390.72\" data-cue-end=\"390.90\">Well,</span> <span data-cue-start=\"391.04\" data-cue-end=\"391.28\">it</span> <span data-cue-start=\"391.28\" data-cue-end=\"391.58\">sounds</span> <span data-cue-start=\"391.58\" data-cue-end=\"391.80\">an</span> <span data-cue-start=\"391.80\" data-cue-end=\"392.08\">interesting</span> <span data-cue-start=\"392.08\" data-cue-end=\"392.42\">area</span> <span data-cue-start=\"392.42\" data-cue-end=\"392.66\">to</span> <span data-cue-start=\"392.66\" data-cue-end=\"392.82\">live</span> <span data-cue-start=\"392.82\" data-cue-end=\"393.06\">in.</span></span></p>\n<p><small>[06:33]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"393.50\" data-cue-end=\"393.86\">Could</span> <span data-cue-start=\"393.86\" data-cue-end=\"394.00\">I</span> <span data-cue-start=\"394.00\" data-cue-end=\"394.14\">go</span> <span data-cue-start=\"394.14\" data-cue-end=\"394.28\">and</span> <span data-cue-start=\"394.28\" data-cue-end=\"394.40\">see</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"394.40\" data-cue-end=\"394.54\">the</span> <span data-cue-start=\"394.54\" data-cue-end=\"394.68\">house,</span> <span data-cue-start=\"394.84\" data-cue-end=\"394.92\">please?</span> <span data-cue-start=\"395.24\" data-cue-end=\"395.38\">Yes,</span> <span data-cue-start=\"395.50\" data-cue-end=\"395.56\">of</span> <span data-cue-start=\"395.56\" data-cue-end=\"395.74\">course.</span> <span data-cue-start=\"399.40\" data-cue-end=\"399.56\">That</span> <span data-cue-start=\"399.56\" data-cue-end=\"399.74\">is</span> <span data-cue-start=\"399.74\" data-cue-end=\"399.92\">the</span> <span data-cue-start=\"399.92\" data-cue-end=\"400.22\">end</span> <span data-cue-start=\"400.22\" data-cue-end=\"400.44\">of</span> <span data-cue-start=\"400.44\" data-cue-end=\"400.70\">section</span> <span data-cue-start=\"400.70\" data-cue-end=\"401.18\">one.</span> <span data-cue-start=\"402.37\" data-cue-end=\"402.65\">You</span> <span data-cue-start=\"402.65\" data-cue-end=\"402.95\">now</span> <span data-cue-start=\"402.95\" data-cue-end=\"403.29\">have</span> <span data-cue-start=\"403.29\" data-cue-end=\"403.59\">half</span> <span data-cue-start=\"403.59\" data-cue-end=\"403.79\">a</span> <span data-cue-start=\"403.79\" data-cue-end=\"403.99\">minute</span> <span data-cue-start=\"403.99\" data-cue-end=\"404.27\">to</span> <span data-cue-start=\"404.27\" data-cue-end=\"404.49\">check</span> <span data-cue-start=\"404.49\" data-cue-end=\"404.75\">your</span> <span data-cue-start=\"404.75\" data-cue-end=\"405.13\">answers.</span></span></p>",
+  "originalPassageSha256": "91a9fa17bfd98f3a4edff1b33266b184aa8155bda3851862588a395a887e5a3f",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "7bd2826b458edf81439a24191720a5edce0ddc52dbf8d0820a25c3ccf083d17d",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 913,
+    "partWindow": {
+      "start": 0,
+      "end": 435.41
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 72 bounded acoustic windows with recording-specific controls. Uncertain source words remain untimed. No human auditory or exhaustive verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 7.47,
+        "end": 405.13,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-15-part-1.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "7bd2826b458edf81439a24191720a5edce0ddc52dbf8d0820a25c3ccf083d17d",
+    "matchedWords": 908,
+    "totalWords": 913
+  },
+  "originalTokenCount": 913,
+  "publishedTurnCount": 49,
+  "wordClockCount": 910,
+  "wordClocksSha256": "b86a2894bea4484ad70e34dc85f76de7f13965cb173032ce59e40b09736c9e25",
+  "timedWordCount": 913,
+  "totalSpokenWordCount": 913,
+  "untimedSourceWords": [],
+  "removedSourceIndices": [],
+  "textChanges": [
+    {
+      "index": 164,
+      "from": "Stephen",
+      "to": "Steven"
+    },
+    {
+      "index": 261,
+      "from": "Stephen",
+      "to": "Steven"
+    }
+  ],
+  "timingRepairs": {
+    "105": {
+      "start": 49.9,
+      "end": 50.44,
+      "words": 2,
+      "method": "contextual-recognition-phrase",
+      "text": "at questions"
+    },
+    "234": {
+      "start": 151.496,
+      "end": 151.56,
+      "method": "bounded-speech-onset"
+    },
+    "312": {
+      "start": 180.44,
+      "end": 180.62,
+      "method": "bounded-speech-onset"
+    },
+    "318": {
+      "start": 182.876,
+      "end": 183.34,
+      "method": "bounded-speech-onset"
+    },
+    "513": {
+      "start": 248.514,
+      "end": 248.69,
+      "method": "bounded-speech-onset"
+    },
+    "634": {
+      "start": 294.73,
+      "end": 295.01,
+      "method": "contextual-recognition"
+    },
+    "714": {
+      "start": 322.706,
+      "end": 322.97,
+      "method": "bounded-speech-onset"
+    },
+    "732": {
+      "start": 331.33,
+      "end": 331.93,
+      "words": 2,
+      "method": "contextual-recognition-phrase",
+      "text": "at questions"
+    },
+    "749": {
+      "start": 351.2,
+      "end": 351.56,
+      "words": 2,
+      "method": "contextual-recognition-phrase",
+      "text": "of town"
+    }
+  },
+  "restoredSegments": [],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          7.47,
+          13.45
+        ],
+        [
+          91.85,
+          98.78
+        ],
+        [
+          399.4,
+          405.13
+        ]
+      ],
+      "Agent": [
+        [
+          171.5,
+          177.76
+        ],
+        [
+          265.37,
+          269.95
+        ],
+        [
+          372.69,
+          379.41
+        ]
+      ],
+      "Steven": [
+        [
+          107.43,
+          110.75
+        ],
+        [
+          219.96,
+          224.2
+        ],
+        [
+          390.72,
+          394.92
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          7.47,
+          13.45
+        ],
+        "scores": {
+          "Narrator": 0.7663,
+          "Agent": 0.4265,
+          "Steven": 0.128
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          91.85,
+          98.78
+        ],
+        "scores": {
+          "Narrator": 0.7808,
+          "Agent": 0.4343,
+          "Steven": 0.1983
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          399.4,
+          405.13
+        ],
+        "scores": {
+          "Narrator": 0.8053,
+          "Agent": 0.4806,
+          "Steven": 0.1699
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          171.5,
+          177.76
+        ],
+        "scores": {
+          "Narrator": 0.4306,
+          "Agent": 0.7284,
+          "Steven": 0.3851
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          265.37,
+          269.95
+        ],
+        "scores": {
+          "Narrator": 0.4318,
+          "Agent": 0.6659,
+          "Steven": 0.2588
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          372.69,
+          379.41
+        ],
+        "scores": {
+          "Narrator": 0.4463,
+          "Agent": 0.8089,
+          "Steven": 0.2848
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          107.43,
+          110.75
+        ],
+        "scores": {
+          "Narrator": 0.1271,
+          "Agent": 0.2675,
+          "Steven": 0.7716
+        },
+        "chosen": "Steven"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          219.96,
+          224.2
+        ],
+        "scores": {
+          "Narrator": 0.2062,
+          "Agent": 0.3649,
+          "Steven": 0.8305
+        },
+        "chosen": "Steven"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          390.72,
+          394.92
+        ],
+        "scores": {
+          "Narrator": 0.1628,
+          "Agent": 0.3193,
+          "Steven": 0.749
+        },
+        "chosen": "Steven"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 7.47,
+        "end": 13.45,
+        "voiceWindow": [
+          7.47,
+          13.45
+        ],
+        "scores": {
+          "Narrator": 0.8966,
+          "Agent": 0.4265,
+          "Steven": 0.128
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 19,
+        "speaker": "Narrator",
+        "start": 14.75,
+        "end": 20.37,
+        "voiceWindow": [
+          14.75,
+          20.37
+        ],
+        "scores": {
+          "Narrator": 0.7803,
+          "Agent": 0.4957,
+          "Steven": 0.1994
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 41,
+        "speaker": "Narrator",
+        "start": 21.71,
+        "end": 28.66,
+        "voiceWindow": [
+          21.71,
+          28.66
+        ],
+        "scores": {
+          "Narrator": 0.8115,
+          "Agent": 0.4989,
+          "Steven": 0.1791
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 58,
+        "speaker": "Narrator",
+        "start": 28.66,
+        "end": 33.24,
+        "voiceWindow": [
+          28.66,
+          33.24
+        ],
+        "scores": {
+          "Narrator": 0.7781,
+          "Agent": 0.4603,
+          "Steven": 0.1743
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 75,
+        "speaker": "Narrator",
+        "start": 35.55,
+        "end": 36.99,
+        "voiceWindow": [
+          32.49,
+          36.99
+        ],
+        "scores": {
+          "Narrator": 0.6238,
+          "Agent": 0.3264,
+          "Steven": 0.0092
+        },
+        "chosen": "Narrator",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.6634,
+            "Agent": 0.4439,
+            "Steven": 0.0601
+          },
+          "chosen": "Narrator"
+        }
+      },
+      {
+        "paragraph": 1,
+        "index": 80,
+        "speaker": "Narrator",
+        "start": 40.36,
+        "end": 46.66,
+        "voiceWindow": [
+          40.36,
+          46.66
+        ],
+        "scores": {
+          "Narrator": 0.8569,
+          "Agent": 0.441,
+          "Steven": 0.1241
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 98,
+        "speaker": "Narrator",
+        "start": 47.78,
+        "end": 51.54,
+        "voiceWindow": [
+          47.78,
+          51.54
+        ],
+        "scores": {
+          "Narrator": 0.7472,
+          "Agent": 0.3873,
+          "Steven": 0.1942
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 110,
+        "speaker": "Narrator",
+        "start": 91.85,
+        "end": 98.78,
+        "voiceWindow": [
+          91.85,
+          98.78
+        ],
+        "scores": {
+          "Narrator": 0.9036,
+          "Agent": 0.4343,
+          "Steven": 0.1983
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 129,
+        "speaker": "Narrator",
+        "start": 98.78,
+        "end": 101.76,
+        "voiceWindow": [
+          98.78,
+          101.76
+        ],
+        "scores": {
+          "Narrator": 0.7896,
+          "Agent": 0.5083,
+          "Steven": 0.2351
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 137,
+        "speaker": "Agent",
+        "start": 105.43,
+        "end": 106.93,
+        "voiceWindow": [
+          105.43,
+          106.93
+        ],
+        "scores": {
+          "Narrator": 0.4094,
+          "Agent": 0.577,
+          "Steven": 0.239
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 3,
+        "index": 144,
+        "speaker": "Steven",
+        "start": 107.43,
+        "end": 110.75,
+        "voiceWindow": [
+          107.43,
+          110.75
+        ],
+        "scores": {
+          "Narrator": 0.1271,
+          "Agent": 0.2675,
+          "Steven": 0.8992
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 4,
+        "index": 155,
+        "speaker": "Agent",
+        "start": 111.29,
+        "end": 113.97,
+        "voiceWindow": [
+          111.29,
+          113.97
+        ],
+        "scores": {
+          "Narrator": 0.5101,
+          "Agent": 0.5813,
+          "Steven": 0.276
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 5,
+        "index": 162,
+        "speaker": "Steven",
+        "start": 114.41,
+        "end": 115.95,
+        "voiceWindow": [
+          114.41,
+          115.95
+        ],
+        "scores": {
+          "Narrator": 0.1201,
+          "Agent": 0.2584,
+          "Steven": 0.6494
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 6,
+        "index": 166,
+        "speaker": "Agent",
+        "start": 117.29,
+        "end": 119.99,
+        "voiceWindow": [
+          117.29,
+          119.99
+        ],
+        "scores": {
+          "Narrator": 0.5363,
+          "Agent": 0.8603,
+          "Steven": 0.3416
+        },
+        "chosen": "Agent",
+        "previousComparison": [
+          {
+            "paragraph": 6,
+            "index": 166,
+            "speaker": "Agent",
+            "start": 117.29,
+            "end": 119.99,
+            "voiceWindow": [
+              117.29,
+              119.99
+            ],
+            "scores": {
+              "Narrator": 0.4992,
+              "Agent": 0.4802,
+              "Steven": 0.3182
+            },
+            "chosen": "Narrator"
+          }
+        ],
+        "comparisonMethod": "nearest-anchor-with-independent-repeated-dialogue-utterance",
+        "knownRepeat": {
+          "speaker": "Agent",
+          "sourceIndices": [
+            263,
+            271
+          ],
+          "window": [
+            163.32,
+            165.98
+          ],
+          "text": "And tell me how many bedrooms you're looking for."
+        }
+      },
+      {
+        "paragraph": 7,
+        "index": 175,
+        "speaker": "Steven",
+        "start": 120.53,
+        "end": 124.73,
+        "voiceWindow": [
+          120.53,
+          124.73
+        ],
+        "scores": {
+          "Narrator": 0.1525,
+          "Agent": 0.3458,
+          "Steven": 0.7276
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 8,
+        "index": 189,
+        "speaker": "Narrator",
+        "start": 128.58,
+        "end": 134.1,
+        "voiceWindow": [
+          128.58,
+          134.1
+        ],
+        "scores": {
+          "Narrator": 0.7499,
+          "Agent": 0.515,
+          "Steven": 0.1676
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 8,
+        "index": 204,
+        "speaker": "Narrator",
+        "start": 135.82,
+        "end": 142.31,
+        "voiceWindow": [
+          135.82,
+          142.31
+        ],
+        "scores": {
+          "Narrator": 0.7985,
+          "Agent": 0.5503,
+          "Steven": 0.2328
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 8,
+        "index": 225,
+        "speaker": "Narrator",
+        "start": 142.31,
+        "end": 147.82,
+        "voiceWindow": [
+          142.31,
+          147.82
+        ],
+        "scores": {
+          "Narrator": 0.8049,
+          "Agent": 0.3626,
+          "Steven": 0.1595
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 9,
+        "index": 234,
+        "speaker": "Agent",
+        "start": 151.496,
+        "end": 152.94,
+        "voiceWindow": [
+          151.496,
+          152.94
+        ],
+        "scores": {
+          "Narrator": 0.4397,
+          "Agent": 0.5997,
+          "Steven": 0.3047
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 10,
+        "index": 241,
+        "speaker": "Steven",
+        "start": 153.46,
+        "end": 156.76,
+        "voiceWindow": [
+          153.46,
+          156.76
+        ],
+        "scores": {
+          "Narrator": 0.1032,
+          "Agent": 0.2611,
+          "Steven": 0.8738
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 11,
+        "index": 252,
+        "speaker": "Agent",
+        "start": 157.38,
+        "end": 159.94,
+        "voiceWindow": [
+          157.38,
+          159.94
+        ],
+        "scores": {
+          "Narrator": 0.4704,
+          "Agent": 0.5698,
+          "Steven": 0.2245
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 12,
+        "index": 259,
+        "speaker": "Steven",
+        "start": 160.38,
+        "end": 161.94,
+        "voiceWindow": [
+          160.38,
+          161.94
+        ],
+        "scores": {
+          "Narrator": 0.045,
+          "Agent": 0.185,
+          "Steven": 0.5524
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 13,
+        "index": 263,
+        "speaker": "Agent",
+        "start": 163.32,
+        "end": 165.98,
+        "voiceWindow": [
+          163.32,
+          165.98
+        ],
+        "scores": {
+          "Narrator": 0.4551,
+          "Agent": 0.515,
+          "Steven": 0.2975
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 14,
+        "index": 272,
+        "speaker": "Steven",
+        "start": 166.48,
+        "end": 170.74,
+        "voiceWindow": [
+          166.48,
+          170.74
+        ],
+        "scores": {
+          "Narrator": 0.1765,
+          "Agent": 0.3049,
+          "Steven": 0.7466
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 15,
+        "index": 286,
+        "speaker": "Agent",
+        "start": 171.5,
+        "end": 177.76,
+        "voiceWindow": [
+          171.5,
+          177.76
+        ],
+        "scores": {
+          "Narrator": 0.4306,
+          "Agent": 0.8808,
+          "Steven": 0.3851
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 15,
+        "index": 308,
+        "speaker": "Agent",
+        "start": 178.52,
+        "end": 179.64,
+        "voiceWindow": [
+          175.14,
+          179.64
+        ],
+        "scores": {
+          "Narrator": 0.4036,
+          "Agent": 0.8062,
+          "Steven": 0.3303
+        },
+        "chosen": "Agent",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2229,
+            "Agent": 0.3951,
+            "Steven": 0.1586
+          },
+          "chosen": "Agent"
+        }
+      },
+      {
+        "paragraph": 16,
+        "index": 312,
+        "speaker": "Steven",
+        "start": 180.44,
+        "end": 182.3,
+        "voiceWindow": [
+          180.44,
+          182.3
+        ],
+        "scores": {
+          "Narrator": 0.163,
+          "Agent": 0.3062,
+          "Steven": 0.6567
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 17,
+        "index": 318,
+        "speaker": "Agent",
+        "start": 182.876,
+        "end": 188.92,
+        "voiceWindow": [
+          182.876,
+          188.92
+        ],
+        "scores": {
+          "Narrator": 0.4138,
+          "Agent": 0.7805,
+          "Steven": 0.3331
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 17,
+        "index": 337,
+        "speaker": "Agent",
+        "start": 189.74,
+        "end": 191.66,
+        "voiceWindow": [
+          189.74,
+          191.66
+        ],
+        "scores": {
+          "Narrator": 0.3098,
+          "Agent": 0.5218,
+          "Steven": 0.1003
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 18,
+        "index": 344,
+        "speaker": "Steven",
+        "start": 192.28,
+        "end": 198.72,
+        "voiceWindow": [
+          192.28,
+          198.72
+        ],
+        "scores": {
+          "Narrator": 0.1548,
+          "Agent": 0.276,
+          "Steven": 0.8225
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 18,
+        "index": 362,
+        "speaker": "Steven",
+        "start": 199.34,
+        "end": 200.52,
+        "voiceWindow": [
+          196.02,
+          200.52
+        ],
+        "scores": {
+          "Narrator": 0.1603,
+          "Agent": 0.2932,
+          "Steven": 0.8327
+        },
+        "chosen": "Steven",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.1253,
+            "Agent": 0.2886,
+            "Steven": 0.667
+          },
+          "chosen": "Steven"
+        }
+      },
+      {
+        "paragraph": 19,
+        "index": 368,
+        "speaker": "Agent",
+        "start": 201.71,
+        "end": 207.31,
+        "voiceWindow": [
+          201.71,
+          207.31
+        ],
+        "scores": {
+          "Narrator": 0.4912,
+          "Agent": 0.7715,
+          "Steven": 0.2863
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 20,
+        "index": 390,
+        "speaker": "Steven",
+        "start": 207.92,
+        "end": 213.74,
+        "voiceWindow": [
+          207.92,
+          213.74
+        ],
+        "scores": {
+          "Narrator": 0.2762,
+          "Agent": 0.3716,
+          "Steven": 0.8023
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 21,
+        "index": 413,
+        "speaker": "Agent",
+        "start": 214.16,
+        "end": 219.5,
+        "voiceWindow": [
+          214.16,
+          219.5
+        ],
+        "scores": {
+          "Narrator": 0.5456,
+          "Agent": 0.5881,
+          "Steven": 0.2246
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 22,
+        "index": 433,
+        "speaker": "Steven",
+        "start": 219.96,
+        "end": 224.2,
+        "voiceWindow": [
+          219.96,
+          224.2
+        ],
+        "scores": {
+          "Narrator": 0.2062,
+          "Agent": 0.3649,
+          "Steven": 0.9271
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 23,
+        "index": 444,
+        "speaker": "Agent",
+        "start": 224.5,
+        "end": 231.42,
+        "voiceWindow": [
+          224.5,
+          231.42
+        ],
+        "scores": {
+          "Narrator": 0.4411,
+          "Agent": 0.7756,
+          "Steven": 0.3266
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 23,
+        "index": 473,
+        "speaker": "Agent",
+        "start": 231.42,
+        "end": 237.77,
+        "voiceWindow": [
+          231.42,
+          237.77
+        ],
+        "scores": {
+          "Narrator": 0.5283,
+          "Agent": 0.7591,
+          "Steven": 0.2294
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 23,
+        "index": 484,
+        "speaker": "Agent",
+        "start": 238.19,
+        "end": 245.17,
+        "voiceWindow": [
+          238.19,
+          245.17
+        ],
+        "scores": {
+          "Narrator": 0.5897,
+          "Agent": 0.7461,
+          "Steven": 0.3317
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 24,
+        "index": 506,
+        "speaker": "Steven",
+        "start": 246.03,
+        "end": 247.97,
+        "voiceWindow": [
+          246.03,
+          247.97
+        ],
+        "scores": {
+          "Narrator": 0.1763,
+          "Agent": 0.3506,
+          "Steven": 0.641
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 25,
+        "index": 513,
+        "speaker": "Agent",
+        "start": 248.514,
+        "end": 255.09,
+        "voiceWindow": [
+          248.514,
+          255.09
+        ],
+        "scores": {
+          "Narrator": 0.5255,
+          "Agent": 0.7077,
+          "Steven": 0.2584
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 25,
+        "index": 532,
+        "speaker": "Agent",
+        "start": 255.09,
+        "end": 257.17,
+        "voiceWindow": [
+          255.09,
+          257.17
+        ],
+        "scores": {
+          "Narrator": 0.2947,
+          "Agent": 0.4713,
+          "Steven": 0.1692
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 26,
+        "index": 535,
+        "speaker": "Steven",
+        "start": 257.39,
+        "end": 258.01,
+        "voiceWindow": [
+          257.39,
+          258.01
+        ],
+        "scores": {
+          "Narrator": 0.1569,
+          "Agent": 0.2302,
+          "Steven": 0.4487
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 27,
+        "index": 539,
+        "speaker": "Agent",
+        "start": 258.45,
+        "end": 265.13,
+        "voiceWindow": [
+          258.45,
+          265.13
+        ],
+        "scores": {
+          "Narrator": 0.5531,
+          "Agent": 0.7652,
+          "Steven": 0.2536
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 27,
+        "index": 556,
+        "speaker": "Agent",
+        "start": 265.37,
+        "end": 269.95,
+        "voiceWindow": [
+          265.37,
+          269.95
+        ],
+        "scores": {
+          "Narrator": 0.4318,
+          "Agent": 0.849,
+          "Steven": 0.2588
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 28,
+        "index": 571,
+        "speaker": "Steven",
+        "start": 270.69,
+        "end": 274.99,
+        "voiceWindow": [
+          270.69,
+          274.99
+        ],
+        "scores": {
+          "Narrator": 0.2371,
+          "Agent": 0.3668,
+          "Steven": 0.7545
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 29,
+        "index": 590,
+        "speaker": "Agent",
+        "start": 275.55,
+        "end": 282.54,
+        "voiceWindow": [
+          275.55,
+          282.54
+        ],
+        "scores": {
+          "Narrator": 0.5235,
+          "Agent": 0.7296,
+          "Steven": 0.3649
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 29,
+        "index": 606,
+        "speaker": "Agent",
+        "start": 282.54,
+        "end": 285.16,
+        "voiceWindow": [
+          282.54,
+          285.16
+        ],
+        "scores": {
+          "Narrator": 0.5321,
+          "Agent": 0.6599,
+          "Steven": 0.2463
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 30,
+        "index": 611,
+        "speaker": "Steven",
+        "start": 285.64,
+        "end": 289.22,
+        "voiceWindow": [
+          285.64,
+          289.22
+        ],
+        "scores": {
+          "Narrator": 0.2269,
+          "Agent": 0.3196,
+          "Steven": 0.856
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 31,
+        "index": 621,
+        "speaker": "Agent",
+        "start": 290,
+        "end": 291.36,
+        "voiceWindow": [
+          290,
+          291.36
+        ],
+        "scores": {
+          "Narrator": 0.168,
+          "Agent": 0.2443,
+          "Steven": 0.0973
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 32,
+        "index": 625,
+        "speaker": "Steven",
+        "start": 291.64,
+        "end": 294.49,
+        "voiceWindow": [
+          291.64,
+          294.49
+        ],
+        "scores": {
+          "Narrator": 0.1763,
+          "Agent": 0.229,
+          "Steven": 0.7481
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 33,
+        "index": 634,
+        "speaker": "Agent",
+        "start": 294.73,
+        "end": 301.68,
+        "voiceWindow": [
+          294.73,
+          301.68
+        ],
+        "scores": {
+          "Narrator": 0.4305,
+          "Agent": 0.6121,
+          "Steven": 0.2254
+        },
+        "chosen": "Agent",
+        "previousComparison": [
+          {
+            "paragraph": 33,
+            "index": 634,
+            "speaker": "Agent",
+            "start": 294.73,
+            "end": 297.77,
+            "voiceWindow": [
+              294.73,
+              297.77
+            ],
+            "scores": {
+              "Narrator": 0.3755,
+              "Agent": 0.5945,
+              "Steven": 0.2496
+            },
+            "chosen": "Agent"
+          },
+          {
+            "paragraph": 34,
+            "index": 644,
+            "speaker": "Steven",
+            "start": 298.88,
+            "end": 304.04,
+            "voiceWindow": [
+              298.88,
+              304.04
+            ],
+            "scores": {
+              "Narrator": 0.4394,
+              "Agent": 0.5752,
+              "Steven": 0.3309
+            },
+            "chosen": "Agent"
+          }
+        ]
+      },
+      {
+        "paragraph": 33,
+        "index": 651,
+        "speaker": "Agent",
+        "start": 301.68,
+        "end": 302.12,
+        "voiceWindow": [
+          301.68,
+          302.12
+        ],
+        "scores": {
+          "Narrator": 0.2486,
+          "Agent": 0.3858,
+          "Steven": 0.1878
+        },
+        "chosen": "Agent",
+        "previousComparison": [
+          {
+            "paragraph": 34,
+            "index": 644,
+            "speaker": "Steven",
+            "start": 298.88,
+            "end": 304.04,
+            "voiceWindow": [
+              298.88,
+              304.04
+            ],
+            "scores": {
+              "Narrator": 0.4394,
+              "Agent": 0.5752,
+              "Steven": 0.3309
+            },
+            "chosen": "Agent"
+          }
+        ]
+      },
+      {
+        "paragraph": 34,
+        "index": 652,
+        "speaker": "Steven",
+        "start": 303,
+        "end": 304.04,
+        "voiceWindow": [
+          303,
+          304.04
+        ],
+        "scores": {
+          "Narrator": 0.1283,
+          "Agent": 0.2178,
+          "Steven": 0.4914
+        },
+        "chosen": "Steven",
+        "previousComparison": [
+          {
+            "paragraph": 34,
+            "index": 644,
+            "speaker": "Steven",
+            "start": 298.88,
+            "end": 304.04,
+            "voiceWindow": [
+              298.88,
+              304.04
+            ],
+            "scores": {
+              "Narrator": 0.4394,
+              "Agent": 0.5752,
+              "Steven": 0.3309
+            },
+            "chosen": "Agent"
+          }
+        ]
+      },
+      {
+        "paragraph": 35,
+        "index": 655,
+        "speaker": "Agent",
+        "start": 304.56,
+        "end": 311.44,
+        "voiceWindow": [
+          304.56,
+          311.44
+        ],
+        "scores": {
+          "Narrator": 0.548,
+          "Agent": 0.7232,
+          "Steven": 0.3034
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 681,
+        "speaker": "Agent",
+        "start": 311.44,
+        "end": 317.78,
+        "voiceWindow": [
+          311.44,
+          317.78
+        ],
+        "scores": {
+          "Narrator": 0.4412,
+          "Agent": 0.6862,
+          "Steven": 0.3411
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 701,
+        "speaker": "Agent",
+        "start": 317.78,
+        "end": 322.29,
+        "voiceWindow": [
+          317.78,
+          322.29
+        ],
+        "scores": {
+          "Narrator": 0.5456,
+          "Agent": 0.6127,
+          "Steven": 0.2703
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 36,
+        "index": 714,
+        "speaker": "Steven",
+        "start": 322.706,
+        "end": 323.71,
+        "voiceWindow": [
+          322.706,
+          323.71
+        ],
+        "scores": {
+          "Narrator": 0.1997,
+          "Agent": 0.2685,
+          "Steven": 0.533
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 37,
+        "index": 718,
+        "speaker": "Narrator",
+        "start": 327.47,
+        "end": 333.17,
+        "voiceWindow": [
+          327.47,
+          333.17
+        ],
+        "scores": {
+          "Narrator": 0.8446,
+          "Agent": 0.5255,
+          "Steven": 0.1845
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 37,
+        "index": 737,
+        "speaker": "Narrator",
+        "start": 343.4,
+        "end": 346.82,
+        "voiceWindow": [
+          343.4,
+          346.82
+        ],
+        "scores": {
+          "Narrator": 0.74,
+          "Agent": 0.528,
+          "Steven": 0.1938
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 38,
+        "index": 745,
+        "speaker": "Steven",
+        "start": 350.42,
+        "end": 352.34,
+        "voiceWindow": [
+          350.42,
+          352.34
+        ],
+        "scores": {
+          "Narrator": 0.2207,
+          "Agent": 0.341,
+          "Steven": 0.7088
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 39,
+        "index": 753,
+        "speaker": "Agent",
+        "start": 352.92,
+        "end": 357.74,
+        "voiceWindow": [
+          352.92,
+          357.74
+        ],
+        "scores": {
+          "Narrator": 0.3398,
+          "Agent": 0.7647,
+          "Steven": 0.2283
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 40,
+        "index": 772,
+        "speaker": "Steven",
+        "start": 358.02,
+        "end": 358.94,
+        "voiceWindow": [
+          358.02,
+          358.94
+        ],
+        "scores": {
+          "Narrator": 0.0775,
+          "Agent": 0.14,
+          "Steven": 0.4756
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 41,
+        "index": 776,
+        "speaker": "Agent",
+        "start": 359.42,
+        "end": 366.25,
+        "voiceWindow": [
+          359.42,
+          366.25
+        ],
+        "scores": {
+          "Narrator": 0.524,
+          "Agent": 0.7592,
+          "Steven": 0.2911
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 41,
+        "index": 798,
+        "speaker": "Agent",
+        "start": 366.25,
+        "end": 369.11,
+        "voiceWindow": [
+          366.25,
+          369.11
+        ],
+        "scores": {
+          "Narrator": 0.4634,
+          "Agent": 0.672,
+          "Steven": 0.2791
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 42,
+        "index": 808,
+        "speaker": "Steven",
+        "start": 369.67,
+        "end": 372.07,
+        "voiceWindow": [
+          369.67,
+          372.07
+        ],
+        "scores": {
+          "Narrator": 0.1662,
+          "Agent": 0.2634,
+          "Steven": 0.744
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 43,
+        "index": 817,
+        "speaker": "Agent",
+        "start": 372.69,
+        "end": 379.41,
+        "voiceWindow": [
+          372.69,
+          379.41
+        ],
+        "scores": {
+          "Narrator": 0.4463,
+          "Agent": 0.9192,
+          "Steven": 0.2848
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 43,
+        "index": 841,
+        "speaker": "Agent",
+        "start": 379.41,
+        "end": 381.53,
+        "voiceWindow": [
+          379.41,
+          381.53
+        ],
+        "scores": {
+          "Narrator": 0.3767,
+          "Agent": 0.6168,
+          "Steven": 0.2688
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 44,
+        "index": 851,
+        "speaker": "Steven",
+        "start": 382.34,
+        "end": 387.48,
+        "voiceWindow": [
+          382.34,
+          387.48
+        ],
+        "scores": {
+          "Narrator": 0.2128,
+          "Agent": 0.3186,
+          "Steven": 0.8639
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 45,
+        "index": 869,
+        "speaker": "Agent",
+        "start": 388.04,
+        "end": 389.98,
+        "voiceWindow": [
+          388.04,
+          389.98
+        ],
+        "scores": {
+          "Narrator": 0.3503,
+          "Agent": 0.6238,
+          "Steven": 0.2919
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 46,
+        "index": 876,
+        "speaker": "Steven",
+        "start": 390.72,
+        "end": 394.92,
+        "voiceWindow": [
+          390.72,
+          394.92
+        ],
+        "scores": {
+          "Narrator": 0.1628,
+          "Agent": 0.3193,
+          "Steven": 0.8881
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 47,
+        "index": 893,
+        "speaker": "Agent",
+        "start": 395.24,
+        "end": 395.74,
+        "voiceWindow": [
+          395.24,
+          395.74
+        ],
+        "scores": {
+          "Narrator": 0.1842,
+          "Agent": 0.3672,
+          "Steven": 0.1222
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 48,
+        "index": 896,
+        "speaker": "Narrator",
+        "start": 399.4,
+        "end": 405.13,
+        "voiceWindow": [
+          399.4,
+          405.13
+        ],
+        "scores": {
+          "Narrator": 0.9153,
+          "Agent": 0.4806,
+          "Steven": 0.1699
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "localRecognition": [
+    {
+      "single": 15,
+      "start": 292.49,
+      "end": 298.13,
+      "reason": "missing 634 Yes,",
+      "words": [
+        {
+          "text": "be",
+          "start": 292.49,
+          "end": 292.65
+        },
+        {
+          "text": "very",
+          "start": 292.65,
+          "end": 292.83
+        },
+        {
+          "text": "noisy.",
+          "start": 292.83,
+          "end": 293.35
+        },
+        {
+          "text": "I",
+          "start": 293.73,
+          "end": 293.77
+        },
+        {
+          "text": "know",
+          "start": 293.77,
+          "end": 293.99
+        },
+        {
+          "text": "the",
+          "start": 293.99,
+          "end": 294.15
+        },
+        {
+          "text": "area.",
+          "start": 294.15,
+          "end": 294.39
+        },
+        {
+          "text": "Yes,",
+          "start": 294.73,
+          "end": 295.01
+        },
+        {
+          "text": "it's",
+          "start": 295.11,
+          "end": 295.39
+        },
+        {
+          "text": "pretty",
+          "start": 295.39,
+          "end": 295.61
+        },
+        {
+          "text": "lively.",
+          "start": 295.61,
+          "end": 296.01
+        },
+        {
+          "text": "But",
+          "start": 296.57,
+          "end": 296.63
+        },
+        {
+          "text": "some",
+          "start": 296.63,
+          "end": 296.79
+        },
+        {
+          "text": "people",
+          "start": 296.79,
+          "end": 297.05
+        },
+        {
+          "text": "like",
+          "start": 297.05,
+          "end": 297.33
+        },
+        {
+          "text": "it",
+          "start": 297.33,
+          "end": 297.51
+        },
+        {
+          "text": "though.",
+          "start": 297.51,
+          "end": 297.71
+        }
+      ]
+    },
+    {
+      "single": 15,
+      "start": 320.29,
+      "end": 325.97,
+      "reason": "missing 714 Hmm,",
+      "words": [
+        {
+          "text": "I",
+          "start": 320.29,
+          "end": 320.39
+        },
+        {
+          "text": "think",
+          "start": 320.39,
+          "end": 320.65
+        },
+        {
+          "text": "it",
+          "start": 320.65,
+          "end": 320.81
+        },
+        {
+          "text": "would",
+          "start": 320.81,
+          "end": 320.91
+        },
+        {
+          "text": "suit",
+          "start": 320.91,
+          "end": 321.15
+        },
+        {
+          "text": "you",
+          "start": 321.15,
+          "end": 321.47
+        },
+        {
+          "text": "from",
+          "start": 321.47,
+          "end": 321.69
+        },
+        {
+          "text": "what",
+          "start": 321.69,
+          "end": 321.83
+        },
+        {
+          "text": "you've",
+          "start": 321.83,
+          "end": 321.95
+        },
+        {
+          "text": "said.",
+          "start": 321.95,
+          "end": 322.21
+        },
+        {
+          "text": "It",
+          "start": 322.75,
+          "end": 322.91
+        },
+        {
+          "text": "sounds",
+          "start": 322.91,
+          "end": 323.25
+        },
+        {
+          "text": "fine.",
+          "start": 323.25,
+          "end": 323.63
+        }
+      ]
+    },
+    {
+      "single": 15,
+      "start": 349.56,
+      "end": 354.56,
+      "reason": "missing 750 town",
+      "words": [
+        {
+          "text": "Why",
+          "start": 350.2,
+          "end": 350.62
+        },
+        {
+          "text": "is",
+          "start": 350.62,
+          "end": 350.8
+        },
+        {
+          "text": "that",
+          "start": 350.8,
+          "end": 350.92
+        },
+        {
+          "text": "part",
+          "start": 350.92,
+          "end": 351.18
+        },
+        {
+          "text": "of",
+          "start": 351.18,
+          "end": 351.28
+        },
+        {
+          "text": "town",
+          "start": 351.28,
+          "end": 351.52
+        },
+        {
+          "text": "so",
+          "start": 351.52,
+          "end": 351.84
+        },
+        {
+          "text": "popular?",
+          "start": 351.84,
+          "end": 352.28
+        },
+        {
+          "text": "Well,",
+          "start": 352.76,
+          "end": 353.16
+        },
+        {
+          "text": "there's",
+          "start": 353.3,
+          "end": 353.48
+        },
+        {
+          "text": "a",
+          "start": 353.48,
+          "end": 353.56
+        },
+        {
+          "text": "big",
+          "start": 353.56,
+          "end": 353.72
+        },
+        {
+          "text": "scheme",
+          "start": 353.72,
+          "end": 354
+        },
+        {
+          "text": "to",
+          "start": 354,
+          "end": 354.28
+        },
+        {
+          "text": "improve.",
+          "start": 354.28,
+          "end": 354.42
+        }
+      ]
+    }
+  ],
+  "speechDetection": [
+    {
+      "single": 15,
+      "index": 234,
+      "text": "Good",
+      "crop": [
+        149.96,
+        151.81
+      ],
+      "speech": [
+        [
+          151.496,
+          151.81
+        ]
+      ],
+      "selected": [
+        151.496,
+        151.56
+      ]
+    },
+    {
+      "single": 15,
+      "index": 312,
+      "text": "It'd",
+      "crop": [
+        179.64,
+        180.87
+      ],
+      "speech": [
+        [
+          179.8,
+          179.992
+        ],
+        [
+          180.44,
+          180.87
+        ]
+      ],
+      "selected": [
+        180.44,
+        180.62
+      ]
+    },
+    {
+      "single": 15,
+      "index": 318,
+      "text": "That",
+      "crop": [
+        182.3,
+        183.59
+      ],
+      "speech": [
+        [
+          182.3,
+          182.556
+        ],
+        [
+          182.876,
+          183.59
+        ]
+      ],
+      "selected": [
+        182.876,
+        183.34
+      ]
+    },
+    {
+      "single": 15,
+      "index": 513,
+      "text": "Right.",
+      "crop": [
+        247.97,
+        249.6
+      ],
+      "speech": [
+        [
+          248.514,
+          248.706
+        ],
+        [
+          249.41,
+          249.6
+        ]
+      ],
+      "selected": [
+        248.514,
+        248.69
+      ]
+    },
+    {
+      "single": 15,
+      "index": 714,
+      "text": "Hmm,",
+      "crop": [
+        322.29,
+        323.22
+      ],
+      "speech": [
+        [
+          322.706,
+          323.22
+        ]
+      ],
+      "selected": [
+        322.706,
+        322.97
+      ]
+    }
+  ],
+  "extraSpeechDetection": [],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "text": "You will hear a number of different recordings, and you will have to answer questions on what you hear. There will be time for you to read the instructions and questions, and you will have a chance to check your work. All the recordings will be played once only. The test is in four sections. At the end of the test, you will be given 10 minutes to transfer your answers to an answer sheet. Now turn to section 1."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Section 1. You will hear an estate agent talking to a customer who wants to rent a house. First, you have some time to look at questions 1 to 8. You will see that there is an example that has been done for you. On this occasion only, the conversation relating to this will be played first."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Good morning. How can I help you?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "Hello. I'm interested in renting a house somewhere in the town."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Right. Could I have your name, please?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "Yes, it's Steven Godfrey."
+    },
+    {
+      "speaker": "Agent",
+      "text": "And tell me how many bedrooms you're looking for."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Well, we need four, because I'm going to share the house with three friends."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "The number of bedrooms needed is four. So four has been written in the space. Now we shall begin. You should answer the questions as you listen, because you will not hear the recording a second time. Listen carefully. and answer questions one to eight."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Good morning. How can I help you?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "Hello. I'm interested in renting a house somewhere in the town."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Right. Could I have your name, please?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "Yes, it's Steven Godfrey."
+    },
+    {
+      "speaker": "Agent",
+      "text": "And tell me how many bedrooms you're looking for."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Well, we'd need four because I'm going to share the house with three friends."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Okay. There are several of that size on our books. They mostly belong to families who are working abroad at the moment. What about the location?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "It'd be nice to be central."
+    },
+    {
+      "speaker": "Agent",
+      "text": "That might be difficult, as most houses of that size are in the suburbs. Still, there are a few. What's your upper limit for the rent?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "We'd like something around £500 a month, but we could go up to £600 if we have to. But we can't go beyond that."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Do you know how long you want to rent the house for? The minimum length is six months, as you'd probably realise."
+    },
+    {
+      "speaker": "Steven",
+      "text": "We're at college here for two years, and we don't want to have to move during that time if we can avoid it."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Right. And how soon do you want to move in? All our lets start on the first of the month."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Well, as soon as possible, really. So that means September 1st."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Okay. Let me have a look at what we've got. We have photographs of all the houses on our books, so you can get an idea of what they're like. There's this one in Oakington Avenue at £550 a month. Combined living room and dining room with a separate kitchen. It doesn't have a garage though you can park in the road."
+    },
+    {
+      "speaker": "Steven",
+      "text": "We'd prefer to have one if possible."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Right. Then have a look at this house in Mead Street. It's got a very large living room and kitchen, bathroom, cloakroom."
+    },
+    {
+      "speaker": "Steven",
+      "text": "How much is it?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "That one's 580. It's very well furnished and equipped. It also has plenty of space for parking, and it's available for a minimum of a year. Oh, and there's a big garden."
+    },
+    {
+      "speaker": "Steven",
+      "text": "I don't think we could cope with that, to be honest. We'll be too busy to look after it."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Okay. Then there's this older house in Hamilton Road. Living room, kitchen, diner, and it has a study. 550 a month."
+    },
+    {
+      "speaker": "Steven",
+      "text": "That looks rather nice. But where abouts in Hamilton Road?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "Towards the western end."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Oh. That'll be very noisy. I know the area."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Yes, it's pretty lively. But some people like it, though. Well, what about this house in Devon Close?"
+    },
+    {
+      "speaker": "Steven",
+      "text": "That looks lovely."
+    },
+    {
+      "speaker": "Agent",
+      "text": "There's a big demand for houses in that area, so prices tend to be quite high. But this one hasn't been decorated for a few years, which has kept the rent down a bit. It's got a living room, dining room, and small kitchen, and it's 595 a month. I think it would suit you from what you've said."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Hmm, it sounds fine."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "Before you hear the rest of the conversation, you have some time to look at questions 9 and 10. Now listen, and answer questions 9 and 10."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Why is that part of town so popular?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "Well, there's a big scheme to improve the district, and it'll soon have the best facilities for miles around."
+    },
+    {
+      "speaker": "Steven",
+      "text": "What sort of thing?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "There's a big sports centre under construction, which will be very impressive when it's finished. In fact, the swimming pools already opened ahead of schedule, and it's attracting a lot of people."
+    },
+    {
+      "speaker": "Steven",
+      "text": "What about cinemas? Are there any in the area?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "The only one closed down last year, and it's now in the process of being converted into a film museum. The local people are trying to get a new cinema added to the scheme."
+    },
+    {
+      "speaker": "Steven",
+      "text": "I think I heard something about a plan to replace the existing concert hall with a larger one."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Ah, that's due to start next year."
+    },
+    {
+      "speaker": "Steven",
+      "text": "Well, it sounds an interesting area to live in. Could I go and see the house, please?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "Yes, of course."
+    },
+    {
+      "speaker": "Narrator",
+      "text": "That is the end of section one. You now have half a minute to check your answers."
+    }
+  ],
+  "otherMetadataSha256": "1692388260745e266b06df09ebb3d5d9e27455cd859a5642a494156dd9575818",
+  "questionsSha256": "cbae2721c85c9564f64ed4ebb5793c26099ca8c5a6a9606260ded2818f58a01f",
+  "timingNotes": [
+    "Every cue has positive duration and belongs to this section recording timeline; no interpolation across reading pauses.",
+    "Printed speaker labels are untimed UI nodes, allowing evidence citations to cross original transcription segment breaks.",
+    "Uncertain source words remain visible without an invented word clock.",
+    "The original calibrated references are retained. An alternative reference set failed leave-one-out controls and is rejected. For the short example question, the same bedroom question in the main call provides an independent known Agent utterance; both models select Agent by nearest-reference comparison. The initial centroid comparisons remain in the audit."
+  ],
+  "openingRecognition": [
+    {
+      "single": 15,
+      "start": 113,
+      "end": 130,
+      "words": [
+        {
+          "text": "May",
+          "start": 113,
+          "end": 113.14
+        },
+        {
+          "text": "I",
+          "start": 113.14,
+          "end": 113.22
+        },
+        {
+          "text": "have",
+          "start": 113.22,
+          "end": 113.3
+        },
+        {
+          "text": "your",
+          "start": 113.3,
+          "end": 113.44
+        },
+        {
+          "text": "name,",
+          "start": 113.44,
+          "end": 113.64
+        },
+        {
+          "text": "please?",
+          "start": 113.78,
+          "end": 113.98
+        },
+        {
+          "text": "Yes,",
+          "start": 114.4,
+          "end": 114.58
+        },
+        {
+          "text": "it's",
+          "start": 114.82,
+          "end": 115.08
+        },
+        {
+          "text": "Stephen",
+          "start": 115.08,
+          "end": 115.4
+        },
+        {
+          "text": "Godfrey.",
+          "start": 115.4,
+          "end": 115.96
+        },
+        {
+          "text": "And",
+          "start": 117.4,
+          "end": 117.6
+        },
+        {
+          "text": "tell",
+          "start": 117.6,
+          "end": 118
+        },
+        {
+          "text": "me",
+          "start": 118,
+          "end": 118.22
+        },
+        {
+          "text": "how",
+          "start": 118.22,
+          "end": 118.52
+        },
+        {
+          "text": "many",
+          "start": 118.52,
+          "end": 118.72
+        },
+        {
+          "text": "bedrooms",
+          "start": 118.72,
+          "end": 119.08
+        },
+        {
+          "text": "you're",
+          "start": 119.08,
+          "end": 119.44
+        },
+        {
+          "text": "looking",
+          "start": 119.44,
+          "end": 119.64
+        },
+        {
+          "text": "for.",
+          "start": 119.64,
+          "end": 119.98
+        },
+        {
+          "text": "Well,",
+          "start": 120.52,
+          "end": 120.76
+        },
+        {
+          "text": "we'd",
+          "start": 121.14,
+          "end": 121.56
+        },
+        {
+          "text": "need",
+          "start": 121.56,
+          "end": 121.74
+        },
+        {
+          "text": "four",
+          "start": 121.74,
+          "end": 122.26
+        },
+        {
+          "text": "because",
+          "start": 122.26,
+          "end": 122.86
+        },
+        {
+          "text": "I'm",
+          "start": 122.86,
+          "end": 123.1
+        },
+        {
+          "text": "going",
+          "start": 123.1,
+          "end": 123.2
+        },
+        {
+          "text": "to",
+          "start": 123.2,
+          "end": 123.38
+        },
+        {
+          "text": "share",
+          "start": 123.38,
+          "end": 123.56
+        },
+        {
+          "text": "the",
+          "start": 123.56,
+          "end": 123.72
+        },
+        {
+          "text": "house",
+          "start": 123.72,
+          "end": 123.92
+        },
+        {
+          "text": "with",
+          "start": 123.92,
+          "end": 124.18
+        },
+        {
+          "text": "three",
+          "start": 124.18,
+          "end": 124.36
+        },
+        {
+          "text": "friends.",
+          "start": 124.36,
+          "end": 124.74
+        },
+        {
+          "text": "The",
+          "start": 128.36,
+          "end": 128.68
+        },
+        {
+          "text": "number",
+          "start": 128.68,
+          "end": 128.94
+        },
+        {
+          "text": "of",
+          "start": 128.94,
+          "end": 129.2
+        },
+        {
+          "text": "bedrooms",
+          "start": 129.2,
+          "end": 129.58
+        },
+        {
+          "text": "needs...",
+          "start": 129.58,
+          "end": 129.98
+        }
+      ]
+    }
+  ],
+  "independentRecognition": [
+    {
+      "single": 15,
+      "start": 356,
+      "end": 373,
+      "words": [
+        {
+          "text": "the",
+          "start": 356,
+          "end": 356.08
+        },
+        {
+          "text": "best",
+          "start": 356.08,
+          "end": 356.24
+        },
+        {
+          "text": "facilities",
+          "start": 356.24,
+          "end": 356.76
+        },
+        {
+          "text": "for",
+          "start": 356.76,
+          "end": 357.06
+        },
+        {
+          "text": "miles",
+          "start": 357.06,
+          "end": 357.3
+        },
+        {
+          "text": "around",
+          "start": 357.3,
+          "end": 357.72
+        },
+        {
+          "text": "what",
+          "start": 357.72,
+          "end": 358.34
+        },
+        {
+          "text": "sort",
+          "start": 358.34,
+          "end": 358.56
+        },
+        {
+          "text": "of",
+          "start": 358.56,
+          "end": 358.72
+        },
+        {
+          "text": "thing",
+          "start": 358.72,
+          "end": 358.9
+        },
+        {
+          "text": "there's",
+          "start": 359.36,
+          "end": 359.6
+        },
+        {
+          "text": "a",
+          "start": 359.6,
+          "end": 359.66
+        },
+        {
+          "text": "big",
+          "start": 359.66,
+          "end": 359.78
+        },
+        {
+          "text": "sport",
+          "start": 359.78,
+          "end": 360.02
+        },
+        {
+          "text": "center",
+          "start": 360.02,
+          "end": 360.58
+        },
+        {
+          "text": "under",
+          "start": 360.58,
+          "end": 360.76
+        },
+        {
+          "text": "construction",
+          "start": 360.76,
+          "end": 361.28
+        },
+        {
+          "text": "which",
+          "start": 361.28,
+          "end": 361.7
+        },
+        {
+          "text": "will",
+          "start": 361.7,
+          "end": 361.88
+        },
+        {
+          "text": "be",
+          "start": 361.88,
+          "end": 362
+        },
+        {
+          "text": "very",
+          "start": 362,
+          "end": 362.18
+        },
+        {
+          "text": "impressive",
+          "start": 362.18,
+          "end": 362.7
+        },
+        {
+          "text": "when",
+          "start": 362.7,
+          "end": 362.9
+        },
+        {
+          "text": "it's",
+          "start": 362.9,
+          "end": 363
+        },
+        {
+          "text": "finished",
+          "start": 363,
+          "end": 363.46
+        },
+        {
+          "text": "in",
+          "start": 363.88,
+          "end": 364.12
+        },
+        {
+          "text": "fact",
+          "start": 364.12,
+          "end": 364.34
+        },
+        {
+          "text": "the",
+          "start": 364.34,
+          "end": 364.56
+        },
+        {
+          "text": "swimming",
+          "start": 364.56,
+          "end": 364.82
+        },
+        {
+          "text": "pools",
+          "start": 364.82,
+          "end": 365.18
+        },
+        {
+          "text": "already",
+          "start": 365.18,
+          "end": 365.54
+        },
+        {
+          "text": "opened",
+          "start": 365.54,
+          "end": 366.1
+        },
+        {
+          "text": "ahead",
+          "start": 366.1,
+          "end": 366.58
+        },
+        {
+          "text": "of",
+          "start": 366.58,
+          "end": 366.8
+        },
+        {
+          "text": "schedule",
+          "start": 366.8,
+          "end": 367.04
+        },
+        {
+          "text": "and",
+          "start": 367.44,
+          "end": 367.68
+        },
+        {
+          "text": "it's",
+          "start": 367.68,
+          "end": 367.9
+        },
+        {
+          "text": "attracting",
+          "start": 367.9,
+          "end": 368.3
+        },
+        {
+          "text": "a",
+          "start": 368.3,
+          "end": 368.44
+        },
+        {
+          "text": "lot",
+          "start": 368.44,
+          "end": 368.56
+        },
+        {
+          "text": "of",
+          "start": 368.56,
+          "end": 368.7
+        },
+        {
+          "text": "people",
+          "start": 368.7,
+          "end": 369.06
+        },
+        {
+          "text": "what",
+          "start": 369.64,
+          "end": 369.94
+        },
+        {
+          "text": "about",
+          "start": 369.94,
+          "end": 370.16
+        },
+        {
+          "text": "cinemas",
+          "start": 370.16,
+          "end": 370.76
+        },
+        {
+          "text": "are",
+          "start": 370.76,
+          "end": 371.14
+        },
+        {
+          "text": "there",
+          "start": 371.14,
+          "end": 371.38
+        },
+        {
+          "text": "any",
+          "start": 371.38,
+          "end": 371.58
+        },
+        {
+          "text": "in",
+          "start": 371.58,
+          "end": 371.72
+        },
+        {
+          "text": "the",
+          "start": 371.72,
+          "end": 371.82
+        },
+        {
+          "text": "area",
+          "start": 371.82,
+          "end": 372.14
+        },
+        {
+          "text": "the",
+          "start": 372.14,
+          "end": 372.86
+        }
+      ]
+    }
+  ],
+  "secondaryVoiceComparison": {
+    "model": "wespeaker-English",
+    "anchors": {
+      "Narrator": [
+        [
+          7.47,
+          13.45
+        ],
+        [
+          91.85,
+          98.78
+        ],
+        [
+          399.4,
+          405.13
+        ]
+      ],
+      "Agent": [
+        [
+          171.5,
+          177.76
+        ],
+        [
+          265.37,
+          269.95
+        ],
+        [
+          372.69,
+          379.41
+        ]
+      ],
+      "Steven": [
+        [
+          107.43,
+          110.75
+        ],
+        [
+          219.96,
+          224.2
+        ],
+        [
+          390.72,
+          394.92
+        ]
+      ]
+    },
+    "checks": [
+      {
+        "paragraph": 6,
+        "index": 166,
+        "speaker": "Agent",
+        "start": 117.29,
+        "end": 119.99,
+        "voiceWindow": [
+          117.29,
+          119.99
+        ],
+        "scores": {
+          "Narrator": 0.9292,
+          "Agent": 0.9248,
+          "Steven": 0.7895
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 34,
+        "index": 644,
+        "speaker": "Steven",
+        "start": 298.88,
+        "end": 304.04,
+        "voiceWindow": [
+          298.88,
+          304.04
+        ],
+        "scores": {
+          "Narrator": 0.9345,
+          "Agent": 0.9245,
+          "Steven": 0.8136
+        },
+        "chosen": "Narrator"
+      }
+    ]
+  },
+  "initialVoiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          7.47,
+          13.45
+        ],
+        [
+          91.85,
+          98.78
+        ],
+        [
+          399.4,
+          405.13
+        ]
+      ],
+      "Agent": [
+        [
+          171.5,
+          177.76
+        ],
+        [
+          265.37,
+          269.95
+        ],
+        [
+          372.69,
+          379.41
+        ]
+      ],
+      "Steven": [
+        [
+          107.43,
+          110.75
+        ],
+        [
+          219.96,
+          224.2
+        ],
+        [
+          390.72,
+          394.92
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          7.47,
+          13.45
+        ],
+        "scores": {
+          "Narrator": 0.7663,
+          "Agent": 0.4265,
+          "Steven": 0.128
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          91.85,
+          98.78
+        ],
+        "scores": {
+          "Narrator": 0.7808,
+          "Agent": 0.4343,
+          "Steven": 0.1983
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          399.4,
+          405.13
+        ],
+        "scores": {
+          "Narrator": 0.8053,
+          "Agent": 0.4806,
+          "Steven": 0.1699
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          171.5,
+          177.76
+        ],
+        "scores": {
+          "Narrator": 0.4306,
+          "Agent": 0.7284,
+          "Steven": 0.3851
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          265.37,
+          269.95
+        ],
+        "scores": {
+          "Narrator": 0.4318,
+          "Agent": 0.6659,
+          "Steven": 0.2588
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          372.69,
+          379.41
+        ],
+        "scores": {
+          "Narrator": 0.4463,
+          "Agent": 0.8089,
+          "Steven": 0.2848
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          107.43,
+          110.75
+        ],
+        "scores": {
+          "Narrator": 0.1271,
+          "Agent": 0.2675,
+          "Steven": 0.7716
+        },
+        "chosen": "Steven"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          219.96,
+          224.2
+        ],
+        "scores": {
+          "Narrator": 0.2062,
+          "Agent": 0.3649,
+          "Steven": 0.8305
+        },
+        "chosen": "Steven"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          390.72,
+          394.92
+        ],
+        "scores": {
+          "Narrator": 0.1628,
+          "Agent": 0.3193,
+          "Steven": 0.749
+        },
+        "chosen": "Steven"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 7.47,
+        "end": 13.45,
+        "voiceWindow": [
+          7.47,
+          13.45
+        ],
+        "scores": {
+          "Narrator": 0.8966,
+          "Agent": 0.4265,
+          "Steven": 0.128
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 19,
+        "speaker": "Narrator",
+        "start": 14.75,
+        "end": 20.37,
+        "voiceWindow": [
+          14.75,
+          20.37
+        ],
+        "scores": {
+          "Narrator": 0.7803,
+          "Agent": 0.4957,
+          "Steven": 0.1994
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 41,
+        "speaker": "Narrator",
+        "start": 21.71,
+        "end": 28.66,
+        "voiceWindow": [
+          21.71,
+          28.66
+        ],
+        "scores": {
+          "Narrator": 0.8115,
+          "Agent": 0.4989,
+          "Steven": 0.1791
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 58,
+        "speaker": "Narrator",
+        "start": 28.66,
+        "end": 33.24,
+        "voiceWindow": [
+          28.66,
+          33.24
+        ],
+        "scores": {
+          "Narrator": 0.7781,
+          "Agent": 0.4603,
+          "Steven": 0.1743
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 75,
+        "speaker": "Narrator",
+        "start": 35.55,
+        "end": 36.99,
+        "voiceWindow": [
+          32.49,
+          36.99
+        ],
+        "scores": {
+          "Narrator": 0.6238,
+          "Agent": 0.3264,
+          "Steven": 0.0092
+        },
+        "chosen": "Narrator",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.6634,
+            "Agent": 0.4439,
+            "Steven": 0.0601
+          },
+          "chosen": "Narrator"
+        }
+      },
+      {
+        "paragraph": 1,
+        "index": 80,
+        "speaker": "Narrator",
+        "start": 40.36,
+        "end": 46.66,
+        "voiceWindow": [
+          40.36,
+          46.66
+        ],
+        "scores": {
+          "Narrator": 0.8569,
+          "Agent": 0.441,
+          "Steven": 0.1241
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 98,
+        "speaker": "Narrator",
+        "start": 47.78,
+        "end": 51.54,
+        "voiceWindow": [
+          47.78,
+          51.54
+        ],
+        "scores": {
+          "Narrator": 0.7472,
+          "Agent": 0.3873,
+          "Steven": 0.1942
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 110,
+        "speaker": "Narrator",
+        "start": 91.85,
+        "end": 98.78,
+        "voiceWindow": [
+          91.85,
+          98.78
+        ],
+        "scores": {
+          "Narrator": 0.9036,
+          "Agent": 0.4343,
+          "Steven": 0.1983
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 129,
+        "speaker": "Narrator",
+        "start": 98.78,
+        "end": 101.76,
+        "voiceWindow": [
+          98.78,
+          101.76
+        ],
+        "scores": {
+          "Narrator": 0.7896,
+          "Agent": 0.5083,
+          "Steven": 0.2351
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 137,
+        "speaker": "Agent",
+        "start": 105.43,
+        "end": 106.93,
+        "voiceWindow": [
+          105.43,
+          106.93
+        ],
+        "scores": {
+          "Narrator": 0.4094,
+          "Agent": 0.577,
+          "Steven": 0.239
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 3,
+        "index": 144,
+        "speaker": "Steven",
+        "start": 107.43,
+        "end": 110.75,
+        "voiceWindow": [
+          107.43,
+          110.75
+        ],
+        "scores": {
+          "Narrator": 0.1271,
+          "Agent": 0.2675,
+          "Steven": 0.8992
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 4,
+        "index": 155,
+        "speaker": "Agent",
+        "start": 111.29,
+        "end": 113.97,
+        "voiceWindow": [
+          111.29,
+          113.97
+        ],
+        "scores": {
+          "Narrator": 0.5101,
+          "Agent": 0.5813,
+          "Steven": 0.276
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 5,
+        "index": 162,
+        "speaker": "Steven",
+        "start": 114.41,
+        "end": 115.95,
+        "voiceWindow": [
+          114.41,
+          115.95
+        ],
+        "scores": {
+          "Narrator": 0.1201,
+          "Agent": 0.2584,
+          "Steven": 0.6494
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 6,
+        "index": 166,
+        "speaker": "Agent",
+        "start": 117.29,
+        "end": 119.99,
+        "voiceWindow": [
+          117.29,
+          119.99
+        ],
+        "scores": {
+          "Narrator": 0.4992,
+          "Agent": 0.4802,
+          "Steven": 0.3182
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 7,
+        "index": 175,
+        "speaker": "Steven",
+        "start": 120.53,
+        "end": 124.73,
+        "voiceWindow": [
+          120.53,
+          124.73
+        ],
+        "scores": {
+          "Narrator": 0.1525,
+          "Agent": 0.3458,
+          "Steven": 0.7276
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 8,
+        "index": 189,
+        "speaker": "Narrator",
+        "start": 128.58,
+        "end": 134.1,
+        "voiceWindow": [
+          128.58,
+          134.1
+        ],
+        "scores": {
+          "Narrator": 0.7499,
+          "Agent": 0.515,
+          "Steven": 0.1676
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 8,
+        "index": 204,
+        "speaker": "Narrator",
+        "start": 135.82,
+        "end": 142.31,
+        "voiceWindow": [
+          135.82,
+          142.31
+        ],
+        "scores": {
+          "Narrator": 0.7985,
+          "Agent": 0.5503,
+          "Steven": 0.2328
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 8,
+        "index": 225,
+        "speaker": "Narrator",
+        "start": 142.31,
+        "end": 147.82,
+        "voiceWindow": [
+          142.31,
+          147.82
+        ],
+        "scores": {
+          "Narrator": 0.8049,
+          "Agent": 0.3626,
+          "Steven": 0.1595
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 9,
+        "index": 234,
+        "speaker": "Agent",
+        "start": 151.496,
+        "end": 152.94,
+        "voiceWindow": [
+          151.496,
+          152.94
+        ],
+        "scores": {
+          "Narrator": 0.4397,
+          "Agent": 0.5997,
+          "Steven": 0.3047
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 10,
+        "index": 241,
+        "speaker": "Steven",
+        "start": 153.46,
+        "end": 156.76,
+        "voiceWindow": [
+          153.46,
+          156.76
+        ],
+        "scores": {
+          "Narrator": 0.1032,
+          "Agent": 0.2611,
+          "Steven": 0.8738
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 11,
+        "index": 252,
+        "speaker": "Agent",
+        "start": 157.38,
+        "end": 159.94,
+        "voiceWindow": [
+          157.38,
+          159.94
+        ],
+        "scores": {
+          "Narrator": 0.4704,
+          "Agent": 0.5698,
+          "Steven": 0.2245
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 12,
+        "index": 259,
+        "speaker": "Steven",
+        "start": 160.38,
+        "end": 161.94,
+        "voiceWindow": [
+          160.38,
+          161.94
+        ],
+        "scores": {
+          "Narrator": 0.045,
+          "Agent": 0.185,
+          "Steven": 0.5524
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 13,
+        "index": 263,
+        "speaker": "Agent",
+        "start": 163.32,
+        "end": 165.98,
+        "voiceWindow": [
+          163.32,
+          165.98
+        ],
+        "scores": {
+          "Narrator": 0.4551,
+          "Agent": 0.515,
+          "Steven": 0.2975
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 14,
+        "index": 272,
+        "speaker": "Steven",
+        "start": 166.48,
+        "end": 170.74,
+        "voiceWindow": [
+          166.48,
+          170.74
+        ],
+        "scores": {
+          "Narrator": 0.1765,
+          "Agent": 0.3049,
+          "Steven": 0.7466
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 15,
+        "index": 286,
+        "speaker": "Agent",
+        "start": 171.5,
+        "end": 177.76,
+        "voiceWindow": [
+          171.5,
+          177.76
+        ],
+        "scores": {
+          "Narrator": 0.4306,
+          "Agent": 0.8808,
+          "Steven": 0.3851
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 15,
+        "index": 308,
+        "speaker": "Agent",
+        "start": 178.52,
+        "end": 179.64,
+        "voiceWindow": [
+          175.14,
+          179.64
+        ],
+        "scores": {
+          "Narrator": 0.4036,
+          "Agent": 0.8062,
+          "Steven": 0.3303
+        },
+        "chosen": "Agent",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2229,
+            "Agent": 0.3951,
+            "Steven": 0.1586
+          },
+          "chosen": "Agent"
+        }
+      },
+      {
+        "paragraph": 16,
+        "index": 312,
+        "speaker": "Steven",
+        "start": 180.44,
+        "end": 182.3,
+        "voiceWindow": [
+          180.44,
+          182.3
+        ],
+        "scores": {
+          "Narrator": 0.163,
+          "Agent": 0.3062,
+          "Steven": 0.6567
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 17,
+        "index": 318,
+        "speaker": "Agent",
+        "start": 182.876,
+        "end": 188.92,
+        "voiceWindow": [
+          182.876,
+          188.92
+        ],
+        "scores": {
+          "Narrator": 0.4138,
+          "Agent": 0.7805,
+          "Steven": 0.3331
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 17,
+        "index": 337,
+        "speaker": "Agent",
+        "start": 189.74,
+        "end": 191.66,
+        "voiceWindow": [
+          189.74,
+          191.66
+        ],
+        "scores": {
+          "Narrator": 0.3098,
+          "Agent": 0.5218,
+          "Steven": 0.1003
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 18,
+        "index": 344,
+        "speaker": "Steven",
+        "start": 192.28,
+        "end": 198.72,
+        "voiceWindow": [
+          192.28,
+          198.72
+        ],
+        "scores": {
+          "Narrator": 0.1548,
+          "Agent": 0.276,
+          "Steven": 0.8225
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 18,
+        "index": 362,
+        "speaker": "Steven",
+        "start": 199.34,
+        "end": 200.52,
+        "voiceWindow": [
+          196.02,
+          200.52
+        ],
+        "scores": {
+          "Narrator": 0.1603,
+          "Agent": 0.2932,
+          "Steven": 0.8327
+        },
+        "chosen": "Steven",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.1253,
+            "Agent": 0.2886,
+            "Steven": 0.667
+          },
+          "chosen": "Steven"
+        }
+      },
+      {
+        "paragraph": 19,
+        "index": 368,
+        "speaker": "Agent",
+        "start": 201.71,
+        "end": 207.31,
+        "voiceWindow": [
+          201.71,
+          207.31
+        ],
+        "scores": {
+          "Narrator": 0.4912,
+          "Agent": 0.7715,
+          "Steven": 0.2863
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 20,
+        "index": 390,
+        "speaker": "Steven",
+        "start": 207.92,
+        "end": 213.74,
+        "voiceWindow": [
+          207.92,
+          213.74
+        ],
+        "scores": {
+          "Narrator": 0.2762,
+          "Agent": 0.3716,
+          "Steven": 0.8023
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 21,
+        "index": 413,
+        "speaker": "Agent",
+        "start": 214.16,
+        "end": 219.5,
+        "voiceWindow": [
+          214.16,
+          219.5
+        ],
+        "scores": {
+          "Narrator": 0.5456,
+          "Agent": 0.5881,
+          "Steven": 0.2246
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 22,
+        "index": 433,
+        "speaker": "Steven",
+        "start": 219.96,
+        "end": 224.2,
+        "voiceWindow": [
+          219.96,
+          224.2
+        ],
+        "scores": {
+          "Narrator": 0.2062,
+          "Agent": 0.3649,
+          "Steven": 0.9271
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 23,
+        "index": 444,
+        "speaker": "Agent",
+        "start": 224.5,
+        "end": 231.42,
+        "voiceWindow": [
+          224.5,
+          231.42
+        ],
+        "scores": {
+          "Narrator": 0.4411,
+          "Agent": 0.7756,
+          "Steven": 0.3266
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 23,
+        "index": 473,
+        "speaker": "Agent",
+        "start": 231.42,
+        "end": 237.77,
+        "voiceWindow": [
+          231.42,
+          237.77
+        ],
+        "scores": {
+          "Narrator": 0.5283,
+          "Agent": 0.7591,
+          "Steven": 0.2294
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 23,
+        "index": 484,
+        "speaker": "Agent",
+        "start": 238.19,
+        "end": 245.17,
+        "voiceWindow": [
+          238.19,
+          245.17
+        ],
+        "scores": {
+          "Narrator": 0.5897,
+          "Agent": 0.7461,
+          "Steven": 0.3317
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 24,
+        "index": 506,
+        "speaker": "Steven",
+        "start": 246.03,
+        "end": 247.97,
+        "voiceWindow": [
+          246.03,
+          247.97
+        ],
+        "scores": {
+          "Narrator": 0.1763,
+          "Agent": 0.3506,
+          "Steven": 0.641
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 25,
+        "index": 513,
+        "speaker": "Agent",
+        "start": 248.514,
+        "end": 255.09,
+        "voiceWindow": [
+          248.514,
+          255.09
+        ],
+        "scores": {
+          "Narrator": 0.5255,
+          "Agent": 0.7077,
+          "Steven": 0.2584
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 25,
+        "index": 532,
+        "speaker": "Agent",
+        "start": 255.09,
+        "end": 257.17,
+        "voiceWindow": [
+          255.09,
+          257.17
+        ],
+        "scores": {
+          "Narrator": 0.2947,
+          "Agent": 0.4713,
+          "Steven": 0.1692
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 26,
+        "index": 535,
+        "speaker": "Steven",
+        "start": 257.39,
+        "end": 258.01,
+        "voiceWindow": [
+          257.39,
+          258.01
+        ],
+        "scores": {
+          "Narrator": 0.1569,
+          "Agent": 0.2302,
+          "Steven": 0.4487
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 27,
+        "index": 539,
+        "speaker": "Agent",
+        "start": 258.45,
+        "end": 265.13,
+        "voiceWindow": [
+          258.45,
+          265.13
+        ],
+        "scores": {
+          "Narrator": 0.5531,
+          "Agent": 0.7652,
+          "Steven": 0.2536
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 27,
+        "index": 556,
+        "speaker": "Agent",
+        "start": 265.37,
+        "end": 269.95,
+        "voiceWindow": [
+          265.37,
+          269.95
+        ],
+        "scores": {
+          "Narrator": 0.4318,
+          "Agent": 0.849,
+          "Steven": 0.2588
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 28,
+        "index": 571,
+        "speaker": "Steven",
+        "start": 270.69,
+        "end": 274.99,
+        "voiceWindow": [
+          270.69,
+          274.99
+        ],
+        "scores": {
+          "Narrator": 0.2371,
+          "Agent": 0.3668,
+          "Steven": 0.7545
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 29,
+        "index": 590,
+        "speaker": "Agent",
+        "start": 275.55,
+        "end": 282.54,
+        "voiceWindow": [
+          275.55,
+          282.54
+        ],
+        "scores": {
+          "Narrator": 0.5235,
+          "Agent": 0.7296,
+          "Steven": 0.3649
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 29,
+        "index": 606,
+        "speaker": "Agent",
+        "start": 282.54,
+        "end": 285.16,
+        "voiceWindow": [
+          282.54,
+          285.16
+        ],
+        "scores": {
+          "Narrator": 0.5321,
+          "Agent": 0.6599,
+          "Steven": 0.2463
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 30,
+        "index": 611,
+        "speaker": "Steven",
+        "start": 285.64,
+        "end": 289.22,
+        "voiceWindow": [
+          285.64,
+          289.22
+        ],
+        "scores": {
+          "Narrator": 0.2269,
+          "Agent": 0.3196,
+          "Steven": 0.856
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 31,
+        "index": 621,
+        "speaker": "Agent",
+        "start": 290,
+        "end": 291.36,
+        "voiceWindow": [
+          290,
+          291.36
+        ],
+        "scores": {
+          "Narrator": 0.168,
+          "Agent": 0.2443,
+          "Steven": 0.0973
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 32,
+        "index": 625,
+        "speaker": "Steven",
+        "start": 291.64,
+        "end": 294.49,
+        "voiceWindow": [
+          291.64,
+          294.49
+        ],
+        "scores": {
+          "Narrator": 0.1763,
+          "Agent": 0.229,
+          "Steven": 0.7481
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 33,
+        "index": 634,
+        "speaker": "Agent",
+        "start": 294.73,
+        "end": 297.77,
+        "voiceWindow": [
+          294.73,
+          297.77
+        ],
+        "scores": {
+          "Narrator": 0.3755,
+          "Agent": 0.5945,
+          "Steven": 0.2496
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 34,
+        "index": 644,
+        "speaker": "Steven",
+        "start": 298.88,
+        "end": 304.04,
+        "voiceWindow": [
+          298.88,
+          304.04
+        ],
+        "scores": {
+          "Narrator": 0.4394,
+          "Agent": 0.5752,
+          "Steven": 0.3309
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 655,
+        "speaker": "Agent",
+        "start": 304.56,
+        "end": 311.44,
+        "voiceWindow": [
+          304.56,
+          311.44
+        ],
+        "scores": {
+          "Narrator": 0.548,
+          "Agent": 0.7232,
+          "Steven": 0.3034
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 681,
+        "speaker": "Agent",
+        "start": 311.44,
+        "end": 317.78,
+        "voiceWindow": [
+          311.44,
+          317.78
+        ],
+        "scores": {
+          "Narrator": 0.4412,
+          "Agent": 0.6862,
+          "Steven": 0.3411
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 701,
+        "speaker": "Agent",
+        "start": 317.78,
+        "end": 322.29,
+        "voiceWindow": [
+          317.78,
+          322.29
+        ],
+        "scores": {
+          "Narrator": 0.5456,
+          "Agent": 0.6127,
+          "Steven": 0.2703
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 36,
+        "index": 714,
+        "speaker": "Steven",
+        "start": 322.706,
+        "end": 323.71,
+        "voiceWindow": [
+          322.706,
+          323.71
+        ],
+        "scores": {
+          "Narrator": 0.1997,
+          "Agent": 0.2685,
+          "Steven": 0.533
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 37,
+        "index": 718,
+        "speaker": "Narrator",
+        "start": 327.47,
+        "end": 333.17,
+        "voiceWindow": [
+          327.47,
+          333.17
+        ],
+        "scores": {
+          "Narrator": 0.8446,
+          "Agent": 0.5255,
+          "Steven": 0.1845
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 37,
+        "index": 737,
+        "speaker": "Narrator",
+        "start": 343.4,
+        "end": 346.82,
+        "voiceWindow": [
+          343.4,
+          346.82
+        ],
+        "scores": {
+          "Narrator": 0.74,
+          "Agent": 0.528,
+          "Steven": 0.1938
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 38,
+        "index": 745,
+        "speaker": "Steven",
+        "start": 350.42,
+        "end": 352.34,
+        "voiceWindow": [
+          350.42,
+          352.34
+        ],
+        "scores": {
+          "Narrator": 0.2207,
+          "Agent": 0.341,
+          "Steven": 0.7088
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 39,
+        "index": 753,
+        "speaker": "Agent",
+        "start": 352.92,
+        "end": 357.74,
+        "voiceWindow": [
+          352.92,
+          357.74
+        ],
+        "scores": {
+          "Narrator": 0.3398,
+          "Agent": 0.7647,
+          "Steven": 0.2283
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 40,
+        "index": 772,
+        "speaker": "Steven",
+        "start": 358.02,
+        "end": 358.94,
+        "voiceWindow": [
+          358.02,
+          358.94
+        ],
+        "scores": {
+          "Narrator": 0.0775,
+          "Agent": 0.14,
+          "Steven": 0.4756
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 41,
+        "index": 776,
+        "speaker": "Agent",
+        "start": 359.42,
+        "end": 366.25,
+        "voiceWindow": [
+          359.42,
+          366.25
+        ],
+        "scores": {
+          "Narrator": 0.524,
+          "Agent": 0.7592,
+          "Steven": 0.2911
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 41,
+        "index": 798,
+        "speaker": "Agent",
+        "start": 366.25,
+        "end": 369.11,
+        "voiceWindow": [
+          366.25,
+          369.11
+        ],
+        "scores": {
+          "Narrator": 0.4634,
+          "Agent": 0.672,
+          "Steven": 0.2791
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 42,
+        "index": 808,
+        "speaker": "Steven",
+        "start": 369.67,
+        "end": 372.07,
+        "voiceWindow": [
+          369.67,
+          372.07
+        ],
+        "scores": {
+          "Narrator": 0.1662,
+          "Agent": 0.2634,
+          "Steven": 0.744
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 43,
+        "index": 817,
+        "speaker": "Agent",
+        "start": 372.69,
+        "end": 379.41,
+        "voiceWindow": [
+          372.69,
+          379.41
+        ],
+        "scores": {
+          "Narrator": 0.4463,
+          "Agent": 0.9192,
+          "Steven": 0.2848
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 43,
+        "index": 841,
+        "speaker": "Agent",
+        "start": 379.41,
+        "end": 381.53,
+        "voiceWindow": [
+          379.41,
+          381.53
+        ],
+        "scores": {
+          "Narrator": 0.3767,
+          "Agent": 0.6168,
+          "Steven": 0.2688
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 44,
+        "index": 851,
+        "speaker": "Steven",
+        "start": 382.34,
+        "end": 387.48,
+        "voiceWindow": [
+          382.34,
+          387.48
+        ],
+        "scores": {
+          "Narrator": 0.2128,
+          "Agent": 0.3186,
+          "Steven": 0.8639
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 45,
+        "index": 869,
+        "speaker": "Agent",
+        "start": 388.04,
+        "end": 389.98,
+        "voiceWindow": [
+          388.04,
+          389.98
+        ],
+        "scores": {
+          "Narrator": 0.3503,
+          "Agent": 0.6238,
+          "Steven": 0.2919
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 46,
+        "index": 876,
+        "speaker": "Steven",
+        "start": 390.72,
+        "end": 394.92,
+        "voiceWindow": [
+          390.72,
+          394.92
+        ],
+        "scores": {
+          "Narrator": 0.1628,
+          "Agent": 0.3193,
+          "Steven": 0.8881
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 47,
+        "index": 893,
+        "speaker": "Agent",
+        "start": 395.24,
+        "end": 395.74,
+        "voiceWindow": [
+          395.24,
+          395.74
+        ],
+        "scores": {
+          "Narrator": 0.1842,
+          "Agent": 0.3672,
+          "Steven": 0.1222
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 48,
+        "index": 896,
+        "speaker": "Narrator",
+        "start": 399.4,
+        "end": 405.13,
+        "voiceWindow": [
+          399.4,
+          405.13
+        ],
+        "scores": {
+          "Narrator": 0.9153,
+          "Agent": 0.4806,
+          "Steven": 0.1699
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "repeatedUtteranceComparison": [
+    {
+      "model": "embedding.onnx",
+      "target": [
+        117.29,
+        119.99
+      ],
+      "knownRepeat": {
+        "speaker": "Agent",
+        "sourceIndices": [
+          263,
+          271
+        ],
+        "window": [
+          163.32,
+          165.98
+        ],
+        "text": "And tell me how many bedrooms you're looking for."
+      },
+      "method": "nearest-anchor-with-independent-repeated-dialogue-utterance",
+      "scores": {
+        "Narrator": 0.5363,
+        "Agent": 0.8603,
+        "Steven": 0.3416
+      },
+      "chosen": "Agent"
+    },
+    {
+      "model": "wespeaker.onnx",
+      "target": [
+        117.29,
+        119.99
+      ],
+      "knownRepeat": {
+        "speaker": "Agent",
+        "sourceIndices": [
+          263,
+          271
+        ],
+        "window": [
+          163.32,
+          165.98
+        ],
+        "text": "And tell me how many bedrooms you're looking for."
+      },
+      "method": "nearest-anchor-with-independent-repeated-dialogue-utterance",
+      "scores": {
+        "Narrator": 0.9335,
+        "Agent": 0.968,
+        "Steven": 0.8307
+      },
+      "chosen": "Agent"
+    }
+  ],
+  "rejectedAlternativeCalibration": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific leave-one-out controls used for English speech",
+    "anchors": {
+      "Narrator": [
+        [
+          7.47,
+          13.45
+        ],
+        [
+          91.85,
+          98.78
+        ],
+        [
+          399.4,
+          405.13
+        ]
+      ],
+      "Agent": [
+        [
+          163.32,
+          165.98
+        ],
+        [
+          224.5,
+          226.54
+        ],
+        [
+          352.92,
+          357.74
+        ]
+      ],
+      "Steven": [
+        [
+          107.43,
+          110.75
+        ],
+        [
+          192.28,
+          200.52
+        ],
+        [
+          390.72,
+          394.92
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          7.47,
+          13.45
+        ],
+        "scores": {
+          "Narrator": 0.7663,
+          "Agent": 0.4012,
+          "Steven": 0.1202
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          91.85,
+          98.78
+        ],
+        "scores": {
+          "Narrator": 0.7808,
+          "Agent": 0.4461,
+          "Steven": 0.1807
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          399.4,
+          405.13
+        ],
+        "scores": {
+          "Narrator": 0.8053,
+          "Agent": 0.4267,
+          "Steven": 0.1529
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          163.32,
+          165.98
+        ],
+        "scores": {
+          "Narrator": 0.4551,
+          "Agent": 0.3975,
+          "Steven": 0.2743
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          224.5,
+          226.54
+        ],
+        "scores": {
+          "Narrator": 0.2957,
+          "Agent": 0.4327,
+          "Steven": 0.2876
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Agent",
+        "window": [
+          352.92,
+          357.74
+        ],
+        "scores": {
+          "Narrator": 0.3398,
+          "Agent": 0.6212,
+          "Steven": 0.2193
+        },
+        "chosen": "Agent"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          107.43,
+          110.75
+        ],
+        "scores": {
+          "Narrator": 0.1271,
+          "Agent": 0.2824,
+          "Steven": 0.7617
+        },
+        "chosen": "Steven"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          192.28,
+          200.52
+        ],
+        "scores": {
+          "Narrator": 0.1611,
+          "Agent": 0.3382,
+          "Steven": 0.806
+        },
+        "chosen": "Steven"
+      },
+      {
+        "label": "Steven",
+        "window": [
+          390.72,
+          394.92
+        ],
+        "scores": {
+          "Narrator": 0.1628,
+          "Agent": 0.2859,
+          "Steven": 0.7447
+        },
+        "chosen": "Steven"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 7.47,
+        "end": 13.45,
+        "voiceWindow": [
+          7.47,
+          13.45
+        ],
+        "scores": {
+          "Narrator": 0.8966,
+          "Agent": 0.4012,
+          "Steven": 0.1202
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 19,
+        "speaker": "Narrator",
+        "start": 14.75,
+        "end": 20.37,
+        "voiceWindow": [
+          14.75,
+          20.37
+        ],
+        "scores": {
+          "Narrator": 0.7803,
+          "Agent": 0.4449,
+          "Steven": 0.1956
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 41,
+        "speaker": "Narrator",
+        "start": 21.71,
+        "end": 28.66,
+        "voiceWindow": [
+          21.71,
+          28.66
+        ],
+        "scores": {
+          "Narrator": 0.8115,
+          "Agent": 0.4143,
+          "Steven": 0.1664
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 58,
+        "speaker": "Narrator",
+        "start": 28.66,
+        "end": 33.24,
+        "voiceWindow": [
+          28.66,
+          33.24
+        ],
+        "scores": {
+          "Narrator": 0.7781,
+          "Agent": 0.4112,
+          "Steven": 0.1608
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 75,
+        "speaker": "Narrator",
+        "start": 35.55,
+        "end": 36.99,
+        "voiceWindow": [
+          32.49,
+          36.99
+        ],
+        "scores": {
+          "Narrator": 0.6238,
+          "Agent": 0.2257,
+          "Steven": -0.001
+        },
+        "chosen": "Narrator",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.6634,
+            "Agent": 0.3125,
+            "Steven": 0.0504
+          },
+          "chosen": "Narrator"
+        }
+      },
+      {
+        "paragraph": 1,
+        "index": 80,
+        "speaker": "Narrator",
+        "start": 40.36,
+        "end": 46.66,
+        "voiceWindow": [
+          40.36,
+          46.66
+        ],
+        "scores": {
+          "Narrator": 0.8569,
+          "Agent": 0.3991,
+          "Steven": 0.1027
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 98,
+        "speaker": "Narrator",
+        "start": 47.78,
+        "end": 51.54,
+        "voiceWindow": [
+          47.78,
+          51.54
+        ],
+        "scores": {
+          "Narrator": 0.7472,
+          "Agent": 0.3562,
+          "Steven": 0.179
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 110,
+        "speaker": "Narrator",
+        "start": 91.85,
+        "end": 98.78,
+        "voiceWindow": [
+          91.85,
+          98.78
+        ],
+        "scores": {
+          "Narrator": 0.9036,
+          "Agent": 0.4461,
+          "Steven": 0.1807
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 129,
+        "speaker": "Narrator",
+        "start": 98.78,
+        "end": 101.76,
+        "voiceWindow": [
+          98.78,
+          101.76
+        ],
+        "scores": {
+          "Narrator": 0.7896,
+          "Agent": 0.4229,
+          "Steven": 0.2236
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 137,
+        "speaker": "Agent",
+        "start": 105.43,
+        "end": 106.93,
+        "voiceWindow": [
+          105.43,
+          106.93
+        ],
+        "scores": {
+          "Narrator": 0.4094,
+          "Agent": 0.4658,
+          "Steven": 0.2347
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 3,
+        "index": 144,
+        "speaker": "Steven",
+        "start": 107.43,
+        "end": 110.75,
+        "voiceWindow": [
+          107.43,
+          110.75
+        ],
+        "scores": {
+          "Narrator": 0.1271,
+          "Agent": 0.2824,
+          "Steven": 0.895
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 4,
+        "index": 155,
+        "speaker": "Agent",
+        "start": 111.29,
+        "end": 113.97,
+        "voiceWindow": [
+          111.29,
+          113.97
+        ],
+        "scores": {
+          "Narrator": 0.5101,
+          "Agent": 0.49,
+          "Steven": 0.2534
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 5,
+        "index": 162,
+        "speaker": "Steven",
+        "start": 114.41,
+        "end": 115.95,
+        "voiceWindow": [
+          114.41,
+          115.95
+        ],
+        "scores": {
+          "Narrator": 0.1201,
+          "Agent": 0.2523,
+          "Steven": 0.6516
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 6,
+        "index": 166,
+        "speaker": "Agent",
+        "start": 117.29,
+        "end": 119.99,
+        "voiceWindow": [
+          117.29,
+          119.99
+        ],
+        "scores": {
+          "Narrator": 0.4992,
+          "Agent": 0.6569,
+          "Steven": 0.31
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 7,
+        "index": 175,
+        "speaker": "Steven",
+        "start": 120.53,
+        "end": 124.73,
+        "voiceWindow": [
+          120.53,
+          124.73
+        ],
+        "scores": {
+          "Narrator": 0.1525,
+          "Agent": 0.2843,
+          "Steven": 0.7589
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 8,
+        "index": 189,
+        "speaker": "Narrator",
+        "start": 128.58,
+        "end": 134.1,
+        "voiceWindow": [
+          128.58,
+          134.1
+        ],
+        "scores": {
+          "Narrator": 0.7499,
+          "Agent": 0.4102,
+          "Steven": 0.1307
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 8,
+        "index": 204,
+        "speaker": "Narrator",
+        "start": 135.82,
+        "end": 142.31,
+        "voiceWindow": [
+          135.82,
+          142.31
+        ],
+        "scores": {
+          "Narrator": 0.7985,
+          "Agent": 0.5249,
+          "Steven": 0.2313
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 8,
+        "index": 225,
+        "speaker": "Narrator",
+        "start": 142.31,
+        "end": 147.82,
+        "voiceWindow": [
+          142.31,
+          147.82
+        ],
+        "scores": {
+          "Narrator": 0.8049,
+          "Agent": 0.3772,
+          "Steven": 0.1577
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 9,
+        "index": 234,
+        "speaker": "Agent",
+        "start": 151.496,
+        "end": 152.94,
+        "voiceWindow": [
+          151.496,
+          152.94
+        ],
+        "scores": {
+          "Narrator": 0.4397,
+          "Agent": 0.5088,
+          "Steven": 0.3061
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 10,
+        "index": 241,
+        "speaker": "Steven",
+        "start": 153.46,
+        "end": 156.76,
+        "voiceWindow": [
+          153.46,
+          156.76
+        ],
+        "scores": {
+          "Narrator": 0.1032,
+          "Agent": 0.2473,
+          "Steven": 0.8673
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 11,
+        "index": 252,
+        "speaker": "Agent",
+        "start": 157.38,
+        "end": 159.94,
+        "voiceWindow": [
+          157.38,
+          159.94
+        ],
+        "scores": {
+          "Narrator": 0.4704,
+          "Agent": 0.4692,
+          "Steven": 0.2033
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 12,
+        "index": 259,
+        "speaker": "Steven",
+        "start": 160.38,
+        "end": 161.94,
+        "voiceWindow": [
+          160.38,
+          161.94
+        ],
+        "scores": {
+          "Narrator": 0.045,
+          "Agent": 0.1619,
+          "Steven": 0.5442
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 13,
+        "index": 263,
+        "speaker": "Agent",
+        "start": 163.32,
+        "end": 165.98,
+        "voiceWindow": [
+          163.32,
+          165.98
+        ],
+        "scores": {
+          "Narrator": 0.4551,
+          "Agent": 0.7274,
+          "Steven": 0.2743
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 14,
+        "index": 272,
+        "speaker": "Steven",
+        "start": 166.48,
+        "end": 170.74,
+        "voiceWindow": [
+          166.48,
+          170.74
+        ],
+        "scores": {
+          "Narrator": 0.1765,
+          "Agent": 0.3223,
+          "Steven": 0.7691
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 15,
+        "index": 286,
+        "speaker": "Agent",
+        "start": 171.5,
+        "end": 177.76,
+        "voiceWindow": [
+          171.5,
+          177.76
+        ],
+        "scores": {
+          "Narrator": 0.4306,
+          "Agent": 0.7383,
+          "Steven": 0.3653
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 15,
+        "index": 308,
+        "speaker": "Agent",
+        "start": 178.52,
+        "end": 179.64,
+        "voiceWindow": [
+          175.14,
+          179.64
+        ],
+        "scores": {
+          "Narrator": 0.4036,
+          "Agent": 0.6804,
+          "Steven": 0.3141
+        },
+        "chosen": "Agent",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2229,
+            "Agent": 0.4275,
+            "Steven": 0.1527
+          },
+          "chosen": "Agent"
+        }
+      },
+      {
+        "paragraph": 16,
+        "index": 312,
+        "speaker": "Steven",
+        "start": 180.44,
+        "end": 182.3,
+        "voiceWindow": [
+          180.44,
+          182.3
+        ],
+        "scores": {
+          "Narrator": 0.163,
+          "Agent": 0.323,
+          "Steven": 0.6471
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 17,
+        "index": 318,
+        "speaker": "Agent",
+        "start": 182.876,
+        "end": 188.92,
+        "voiceWindow": [
+          182.876,
+          188.92
+        ],
+        "scores": {
+          "Narrator": 0.4138,
+          "Agent": 0.673,
+          "Steven": 0.328
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 17,
+        "index": 337,
+        "speaker": "Agent",
+        "start": 189.74,
+        "end": 191.66,
+        "voiceWindow": [
+          189.74,
+          191.66
+        ],
+        "scores": {
+          "Narrator": 0.3098,
+          "Agent": 0.3989,
+          "Steven": 0.0677
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 18,
+        "index": 344,
+        "speaker": "Steven",
+        "start": 192.28,
+        "end": 198.72,
+        "voiceWindow": [
+          192.28,
+          198.72
+        ],
+        "scores": {
+          "Narrator": 0.1548,
+          "Agent": 0.3066,
+          "Steven": 0.8833
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 18,
+        "index": 362,
+        "speaker": "Steven",
+        "start": 199.34,
+        "end": 200.52,
+        "voiceWindow": [
+          196.02,
+          200.52
+        ],
+        "scores": {
+          "Narrator": 0.1603,
+          "Agent": 0.3318,
+          "Steven": 0.8889
+        },
+        "chosen": "Steven",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.1253,
+            "Agent": 0.332,
+            "Steven": 0.7303
+          },
+          "chosen": "Steven"
+        }
+      },
+      {
+        "paragraph": 19,
+        "index": 368,
+        "speaker": "Agent",
+        "start": 201.71,
+        "end": 207.31,
+        "voiceWindow": [
+          201.71,
+          207.31
+        ],
+        "scores": {
+          "Narrator": 0.4912,
+          "Agent": 0.6896,
+          "Steven": 0.2622
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 20,
+        "index": 390,
+        "speaker": "Steven",
+        "start": 207.92,
+        "end": 213.74,
+        "voiceWindow": [
+          207.92,
+          213.74
+        ],
+        "scores": {
+          "Narrator": 0.2762,
+          "Agent": 0.3587,
+          "Steven": 0.8319
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 21,
+        "index": 413,
+        "speaker": "Agent",
+        "start": 214.16,
+        "end": 219.5,
+        "voiceWindow": [
+          214.16,
+          219.5
+        ],
+        "scores": {
+          "Narrator": 0.5456,
+          "Agent": 0.5803,
+          "Steven": 0.1966
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 22,
+        "index": 433,
+        "speaker": "Steven",
+        "start": 219.96,
+        "end": 224.2,
+        "voiceWindow": [
+          219.96,
+          224.2
+        ],
+        "scores": {
+          "Narrator": 0.2062,
+          "Agent": 0.3757,
+          "Steven": 0.8721
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 23,
+        "index": 444,
+        "speaker": "Agent",
+        "start": 224.5,
+        "end": 231.42,
+        "voiceWindow": [
+          224.5,
+          231.42
+        ],
+        "scores": {
+          "Narrator": 0.4411,
+          "Agent": 0.8013,
+          "Steven": 0.3147
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 23,
+        "index": 473,
+        "speaker": "Agent",
+        "start": 231.42,
+        "end": 237.77,
+        "voiceWindow": [
+          231.42,
+          237.77
+        ],
+        "scores": {
+          "Narrator": 0.5283,
+          "Agent": 0.5732,
+          "Steven": 0.216
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 23,
+        "index": 484,
+        "speaker": "Agent",
+        "start": 238.19,
+        "end": 245.17,
+        "voiceWindow": [
+          238.19,
+          245.17
+        ],
+        "scores": {
+          "Narrator": 0.5897,
+          "Agent": 0.7274,
+          "Steven": 0.3223
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 24,
+        "index": 506,
+        "speaker": "Steven",
+        "start": 246.03,
+        "end": 247.97,
+        "voiceWindow": [
+          246.03,
+          247.97
+        ],
+        "scores": {
+          "Narrator": 0.1763,
+          "Agent": 0.3815,
+          "Steven": 0.6605
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 25,
+        "index": 513,
+        "speaker": "Agent",
+        "start": 248.514,
+        "end": 255.09,
+        "voiceWindow": [
+          248.514,
+          255.09
+        ],
+        "scores": {
+          "Narrator": 0.5255,
+          "Agent": 0.5964,
+          "Steven": 0.2239
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 25,
+        "index": 532,
+        "speaker": "Agent",
+        "start": 255.09,
+        "end": 257.17,
+        "voiceWindow": [
+          255.09,
+          257.17
+        ],
+        "scores": {
+          "Narrator": 0.2947,
+          "Agent": 0.3201,
+          "Steven": 0.1475
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 26,
+        "index": 535,
+        "speaker": "Steven",
+        "start": 257.39,
+        "end": 258.01,
+        "voiceWindow": [
+          257.39,
+          258.01
+        ],
+        "scores": {
+          "Narrator": 0.1569,
+          "Agent": 0.2996,
+          "Steven": 0.4411
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 27,
+        "index": 539,
+        "speaker": "Agent",
+        "start": 258.45,
+        "end": 265.13,
+        "voiceWindow": [
+          258.45,
+          265.13
+        ],
+        "scores": {
+          "Narrator": 0.5531,
+          "Agent": 0.655,
+          "Steven": 0.219
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 27,
+        "index": 556,
+        "speaker": "Agent",
+        "start": 265.37,
+        "end": 269.95,
+        "voiceWindow": [
+          265.37,
+          269.95
+        ],
+        "scores": {
+          "Narrator": 0.4318,
+          "Agent": 0.5958,
+          "Steven": 0.2333
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 28,
+        "index": 571,
+        "speaker": "Steven",
+        "start": 270.69,
+        "end": 274.99,
+        "voiceWindow": [
+          270.69,
+          274.99
+        ],
+        "scores": {
+          "Narrator": 0.2371,
+          "Agent": 0.3934,
+          "Steven": 0.7893
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 29,
+        "index": 590,
+        "speaker": "Agent",
+        "start": 275.55,
+        "end": 282.54,
+        "voiceWindow": [
+          275.55,
+          282.54
+        ],
+        "scores": {
+          "Narrator": 0.5235,
+          "Agent": 0.7463,
+          "Steven": 0.3491
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 29,
+        "index": 606,
+        "speaker": "Agent",
+        "start": 282.54,
+        "end": 285.16,
+        "voiceWindow": [
+          282.54,
+          285.16
+        ],
+        "scores": {
+          "Narrator": 0.5321,
+          "Agent": 0.5799,
+          "Steven": 0.2312
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 30,
+        "index": 611,
+        "speaker": "Steven",
+        "start": 285.64,
+        "end": 289.22,
+        "voiceWindow": [
+          285.64,
+          289.22
+        ],
+        "scores": {
+          "Narrator": 0.2269,
+          "Agent": 0.3223,
+          "Steven": 0.8419
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 31,
+        "index": 621,
+        "speaker": "Agent",
+        "start": 290,
+        "end": 291.36,
+        "voiceWindow": [
+          290,
+          291.36
+        ],
+        "scores": {
+          "Narrator": 0.168,
+          "Agent": 0.1983,
+          "Steven": 0.0757
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 32,
+        "index": 625,
+        "speaker": "Steven",
+        "start": 291.64,
+        "end": 294.49,
+        "voiceWindow": [
+          291.64,
+          294.49
+        ],
+        "scores": {
+          "Narrator": 0.1763,
+          "Agent": 0.2494,
+          "Steven": 0.7601
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 33,
+        "index": 634,
+        "speaker": "Agent",
+        "start": 294.73,
+        "end": 301.68,
+        "voiceWindow": [
+          294.73,
+          301.68
+        ],
+        "scores": {
+          "Narrator": 0.4305,
+          "Agent": 0.5097,
+          "Steven": 0.1998
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 33,
+        "index": 651,
+        "speaker": "Agent",
+        "start": 301.68,
+        "end": 302.12,
+        "voiceWindow": [
+          297.62,
+          302.12
+        ],
+        "scores": {
+          "Narrator": 0.3849,
+          "Agent": 0.4083,
+          "Steven": 0.1708
+        },
+        "chosen": "Agent",
+        "isolatedComparison": {
+          "scores": {
+            "Narrator": 0.2486,
+            "Agent": 0.3138,
+            "Steven": 0.179
+          },
+          "chosen": "Agent"
+        }
+      },
+      {
+        "paragraph": 34,
+        "index": 652,
+        "speaker": "Steven",
+        "start": 303,
+        "end": 304.04,
+        "voiceWindow": [
+          303,
+          304.04
+        ],
+        "scores": {
+          "Narrator": 0.1283,
+          "Agent": 0.1686,
+          "Steven": 0.4685
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 35,
+        "index": 655,
+        "speaker": "Agent",
+        "start": 304.56,
+        "end": 311.44,
+        "voiceWindow": [
+          304.56,
+          311.44
+        ],
+        "scores": {
+          "Narrator": 0.548,
+          "Agent": 0.7552,
+          "Steven": 0.3017
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 681,
+        "speaker": "Agent",
+        "start": 311.44,
+        "end": 317.78,
+        "voiceWindow": [
+          311.44,
+          317.78
+        ],
+        "scores": {
+          "Narrator": 0.4412,
+          "Agent": 0.6519,
+          "Steven": 0.3202
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 35,
+        "index": 701,
+        "speaker": "Agent",
+        "start": 317.78,
+        "end": 322.29,
+        "voiceWindow": [
+          317.78,
+          322.29
+        ],
+        "scores": {
+          "Narrator": 0.5456,
+          "Agent": 0.5815,
+          "Steven": 0.2396
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 36,
+        "index": 714,
+        "speaker": "Steven",
+        "start": 322.706,
+        "end": 323.71,
+        "voiceWindow": [
+          322.706,
+          323.71
+        ],
+        "scores": {
+          "Narrator": 0.1997,
+          "Agent": 0.2266,
+          "Steven": 0.5049
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 37,
+        "index": 718,
+        "speaker": "Narrator",
+        "start": 327.47,
+        "end": 333.17,
+        "voiceWindow": [
+          327.47,
+          333.17
+        ],
+        "scores": {
+          "Narrator": 0.8446,
+          "Agent": 0.4663,
+          "Steven": 0.1647
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 37,
+        "index": 737,
+        "speaker": "Narrator",
+        "start": 343.4,
+        "end": 346.82,
+        "voiceWindow": [
+          343.4,
+          346.82
+        ],
+        "scores": {
+          "Narrator": 0.74,
+          "Agent": 0.4529,
+          "Steven": 0.1665
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 38,
+        "index": 745,
+        "speaker": "Steven",
+        "start": 350.42,
+        "end": 352.34,
+        "voiceWindow": [
+          350.42,
+          352.34
+        ],
+        "scores": {
+          "Narrator": 0.2207,
+          "Agent": 0.3617,
+          "Steven": 0.7235
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 39,
+        "index": 753,
+        "speaker": "Agent",
+        "start": 352.92,
+        "end": 357.74,
+        "voiceWindow": [
+          352.92,
+          357.74
+        ],
+        "scores": {
+          "Narrator": 0.3398,
+          "Agent": 0.849,
+          "Steven": 0.2193
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 40,
+        "index": 772,
+        "speaker": "Steven",
+        "start": 358.02,
+        "end": 358.94,
+        "voiceWindow": [
+          358.02,
+          358.94
+        ],
+        "scores": {
+          "Narrator": 0.0775,
+          "Agent": 0.2017,
+          "Steven": 0.4821
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 41,
+        "index": 776,
+        "speaker": "Agent",
+        "start": 359.42,
+        "end": 366.25,
+        "voiceWindow": [
+          359.42,
+          366.25
+        ],
+        "scores": {
+          "Narrator": 0.524,
+          "Agent": 0.6409,
+          "Steven": 0.275
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 41,
+        "index": 798,
+        "speaker": "Agent",
+        "start": 366.25,
+        "end": 369.11,
+        "voiceWindow": [
+          366.25,
+          369.11
+        ],
+        "scores": {
+          "Narrator": 0.4634,
+          "Agent": 0.6699,
+          "Steven": 0.2766
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 42,
+        "index": 808,
+        "speaker": "Steven",
+        "start": 369.67,
+        "end": 372.07,
+        "voiceWindow": [
+          369.67,
+          372.07
+        ],
+        "scores": {
+          "Narrator": 0.1662,
+          "Agent": 0.2664,
+          "Steven": 0.7365
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 43,
+        "index": 817,
+        "speaker": "Agent",
+        "start": 372.69,
+        "end": 379.41,
+        "voiceWindow": [
+          372.69,
+          379.41
+        ],
+        "scores": {
+          "Narrator": 0.4463,
+          "Agent": 0.7096,
+          "Steven": 0.2755
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 43,
+        "index": 841,
+        "speaker": "Agent",
+        "start": 379.41,
+        "end": 381.53,
+        "voiceWindow": [
+          379.41,
+          381.53
+        ],
+        "scores": {
+          "Narrator": 0.3767,
+          "Agent": 0.6707,
+          "Steven": 0.24
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 44,
+        "index": 851,
+        "speaker": "Steven",
+        "start": 382.34,
+        "end": 387.48,
+        "voiceWindow": [
+          382.34,
+          387.48
+        ],
+        "scores": {
+          "Narrator": 0.2128,
+          "Agent": 0.3557,
+          "Steven": 0.8712
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 45,
+        "index": 869,
+        "speaker": "Agent",
+        "start": 388.04,
+        "end": 389.98,
+        "voiceWindow": [
+          388.04,
+          389.98
+        ],
+        "scores": {
+          "Narrator": 0.3503,
+          "Agent": 0.4321,
+          "Steven": 0.2636
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 46,
+        "index": 876,
+        "speaker": "Steven",
+        "start": 390.72,
+        "end": 394.92,
+        "voiceWindow": [
+          390.72,
+          394.92
+        ],
+        "scores": {
+          "Narrator": 0.1628,
+          "Agent": 0.2859,
+          "Steven": 0.8866
+        },
+        "chosen": "Steven"
+      },
+      {
+        "paragraph": 47,
+        "index": 893,
+        "speaker": "Agent",
+        "start": 395.24,
+        "end": 395.74,
+        "voiceWindow": [
+          395.24,
+          395.74
+        ],
+        "scores": {
+          "Narrator": 0.1842,
+          "Agent": 0.2247,
+          "Steven": 0.1129
+        },
+        "chosen": "Agent"
+      },
+      {
+        "paragraph": 48,
+        "index": 896,
+        "speaker": "Narrator",
+        "start": 399.4,
+        "end": 405.13,
+        "voiceWindow": [
+          399.4,
+          405.13
+        ],
+        "scores": {
+          "Narrator": 0.9153,
+          "Agent": 0.4267,
+          "Steven": 0.1529
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false
+  },
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 15,
+    "single": 15,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 150,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 151,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 9,
+    "explanationQuestions": 10,
+    "groupTranslations": true,
+    "pausedSpeakerSeeks": 48,
+    "silentGaps": 1,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 1–8",
+      "Questions 9–10"
+    ]
+  }
+}

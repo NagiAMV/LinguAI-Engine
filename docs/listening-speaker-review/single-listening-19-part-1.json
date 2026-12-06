@@ -3266,5 +3266,32 @@
     }
   ],
   "annotations": [],
-  "otherPartsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  "otherPartsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 19,
+    "single": 19,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 105,
+        "outside55ms": 1
+      },
+      {
+        "rate": 1.5,
+        "samples": 111,
+        "outside55ms": 2
+      }
+    ],
+    "evidenceLinks": 10,
+    "explanationQuestions": 10,
+    "groupTranslations": false,
+    "pausedSpeakerSeeks": 69,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 1–5",
+      "Questions 6–10"
+    ]
+  }
 }

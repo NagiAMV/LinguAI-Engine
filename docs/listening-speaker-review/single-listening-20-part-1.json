@@ -1965,5 +1965,32 @@
       "[Unclear — check the recording] Some health centres do offer alternative therapies like homeopathy as part of their pay-to-use service. Sure Lane are hoping to do this soon. I think they may start with acupuncture. And finally, if you need to prove you're healthy or haven't had any serious injuries before a new employer will accept you, you can get a free fitness check up there. But you'd most likely have to pay for insurance medicals though. Okay, thanks. Before you hear the rest of the conversation,"
     ]
   ],
-  "otherPartsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  "otherPartsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "explanationQuestionsChecked": 10,
+  "browserValidation": {
+    "exercise": 20,
+    "single": 20,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 122,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 120,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 9,
+    "explanationQuestions": 10,
+    "groupTranslations": true,
+    "pausedSpeakerSeeks": 30,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 1–6",
+      "Questions 7–10"
+    ]
+  }
 }

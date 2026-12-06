@@ -4,9 +4,20 @@ export function reviewRowExplanation(explanations, row, part = row?.part) {
   if (!row) return undefined;
   const explicit = explanations[row.numbers];
   if (explicit?.part === part) return explicit;
-  const numbers = /^\d+$/.test(String(row.numbers))
+  const individual = /^\d+$/.test(String(row.numbers));
+  const numbers = individual
     ? [row.numbers]
     : row.questionNumbers || [];
+  // Checkbox rows can list every number (28–29–30), while the authored
+  // explanation uses a range (28–30). Match only the complete contiguous group.
+  const groupNumbers = [...new Set(numbers.map(Number))].sort((a, b) => a - b);
+  if (!individual && groupNumbers.length > 1 && groupNumbers.every((n, i) =>
+    Number.isInteger(n) && n > 0 && (!i || n === groupNumbers[i - 1] + 1))) {
+    for (const separator of ['–', '-']) {
+      const group = explanations[`${groupNumbers[0]}${separator}${groupNumbers.at(-1)}`];
+      if (group?.part === part) return group;
+    }
+  }
   const entries = numbers
     .map(number => explanations[number])
     .filter(entry => entry?.part === part);

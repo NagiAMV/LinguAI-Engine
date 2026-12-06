@@ -1,0 +1,25 @@
+{
+  "objective": "Finish every remaining Listening review in both the full-test and single-exercise collections, then tell the user after the final collection-wide verification.",
+  "collectionsAreDistinct": true,
+  "sequence": [
+    "Finish Part 3 of full Listening Tests 10–18.",
+    "Finish the remaining single Section 3 exercises; Exercise 4 was reviewed earlier.",
+    "Review Part 4 of all 18 full Listening tests.",
+    "Review all 20 single Section 4 exercises.",
+    "Verify complete coverage of all four parts/sections in both collections."
+  ],
+  "completionCriteria": [
+    "Retain source text, audio hashes and honest evidence for each review; document unresolved recognition or voice disagreements.",
+    "Review conversational speaker turns against the recording and preserve meaningful short replies and reading instructions.",
+    "Repair zero-duration, overlapping or pause-spanning word/phrase cues without inventing unsupported internal boundaries.",
+    "Check Follow audio at normal and faster playback, paused seeks, timestamp playback and silent reading pauses in the browser.",
+    "Verify explanations and evidence links for every question, including every member of grouped questions.",
+    "Preserve answer keys, question markup and unrelated parts; run appropriate regression checks.",
+    "Publish the verified production build and verify the actual page and ranged audio response.",
+    "Report completion only when no required review or collection-wide check remains."
+  ],
+  "progressSource": "docs/listening-speaker-review/coverage.json",
+  "codexAutomaticGoalAtLastCheck": "Existing unfinished goal is usageLimited; creating a replacement was rejected. Automatic resumption requires user control in Codex. Ordinary authorized work continues in this chat.",
+  "shutdownLaptop": false,
+  "verificationScope": "Do not claim exhaustive human auditory or verbatim verification when review is based on source comparison, local recognition and acoustic models."
+}

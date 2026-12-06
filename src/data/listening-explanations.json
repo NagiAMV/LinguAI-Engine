@@ -812,9 +812,9 @@
     },
     "2": {
       "part": 1,
-      "en": "The question asks which branch is recruiting, not the number of branches. The road name is spelled out: H-I-LL-S-D-U-NN-E. Therefore the key is Hillsdunne Road. The draft transcript’s “Hills Don Road” is a recognition error; follow the spelled letters and the verified key.",
-      "ru": "Нужно название филиала, а не количество филиалов. Название улицы диктуют по буквам: H-I-LL-S-D-U-NN-E, то есть Hillsdunne Road. Фраза «Hills Don Road» в черновом транскрипте — ошибка распознавания; ориентируйся на продиктованные буквы и ключ.",
-      "uz": "Savol filiallar sonini emas, qaysi filial ekanini so‘raydi. Ko‘cha nomi H-I-LL-S-D-U-NN-E deb harflab aytiladi: Hillsdunne Road. Qoralama transkriptdagi “Hills Don Road” tanib olish xatosi; harflangan nom va javob kalitiga tayaning.",
+      "en": "The question asks which branch is recruiting. The road name is spelled H-I, double L, S-D-U, double N, E: Hillsdunne Road.",
+      "ru": "Нужно назвать филиал, который набирает сотрудников. Название улицы диктуют по буквам: H-I, две L, S-D-U, две N, E — Hillsdunne Road.",
+      "uz": "Savol xodim olayotgan filialni so‘raydi. Ko‘cha nomi H-I, ikkita L, S-D-U, ikkita N, E deb harflab aytiladi: Hillsdunne Road.",
       "quotes": [
         "we have two branches.",
         "H I double L S D U double N E road."
@@ -3175,7 +3175,7 @@
       "en": "E — rainwater is used. Rain from the roof is directed to the balcony and used to water plants on the exterior wall.",
       "ru": "E — дождевая вода используется. С крыши воду направляют к балкону, где ею поливают растения на внешней стене.",
       "quotes": [
-        "Rain water is fed down from the roof",
+        "Rainwater is fed down from the roof",
         "this is where it's used to water the plants"
       ]
     },
@@ -3829,13 +3829,13 @@
       "ru": "A — оба вида интересны публике. Окаменелостей динозавров много, останков моа мало, но лектор говорит, что оба вымерших вида привлекают людей сегодня.",
       "quotes": [
         "Fossils of dinosaurs ... are large in number",
-        "not many of those of Moor remain",
+        "not many of those of moa remain",
         "both animals appeal to people today"
       ]
     },
     "22": {
       "part": 3,
-      "en": "A — no wing bones. Moa were flightless and lacked even vestigial wings. The lecture also mentions their substantial tailbones, so a small head is not the distinguishing feature asked for.",
+      "en": "A — no wing bones. The lecturer identifies moa as the only wingless birds, lacking even vestigial wings. Their relatively small heads are a separate detail.",
       "ru": "A — отсутствовали кости крыльев. Моа не летали и не имели даже рудиментарных крыльев. Упоминание небольших голов не является главным отличием из вопроса.",
       "quotes": [
         "the only wingless birds lacking even the vestigial wings"
@@ -3866,7 +3866,7 @@
       "ru": "C — его это забавляет. Студент считает такие заявления смешными, поскольку надёжных следов моа не найдено; он не встревожен и не удивлён.",
       "quotes": [
         "I find it funny",
-        "no reliable evidence of Moor tracks"
+        "no reliable evidence of moa tracks"
       ]
     },
     "26": {
@@ -3875,7 +3875,7 @@
       "ru": "B — вмешательство человека. После появления маори моа вскоре вымерли из-за охоты.",
       "quotes": [
         "the Maori arrived",
-        "all Moor genera were soon driven to extinction by hunting"
+        "all moa genera were soon driven to extinction by hunting"
       ]
     },
     "27": {
@@ -6854,7 +6854,7 @@
       "ru": "COMP4SS. В адресе сайта используется цифра 4, а не слово “four”.",
       "uz": "COMP4SS. Veb-manzilda “four” so‘zi emas, 4 raqami ishlatiladi.",
       "quotes": [
-        "p4ss.com",
+        "www.comp4ss.com",
         "that’s the number four, not the word four"
       ],
       "location": {
@@ -7202,7 +7202,7 @@
       "en": "Kahui. Jason’s surname is spelled K-A-H-U-I after the caller asks whom to contact.",
       "ru": "Kahui. Фамилию Джейсона диктуют по буквам K-A-H-U-I после вопроса, к кому обратиться.",
       "quotes": [
-        "His name’s Jason Kui. That’s K-A-H-U-I"
+        "His name’s Jason Kahui. That’s K-A-H-U-I"
       ],
       "location": {
         "en": "[05:36]",
@@ -7402,7 +7402,7 @@
       "en": "Visiontech. Richard’s email uses the company domain Vision Tech, which Jane spells letter by letter.",
       "ru": "Visiontech. В адресе электронной почты Ричарда домен компании Vision Tech; Джейн диктует его по буквам.",
       "quotes": [
-        "It’s Richard at Vision Tech … V-I-S-I-O-N-T-E-C-H"
+        "It’s Richard at visiontech.co.uk … V-I-S-I-O-N-T-E-C-H"
       ],
       "location": {
         "en": "[02:45]",
@@ -7416,7 +7416,7 @@
       "en": "Doctor. The form asks for Jane’s occupation, and she says she works as a doctor at the hospital.",
       "ru": "Врач. В анкете спрашивают профессию Джейн, и она говорит, что работает врачом в больнице.",
       "quotes": [
-        "I am a doctor at the hospital"
+        "I'm a doctor at the hospital"
       ],
       "location": {
         "en": "[03:14]",
@@ -8410,7 +8410,7 @@
       "en": "48 North Avenue. George gives his street address as number 48 North Avenue in Westsea.",
       "ru": "48 North Avenue. Джордж называет адрес: 48 North Avenue, Вестси.",
       "quotes": [
-        "48 North Avenue West Sea"
+        "48 North Avenue Westsea"
       ],
       "location": {
         "en": "[04:12]",
@@ -8931,8 +8931,8 @@
     },
     "10": {
       "part": 1,
-      "en": "Reference. The manager will ask for a reference: someone who knows the applicant and can vouch for them. The request appears in the restored ending of the recording.",
-      "ru": "Рекомендация. Руководитель попросит рекомендацию от человека, который знает соискателя и может за него поручиться. Эта просьба звучит в восстановленном окончании записи.",
+      "en": "Reference. The manager will ask for a reference from someone who knows the applicant and can vouch for them.",
+      "ru": "Рекомендация. Руководитель попросит рекомендацию от человека, который знает соискателя и может за него поручиться.",
       "quotes": [
         "she will ask you for a reference"
       ],
@@ -8941,23 +8941,25 @@
         "ru": "[05:33] Требование для трудоустройства"
       },
       "basis": "question-and-restored-source-audio-transcript",
-      "audioVerified": false
+      "audioVerified": false,
+      "uz": "Tavsiyanoma. Menejer arizachini taniydigan va unga kafillik bera oladigan kishidan tavsiyanoma so‘raydi."
     }
   },
   "single-listening-18": {
     "1": {
       "part": 1,
-      "en": "Bhatt. Anu spells her surname after giving her name. The key uses “Bhatt”; the draft transcript renders the final spelling unclearly, so check the audio if exact spelling matters.",
-      "ru": "Bhatt. Ану диктует фамилию по буквам после того, как называет имя. В ключе указано “Bhatt”; черновая расшифровка не вполне ясно передаёт окончание, поэтому точное написание лучше при необходимости сверить с аудио.",
+      "en": "Bhatt. Anu spells her full name A-N-U B-H-A-T-T. The blank asks for her surname, so write Bhatt without Anu.",
+      "ru": "Bhatt. Ану произносит имя и фамилию по буквам: A-N-U B-H-A-T-T. В пропуск нужно вписать только фамилию Bhatt, без имени Anu.",
       "quotes": [
-        "A-N-U-B-H-A-T"
+        "A-N-U-B-H-A-T-T"
       ],
       "location": {
         "en": "[02:46]",
         "ru": "[02:46]"
       },
-      "basis": "answer-key-supported; transcript spelling uncertain",
-      "audioVerified": false
+      "basis": "answer-key-and-user-confirmed-spelling-excerpt",
+      "audioVerified": false,
+      "uz": "Bhatt. Anu ism-familiyasini A-N-U B-H-A-T-T deb harflab aytadi. Bo‘sh joyga faqat Bhatt familiyasini yozing, Anu ismini qo‘shmang."
     },
     "2": {
       "part": 1,

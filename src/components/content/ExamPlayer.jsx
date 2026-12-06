@@ -8,6 +8,7 @@ import "./practice-exam.css";
 import ExamResults from "./ExamResults";
 import PracticeModeChoice from "./PracticeModeChoice";
 import { buildReviewRows } from "./answer-review.mjs";
+import { reviewRowExplanation } from './review-row-explanation.mjs';
 import Recording from "./AudioRecording";
 import { layoutMapQuestions, arrangeImportedMaps } from "./map-layout.mjs";
 import { enhanceReadingQuestions, syncReadingAnswers } from "./reading-questions.mjs";
@@ -21,7 +22,7 @@ import {alignQuestionRows} from './question-row-alignment.mjs';
 import ExamNotes from "./ExamNotes";
 import { prepareQuestionNavigation, syncActiveQuestion, focusAnswerField, adjacentQuestion } from './question-navigation.mjs';
 import { useAccount } from '@/components/account/AccountProvider';
-import { HIGHLIGHT_COLORS, validHighlight, selectionSnapshot, annotationId, uncoveredHighlights, withoutSelectedHighlights, highlightAtPoint } from "./exam-annotations.mjs";
+import { HIGHLIGHT_COLORS, validHighlight, selectionSnapshot, annotationId, recolorHighlights, withoutSelectedHighlights, highlightAtPoint } from "./exam-annotations.mjs";
 
 // Build navigation from the existing sanitized markup, including grouped checkbox questions.
 function questionIndex(test) {
@@ -284,8 +285,7 @@ function AccountExamPlayer({ test, answerKey, explanations, owner }) {
   }
   function saveHighlight(snapshot) {
     const saved = current.current.highlights || [];
-    const additions = uncoveredHighlights(snapshot,saved).map(item=>({id:annotationId(),part:item.part,area:item.area,start:item.start,end:item.end,text:item.text,color:highlightColor}));
-    if(additions.length)update({highlights:[...saved,...additions]});
+    update({highlights:recolorHighlights(snapshot,saved,highlightColor)});
   }
   function removeSelectedHighlights() {
     if(!selection||locked)return;
@@ -303,7 +303,7 @@ function AccountExamPlayer({ test, answerKey, explanations, owner }) {
   const active = questions.find((q) => q.id === activeQuestion);
   const trainingRows = session.mode === 'training' ? buildReviewRows(test, questions, answers, [], answerKey) : [];
   const trainingRow = trainingRows.find(row => row.questionNumbers.some(n => Number(n) === Number(active?.number)) && row.part === part?.id);
-  const trainingDetail = trainingRow && (explanations[trainingRow.numbers] || explanations[active?.number]);
+  const trainingDetail = reviewRowExplanation(explanations, trainingRow);
   function showTrainingEvidence(quote) {
     const transcript = shell.current?.querySelector(test.resource === 'listening' ? '.listening-training-transcript' : '[data-annotation-area="passage"]');
     if (!transcript || !quote) return;

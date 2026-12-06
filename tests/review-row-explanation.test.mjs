@@ -28,3 +28,19 @@ test('grouped review keeps an untranslated member and deduplicates shared eviden
  const result=reviewRowExplanation(entries,{part:1,numbers:'1–2',questionNumbers:[1,2]});
  assert.equal(result.ru,'Первое.\n\nSecond.');assert.deepEqual(result.quotes,['same quote','second quote']);
 });
+
+test('three checkbox question numbers resolve the authored Test 9 range explanation',()=>{
+ const entries=JSON.parse(fs.readFileSync('src/data/listening-explanations.json','utf8'))['practice-listening-9'];
+ const result=reviewRowExplanation(entries,{part:3,numbers:'28–29–30',questionNumbers:['28','29','30']});
+ assert.equal(result,entries['28–30']);assert.equal(result.quotes.length,3);
+ for(const module of ['communication skills','discourse analysis','psycholinguistics'])assert.ok(result.quotes.some(q=>q.includes(module)));
+ assert.ok(result.ru.length>0);
+ assert.equal(reviewRowExplanation(entries,{part:2,numbers:'28–29–30',questionNumbers:[28,29,30]}),undefined);
+});
+
+test('range fallback does not apply to a single question or a partial noncontiguous group',()=>{
+ const group={part:3,en:'All three choices.',quotes:['combined evidence']};
+ const entries={'28–30':group,28:{part:3,en:'Individual question.'}};
+ assert.equal(reviewRowExplanation(entries,{part:3,numbers:'28',questionNumbers:[28,29,30]}),entries[28]);
+ assert.equal(reviewRowExplanation({'28–30':group},{part:3,numbers:'28–30-list',questionNumbers:[28,30]}),undefined);
+});
