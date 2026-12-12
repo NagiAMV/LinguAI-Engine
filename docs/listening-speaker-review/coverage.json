@@ -61,16 +61,15 @@
         9,
         10,
         11,
-        12
-      ],
-      "pendingTests": [
+        12,
         13,
         14,
         15,
         16,
         17,
         18
-      ]
+      ],
+      "pendingTests": []
     },
     "4": {
       "reviewedTests": [],
@@ -149,11 +148,11 @@
     },
     "3": {
       "reviewedExercises": [
+        1,
+        2,
         4
       ],
       "pendingExercises": [
-        1,
-        2,
         3,
         5,
         6,

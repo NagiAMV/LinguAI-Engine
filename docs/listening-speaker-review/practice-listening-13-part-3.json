@@ -1,0 +1,4208 @@
+{
+  "test": "practice-listening-13",
+  "part": 3,
+  "audioSha256": "0eecf43e87a949b50b37287943742a1601fe00cb1107604e8bb7a93f92b0dc08",
+  "scope": {
+    "start": 729.23,
+    "end": 1155.72
+  },
+  "originalScope": {
+    "start": 738.61,
+    "end": 1147.16
+  },
+  "sourceScope": "Supplied conversational wording compared with cached full-recording recognition and targeted small.en/base.en recognition. Missing reading instructions and the closing narrator are restored. Conversational speaker turns are checked throughout against recording-specific acoustic references with leave-one-out controls. No full human auditory or exhaustive verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p data-speaker=\"Speaker\"><strong>Speaker:</strong> <span data-cue-start=\"738.61\" data-cue-end=\"739.11\">You</span> <span data-cue-start=\"739.11\" data-cue-end=\"739.27\">will</span> <span data-cue-start=\"739.27\" data-cue-end=\"739.53\">hear</span> <span data-cue-start=\"739.53\" data-cue-end=\"739.83\">two</span> <span data-cue-start=\"739.83\" data-cue-end=\"740.41\">students</span> <span data-cue-start=\"740.41\" data-cue-end=\"740.91\">called</span> Katy <span data-cue-start=\"741.25\" data-cue-end=\"741.63\">and</span> <span data-cue-start=\"741.63\" data-cue-end=\"741.95\">Harry,</span> <span data-cue-start=\"741.95\" data-cue-end=\"742.87\">discussing</span> <span data-cue-start=\"742.87\" data-cue-end=\"743.17\">a</span> <span data-cue-start=\"743.17\" data-cue-end=\"743.53\">project</span> <span data-cue-start=\"743.53\" data-cue-end=\"743.85\">they</span> <span data-cue-start=\"743.85\" data-cue-end=\"743.93\">are</span> <span data-cue-start=\"743.93\" data-cue-end=\"744.13\">both</span> <span data-cue-start=\"744.13\" data-cue-end=\"744.49\">working</span> <span data-cue-start=\"744.49\" data-cue-end=\"744.87\">on.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"789.03\" data-cue-end=\"789.21\">Hi,</span> <span data-cue-start=\"789.39\" data-cue-end=\"789.45\">Harry.</span></p><p data-speaker=\"H\"><strong>H:</strong> Katy, <span data-cue-start=\"790.47\" data-cue-end=\"790.69\">hi.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"791.55\" data-cue-end=\"791.71\">Look,</span> <span data-cue-start=\"792.05\" data-cue-end=\"792.43\">let’s</span> <span data-cue-start=\"792.43\" data-cue-end=\"792.57\">sit</span> <span data-cue-start=\"792.57\" data-cue-end=\"792.89\">down</span> <span data-cue-start=\"792.89\" data-cue-end=\"793.05\">and</span> <span data-cue-start=\"793.05\" data-cue-end=\"793.27\">work</span> <span data-cue-start=\"793.27\" data-cue-end=\"793.53\">out</span> <span data-cue-start=\"793.53\" data-cue-end=\"793.69\">what</span> <span data-cue-start=\"793.69\" data-cue-end=\"793.85\">we’ve</span> <span data-cue-start=\"793.85\" data-cue-end=\"793.99\">got</span> <span data-cue-start=\"793.99\" data-cue-end=\"794.11\">to</span> <span data-cue-start=\"794.11\" data-cue-end=\"794.23\">do</span> <span data-cue-start=\"794.23\" data-cue-end=\"794.37\">for</span> <span data-cue-start=\"794.37\" data-cue-end=\"794.49\">this</span> <span data-cue-start=\"794.49\" data-cue-end=\"794.73\">next</span> <span data-cue-start=\"794.73\" data-cue-end=\"795.27\">project</span> <span data-cue-start=\"795.27\" data-cue-end=\"795.57\">we’ve</span> <span data-cue-start=\"795.57\" data-cue-end=\"795.69\">got</span> <span data-cue-start=\"795.69\" data-cue-end=\"795.87\">for</span> <span data-cue-start=\"795.87\" data-cue-end=\"795.97\">the</span> <span data-cue-start=\"795.97\" data-cue-end=\"796.23\">geography</span> <span data-cue-start=\"796.23\" data-cue-end=\"796.67\">course.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"797.37\" data-cue-end=\"797.63\">I’m</span> <span data-cue-start=\"797.63\" data-cue-end=\"797.79\">glad</span> <span data-cue-start=\"797.79\" data-cue-end=\"797.95\">we’re</span> <span data-cue-start=\"797.95\" data-cue-end=\"798.07\">doing</span> <span data-cue-start=\"798.07\" data-cue-end=\"798.21\">it</span> <span data-cue-start=\"798.21\" data-cue-end=\"798.49\">together.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"798.94\" data-cue-end=\"799.32\">We</span> <span data-cue-start=\"799.32\" data-cue-end=\"799.46\">should</span> <span data-cue-start=\"799.46\" data-cue-end=\"799.60\">be</span> <span data-cue-start=\"799.60\" data-cue-end=\"799.72\">able</span> <span data-cue-start=\"799.72\" data-cue-end=\"799.90\">to</span> <span data-cue-start=\"799.90\" data-cue-end=\"800.16\">split</span> <span data-cue-start=\"800.16\" data-cue-end=\"800.30\">it</span> <span data-cue-start=\"800.30\" data-cue-end=\"800.68\">between</span> <span data-cue-start=\"800.68\" data-cue-end=\"800.94\">us</span> <span data-cue-start=\"800.94\" data-cue-end=\"801.08\">so</span> <span data-cue-start=\"801.08\" data-cue-end=\"801.24\">it’s</span> <span data-cue-start=\"801.24\" data-cue-end=\"801.38\">not</span> <span data-cue-start=\"801.38\" data-cue-end=\"801.68\">too</span> <span data-cue-start=\"801.68\" data-cue-end=\"801.92\">much</span> <span data-cue-start=\"801.92\" data-cue-end=\"802.28\">work!</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"803.02\" data-cue-end=\"803.32\">Yes,</span> <span data-cue-start=\"803.52\" data-cue-end=\"803.64\">Harry</span> – <span data-cue-start=\"804.58\" data-cue-end=\"804.88\">I</span> <span data-cue-start=\"804.88\" data-cue-end=\"805.26\">had</span> <span data-cue-start=\"805.26\" data-cue-end=\"805.76\">quite</span> <span data-cue-start=\"805.76\" data-cue-end=\"805.98\">a</span> <span data-cue-start=\"805.98\" data-cue-end=\"806.16\">long</span> <span data-cue-start=\"806.16\" data-cue-end=\"806.44\">chat</span> <span data-cue-start=\"806.44\" data-cue-end=\"806.80\">about</span> <span data-cue-start=\"806.80\" data-cue-end=\"807.04\">it</span> <span data-cue-start=\"807.04\" data-cue-end=\"807.38\">with</span> <span data-cue-start=\"807.38\" data-cue-end=\"807.72\">Dr</span> <span data-cue-start=\"807.72\" data-cue-end=\"808.10\">Smith</span> <span data-cue-start=\"808.10\" data-cue-end=\"808.64\">yesterday,</span> <span data-cue-start=\"808.70\" data-cue-end=\"809.68\">so</span> <span data-cue-start=\"809.68\" data-cue-end=\"810.02\">I’ve</span> <span data-cue-start=\"810.02\" data-cue-end=\"810.18\">got</span> <span data-cue-start=\"810.18\" data-cue-end=\"810.48\">quite</span> <span data-cue-start=\"810.48\" data-cue-end=\"810.68\">a</span> <span data-cue-start=\"810.68\" data-cue-end=\"810.80\">good</span> <span data-cue-start=\"810.80\" data-cue-end=\"811.18\">idea</span> <span data-cue-start=\"811.18\" data-cue-end=\"811.40\">of</span> <span data-cue-start=\"811.40\" data-cue-end=\"811.64\">how</span> <span data-cue-start=\"811.64\" data-cue-end=\"811.82\">we</span> <span data-cue-start=\"811.82\" data-cue-end=\"811.98\">should</span> <span data-cue-start=\"811.98\" data-cue-end=\"812.14\">be</span> <span data-cue-start=\"812.14\" data-cue-end=\"812.50\">organising</span> <span data-cue-start=\"812.50\" data-cue-end=\"813.04\">it.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"813.78\" data-cue-end=\"814.06\">Now,</span> <span data-cue-start=\"814.34\" data-cue-end=\"814.64\">he</span> <span data-cue-start=\"814.64\" data-cue-end=\"814.84\">said</span> <span data-cue-start=\"814.84\" data-cue-end=\"815.08\">we’ve</span> <span data-cue-start=\"815.08\" data-cue-end=\"815.22\">got</span> <span data-cue-start=\"815.22\" data-cue-end=\"815.44\">to</span> <span data-cue-start=\"815.44\" data-cue-end=\"815.60\">move</span> <span data-cue-start=\"815.60\" data-cue-end=\"815.82\">on</span> <span data-cue-start=\"815.82\" data-cue-end=\"816.00\">from</span> <span data-cue-start=\"816.00\" data-cue-end=\"816.22\">the</span> <span data-cue-start=\"816.22\" data-cue-end=\"816.56\">general</span> <span data-cue-start=\"816.56\" data-cue-end=\"817.00\">project</span> <span data-cue-start=\"817.00\" data-cue-end=\"817.24\">we</span> <span data-cue-start=\"817.24\" data-cue-end=\"817.38\">did</span> <span data-cue-start=\"817.38\" data-cue-end=\"817.56\">on</span> <span data-cue-start=\"817.56\" data-cue-end=\"817.98\">soil</span> <span data-cue-start=\"817.98\" data-cue-end=\"818.44\">erosion</span> <span data-cue-start=\"818.44\" data-cue-end=\"819.28\">and</span> <span data-cue-start=\"819.28\" data-cue-end=\"819.50\">look</span> <span data-cue-start=\"819.50\" data-cue-end=\"820.22\">specifically</span> <span data-cue-start=\"820.22\" data-cue-end=\"820.72\">at</span> <span data-cue-start=\"820.72\" data-cue-end=\"821.02\">coastal</span> <span data-cue-start=\"821.02\" data-cue-end=\"821.68\">change.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"822.48\" data-cue-end=\"822.64\">I</span> <span data-cue-start=\"822.64\" data-cue-end=\"822.80\">think</span> <span data-cue-start=\"822.80\" data-cue-end=\"823.08\">that’ll</span> <span data-cue-start=\"823.08\" data-cue-end=\"823.22\">be</span> <span data-cue-start=\"823.22\" data-cue-end=\"823.74\">interesting,</span> <span data-cue-start=\"824.10\" data-cue-end=\"824.28\">don’t</span> <span data-cue-start=\"824.28\" data-cue-end=\"824.54\">you?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"824.74\" data-cue-end=\"824.98\">Yeah.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"825.81\" data-cue-end=\"826.27\">I</span> <span data-cue-start=\"826.27\" data-cue-end=\"826.37\">was</span> <span data-cue-start=\"826.37\" data-cue-end=\"826.61\">thinking</span> <span data-cue-start=\"826.61\" data-cue-end=\"826.93\">about</span> <span data-cue-start=\"826.93\" data-cue-end=\"827.09\">it</span> <span data-cue-start=\"827.09\" data-cue-end=\"827.31\">last</span> <span data-cue-start=\"827.31\" data-cue-end=\"827.73\">night</span> <span data-cue-start=\"827.73\" data-cue-end=\"828.03\">because</span> <span data-cue-start=\"828.03\" data-cue-end=\"828.23\">we’ll</span> <span data-cue-start=\"828.23\" data-cue-end=\"828.35\">have</span> <span data-cue-start=\"828.35\" data-cue-end=\"828.53\">to</span> <span data-cue-start=\"828.53\" data-cue-end=\"828.67\">make</span> <span data-cue-start=\"828.67\" data-cue-end=\"829.01\">sure</span> <span data-cue-start=\"829.01\" data-cue-end=\"829.25\">we</span> <span data-cue-start=\"829.25\" data-cue-end=\"829.47\">pick</span> <span data-cue-start=\"829.47\" data-cue-end=\"829.67\">our</span> <span data-cue-start=\"829.67\" data-cue-end=\"829.89\">days</span> <span data-cue-start=\"829.89\" data-cue-end=\"830.13\">to</span> <span data-cue-start=\"830.13\" data-cue-end=\"830.29\">visit</span> <span data-cue-start=\"830.29\" data-cue-end=\"830.49\">the</span> <span data-cue-start=\"830.49\" data-cue-end=\"830.79\">beaches.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"831.59\" data-cue-end=\"831.81\">It</span> <span data-cue-start=\"831.81\" data-cue-end=\"832.13\">seems</span> <span data-cue-start=\"832.13\" data-cue-end=\"832.37\">there’s</span> <span data-cue-start=\"832.37\" data-cue-end=\"832.49\">a</span> <span data-cue-start=\"832.49\" data-cue-end=\"832.83\">reasonable</span> <span data-cue-start=\"832.83\" data-cue-end=\"833.19\">train</span> <span data-cue-start=\"833.19\" data-cue-end=\"833.57\">service</span> <span data-cue-start=\"833.57\" data-cue-end=\"833.81\">to</span> <span data-cue-start=\"833.81\" data-cue-end=\"833.97\">White</span> <span data-cue-start=\"833.97\" data-cue-end=\"834.33\">Sands</span> <span data-cue-start=\"834.33\" data-cue-end=\"834.73\">Bay</span> <span data-cue-start=\"834.97\" data-cue-end=\"835.07\">but</span> <span data-cue-start=\"835.07\" data-cue-end=\"835.65\">the</span> <span data-cue-start=\"835.65\" data-cue-end=\"835.89\">weather</span> <span data-cue-start=\"835.89\" data-cue-end=\"836.19\">could</span> <span data-cue-start=\"836.19\" data-cue-end=\"836.45\">stop</span> <span data-cue-start=\"836.45\" data-cue-end=\"836.61\">us</span> <span data-cue-start=\"836.61\" data-cue-end=\"836.77\">from</span> <span data-cue-start=\"836.77\" data-cue-end=\"836.93\">getting</span> <span data-cue-start=\"836.93\" data-cue-end=\"837.17\">all</span> <span data-cue-start=\"837.17\" data-cue-end=\"837.33\">the</span> <span data-cue-start=\"837.33\" data-cue-end=\"837.63\">samples</span> <span data-cue-start=\"837.63\" data-cue-end=\"837.87\">we</span> <span data-cue-start=\"837.87\" data-cue-end=\"838.19\">need.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"838.81\" data-cue-end=\"838.93\">It</span> <span data-cue-start=\"838.93\" data-cue-end=\"839.09\">could</span> <span data-cue-start=\"839.09\" data-cue-end=\"839.29\">take</span> <span data-cue-start=\"839.29\" data-cue-end=\"839.45\">us</span> <span data-cue-start=\"839.45\" data-cue-end=\"839.61\">longer</span> <span data-cue-start=\"839.61\" data-cue-end=\"839.77\">than</span> <span data-cue-start=\"839.77\" data-cue-end=\"839.91\">we</span> <span data-cue-start=\"839.91\" data-cue-end=\"840.15\">think.</span></p><p data-speaker=\"K\"><strong>K:</strong> Hmmm – <span data-cue-start=\"841.11\" data-cue-end=\"841.59\">yeah,</span> <span data-cue-start=\"841.97\" data-cue-end=\"842.51\">but</span> <span data-cue-start=\"842.51\" data-cue-end=\"842.69\">we</span> <span data-cue-start=\"842.69\" data-cue-end=\"842.91\">could</span> <span data-cue-start=\"842.91\" data-cue-end=\"843.21\">save</span> <span data-cue-start=\"843.21\" data-cue-end=\"843.63\">ourselves</span> <span data-cue-start=\"843.63\" data-cue-end=\"843.95\">some</span> <span data-cue-start=\"843.95\" data-cue-end=\"844.25\">time</span> <span data-cue-start=\"844.25\" data-cue-end=\"844.45\">if</span> <span data-cue-start=\"844.45\" data-cue-end=\"844.65\">we</span> <span data-cue-start=\"844.65\" data-cue-end=\"844.87\">try</span> <span data-cue-start=\"844.87\" data-cue-end=\"845.01\">to</span> <span data-cue-start=\"845.01\" data-cue-end=\"845.15\">get</span> <span data-cue-start=\"845.15\" data-cue-end=\"845.37\">hold</span> <span data-cue-start=\"845.37\" data-cue-end=\"845.53\">of</span> <span data-cue-start=\"845.53\" data-cue-end=\"845.73\">any</span> <span data-cue-start=\"845.73\" data-cue-end=\"846.33\">information</span> <span data-cue-start=\"846.33\" data-cue-end=\"846.65\">that’s</span> <span data-cue-start=\"846.65\" data-cue-end=\"846.93\">already</span> <span data-cue-start=\"846.93\" data-cue-end=\"847.23\">been</span> <span data-cue-start=\"847.23\" data-cue-end=\"847.73\">collected.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"848.51\" data-cue-end=\"848.75\">I</span> <span data-cue-start=\"848.75\" data-cue-end=\"848.95\">know</span> <span data-cue-start=\"848.95\" data-cue-end=\"849.47\">several</span> post-graduates <span data-cue-start=\"850.33\" data-cue-end=\"850.61\">who</span> <span data-cue-start=\"850.61\" data-cue-end=\"850.73\">have</span> <span data-cue-start=\"850.73\" data-cue-end=\"850.95\">done</span> <span data-cue-start=\"850.95\" data-cue-end=\"851.25\">stuff</span> <span data-cue-start=\"851.25\" data-cue-end=\"851.45\">in</span> <span data-cue-start=\"851.45\" data-cue-end=\"851.71\">White</span> <span data-cue-start=\"851.71\" data-cue-end=\"852.11\">Sands</span> <span data-cue-start=\"852.11\" data-cue-end=\"852.35\">Bay</span> <span data-cue-start=\"852.35\" data-cue-end=\"852.59\">this</span> <span data-cue-start=\"852.59\" data-cue-end=\"852.97\">year,</span> <span data-cue-start=\"853.17\" data-cue-end=\"853.55\">though</span> <span data-cue-start=\"853.55\" data-cue-end=\"853.87\">on</span> <span data-cue-start=\"853.87\" data-cue-end=\"854.19\">other</span> <span data-cue-start=\"854.19\" data-cue-end=\"854.59\">topics.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"855.30\" data-cue-end=\"855.68\">We</span> <span data-cue-start=\"855.68\" data-cue-end=\"855.94\">could</span> <span data-cue-start=\"855.94\" data-cue-end=\"856.20\">check</span> <span data-cue-start=\"856.20\" data-cue-end=\"856.48\">out</span> <span data-cue-start=\"856.48\" data-cue-end=\"856.72\">what</span> <span data-cue-start=\"856.72\" data-cue-end=\"856.92\">the</span> <span data-cue-start=\"856.92\" data-cue-end=\"857.28\">Marine</span> <span data-cue-start=\"857.28\" data-cue-end=\"857.84\">Biology</span> <span data-cue-start=\"857.84\" data-cue-end=\"858.38\">Unit</span> <span data-cue-start=\"858.38\" data-cue-end=\"858.70\">have</span> <span data-cue-start=\"858.70\" data-cue-end=\"859.12\">got</span> – <span data-cue-start=\"859.66\" data-cue-end=\"859.96\">they’re</span> <span data-cue-start=\"859.96\" data-cue-end=\"860.12\">bound</span> <span data-cue-start=\"860.12\" data-cue-end=\"860.32\">to</span> <span data-cue-start=\"860.32\" data-cue-end=\"860.44\">have</span> <span data-cue-start=\"860.44\" data-cue-end=\"860.72\">something</span> <span data-cue-start=\"860.72\" data-cue-end=\"861.00\">we</span> <span data-cue-start=\"861.00\" data-cue-end=\"861.16\">could</span> <span data-cue-start=\"861.16\" data-cue-end=\"861.52\">use.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"861.98\" data-cue-end=\"862.36\">OK</span> – <span data-cue-start=\"863.20\" data-cue-end=\"863.50\">let’s</span> <span data-cue-start=\"863.50\" data-cue-end=\"863.66\">do</span> <span data-cue-start=\"863.66\" data-cue-end=\"863.92\">that</span> <span data-cue-start=\"863.92\" data-cue-end=\"864.20\">this</span> <span data-cue-start=\"864.20\" data-cue-end=\"864.54\">week</span> <span data-cue-start=\"864.54\" data-cue-end=\"865.06\">and</span> <span data-cue-start=\"865.06\" data-cue-end=\"865.30\">arrange</span> <span data-cue-start=\"865.30\" data-cue-end=\"865.54\">to</span> <span data-cue-start=\"865.54\" data-cue-end=\"865.62\">go</span> <span data-cue-start=\"865.62\" data-cue-end=\"865.74\">to</span> <span data-cue-start=\"865.74\" data-cue-end=\"865.84\">the</span> <span data-cue-start=\"865.84\" data-cue-end=\"866.08\">beach</span> <span data-cue-start=\"866.08\" data-cue-end=\"866.50\">next</span> <span data-cue-start=\"866.50\" data-cue-end=\"866.84\">week.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"867.36\" data-cue-end=\"867.48\">I</span> <span data-cue-start=\"867.48\" data-cue-end=\"867.64\">think</span> <span data-cue-start=\"867.64\" data-cue-end=\"867.84\">we’ll</span> <span data-cue-start=\"867.84\" data-cue-end=\"868.00\">need</span> <span data-cue-start=\"868.00\" data-cue-end=\"868.38\">about</span> <span data-cue-start=\"868.38\" data-cue-end=\"868.86\">three</span> <span data-cue-start=\"868.86\" data-cue-end=\"869.20\">days.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"869.98\" data-cue-end=\"870.24\">If</span> <span data-cue-start=\"870.24\" data-cue-end=\"870.46\">we</span> <span data-cue-start=\"870.46\" data-cue-end=\"870.62\">book</span> <span data-cue-start=\"870.62\" data-cue-end=\"871.00\">ahead,</span> <span data-cue-start=\"871.20\" data-cue-end=\"871.24\">we</span> <span data-cue-start=\"871.24\" data-cue-end=\"871.38\">can</span> <span data-cue-start=\"871.38\" data-cue-end=\"871.78\">probably</span> <span data-cue-start=\"871.78\" data-cue-end=\"872.22\">stay</span> <span data-cue-start=\"872.22\" data-cue-end=\"872.34\">in</span> <span data-cue-start=\"872.34\" data-cue-end=\"872.44\">the</span> <span data-cue-start=\"872.44\" data-cue-end=\"872.90\">University</span> <span data-cue-start=\"872.90\" data-cue-end=\"873.26\">lodge</span> <span data-cue-start=\"873.26\" data-cue-end=\"873.52\">when</span> <span data-cue-start=\"873.52\" data-cue-end=\"873.68\">we’re</span> <span data-cue-start=\"873.68\" data-cue-end=\"873.88\">down</span> <span data-cue-start=\"873.88\" data-cue-end=\"874.16\">there.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"875.06\" data-cue-end=\"875.22\">The</span> <span data-cue-start=\"875.22\" data-cue-end=\"875.36\">other</span> <span data-cue-start=\"875.36\" data-cue-end=\"875.56\">thing</span> <span data-cue-start=\"875.56\" data-cue-end=\"875.76\">is,</span> <span data-cue-start=\"876.02\" data-cue-end=\"876.24\">we</span> <span data-cue-start=\"876.24\" data-cue-end=\"876.44\">must</span> <span data-cue-start=\"876.44\" data-cue-end=\"876.74\">go</span> <span data-cue-start=\"876.74\" data-cue-end=\"876.90\">to</span> <span data-cue-start=\"876.90\" data-cue-end=\"877.02\">the</span> <span data-cue-start=\"877.02\" data-cue-end=\"877.46\">Environment</span> <span data-cue-start=\"877.46\" data-cue-end=\"878.00\">Agency</span> <span data-cue-start=\"878.00\" data-cue-end=\"878.50\">and</span> <span data-cue-start=\"878.50\" data-cue-end=\"878.66\">get</span> <span data-cue-start=\"878.66\" data-cue-end=\"878.94\">permission</span> <span data-cue-start=\"878.94\" data-cue-end=\"879.22\">to</span> <span data-cue-start=\"879.22\" data-cue-end=\"879.38\">take</span> <span data-cue-start=\"879.38\" data-cue-end=\"879.56\">the</span> <span data-cue-start=\"879.56\" data-cue-end=\"880.00\">samples,</span> <span data-cue-start=\"880.50\" data-cue-end=\"880.76\">just</span> <span data-cue-start=\"880.76\" data-cue-end=\"880.96\">in</span> <span data-cue-start=\"880.96\" data-cue-end=\"881.10\">case</span> <span data-cue-start=\"881.10\" data-cue-end=\"881.44\">anyone</span> <span data-cue-start=\"881.44\" data-cue-end=\"881.82\">challenges</span> <span data-cue-start=\"881.82\" data-cue-end=\"882.10\">us</span> <span data-cue-start=\"882.10\" data-cue-end=\"882.28\">when</span> <span data-cue-start=\"882.28\" data-cue-end=\"882.46\">we’re</span> <span data-cue-start=\"882.46\" data-cue-end=\"882.64\">down</span> <span data-cue-start=\"882.64\" data-cue-end=\"882.90\">there.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"883.88\" data-cue-end=\"884.40\">I</span> <span data-cue-start=\"884.22\" data-cue-end=\"884.52\">think</span> <span data-cue-start=\"884.52\" data-cue-end=\"884.74\">we’ll</span> <span data-cue-start=\"884.74\" data-cue-end=\"884.86\">have</span> <span data-cue-start=\"884.86\" data-cue-end=\"885.00\">to</span> <span data-cue-start=\"885.00\" data-cue-end=\"885.18\">fill</span> <span data-cue-start=\"885.18\" data-cue-end=\"885.34\">out</span> <span data-cue-start=\"885.34\" data-cue-end=\"885.50\">a</span> <span data-cue-start=\"885.50\" data-cue-end=\"885.70\">form</span> <span data-cue-start=\"885.70\" data-cue-end=\"885.88\">or</span> <span data-cue-start=\"885.88\" data-cue-end=\"886.24\">something.</span></p><p data-speaker=\"K\"><strong>K:</strong> Right, <span data-cue-start=\"887.26\" data-cue-end=\"887.40\">Harry,</span> <span data-cue-start=\"888.04\" data-cue-end=\"888.38\">now</span> <span data-cue-start=\"888.90\" data-cue-end=\"889.46\">let’s</span> <span data-cue-start=\"889.46\" data-cue-end=\"889.70\">work</span> <span data-cue-start=\"889.70\" data-cue-end=\"889.96\">out</span> <span data-cue-start=\"889.96\" data-cue-end=\"890.26\">who’s</span> <span data-cue-start=\"890.26\" data-cue-end=\"890.46\">going</span> <span data-cue-start=\"890.46\" data-cue-end=\"890.66\">to</span> <span data-cue-start=\"890.66\" data-cue-end=\"890.86\">do</span> <span data-cue-start=\"890.86\" data-cue-end=\"891.14\">what</span> <span data-cue-start=\"891.14\" data-cue-end=\"891.74\">first,</span> <span data-cue-start=\"891.96\" data-cue-end=\"892.44\">because</span> <span data-cue-start=\"892.44\" data-cue-end=\"892.62\">we</span> <span data-cue-start=\"892.62\" data-cue-end=\"892.76\">have</span> <span data-cue-start=\"892.76\" data-cue-end=\"892.92\">to</span> <span data-cue-start=\"892.92\" data-cue-end=\"893.06\">get</span> <span data-cue-start=\"893.06\" data-cue-end=\"893.26\">it</span> <span data-cue-start=\"893.26\" data-cue-end=\"893.42\">done</span> <span data-cue-start=\"893.42\" data-cue-end=\"893.62\">by</span> <span data-cue-start=\"893.62\" data-cue-end=\"893.74\">the</span> <span data-cue-start=\"893.74\" data-cue-end=\"893.88\">end</span> <span data-cue-start=\"893.88\" data-cue-end=\"894.06\">of</span> <span data-cue-start=\"894.06\" data-cue-end=\"894.22\">this</span> <span data-cue-start=\"894.22\" data-cue-end=\"894.64\">month.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"895.44\" data-cue-end=\"895.60\">I</span> <span data-cue-start=\"895.60\" data-cue-end=\"895.76\">think</span> <span data-cue-start=\"895.76\" data-cue-end=\"896.00\">we</span> <span data-cue-start=\"896.00\" data-cue-end=\"896.16\">ought</span> <span data-cue-start=\"896.16\" data-cue-end=\"896.36\">to</span> <span data-cue-start=\"896.36\" data-cue-end=\"896.72\">divide</span> <span data-cue-start=\"896.72\" data-cue-end=\"896.94\">up</span> <span data-cue-start=\"896.94\" data-cue-end=\"897.12\">the</span> <span data-cue-start=\"897.12\" data-cue-end=\"897.40\">data</span> <span data-cue-start=\"897.40\" data-cue-end=\"897.92\">collection</span> <span data-cue-start=\"897.92\" data-cue-end=\"898.30\">between</span> <span data-cue-start=\"898.30\" data-cue-end=\"898.72\">us.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"899.16\" data-cue-end=\"899.30\">What?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"899.84\" data-cue-end=\"900.06\">So</span> <span data-cue-start=\"900.06\" data-cue-end=\"900.34\">only</span> <span data-cue-start=\"900.34\" data-cue-end=\"900.60\">one</span> <span data-cue-start=\"900.60\" data-cue-end=\"900.74\">of</span> <span data-cue-start=\"900.74\" data-cue-end=\"900.90\">us</span> <span data-cue-start=\"900.90\" data-cue-end=\"901.08\">goes</span> <span data-cue-start=\"901.08\" data-cue-end=\"901.30\">to</span> <span data-cue-start=\"901.30\" data-cue-end=\"901.42\">the</span> <span data-cue-start=\"901.42\" data-cue-end=\"901.64\">beach,</span> <span data-cue-start=\"901.82\" data-cue-end=\"901.84\">do</span> <span data-cue-start=\"901.84\" data-cue-end=\"901.88\">you</span> <span data-cue-start=\"901.88\" data-cue-end=\"902.04\">mean?</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"902.32\" data-cue-end=\"902.70\">No,</span> <span data-cue-start=\"903.20\" data-cue-end=\"903.42\">I</span> <span data-cue-start=\"903.42\" data-cue-end=\"903.60\">think</span> <span data-cue-start=\"903.60\" data-cue-end=\"903.80\">we</span> <span data-cue-start=\"903.80\" data-cue-end=\"904.08\">both</span> <span data-cue-start=\"904.08\" data-cue-end=\"904.30\">ought</span> <span data-cue-start=\"904.30\" data-cue-end=\"904.46\">to</span> <span data-cue-start=\"904.46\" data-cue-end=\"904.60\">get</span> <span data-cue-start=\"904.60\" data-cue-end=\"904.74\">a</span> <span data-cue-start=\"904.74\" data-cue-end=\"904.98\">picture</span> <span data-cue-start=\"904.98\" data-cue-end=\"905.20\">of</span> <span data-cue-start=\"905.20\" data-cue-end=\"905.52\">what’s</span> <span data-cue-start=\"905.52\" data-cue-end=\"905.90\">involved,</span> <span data-cue-start=\"906.36\" data-cue-end=\"906.76\">but</span> <span data-cue-start=\"906.76\" data-cue-end=\"907.06\">there’s</span> <span data-cue-start=\"907.06\" data-cue-end=\"907.30\">no</span> <span data-cue-start=\"907.30\" data-cue-end=\"907.52\">need</span> <span data-cue-start=\"907.52\" data-cue-end=\"907.72\">for</span> <span data-cue-start=\"907.72\" data-cue-end=\"907.92\">us</span> <span data-cue-start=\"907.92\" data-cue-end=\"908.16\">both</span> <span data-cue-start=\"908.16\" data-cue-end=\"908.44\">to</span> <span data-cue-start=\"908.44\" data-cue-end=\"908.56\">do</span> <span data-cue-start=\"908.56\" data-cue-end=\"909.04\">everything.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"909.64\" data-cue-end=\"909.88\">I</span> <span data-cue-start=\"909.88\" data-cue-end=\"910.12\">mean,</span> <span data-cue-start=\"910.62\" data-cue-end=\"910.86\">when</span> <span data-cue-start=\"910.86\" data-cue-end=\"911.04\">we’re</span> <span data-cue-start=\"911.04\" data-cue-end=\"911.22\">at</span> <span data-cue-start=\"911.22\" data-cue-end=\"911.36\">the</span> <span data-cue-start=\"911.36\" data-cue-end=\"911.66\">beach</span> <span data-cue-start=\"911.66\" data-cue-end=\"912.12\">you</span> <span data-cue-start=\"912.12\" data-cue-end=\"912.46\">could</span> <span data-cue-start=\"912.46\" data-cue-end=\"912.76\">go</span> <span data-cue-start=\"912.76\" data-cue-end=\"912.94\">to</span> <span data-cue-start=\"912.94\" data-cue-end=\"913.14\">both</span> <span data-cue-start=\"913.14\" data-cue-end=\"913.60\">ends</span> <span data-cue-start=\"913.60\" data-cue-end=\"913.98\">and</span> <span data-cue-start=\"913.98\" data-cue-end=\"914.22\">make</span> <span data-cue-start=\"914.22\" data-cue-end=\"914.50\">sure</span> <span data-cue-start=\"914.50\" data-cue-end=\"914.72\">we</span> <span data-cue-start=\"914.72\" data-cue-end=\"914.92\">have</span> <span data-cue-start=\"914.92\" data-cue-end=\"915.10\">the</span> <span data-cue-start=\"915.10\" data-cue-end=\"915.40\">set</span> <span data-cue-start=\"915.40\" data-cue-end=\"915.60\">of</span> <span data-cue-start=\"915.60\" data-cue-end=\"915.94\">shots</span> <span data-cue-start=\"915.94\" data-cue-end=\"916.28\">we</span> <span data-cue-start=\"916.28\" data-cue-end=\"916.60\">need</span> <span data-cue-start=\"916.60\" data-cue-end=\"917.10\">to</span> <span data-cue-start=\"917.10\" data-cue-end=\"917.52\">illustrate</span> <span data-cue-start=\"917.52\" data-cue-end=\"917.90\">where</span> <span data-cue-start=\"917.90\" data-cue-end=\"918.36\">erosion</span> <span data-cue-start=\"918.36\" data-cue-end=\"918.68\">has</span> <span data-cue-start=\"918.68\" data-cue-end=\"918.94\">taken</span> <span data-cue-start=\"918.94\" data-cue-end=\"919.46\">place.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"920.10\" data-cue-end=\"920.36\">OK,</span> <span data-cue-start=\"920.70\" data-cue-end=\"921.20\">fine.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"921.93\" data-cue-end=\"922.45\">And</span> <span data-cue-start=\"922.45\" data-cue-end=\"922.87\">I’ll</span> <span data-cue-start=\"922.87\" data-cue-end=\"923.09\">move</span> <span data-cue-start=\"923.09\" data-cue-end=\"923.39\">up</span> <span data-cue-start=\"923.39\" data-cue-end=\"923.55\">the</span> <span data-cue-start=\"923.55\" data-cue-end=\"923.81\">beach</span> <span data-cue-start=\"923.81\" data-cue-end=\"924.13\">and</span> <span data-cue-start=\"924.13\" data-cue-end=\"924.33\">pick</span> <span data-cue-start=\"924.33\" data-cue-end=\"924.49\">up</span> <span data-cue-start=\"924.49\" data-cue-end=\"924.63\">the</span> <span data-cue-start=\"924.63\" data-cue-end=\"924.99\">different</span> <span data-cue-start=\"924.99\" data-cue-end=\"925.45\">stones</span> <span data-cue-start=\"925.45\" data-cue-end=\"926.33\">and</span> <span data-cue-start=\"926.33\" data-cue-end=\"926.57\">put</span> <span data-cue-start=\"926.57\" data-cue-end=\"926.97\">sand</span> <span data-cue-start=\"926.97\" data-cue-end=\"927.19\">in</span> <span data-cue-start=\"927.19\" data-cue-end=\"927.63\">bags.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"928.39\" data-cue-end=\"928.61\">Does</span> <span data-cue-start=\"928.61\" data-cue-end=\"928.77\">that</span> <span data-cue-start=\"928.77\" data-cue-end=\"929.01\">seem</span> <span data-cue-start=\"929.01\" data-cue-end=\"929.25\">fair</span> <span data-cue-start=\"929.25\" data-cue-end=\"929.43\">to</span> <span data-cue-start=\"929.43\" data-cue-end=\"929.65\">you?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"929.97\" data-cue-end=\"930.23\">Yeah,</span> <span data-cue-start=\"930.67\" data-cue-end=\"930.99\">OK.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"931.91\" data-cue-end=\"932.15\">Then</span> <span data-cue-start=\"932.15\" data-cue-end=\"932.33\">what</span> <span data-cue-start=\"932.33\" data-cue-end=\"932.49\">about</span> <span data-cue-start=\"932.49\" data-cue-end=\"932.67\">the</span> <span data-cue-start=\"932.67\" data-cue-end=\"932.83\">other</span> <span data-cue-start=\"932.83\" data-cue-end=\"933.19\">stuff?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"934.02\" data-cue-end=\"934.24\">Do</span> <span data-cue-start=\"934.24\" data-cue-end=\"934.32\">you</span> <span data-cue-start=\"934.32\" data-cue-end=\"934.42\">want</span> <span data-cue-start=\"934.42\" data-cue-end=\"934.56\">me</span> <span data-cue-start=\"934.56\" data-cue-end=\"934.68\">to</span> <span data-cue-start=\"934.68\" data-cue-end=\"934.80\">go</span> <span data-cue-start=\"934.80\" data-cue-end=\"934.98\">and</span> <span data-cue-start=\"934.98\" data-cue-end=\"935.18\">do</span> <span data-cue-start=\"935.18\" data-cue-end=\"935.38\">the</span> <span data-cue-start=\"935.38\" data-cue-end=\"936.08\">questionnaires</span> <span data-cue-start=\"936.08\" data-cue-end=\"936.36\">while</span> <span data-cue-start=\"936.36\" data-cue-end=\"936.64\">you’re</span> <span data-cue-start=\"936.64\" data-cue-end=\"936.78\">on</span> <span data-cue-start=\"936.78\" data-cue-end=\"936.90\">the</span> <span data-cue-start=\"936.90\" data-cue-end=\"937.20\">beach?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"937.74\" data-cue-end=\"938.08\">We’ll</span> <span data-cue-start=\"938.08\" data-cue-end=\"938.20\">get</span> <span data-cue-start=\"938.20\" data-cue-end=\"938.40\">more</span> <span data-cue-start=\"938.40\" data-cue-end=\"938.66\">people</span> <span data-cue-start=\"938.66\" data-cue-end=\"938.90\">that</span> <span data-cue-start=\"938.90\" data-cue-end=\"939.16\">way.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"939.58\" data-cue-end=\"939.98\">Or</span> <span data-cue-start=\"939.98\" data-cue-end=\"940.26\">is</span> <span data-cue-start=\"940.26\" data-cue-end=\"940.48\">it</span> <span data-cue-start=\"940.48\" data-cue-end=\"940.80\">better</span> <span data-cue-start=\"940.80\" data-cue-end=\"941.04\">if</span> <span data-cue-start=\"941.04\" data-cue-end=\"941.18\">we</span> <span data-cue-start=\"941.18\" data-cue-end=\"941.34\">do</span> <span data-cue-start=\"941.34\" data-cue-end=\"941.54\">them</span> <span data-cue-start=\"941.54\" data-cue-end=\"941.86\">together?</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"942.70\" data-cue-end=\"942.92\">I</span> <span data-cue-start=\"942.92\" data-cue-end=\"943.22\">think</span> <span data-cue-start=\"943.22\" data-cue-end=\"943.54\">that</span> <span data-cue-start=\"943.54\" data-cue-end=\"943.70\">would</span> <span data-cue-start=\"943.70\" data-cue-end=\"943.84\">be</span> <span data-cue-start=\"943.84\" data-cue-end=\"944.18\">better.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"944.88\" data-cue-end=\"945.18\">We</span> <span data-cue-start=\"945.18\" data-cue-end=\"945.48\">could</span> <span data-cue-start=\"945.48\" data-cue-end=\"945.84\">set</span> <span data-cue-start=\"945.84\" data-cue-end=\"946.18\">aside</span> <span data-cue-start=\"946.18\" data-cue-end=\"946.32\">a</span> <span data-cue-start=\"946.32\" data-cue-end=\"946.54\">whole</span> <span data-cue-start=\"946.54\" data-cue-end=\"946.74\">day</span> <span data-cue-start=\"946.74\" data-cue-end=\"946.96\">for</span> <span data-cue-start=\"946.96\" data-cue-end=\"947.26\">it.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"947.86\" data-cue-end=\"948.02\">What</span> <span data-cue-start=\"948.02\" data-cue-end=\"948.22\">about</span> <span data-cue-start=\"948.22\" data-cue-end=\"948.40\">the</span> <span data-cue-start=\"948.40\" data-cue-end=\"948.58\">lab</span> <span data-cue-start=\"948.58\" data-cue-end=\"948.88\">work</span> – <span data-cue-start=\"949.34\" data-cue-end=\"949.54\">looking</span> <span data-cue-start=\"949.54\" data-cue-end=\"949.74\">at</span> <span data-cue-start=\"949.74\" data-cue-end=\"949.88\">what</span> <span data-cue-start=\"949.88\" data-cue-end=\"950.14\">we’ve</span> <span data-cue-start=\"950.14\" data-cue-end=\"950.46\">collected</span> <span data-cue-start=\"950.46\" data-cue-end=\"950.76\">and</span> <span data-cue-start=\"950.76\" data-cue-end=\"951.06\">testing</span> <span data-cue-start=\"951.06\" data-cue-end=\"951.32\">it?</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"951.68\" data-cue-end=\"952.18\">I</span> <span data-cue-start=\"952.18\" data-cue-end=\"952.42\">don’t</span> <span data-cue-start=\"952.42\" data-cue-end=\"952.56\">mind</span> <span data-cue-start=\"952.56\" data-cue-end=\"952.84\">doing</span> <span data-cue-start=\"952.84\" data-cue-end=\"953.26\">it,</span> <span data-cue-start=\"953.48\" data-cue-end=\"953.90\">but</span> <span data-cue-start=\"953.90\" data-cue-end=\"954.28\">I’m</span> <span data-cue-start=\"954.28\" data-cue-end=\"954.56\">pretty</span> <span data-cue-start=\"954.56\" data-cue-end=\"955.10\">slow.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"955.56\" data-cue-end=\"955.90\">OK.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"956.36\" data-cue-end=\"956.56\">You</span> <span data-cue-start=\"956.56\" data-cue-end=\"956.72\">can</span> <span data-cue-start=\"956.72\" data-cue-end=\"956.90\">leave</span> <span data-cue-start=\"956.90\" data-cue-end=\"957.08\">that</span> <span data-cue-start=\"957.08\" data-cue-end=\"957.22\">to</span> <span data-cue-start=\"957.22\" data-cue-end=\"957.40\">me.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"957.88\" data-cue-end=\"958.14\">Fine.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1004.33\" data-cue-end=\"1005.37\">Then</span> <span data-cue-start=\"1005.37\" data-cue-end=\"1005.63\">that</span> <span data-cue-start=\"1005.63\" data-cue-end=\"1005.93\">leaves</span> <span data-cue-start=\"1005.93\" data-cue-end=\"1006.13\">us</span> <span data-cue-start=\"1006.13\" data-cue-end=\"1006.47\">two</span> <span data-cue-start=\"1006.47\" data-cue-end=\"1006.77\">weeks</span> <span data-cue-start=\"1006.77\" data-cue-end=\"1007.03\">to</span> <span data-cue-start=\"1007.03\" data-cue-end=\"1007.27\">write</span> <span data-cue-start=\"1007.27\" data-cue-end=\"1007.41\">it</span> <span data-cue-start=\"1007.41\" data-cue-end=\"1007.55\">up</span> <span data-cue-start=\"1007.55\" data-cue-end=\"1007.79\">ready</span> <span data-cue-start=\"1007.79\" data-cue-end=\"1008.03\">for</span> <span data-cue-start=\"1008.03\" data-cue-end=\"1008.15\">the</span> <span data-cue-start=\"1008.15\" data-cue-end=\"1008.67\">presentation</span> <span data-cue-start=\"1008.67\" data-cue-end=\"1009.03\">to</span> <span data-cue-start=\"1009.03\" data-cue-end=\"1009.15\">the</span> <span data-cue-start=\"1009.15\" data-cue-end=\"1009.45\">class</span> <span data-cue-start=\"1009.45\" data-cue-end=\"1009.69\">on</span> <span data-cue-start=\"1009.69\" data-cue-end=\"1009.81\">the</span> <span data-cue-start=\"1009.81\" data-cue-end=\"1010.93\">29th.</span></p><p data-speaker=\"H\"><strong>H:</strong> Shall <span data-cue-start=\"1011.49\" data-cue-end=\"1011.59\">we</span> <span data-cue-start=\"1011.59\" data-cue-end=\"1011.71\">do</span> <span data-cue-start=\"1011.71\" data-cue-end=\"1011.83\">the</span> <span data-cue-start=\"1011.83\" data-cue-end=\"1012.21\">presentation</span> <span data-cue-start=\"1012.21\" data-cue-end=\"1012.59\">together?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1012.59\" data-cue-end=\"1013.47\">Like</span> <span data-cue-start=\"1013.47\" data-cue-end=\"1013.69\">you</span> <span data-cue-start=\"1013.69\" data-cue-end=\"1013.79\">do</span> <span data-cue-start=\"1013.79\" data-cue-end=\"1013.91\">the</span> <span data-cue-start=\"1013.91\" data-cue-end=\"1014.17\">first</span> <span data-cue-start=\"1014.17\" data-cue-end=\"1014.53\">bit</span> and <span data-cue-start=\"1014.53\" data-cue-end=\"1014.83\">me</span> <span data-cue-start=\"1014.83\" data-cue-end=\"1014.99\">the</span> <span data-cue-start=\"1014.99\" data-cue-end=\"1015.39\">second?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1016.41\" data-cue-end=\"1016.93\">Actually,</span> <span data-cue-start=\"1016.93\" data-cue-end=\"1017.85\">no</span> – <span data-cue-start=\"1017.87\" data-cue-end=\"1018.03\">I</span> <span data-cue-start=\"1018.03\" data-cue-end=\"1018.21\">think</span> <span data-cue-start=\"1018.21\" data-cue-end=\"1018.39\">that</span> <span data-cue-start=\"1018.39\" data-cue-end=\"1018.65\">can</span> <span data-cue-start=\"1018.65\" data-cue-end=\"1018.81\">be</span> <span data-cue-start=\"1018.81\" data-cue-end=\"1018.89\">a</span> <span data-cue-start=\"1018.89\" data-cue-end=\"1019.01\">bit</span> <span data-cue-start=\"1019.01\" data-cue-end=\"1019.45\">muddling</span> <span data-cue-start=\"1019.45\" data-cue-end=\"1019.67\">for</span> <span data-cue-start=\"1019.67\" data-cue-end=\"1019.79\">the</span> <span data-cue-start=\"1019.79\" data-cue-end=\"1020.23\">class.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1020.23\" data-cue-end=\"1021.11\">I’d</span> <span data-cue-start=\"1021.11\" data-cue-end=\"1021.29\">like</span> <span data-cue-start=\"1021.29\" data-cue-end=\"1021.47\">to</span> <span data-cue-start=\"1021.47\" data-cue-end=\"1021.57\">do</span> <span data-cue-start=\"1021.57\" data-cue-end=\"1021.71\">the</span> <span data-cue-start=\"1021.71\" data-cue-end=\"1022.29\">presentation,</span> <span data-cue-start=\"1022.29\" data-cue-end=\"1022.69\">if</span> <span data-cue-start=\"1022.69\" data-cue-end=\"1023.31\">you</span> <span data-cue-start=\"1023.31\" data-cue-end=\"1023.57\">don’t</span> <span data-cue-start=\"1023.57\" data-cue-end=\"1023.87\">mind.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1023.87\" data-cue-end=\"1024.47\">Fine</span> <span data-cue-start=\"1024.47\" data-cue-end=\"1024.65\">by</span> <span data-cue-start=\"1024.65\" data-cue-end=\"1024.97\">me.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1024.97\" data-cue-end=\"1025.55\">It’s</span> <span data-cue-start=\"1025.55\" data-cue-end=\"1025.73\">just</span> <span data-cue-start=\"1025.73\" data-cue-end=\"1026.13\">that</span> <span data-cue-start=\"1026.13\" data-cue-end=\"1026.23\">it</span> <span data-cue-start=\"1026.23\" data-cue-end=\"1026.49\">won’t</span> <span data-cue-start=\"1026.49\" data-cue-end=\"1026.69\">affect</span> <span data-cue-start=\"1026.69\" data-cue-end=\"1026.85\">the</span> <span data-cue-start=\"1026.85\" data-cue-end=\"1027.07\">marks</span> <span data-cue-start=\"1027.07\" data-cue-end=\"1027.23\">that</span> <span data-cue-start=\"1027.23\" data-cue-end=\"1027.41\">you</span> <span data-cue-start=\"1027.41\" data-cue-end=\"1027.67\">get</span> – <span data-cue-start=\"1027.79\" data-cue-end=\"1028.31\">I</span> <span data-cue-start=\"1028.31\" data-cue-end=\"1028.41\">mean</span> <span data-cue-start=\"1028.41\" data-cue-end=\"1028.57\">it’s</span> <span data-cue-start=\"1028.57\" data-cue-end=\"1028.69\">not</span> <span data-cue-start=\"1028.69\" data-cue-end=\"1028.91\">like</span> <span data-cue-start=\"1028.91\" data-cue-end=\"1029.11\">I</span> <span data-cue-start=\"1029.11\" data-cue-end=\"1029.27\">get</span> <span data-cue-start=\"1029.27\" data-cue-end=\"1029.55\">more</span> <span data-cue-start=\"1029.55\" data-cue-end=\"1029.73\">for</span> <span data-cue-start=\"1029.73\" data-cue-end=\"1030.09\">actually</span> <span data-cue-start=\"1030.09\" data-cue-end=\"1030.45\">doing</span> <span data-cue-start=\"1030.45\" data-cue-end=\"1030.69\">it</span> – <span data-cue-start=\"1030.91\" data-cue-end=\"1031.23\">the</span> <span data-cue-start=\"1031.23\" data-cue-end=\"1031.41\">tutor</span> <span data-cue-start=\"1031.41\" data-cue-end=\"1031.67\">will</span> <span data-cue-start=\"1031.67\" data-cue-end=\"1031.95\">judge</span> <span data-cue-start=\"1031.95\" data-cue-end=\"1032.13\">it</span> <span data-cue-start=\"1032.13\" data-cue-end=\"1032.27\">as</span> <span data-cue-start=\"1032.27\" data-cue-end=\"1032.41\">a</span> <span data-cue-start=\"1032.41\" data-cue-end=\"1032.69\">whole.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1033.21\" data-cue-end=\"1033.53\">But</span> <span data-cue-start=\"1033.53\" data-cue-end=\"1033.69\">I</span> <span data-cue-start=\"1033.69\" data-cue-end=\"1033.89\">think</span> <span data-cue-start=\"1033.89\" data-cue-end=\"1034.07\">I</span> <span data-cue-start=\"1034.07\" data-cue-end=\"1034.31\">remember</span> <span data-cue-start=\"1034.31\" data-cue-end=\"1034.51\">them</span> <span data-cue-start=\"1034.51\" data-cue-end=\"1034.85\">saying</span> <span data-cue-start=\"1034.85\" data-cue-end=\"1035.05\">at</span> <span data-cue-start=\"1035.05\" data-cue-end=\"1035.15\">the</span> <span data-cue-start=\"1035.15\" data-cue-end=\"1035.43\">beginning</span> <span data-cue-start=\"1035.43\" data-cue-end=\"1035.65\">of</span> <span data-cue-start=\"1035.65\" data-cue-end=\"1035.77\">the</span> <span data-cue-start=\"1035.77\" data-cue-end=\"1035.99\">year</span> <span data-cue-start=\"1035.99\" data-cue-end=\"1036.47\">that</span> <span data-cue-start=\"1036.47\" data-cue-end=\"1036.63\">we</span> <span data-cue-start=\"1036.63\" data-cue-end=\"1036.77\">were</span> <span data-cue-start=\"1036.77\" data-cue-end=\"1037.15\">expected</span> <span data-cue-start=\"1037.15\" data-cue-end=\"1037.47\">to</span> <span data-cue-start=\"1037.47\" data-cue-end=\"1037.59\">do</span> <span data-cue-start=\"1037.59\" data-cue-end=\"1037.93\">three</span> <span data-cue-start=\"1037.93\" data-cue-end=\"1038.23\">before</span> <span data-cue-start=\"1038.23\" data-cue-end=\"1038.39\">the</span> <span data-cue-start=\"1038.39\" data-cue-end=\"1038.55\">end</span> <span data-cue-start=\"1038.55\" data-cue-end=\"1038.73\">of</span> <span data-cue-start=\"1038.73\" data-cue-end=\"1038.87\">the</span> <span data-cue-start=\"1038.87\" data-cue-end=\"1039.07\">year</span> <span data-cue-start=\"1039.07\" data-cue-end=\"1039.27\">in</span> <span data-cue-start=\"1039.27\" data-cue-end=\"1039.41\">order</span> <span data-cue-start=\"1039.41\" data-cue-end=\"1039.59\">to</span> <span data-cue-start=\"1039.59\" data-cue-end=\"1039.69\">get</span> <span data-cue-start=\"1039.69\" data-cue-end=\"1039.85\">a</span> <span data-cue-start=\"1039.85\" data-cue-end=\"1040.29\">satisfactory</span> <span data-cue-start=\"1040.29\" data-cue-end=\"1040.83\">mark,</span> <span data-cue-start=\"1041.45\" data-cue-end=\"1041.59\">and</span> <span data-cue-start=\"1041.59\" data-cue-end=\"1041.77\">I’m</span> <span data-cue-start=\"1041.77\" data-cue-end=\"1041.93\">one</span> <span data-cue-start=\"1041.93\" data-cue-end=\"1042.41\">behind,</span> <span data-cue-start=\"1042.93\" data-cue-end=\"1043.13\">whereas</span> <span data-cue-start=\"1043.13\" data-cue-end=\"1043.45\">you’ve</span> <span data-cue-start=\"1043.45\" data-cue-end=\"1043.75\">already</span> <span data-cue-start=\"1043.75\" data-cue-end=\"1044.05\">done</span> <span data-cue-start=\"1044.05\" data-cue-end=\"1044.39\">yours,</span> <span data-cue-start=\"1044.45\" data-cue-end=\"1044.61\">haven’t</span> <span data-cue-start=\"1044.61\" data-cue-end=\"1044.81\">you?</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1045.54\" data-cue-end=\"1045.98\">I</span> <span data-cue-start=\"1045.98\" data-cue-end=\"1046.10\">can</span> <span data-cue-start=\"1046.10\" data-cue-end=\"1046.24\">see</span> <span data-cue-start=\"1046.24\" data-cue-end=\"1046.38\">why</span> <span data-cue-start=\"1046.38\" data-cue-end=\"1046.52\">they</span> <span data-cue-start=\"1046.52\" data-cue-end=\"1046.66\">put</span> <span data-cue-start=\"1046.66\" data-cue-end=\"1046.82\">them</span> <span data-cue-start=\"1046.82\" data-cue-end=\"1046.98\">into</span> <span data-cue-start=\"1046.98\" data-cue-end=\"1047.14\">the</span> <span data-cue-start=\"1047.14\" data-cue-end=\"1047.48\">course,</span> <span data-cue-start=\"1047.64\" data-cue-end=\"1048.12\">because</span> <span data-cue-start=\"1048.12\" data-cue-end=\"1048.72\">most</span> <span data-cue-start=\"1048.72\" data-cue-end=\"1049.08\">interviews</span> <span data-cue-start=\"1049.08\" data-cue-end=\"1049.36\">for</span> <span data-cue-start=\"1049.36\" data-cue-end=\"1049.58\">jobs</span> <span data-cue-start=\"1049.58\" data-cue-end=\"1049.96\">demand</span> <span data-cue-start=\"1049.96\" data-cue-end=\"1050.16\">you</span> <span data-cue-start=\"1050.16\" data-cue-end=\"1050.30\">do</span> <span data-cue-start=\"1050.30\" data-cue-end=\"1050.40\">a</span> <span data-cue-start=\"1050.40\" data-cue-end=\"1050.78\">presentation</span> <span data-cue-start=\"1050.78\" data-cue-end=\"1051.40\">nowadays.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1051.74\" data-cue-end=\"1051.98\">Yeah.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1052.86\" data-cue-end=\"1053.14\">Does</span> <span data-cue-start=\"1053.14\" data-cue-end=\"1053.40\">that</span> <span data-cue-start=\"1053.40\" data-cue-end=\"1053.70\">mean</span> <span data-cue-start=\"1053.70\" data-cue-end=\"1054.10\">I</span> <span data-cue-start=\"1054.10\" data-cue-end=\"1054.32\">have</span> <span data-cue-start=\"1054.32\" data-cue-end=\"1054.48\">to</span> <span data-cue-start=\"1054.48\" data-cue-end=\"1054.68\">write</span> <span data-cue-start=\"1054.68\" data-cue-end=\"1054.86\">it</span> <span data-cue-start=\"1054.86\" data-cue-end=\"1055.16\">up?</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1055.70\" data-cue-end=\"1056.02\">I</span> <span data-cue-start=\"1056.02\" data-cue-end=\"1056.36\">think</span> <span data-cue-start=\"1056.36\" data-cue-end=\"1056.64\">it’ll</span> <span data-cue-start=\"1056.64\" data-cue-end=\"1056.80\">be</span> <span data-cue-start=\"1056.80\" data-cue-end=\"1057.18\">impossible</span> <span data-cue-start=\"1057.18\" data-cue-end=\"1057.60\">to</span> <span data-cue-start=\"1057.60\" data-cue-end=\"1057.74\">do</span> <span data-cue-start=\"1057.74\" data-cue-end=\"1057.90\">that</span> <span data-cue-start=\"1057.90\" data-cue-end=\"1058.24\">together.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1058.60\" data-cue-end=\"1058.86\">Yes.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1059.26\" data-cue-end=\"1059.62\">You’re</span> <span data-cue-start=\"1059.62\" data-cue-end=\"1059.80\">very</span> <span data-cue-start=\"1059.80\" data-cue-end=\"1059.98\">good</span> <span data-cue-start=\"1059.98\" data-cue-end=\"1060.14\">at</span> <span data-cue-start=\"1060.14\" data-cue-end=\"1060.42\">that.</span></p><p data-speaker=\"K\"><strong>K:</strong> Oh <span data-cue-start=\"1061.00\" data-cue-end=\"1061.42\">yes!</span></p><p data-speaker=\"K\"><strong>K:</strong> Typical <span data-cue-start=\"1062.62\" data-cue-end=\"1062.98\">that</span> <span data-cue-start=\"1062.98\" data-cue-end=\"1063.16\">I</span> <span data-cue-start=\"1063.16\" data-cue-end=\"1063.30\">get</span> <span data-cue-start=\"1063.30\" data-cue-end=\"1063.74\">landed</span> <span data-cue-start=\"1063.74\" data-cue-end=\"1064.00\">with</span> <span data-cue-start=\"1064.00\" data-cue-end=\"1064.10\">it</span> <span data-cue-start=\"1064.10\" data-cue-end=\"1064.26\">as</span> <span data-cue-start=\"1064.26\" data-cue-end=\"1064.70\">usual.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1065.68\" data-cue-end=\"1066.06\">Actually,</span> <span data-cue-start=\"1066.20\" data-cue-end=\"1066.70\">I</span> <span data-cue-start=\"1066.70\" data-cue-end=\"1066.92\">don’t</span> <span data-cue-start=\"1066.92\" data-cue-end=\"1067.20\">mind.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1067.94\" data-cue-end=\"1068.16\">I</span> <span data-cue-start=\"1068.16\" data-cue-end=\"1068.36\">know</span> <span data-cue-start=\"1068.36\" data-cue-end=\"1068.52\">we</span> <span data-cue-start=\"1068.52\" data-cue-end=\"1068.78\">haven’t</span> <span data-cue-start=\"1068.78\" data-cue-end=\"1068.94\">got</span> <span data-cue-start=\"1068.94\" data-cue-end=\"1069.22\">very</span> <span data-cue-start=\"1069.22\" data-cue-end=\"1069.58\">long</span> <span data-cue-start=\"1069.64\" data-cue-end=\"1069.92\">but</span> <span data-cue-start=\"1069.92\" data-cue-end=\"1070.18\">that’s</span> <span data-cue-start=\"1070.18\" data-cue-end=\"1070.46\">OK.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1071.32\" data-cue-end=\"1071.64\">Often</span> <span data-cue-start=\"1071.64\" data-cue-end=\"1071.86\">I</span> <span data-cue-start=\"1071.86\" data-cue-end=\"1072.08\">write</span> <span data-cue-start=\"1072.08\" data-cue-end=\"1072.40\">better</span> <span data-cue-start=\"1072.40\" data-cue-end=\"1072.64\">when</span> <span data-cue-start=\"1072.64\" data-cue-end=\"1072.86\">I’m</span> <span data-cue-start=\"1072.86\" data-cue-end=\"1073.04\">pushed</span> <span data-cue-start=\"1073.04\" data-cue-end=\"1073.24\">for</span> <span data-cue-start=\"1073.24\" data-cue-end=\"1073.58\">time</span> – <span data-cue-start=\"1073.78\" data-cue-end=\"1074.18\">it</span> <span data-cue-start=\"1074.18\" data-cue-end=\"1074.58\">focuses</span> <span data-cue-start=\"1074.58\" data-cue-end=\"1074.90\">the</span> <span data-cue-start=\"1074.90\" data-cue-end=\"1075.22\">mind!</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1076.26\" data-cue-end=\"1076.52\">But</span> <span data-cue-start=\"1076.52\" data-cue-end=\"1076.92\">I’ll</span> <span data-cue-start=\"1076.92\" data-cue-end=\"1077.16\">have</span> <span data-cue-start=\"1077.16\" data-cue-end=\"1077.42\">to</span> <span data-cue-start=\"1077.42\" data-cue-end=\"1077.68\">have</span> <span data-cue-start=\"1077.68\" data-cue-end=\"1077.84\">a</span> <span data-cue-start=\"1077.84\" data-cue-end=\"1078.08\">think</span> <span data-cue-start=\"1078.08\" data-cue-end=\"1078.36\">about</span> <span data-cue-start=\"1078.36\" data-cue-end=\"1078.58\">how</span> <span data-cue-start=\"1078.58\" data-cue-end=\"1078.74\">we</span> <span data-cue-start=\"1078.74\" data-cue-end=\"1079.08\">present</span> <span data-cue-start=\"1079.08\" data-cue-end=\"1079.28\">the</span> <span data-cue-start=\"1079.28\" data-cue-end=\"1079.70\">data,</span> <span data-cue-start=\"1079.90\" data-cue-end=\"1080.54\">because</span> <span data-cue-start=\"1080.54\" data-cue-end=\"1080.96\">that</span> <span data-cue-start=\"1080.96\" data-cue-end=\"1081.32\">won’t</span> <span data-cue-start=\"1081.32\" data-cue-end=\"1081.56\">be</span> <span data-cue-start=\"1081.56\" data-cue-end=\"1082.06\">straightforward</span> <span data-cue-start=\"1082.06\" data-cue-end=\"1082.38\">like</span> <span data-cue-start=\"1082.38\" data-cue-end=\"1082.54\">the</span> <span data-cue-start=\"1082.54\" data-cue-end=\"1082.82\">rest,</span> <span data-cue-start=\"1083.36\" data-cue-end=\"1083.80\">so</span> <span data-cue-start=\"1083.80\" data-cue-end=\"1084.20\">I’d</span> <span data-cue-start=\"1084.20\" data-cue-end=\"1084.38\">like</span> <span data-cue-start=\"1084.38\" data-cue-end=\"1084.60\">a</span> <span data-cue-start=\"1084.60\" data-cue-end=\"1084.84\">bit</span> <span data-cue-start=\"1084.84\" data-cue-end=\"1085.04\">of</span> <span data-cue-start=\"1085.04\" data-cue-end=\"1085.26\">help</span> <span data-cue-start=\"1085.26\" data-cue-end=\"1085.48\">with</span> <span data-cue-start=\"1085.48\" data-cue-end=\"1085.76\">that</span> …</p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1086.14\" data-cue-end=\"1086.34\">Yeah,</span> <span data-cue-start=\"1086.82\" data-cue-end=\"1087.18\">sure.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1088.42\" data-cue-end=\"1088.62\">Anyway,</span> <span data-cue-start=\"1089.06\" data-cue-end=\"1089.26\">I</span> <span data-cue-start=\"1089.26\" data-cue-end=\"1089.40\">was</span> <span data-cue-start=\"1089.40\" data-cue-end=\"1089.88\">thinking</span> – <span data-cue-start=\"1090.24\" data-cue-end=\"1090.48\">after</span> <span data-cue-start=\"1090.48\" data-cue-end=\"1090.76\">we’ve</span> <span data-cue-start=\"1090.76\" data-cue-end=\"1090.94\">done</span> <span data-cue-start=\"1090.94\" data-cue-end=\"1091.14\">the</span> <span data-cue-start=\"1091.14\" data-cue-end=\"1091.66\">presentation</span> <span data-cue-start=\"1092.24\" data-cue-end=\"1092.34\">I</span> <span data-cue-start=\"1092.34\" data-cue-end=\"1092.54\">think</span> <span data-cue-start=\"1092.54\" data-cue-end=\"1092.70\">it’d</span> <span data-cue-start=\"1092.70\" data-cue-end=\"1092.80\">be</span> <span data-cue-start=\"1092.80\" data-cue-end=\"1092.90\">a</span> <span data-cue-start=\"1092.90\" data-cue-end=\"1093.04\">good</span> <span data-cue-start=\"1093.04\" data-cue-end=\"1093.42\">idea</span> <span data-cue-start=\"1093.42\" data-cue-end=\"1093.72\">if</span> <span data-cue-start=\"1093.72\" data-cue-end=\"1093.82\">we</span> <span data-cue-start=\"1093.82\" data-cue-end=\"1094.10\">asked</span> <span data-cue-start=\"1094.10\" data-cue-end=\"1094.34\">our</span> <span data-cue-start=\"1094.34\" data-cue-end=\"1094.90\">classmates</span> <span data-cue-start=\"1094.90\" data-cue-end=\"1095.64\">to</span> <span data-cue-start=\"1095.64\" data-cue-end=\"1095.78\">tell</span> <span data-cue-start=\"1095.78\" data-cue-end=\"1095.94\">us</span> <span data-cue-start=\"1095.94\" data-cue-end=\"1096.06\">what</span> <span data-cue-start=\"1096.06\" data-cue-end=\"1096.22\">they</span> <span data-cue-start=\"1096.22\" data-cue-end=\"1096.48\">think</span> <span data-cue-start=\"1096.48\" data-cue-end=\"1096.62\">of</span> <span data-cue-start=\"1096.62\" data-cue-end=\"1096.82\">our</span> <span data-cue-start=\"1096.82\" data-cue-end=\"1097.30\">conclusions.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1098.20\" data-cue-end=\"1098.26\">Well,</span> <span data-cue-start=\"1098.66\" data-cue-end=\"1099.02\">I</span> dunno.</p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1100.32\" data-cue-end=\"1100.70\">They</span> <span data-cue-start=\"1100.70\" data-cue-end=\"1100.96\">won’t</span> <span data-cue-start=\"1100.96\" data-cue-end=\"1101.14\">have</span> <span data-cue-start=\"1101.14\" data-cue-end=\"1101.34\">done</span> <span data-cue-start=\"1101.34\" data-cue-end=\"1101.50\">the</span> <span data-cue-start=\"1101.50\" data-cue-end=\"1101.92\">research,</span> <span data-cue-start=\"1102.28\" data-cue-end=\"1102.66\">so</span> <span data-cue-start=\"1102.66\" data-cue-end=\"1103.46\">whatever</span> <span data-cue-start=\"1103.46\" data-cue-end=\"1103.80\">they</span> <span data-cue-start=\"1103.80\" data-cue-end=\"1104.22\">say</span> <span data-cue-start=\"1104.22\" data-cue-end=\"1104.50\">would</span> <span data-cue-start=\"1104.50\" data-cue-end=\"1104.74\">be</span> <span data-cue-start=\"1104.74\" data-cue-end=\"1105.44\">uninformed.</span></p><p data-speaker=\"H\"><strong>H:</strong> I <span data-cue-start=\"1106.30\" data-cue-end=\"1107.00\">don’t</span> <span data-cue-start=\"1107.00\" data-cue-end=\"1107.32\">agree.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1107.86\" data-cue-end=\"1107.96\">I</span> <span data-cue-start=\"1107.96\" data-cue-end=\"1108.12\">mean,</span> <span data-cue-start=\"1108.28\" data-cue-end=\"1108.50\">they’ve</span> <span data-cue-start=\"1108.50\" data-cue-end=\"1108.62\">all</span> <span data-cue-start=\"1108.62\" data-cue-end=\"1109.04\">worked</span> <span data-cue-start=\"1109.04\" data-cue-end=\"1109.22\">on</span> <span data-cue-start=\"1109.22\" data-cue-end=\"1109.54\">something</span> <span data-cue-start=\"1109.54\" data-cue-end=\"1110.04\">similar,</span> <span data-cue-start=\"1110.30\" data-cue-end=\"1110.60\">so</span> <span data-cue-start=\"1110.60\" data-cue-end=\"1110.72\">they</span> <span data-cue-start=\"1110.72\" data-cue-end=\"1110.88\">know</span> <span data-cue-start=\"1110.88\" data-cue-end=\"1111.10\">what’s</span> <span data-cue-start=\"1111.10\" data-cue-end=\"1111.58\">involved</span> <span data-cue-start=\"1111.92\" data-cue-end=\"1112.06\">and</span> <span data-cue-start=\"1112.06\" data-cue-end=\"1112.18\">it</span> <span data-cue-start=\"1112.18\" data-cue-end=\"1112.30\">would</span> <span data-cue-start=\"1112.30\" data-cue-end=\"1112.46\">be</span> <span data-cue-start=\"1112.46\" data-cue-end=\"1112.76\">useful</span> <span data-cue-start=\"1112.76\" data-cue-end=\"1113.06\">to</span> <span data-cue-start=\"1113.06\" data-cue-end=\"1113.32\">see</span> <span data-cue-start=\"1113.32\" data-cue-end=\"1113.64\">how</span> <span data-cue-start=\"1113.64\" data-cue-end=\"1113.84\">they</span> <span data-cue-start=\"1113.84\" data-cue-end=\"1114.04\">think</span> <span data-cue-start=\"1114.04\" data-cue-end=\"1114.28\">ours</span> <span data-cue-start=\"1114.28\" data-cue-end=\"1114.68\">stands</span> <span data-cue-start=\"1114.68\" data-cue-end=\"1114.98\">up.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1115.56\" data-cue-end=\"1115.76\">We’ll</span> <span data-cue-start=\"1115.76\" data-cue-end=\"1115.86\">have</span> <span data-cue-start=\"1115.86\" data-cue-end=\"1115.98\">to</span> <span data-cue-start=\"1115.98\" data-cue-end=\"1116.08\">be</span> <span data-cue-start=\"1116.08\" data-cue-end=\"1116.24\">sure</span> <span data-cue-start=\"1116.24\" data-cue-end=\"1116.36\">of</span> <span data-cue-start=\"1116.36\" data-cue-end=\"1116.50\">our</span> <span data-cue-start=\"1116.50\" data-cue-end=\"1116.86\">ground</span> – <span data-cue-start=\"1117.20\" data-cue-end=\"1117.54\">make</span> <span data-cue-start=\"1117.54\" data-cue-end=\"1117.70\">sure</span> <span data-cue-start=\"1117.70\" data-cue-end=\"1117.82\">we</span> <span data-cue-start=\"1117.82\" data-cue-end=\"1117.94\">don’t</span> <span data-cue-start=\"1117.94\" data-cue-end=\"1118.14\">make</span> <span data-cue-start=\"1118.14\" data-cue-end=\"1118.38\">any</span> <span data-cue-start=\"1118.38\" data-cue-end=\"1118.78\">mistakes</span> <span data-cue-start=\"1118.78\" data-cue-end=\"1119.08\">in</span> <span data-cue-start=\"1119.08\" data-cue-end=\"1119.20\">our</span> <span data-cue-start=\"1119.20\" data-cue-end=\"1119.54\">results</span> <span data-cue-start=\"1119.54\" data-cue-end=\"1119.74\">or</span> <span data-cue-start=\"1119.74\" data-cue-end=\"1120.08\">whatever.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1121.06\" data-cue-end=\"1121.24\">I</span> <span data-cue-start=\"1121.24\" data-cue-end=\"1121.44\">don’t</span> <span data-cue-start=\"1121.44\" data-cue-end=\"1121.62\">mean</span> <span data-cue-start=\"1121.62\" data-cue-end=\"1121.94\">I</span> <span data-cue-start=\"1121.94\" data-cue-end=\"1122.06\">think</span> <span data-cue-start=\"1122.06\" data-cue-end=\"1122.26\">they’re</span> <span data-cue-start=\"1122.26\" data-cue-end=\"1122.30\">going</span> <span data-cue-start=\"1122.30\" data-cue-end=\"1122.42\">to</span> <span data-cue-start=\"1122.42\" data-cue-end=\"1122.58\">tell</span> <span data-cue-start=\"1122.58\" data-cue-end=\"1122.72\">us</span> <span data-cue-start=\"1122.72\" data-cue-end=\"1122.92\">anything</span> <span data-cue-start=\"1122.92\" data-cue-end=\"1123.38\">new</span> – <span data-cue-start=\"1123.64\" data-cue-end=\"1124.00\">just</span> <span data-cue-start=\"1124.00\" data-cue-end=\"1124.78\">give</span> <span data-cue-start=\"1124.78\" data-cue-end=\"1124.92\">us</span> <span data-cue-start=\"1124.92\" data-cue-end=\"1125.14\">their</span> <span data-cue-start=\"1125.14\" data-cue-end=\"1125.48\">thoughts</span> <span data-cue-start=\"1125.48\" data-cue-end=\"1125.70\">on</span> <span data-cue-start=\"1125.70\" data-cue-end=\"1125.82\">the</span> <span data-cue-start=\"1125.82\" data-cue-end=\"1126.18\">process.</span></p><p data-speaker=\"K\"><strong>K:</strong> OK.</p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1127.92\" data-cue-end=\"1128.22\">Then</span> <span data-cue-start=\"1128.22\" data-cue-end=\"1128.74\">I’ll</span> <span data-cue-start=\"1128.74\" data-cue-end=\"1128.92\">deal</span> <span data-cue-start=\"1128.92\" data-cue-end=\"1129.16\">with</span> <span data-cue-start=\"1129.16\" data-cue-end=\"1129.30\">the</span> <span data-cue-start=\"1129.30\" data-cue-end=\"1129.62\">questions</span> <span data-cue-start=\"1129.62\" data-cue-end=\"1129.98\">at</span> <span data-cue-start=\"1129.98\" data-cue-end=\"1130.08\">the</span> <span data-cue-start=\"1130.08\" data-cue-end=\"1130.46\">end.</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1131.42\" data-cue-end=\"1131.66\">Dr</span> <span data-cue-start=\"1131.66\" data-cue-end=\"1132.00\">Smith</span> <span data-cue-start=\"1132.00\" data-cue-end=\"1132.44\">said</span> <span data-cue-start=\"1132.44\" data-cue-end=\"1132.72\">we</span> <span data-cue-start=\"1132.72\" data-cue-end=\"1132.86\">would</span> <span data-cue-start=\"1132.86\" data-cue-end=\"1133.08\">have</span> <span data-cue-start=\"1133.08\" data-cue-end=\"1133.26\">to</span> <span data-cue-start=\"1133.26\" data-cue-end=\"1133.60\">prepare</span> <span data-cue-start=\"1133.60\" data-cue-end=\"1134.08\">thoroughly</span> <span data-cue-start=\"1134.08\" data-cue-end=\"1134.32\">for</span> <span data-cue-start=\"1134.32\" data-cue-end=\"1134.58\">this</span> <span data-cue-start=\"1134.94\" data-cue-end=\"1135.36\">and</span> <span data-cue-start=\"1135.36\" data-cue-end=\"1135.60\">I’ll</span> <span data-cue-start=\"1135.60\" data-cue-end=\"1135.90\">probably</span> <span data-cue-start=\"1135.90\" data-cue-end=\"1136.28\">get</span> <span data-cue-start=\"1136.28\" data-cue-end=\"1136.58\">lots</span> <span data-cue-start=\"1136.58\" data-cue-end=\"1136.84\">of</span> <span data-cue-start=\"1136.84\" data-cue-end=\"1137.20\">background</span> <span data-cue-start=\"1137.20\" data-cue-end=\"1137.62\">stuff</span> <span data-cue-start=\"1137.62\" data-cue-end=\"1137.80\">in</span> <span data-cue-start=\"1137.80\" data-cue-end=\"1137.92\">the</span> <span data-cue-start=\"1137.92\" data-cue-end=\"1138.30\">process</span> <span data-cue-start=\"1138.30\" data-cue-end=\"1138.48\">of</span> <span data-cue-start=\"1138.48\" data-cue-end=\"1138.78\">writing</span> <span data-cue-start=\"1138.78\" data-cue-end=\"1139.14\">up,</span> <span data-cue-start=\"1139.38\" data-cue-end=\"1139.78\">so</span> <span data-cue-start=\"1139.78\" data-cue-end=\"1140.26\">I’ll</span> <span data-cue-start=\"1140.26\" data-cue-end=\"1140.58\">be</span> <span data-cue-start=\"1140.58\" data-cue-end=\"1140.98\">prepared</span> <span data-cue-start=\"1140.98\" data-cue-end=\"1141.20\">for</span> <span data-cue-start=\"1141.20\" data-cue-end=\"1141.42\">any</span> <span data-cue-start=\"1141.42\" data-cue-end=\"1141.92\">surprises!</span></p><p data-speaker=\"K\"><strong>K:</strong> <span data-cue-start=\"1142.90\" data-cue-end=\"1143.10\">If</span> <span data-cue-start=\"1143.10\" data-cue-end=\"1143.34\">he’s</span> <span data-cue-start=\"1143.34\" data-cue-end=\"1143.68\">impressed</span> <span data-cue-start=\"1143.68\" data-cue-end=\"1144.02\">by</span> <span data-cue-start=\"1144.02\" data-cue-end=\"1144.22\">your</span> <span data-cue-start=\"1144.22\" data-cue-end=\"1144.78\">presentation</span> <span data-cue-start=\"1145.20\" data-cue-end=\"1145.46\">then</span> <span data-cue-start=\"1145.46\" data-cue-end=\"1145.74\">we</span> <span data-cue-start=\"1145.74\" data-cue-end=\"1145.96\">should</span> <span data-cue-start=\"1145.96\" data-cue-end=\"1146.14\">do</span> <span data-cue-start=\"1146.14\" data-cue-end=\"1146.44\">well.</span></p><p data-speaker=\"H\"><strong>H:</strong> <span data-cue-start=\"1146.76\" data-cue-end=\"1147.16\">Right.</span></p>",
+  "originalPassageSha256": "1a2e664a24675550b49e04758775c938c426ef5712e477ec604655db3f615596",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "reviewed": true,
+    "humanAuditoryReview": false,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "fullTranscriptSpeakerReview": true,
+    "partWindow": {
+      "start": 729.23,
+      "end": 1155.72
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 66 bounded acoustic windows. Reading instructions and the closing narration restored. No full human auditory or exhaustive verbatim verification.",
+    "verifiedRanges": [
+      {
+        "start": 729.23,
+        "end": 1155.72,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/practice-listening-13-part-3.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "0eecf43e87a949b50b37287943742a1601fe00cb1107604e8bb7a93f92b0dc08",
+    "matchedWords": 934,
+    "totalWords": 946
+  },
+  "publishedTurnCount": 34,
+  "wordClockCount": 1020,
+  "spokenWordCount": 1026,
+  "wordClocksSha256": "ff4819cc85f324103f83410ea2c4e192414b233aaec7a9f5affd171c8e1e9be4",
+  "textChanges": [
+    {
+      "index": 16,
+      "from": "Katie",
+      "to": "Katy"
+    },
+    {
+      "index": 53,
+      "from": "Katie,",
+      "to": "Katy,"
+    },
+    {
+      "index": 234,
+      "from": "post -graduates",
+      "to": "postgraduates"
+    },
+    {
+      "index": 335,
+      "from": "I... think",
+      "to": "I think"
+    },
+    {
+      "index": 770,
+      "from": "Oh, yes.",
+      "to": "Oh yes."
+    }
+  ],
+  "clockRepairs": [
+    {
+      "index": 234,
+      "from": [
+        849.47,
+        850.33
+      ],
+      "to": [
+        849.47,
+        850.33
+      ],
+      "text": "postgraduates"
+    },
+    {
+      "index": 335,
+      "from": [
+        883.88,
+        884.52
+      ],
+      "to": [
+        883.74,
+        884.52
+      ],
+      "text": "I think"
+    },
+    {
+      "index": 346,
+      "from": [
+        887.06,
+        887.06
+      ],
+      "to": [
+        886.82,
+        887.06
+      ],
+      "text": "Right,"
+    },
+    {
+      "index": 572,
+      "from": [
+        965.09,
+        965.63
+      ],
+      "to": [
+        965.09,
+        965.63
+      ],
+      "text": "at questions"
+    },
+    {
+      "index": 770,
+      "from": [
+        1061,
+        1061.42
+      ],
+      "to": [
+        1061,
+        1061.42
+      ],
+      "text": "Oh yes."
+    },
+    {
+      "index": 772,
+      "from": [
+        1062.62,
+        1062.62
+      ],
+      "to": [
+        1062.308,
+        1062.62
+      ],
+      "text": "Typical"
+    },
+    {
+      "index": 887,
+      "from": [
+        1106.3,
+        1107.32
+      ],
+      "to": [
+        1106.04,
+        1107.32
+      ],
+      "text": "I don't agree."
+    },
+    {
+      "index": 1010,
+      "from": [
+        1150.78,
+        1150.92
+      ],
+      "to": [
+        1150.62,
+        1150.92
+      ],
+      "text": "That is"
+    }
+  ],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          729.23,
+          732.15
+        ],
+        [
+          961.83,
+          968.19
+        ],
+        [
+          1150.62,
+          1155.72
+        ]
+      ],
+      "Harry": [
+        [
+          790.11,
+          796.67
+        ],
+        [
+          824.74,
+          830.79
+        ],
+        [
+          861.98,
+          868.86
+        ]
+      ],
+      "Katy": [
+        [
+          803.02,
+          810.02
+        ],
+        [
+          841.11,
+          847.73
+        ],
+        [
+          902.32,
+          909.04
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          729.23,
+          732.15
+        ],
+        "scores": {
+          "Narrator": 0.8196,
+          "Harry": 0.2289,
+          "Katy": 0.2412
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          961.83,
+          968.19
+        ],
+        "scores": {
+          "Narrator": 0.8661,
+          "Harry": 0.2188,
+          "Katy": 0.3041
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          1150.62,
+          1155.72
+        ],
+        "scores": {
+          "Narrator": 0.8703,
+          "Harry": 0.1939,
+          "Katy": 0.2977
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Harry",
+        "window": [
+          790.11,
+          796.67
+        ],
+        "scores": {
+          "Narrator": 0.2389,
+          "Harry": 0.7912,
+          "Katy": 0.1435
+        },
+        "chosen": "Harry"
+      },
+      {
+        "label": "Harry",
+        "window": [
+          824.74,
+          830.79
+        ],
+        "scores": {
+          "Narrator": 0.1688,
+          "Harry": 0.8323,
+          "Katy": 0.141
+        },
+        "chosen": "Harry"
+      },
+      {
+        "label": "Harry",
+        "window": [
+          861.98,
+          868.86
+        ],
+        "scores": {
+          "Narrator": 0.2227,
+          "Harry": 0.82,
+          "Katy": 0.1786
+        },
+        "chosen": "Harry"
+      },
+      {
+        "label": "Katy",
+        "window": [
+          803.02,
+          810.02
+        ],
+        "scores": {
+          "Narrator": 0.3088,
+          "Harry": 0.1832,
+          "Katy": 0.8394
+        },
+        "chosen": "Katy"
+      },
+      {
+        "label": "Katy",
+        "window": [
+          841.11,
+          847.73
+        ],
+        "scores": {
+          "Narrator": 0.2503,
+          "Harry": 0.1256,
+          "Katy": 0.8645
+        },
+        "chosen": "Katy"
+      },
+      {
+        "label": "Katy",
+        "window": [
+          902.32,
+          909.04
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Harry": 0.1608,
+          "Katy": 0.8288
+        },
+        "chosen": "Katy"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 729.23,
+        "end": 732.15,
+        "voiceWindow": [
+          729.23,
+          732.15
+        ],
+        "scores": {
+          "Narrator": 0.9194,
+          "Harry": 0.2289,
+          "Katy": 0.2412
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 8,
+        "speaker": "Narrator",
+        "start": 737.36,
+        "end": 744.13,
+        "voiceWindow": [
+          737.36,
+          744.13
+        ],
+        "scores": {
+          "Narrator": 0.8638,
+          "Harry": 0.2045,
+          "Katy": 0.2106
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 25,
+        "speaker": "Narrator",
+        "start": 744.13,
+        "end": 750.98,
+        "voiceWindow": [
+          744.13,
+          750.98
+        ],
+        "scores": {
+          "Narrator": 0.8994,
+          "Harry": 0.2356,
+          "Katy": 0.2586
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 42,
+        "speaker": "Narrator",
+        "start": 781.29,
+        "end": 785.43,
+        "voiceWindow": [
+          781.29,
+          785.43
+        ],
+        "scores": {
+          "Narrator": 0.8822,
+          "Harry": 0.2381,
+          "Katy": 0.3223
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 51,
+        "speaker": "Katy",
+        "start": 789.03,
+        "end": 789.45,
+        "voiceWindow": [
+          789.03,
+          789.45
+        ],
+        "scores": {
+          "Narrator": 0.2214,
+          "Harry": 0.0495,
+          "Katy": 0.1789
+        },
+        "chosen": "Narrator",
+        "roleResolution": {
+          "method": "supplied-dialogue-role-and-addressed-name",
+          "role": "Katy",
+          "text": "Hi, Harry.",
+          "sourceSpeakerLabel": "K",
+          "basis": "The supplied transcript identifies this greeting as Katy speaking to Harry. Both voice models narrowly choose Narrator on the isolated 420 ms greeting; their unmodified scores remain in this audit. Conversational roles are not guaranteed to use distinct voice actors."
+        }
+      },
+      {
+        "paragraph": 2,
+        "index": 53,
+        "speaker": "Harry",
+        "start": 790.11,
+        "end": 796.67,
+        "voiceWindow": [
+          790.11,
+          796.67
+        ],
+        "scores": {
+          "Narrator": 0.2389,
+          "Harry": 0.9072,
+          "Katy": 0.1435
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 2,
+        "index": 77,
+        "speaker": "Harry",
+        "start": 797.37,
+        "end": 802.28,
+        "voiceWindow": [
+          797.37,
+          802.28
+        ],
+        "scores": {
+          "Narrator": 0.1521,
+          "Harry": 0.8655,
+          "Katy": 0.1565
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 3,
+        "index": 98,
+        "speaker": "Katy",
+        "start": 803.02,
+        "end": 810.02,
+        "voiceWindow": [
+          803.02,
+          810.02
+        ],
+        "scores": {
+          "Narrator": 0.3088,
+          "Harry": 0.1832,
+          "Katy": 0.9291
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 3,
+        "index": 114,
+        "speaker": "Katy",
+        "start": 810.02,
+        "end": 817,
+        "voiceWindow": [
+          810.02,
+          817
+        ],
+        "scores": {
+          "Narrator": 0.2513,
+          "Harry": 0.1739,
+          "Katy": 0.8564
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 3,
+        "index": 138,
+        "speaker": "Katy",
+        "start": 817,
+        "end": 823.74,
+        "voiceWindow": [
+          817,
+          823.74
+        ],
+        "scores": {
+          "Narrator": 0.3728,
+          "Harry": 0.1687,
+          "Katy": 0.8027
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 3,
+        "index": 154,
+        "speaker": "Katy",
+        "start": 824.1,
+        "end": 824.54,
+        "voiceWindow": [
+          824.1,
+          824.54
+        ],
+        "scores": {
+          "Narrator": 0.1253,
+          "Harry": -0.0115,
+          "Katy": 0.2787
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 4,
+        "index": 156,
+        "speaker": "Harry",
+        "start": 824.74,
+        "end": 830.79,
+        "voiceWindow": [
+          824.74,
+          830.79
+        ],
+        "scores": {
+          "Narrator": 0.1688,
+          "Harry": 0.9268,
+          "Katy": 0.141
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 4,
+        "index": 178,
+        "speaker": "Harry",
+        "start": 831.59,
+        "end": 838.19,
+        "voiceWindow": [
+          831.59,
+          838.19
+        ],
+        "scores": {
+          "Narrator": 0.1783,
+          "Harry": 0.821,
+          "Katy": 0.1726
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 4,
+        "index": 202,
+        "speaker": "Harry",
+        "start": 838.81,
+        "end": 840.15,
+        "voiceWindow": [
+          838.81,
+          840.15
+        ],
+        "scores": {
+          "Narrator": 0.1825,
+          "Harry": 0.7785,
+          "Katy": 0.2198
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 5,
+        "index": 210,
+        "speaker": "Katy",
+        "start": 841.11,
+        "end": 847.73,
+        "voiceWindow": [
+          841.11,
+          847.73
+        ],
+        "scores": {
+          "Narrator": 0.2503,
+          "Harry": 0.1256,
+          "Katy": 0.9408
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 5,
+        "index": 231,
+        "speaker": "Katy",
+        "start": 848.51,
+        "end": 854.59,
+        "voiceWindow": [
+          848.51,
+          854.59
+        ],
+        "scores": {
+          "Narrator": 0.3222,
+          "Harry": 0.1528,
+          "Katy": 0.8428
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 5,
+        "index": 250,
+        "speaker": "Katy",
+        "start": 855.3,
+        "end": 861.52,
+        "voiceWindow": [
+          855.3,
+          861.52
+        ],
+        "scores": {
+          "Narrator": 0.3121,
+          "Harry": 0.1493,
+          "Katy": 0.7719
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 6,
+        "index": 269,
+        "speaker": "Harry",
+        "start": 861.98,
+        "end": 868.86,
+        "voiceWindow": [
+          861.98,
+          868.86
+        ],
+        "scores": {
+          "Narrator": 0.2227,
+          "Harry": 0.921,
+          "Katy": 0.1786
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 6,
+        "index": 290,
+        "speaker": "Harry",
+        "start": 868.86,
+        "end": 875.76,
+        "voiceWindow": [
+          868.86,
+          875.76
+        ],
+        "scores": {
+          "Narrator": 0.2037,
+          "Harry": 0.874,
+          "Katy": 0.1823
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 6,
+        "index": 311,
+        "speaker": "Harry",
+        "start": 876.02,
+        "end": 882.9,
+        "voiceWindow": [
+          876.02,
+          882.9
+        ],
+        "scores": {
+          "Narrator": 0.1735,
+          "Harry": 0.7983,
+          "Katy": 0.2153
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 6,
+        "index": 335,
+        "speaker": "Harry",
+        "start": 883.74,
+        "end": 886.24,
+        "voiceWindow": [
+          883.74,
+          886.24
+        ],
+        "scores": {
+          "Narrator": 0.159,
+          "Harry": 0.6052,
+          "Katy": 0.1936
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 7,
+        "index": 346,
+        "speaker": "Katy",
+        "start": 886.82,
+        "end": 893.74,
+        "voiceWindow": [
+          886.82,
+          893.74
+        ],
+        "scores": {
+          "Narrator": 0.1569,
+          "Harry": 0.155,
+          "Katy": 0.8392
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 7,
+        "index": 367,
+        "speaker": "Katy",
+        "start": 893.74,
+        "end": 898.72,
+        "voiceWindow": [
+          893.74,
+          898.72
+        ],
+        "scores": {
+          "Narrator": 0.3106,
+          "Harry": 0.1604,
+          "Katy": 0.819
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 8,
+        "index": 383,
+        "speaker": "Harry",
+        "start": 899.16,
+        "end": 902.04,
+        "voiceWindow": [
+          899.16,
+          902.04
+        ],
+        "scores": {
+          "Narrator": 0.1613,
+          "Harry": 0.666,
+          "Katy": 0.1613
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 9,
+        "index": 396,
+        "speaker": "Katy",
+        "start": 902.32,
+        "end": 909.04,
+        "voiceWindow": [
+          902.32,
+          909.04
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Harry": 0.1608,
+          "Katy": 0.9241
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 9,
+        "index": 419,
+        "speaker": "Katy",
+        "start": 909.64,
+        "end": 916.6,
+        "voiceWindow": [
+          909.64,
+          916.6
+        ],
+        "scores": {
+          "Narrator": 0.3152,
+          "Harry": 0.1484,
+          "Katy": 0.8468
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 9,
+        "index": 443,
+        "speaker": "Katy",
+        "start": 916.6,
+        "end": 919.46,
+        "voiceWindow": [
+          916.6,
+          919.46
+        ],
+        "scores": {
+          "Narrator": 0.3037,
+          "Harry": 0.1732,
+          "Katy": 0.7732
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 10,
+        "index": 450,
+        "speaker": "Harry",
+        "start": 920.1,
+        "end": 921.2,
+        "voiceWindow": [
+          920.1,
+          921.2
+        ],
+        "scores": {
+          "Narrator": 0.2043,
+          "Harry": 0.5655,
+          "Katy": 0.0493
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 11,
+        "index": 452,
+        "speaker": "Katy",
+        "start": 921.93,
+        "end": 928.77,
+        "voiceWindow": [
+          921.93,
+          928.77
+        ],
+        "scores": {
+          "Narrator": 0.3496,
+          "Harry": 0.2282,
+          "Katy": 0.8438
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 11,
+        "index": 471,
+        "speaker": "Katy",
+        "start": 928.77,
+        "end": 929.65,
+        "voiceWindow": [
+          928.77,
+          929.65
+        ],
+        "scores": {
+          "Narrator": 0.3002,
+          "Harry": 0.1544,
+          "Katy": 0.5455
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 12,
+        "index": 475,
+        "speaker": "Harry",
+        "start": 929.97,
+        "end": 936.9,
+        "voiceWindow": [
+          929.97,
+          936.9
+        ],
+        "scores": {
+          "Narrator": 0.2,
+          "Harry": 0.7732,
+          "Katy": 0.113
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 12,
+        "index": 497,
+        "speaker": "Harry",
+        "start": 936.9,
+        "end": 941.86,
+        "voiceWindow": [
+          936.9,
+          941.86
+        ],
+        "scores": {
+          "Narrator": 0.1567,
+          "Harry": 0.8036,
+          "Katy": 0.1453
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 13,
+        "index": 513,
+        "speaker": "Katy",
+        "start": 942.7,
+        "end": 947.26,
+        "voiceWindow": [
+          942.7,
+          947.26
+        ],
+        "scores": {
+          "Narrator": 0.2671,
+          "Harry": 0.2097,
+          "Katy": 0.815
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 14,
+        "index": 528,
+        "speaker": "Harry",
+        "start": 947.86,
+        "end": 951.32,
+        "voiceWindow": [
+          947.86,
+          951.32
+        ],
+        "scores": {
+          "Narrator": 0.1854,
+          "Harry": 0.7323,
+          "Katy": 0.1355
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 15,
+        "index": 541,
+        "speaker": "Katy",
+        "start": 951.68,
+        "end": 955.1,
+        "voiceWindow": [
+          951.68,
+          955.1
+        ],
+        "scores": {
+          "Narrator": 0.3179,
+          "Harry": 0.2064,
+          "Katy": 0.6267
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 16,
+        "index": 550,
+        "speaker": "Harry",
+        "start": 955.56,
+        "end": 957.4,
+        "voiceWindow": [
+          955.56,
+          957.4
+        ],
+        "scores": {
+          "Narrator": 0.0967,
+          "Harry": 0.6469,
+          "Katy": 0.1441
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 17,
+        "index": 557,
+        "speaker": "Katy",
+        "start": 957.88,
+        "end": 958.14,
+        "voiceWindow": [
+          957.88,
+          958.14
+        ],
+        "scores": {
+          "Narrator": 0.1324,
+          "Harry": -0.0792,
+          "Katy": 0.2081
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 18,
+        "index": 558,
+        "speaker": "Narrator",
+        "start": 961.83,
+        "end": 968.19,
+        "voiceWindow": [
+          961.83,
+          968.19
+        ],
+        "scores": {
+          "Narrator": 0.9413,
+          "Harry": 0.2188,
+          "Katy": 0.3041
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 19,
+        "index": 580,
+        "speaker": "Narrator",
+        "start": 998.31,
+        "end": 1001.71,
+        "voiceWindow": [
+          998.31,
+          1001.71
+        ],
+        "scores": {
+          "Narrator": 0.8208,
+          "Harry": 0.2204,
+          "Katy": 0.252
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 20,
+        "index": 588,
+        "speaker": "Harry",
+        "start": 1004.33,
+        "end": 1010.93,
+        "voiceWindow": [
+          1004.33,
+          1010.93
+        ],
+        "scores": {
+          "Narrator": 0.1961,
+          "Harry": 0.8699,
+          "Katy": 0.18
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 21,
+        "index": 608,
+        "speaker": "Harry",
+        "start": 1010.93,
+        "end": 1015.39,
+        "voiceWindow": [
+          1010.93,
+          1015.39
+        ],
+        "scores": {
+          "Narrator": 0.1952,
+          "Harry": 0.803,
+          "Katy": 0.166
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 22,
+        "index": 623,
+        "speaker": "Harry",
+        "start": 1016.41,
+        "end": 1023.31,
+        "voiceWindow": [
+          1016.41,
+          1023.31
+        ],
+        "scores": {
+          "Narrator": 0.1038,
+          "Harry": 0.8026,
+          "Katy": 0.1669
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 22,
+        "index": 644,
+        "speaker": "Harry",
+        "start": 1023.31,
+        "end": 1023.87,
+        "voiceWindow": [
+          1023.31,
+          1023.87
+        ],
+        "scores": {
+          "Narrator": 0.066,
+          "Harry": 0.4625,
+          "Katy": 0.1237
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 23,
+        "index": 646,
+        "speaker": "Katy",
+        "start": 1023.87,
+        "end": 1024.97,
+        "voiceWindow": [
+          1023.87,
+          1024.97
+        ],
+        "scores": {
+          "Narrator": 0.292,
+          "Harry": 0.1571,
+          "Katy": 0.3779
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 24,
+        "index": 649,
+        "speaker": "Harry",
+        "start": 1024.97,
+        "end": 1031.95,
+        "voiceWindow": [
+          1024.97,
+          1031.95
+        ],
+        "scores": {
+          "Narrator": 0.1506,
+          "Harry": 0.8435,
+          "Katy": 0.1746
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 24,
+        "index": 676,
+        "speaker": "Harry",
+        "start": 1031.95,
+        "end": 1038.87,
+        "voiceWindow": [
+          1031.95,
+          1038.87
+        ],
+        "scores": {
+          "Narrator": 0.1937,
+          "Harry": 0.849,
+          "Katy": 0.1874
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 24,
+        "index": 705,
+        "speaker": "Harry",
+        "start": 1038.87,
+        "end": 1044.81,
+        "voiceWindow": [
+          1038.87,
+          1044.81
+        ],
+        "scores": {
+          "Narrator": 0.1443,
+          "Harry": 0.7842,
+          "Katy": 0.1497
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 24,
+        "index": 724,
+        "speaker": "Harry",
+        "start": 1045.54,
+        "end": 1051.4,
+        "voiceWindow": [
+          1045.54,
+          1051.4
+        ],
+        "scores": {
+          "Narrator": 0.1421,
+          "Harry": 0.8481,
+          "Katy": 0.151
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 25,
+        "index": 745,
+        "speaker": "Katy",
+        "start": 1051.74,
+        "end": 1058.24,
+        "voiceWindow": [
+          1051.74,
+          1058.24
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Harry": 0.1499,
+          "Katy": 0.8458
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 26,
+        "index": 764,
+        "speaker": "Harry",
+        "start": 1058.6,
+        "end": 1060.42,
+        "voiceWindow": [
+          1058.6,
+          1060.42
+        ],
+        "scores": {
+          "Narrator": 0.1715,
+          "Harry": 0.4084,
+          "Katy": 0.1679
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 27,
+        "index": 770,
+        "speaker": "Katy",
+        "start": 1061,
+        "end": 1067.2,
+        "voiceWindow": [
+          1061,
+          1067.2
+        ],
+        "scores": {
+          "Narrator": 0.1774,
+          "Harry": 0.1319,
+          "Katy": 0.7471
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 27,
+        "index": 785,
+        "speaker": "Katy",
+        "start": 1067.94,
+        "end": 1074.9,
+        "voiceWindow": [
+          1067.94,
+          1074.9
+        ],
+        "scores": {
+          "Narrator": 0.2224,
+          "Harry": 0.1701,
+          "Katy": 0.781
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 27,
+        "index": 807,
+        "speaker": "Katy",
+        "start": 1074.9,
+        "end": 1081.56,
+        "voiceWindow": [
+          1074.9,
+          1081.56
+        ],
+        "scores": {
+          "Narrator": 0.2174,
+          "Harry": 0.1433,
+          "Katy": 0.8204
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 27,
+        "index": 825,
+        "speaker": "Katy",
+        "start": 1081.56,
+        "end": 1085.76,
+        "voiceWindow": [
+          1081.56,
+          1085.76
+        ],
+        "scores": {
+          "Narrator": 0.3326,
+          "Harry": 0.2437,
+          "Katy": 0.8142
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 28,
+        "index": 838,
+        "speaker": "Harry",
+        "start": 1086.14,
+        "end": 1093.04,
+        "voiceWindow": [
+          1086.14,
+          1093.04
+        ],
+        "scores": {
+          "Narrator": 0.2212,
+          "Harry": 0.8751,
+          "Katy": 0.218
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 28,
+        "index": 855,
+        "speaker": "Harry",
+        "start": 1093.04,
+        "end": 1097.3,
+        "voiceWindow": [
+          1093.04,
+          1097.3
+        ],
+        "scores": {
+          "Narrator": 0.2027,
+          "Harry": 0.761,
+          "Katy": 0.2005
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 29,
+        "index": 870,
+        "speaker": "Katy",
+        "start": 1098.2,
+        "end": 1104.74,
+        "voiceWindow": [
+          1098.2,
+          1104.74
+        ],
+        "scores": {
+          "Narrator": 0.3237,
+          "Harry": 0.1372,
+          "Katy": 0.7387
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 29,
+        "index": 886,
+        "speaker": "Katy",
+        "start": 1104.74,
+        "end": 1105.44,
+        "voiceWindow": [
+          1100.94,
+          1105.44
+        ],
+        "scores": {
+          "Narrator": 0.367,
+          "Harry": 0.1056,
+          "Katy": 0.7677
+        },
+        "chosen": "Katy",
+        "isolatedComparison": {
+          "window": [
+            1104.74,
+            1105.44
+          ],
+          "scores": {
+            "Narrator": 0.2963,
+            "Harry": 0.0012,
+            "Katy": 0.2417
+          },
+          "chosen": "Narrator"
+        },
+        "comparisonMethod": "extended-uninterrupted-same-speaker-context"
+      },
+      {
+        "paragraph": 30,
+        "index": 887,
+        "speaker": "Harry",
+        "start": 1106.04,
+        "end": 1112.76,
+        "voiceWindow": [
+          1106.04,
+          1112.76
+        ],
+        "scores": {
+          "Narrator": 0.1462,
+          "Harry": 0.8399,
+          "Katy": 0.1296
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 30,
+        "index": 908,
+        "speaker": "Harry",
+        "start": 1112.76,
+        "end": 1119.74,
+        "voiceWindow": [
+          1112.76,
+          1119.74
+        ],
+        "scores": {
+          "Narrator": 0.1338,
+          "Harry": 0.8465,
+          "Katy": 0.187
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 30,
+        "index": 935,
+        "speaker": "Harry",
+        "start": 1119.74,
+        "end": 1126.18,
+        "voiceWindow": [
+          1119.74,
+          1126.18
+        ],
+        "scores": {
+          "Narrator": 0.2213,
+          "Harry": 0.8201,
+          "Katy": 0.2004
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 31,
+        "index": 956,
+        "speaker": "Katy",
+        "start": 1126.82,
+        "end": 1133.6,
+        "voiceWindow": [
+          1126.82,
+          1133.6
+        ],
+        "scores": {
+          "Narrator": 0.3274,
+          "Harry": 0.2063,
+          "Katy": 0.8705
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 31,
+        "index": 974,
+        "speaker": "Katy",
+        "start": 1133.6,
+        "end": 1140.58,
+        "voiceWindow": [
+          1133.6,
+          1140.58
+        ],
+        "scores": {
+          "Narrator": 0.2656,
+          "Harry": 0.1823,
+          "Katy": 0.7735
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 31,
+        "index": 994,
+        "speaker": "Katy",
+        "start": 1140.58,
+        "end": 1146.44,
+        "voiceWindow": [
+          1140.58,
+          1146.44
+        ],
+        "scores": {
+          "Narrator": 0.3413,
+          "Harry": 0.1472,
+          "Katy": 0.8422
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 32,
+        "index": 1009,
+        "speaker": "Harry",
+        "start": 1146.76,
+        "end": 1147.16,
+        "voiceWindow": [
+          1146.76,
+          1147.16
+        ],
+        "scores": {
+          "Narrator": 0.1641,
+          "Harry": 0.3524,
+          "Katy": 0.0768
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 33,
+        "index": 1010,
+        "speaker": "Narrator",
+        "start": 1150.62,
+        "end": 1155.72,
+        "voiceWindow": [
+          1150.62,
+          1155.72
+        ],
+        "scores": {
+          "Narrator": 0.9433,
+          "Harry": 0.1939,
+          "Katy": 0.2977
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "localRecognition": [
+    {
+      "single": 13,
+      "start": 727,
+      "end": 752,
+      "reason": "Prepared next-batch contextual review",
+      "words": [
+        {
+          "text": "Now",
+          "start": 728.74,
+          "end": 729.46
+        },
+        {
+          "text": "turn",
+          "start": 729.46,
+          "end": 729.7
+        },
+        {
+          "text": "to",
+          "start": 729.7,
+          "end": 729.92
+        },
+        {
+          "text": "section",
+          "start": 729.92,
+          "end": 730.1
+        },
+        {
+          "text": "3",
+          "start": 730.1,
+          "end": 730.68
+        },
+        {
+          "text": "on",
+          "start": 730.68,
+          "end": 731.3
+        },
+        {
+          "text": "page",
+          "start": 731.3,
+          "end": 731.54
+        },
+        {
+          "text": "6.",
+          "start": 731.54,
+          "end": 732.14
+        },
+        {
+          "text": "Section",
+          "start": 736.9,
+          "end": 737.6
+        },
+        {
+          "text": "3.",
+          "start": 737.6,
+          "end": 738.08
+        },
+        {
+          "text": "You",
+          "start": 738.86,
+          "end": 739.12
+        },
+        {
+          "text": "will",
+          "start": 739.12,
+          "end": 739.24
+        },
+        {
+          "text": "hear",
+          "start": 739.24,
+          "end": 739.52
+        },
+        {
+          "text": "two",
+          "start": 739.52,
+          "end": 739.84
+        },
+        {
+          "text": "students",
+          "start": 739.84,
+          "end": 740.4
+        },
+        {
+          "text": "called",
+          "start": 740.4,
+          "end": 740.9
+        },
+        {
+          "text": "Katie",
+          "start": 740.9,
+          "end": 741.24
+        },
+        {
+          "text": "and",
+          "start": 741.24,
+          "end": 741.6
+        },
+        {
+          "text": "Harry",
+          "start": 741.6,
+          "end": 741.96
+        },
+        {
+          "text": "discussing",
+          "start": 741.96,
+          "end": 742.86
+        },
+        {
+          "text": "a",
+          "start": 742.86,
+          "end": 743.16
+        },
+        {
+          "text": "project",
+          "start": 743.16,
+          "end": 743.56
+        },
+        {
+          "text": "they",
+          "start": 743.56,
+          "end": 743.84
+        },
+        {
+          "text": "are",
+          "start": 743.84,
+          "end": 743.94
+        },
+        {
+          "text": "both",
+          "start": 743.94,
+          "end": 744.12
+        },
+        {
+          "text": "working",
+          "start": 744.12,
+          "end": 744.5
+        },
+        {
+          "text": "on.",
+          "start": 744.5,
+          "end": 744.84
+        },
+        {
+          "text": "First",
+          "start": 745.58,
+          "end": 746.22
+        },
+        {
+          "text": "you",
+          "start": 746.22,
+          "end": 746.48
+        },
+        {
+          "text": "have",
+          "start": 746.48,
+          "end": 746.64
+        },
+        {
+          "text": "some",
+          "start": 746.64,
+          "end": 746.84
+        },
+        {
+          "text": "time",
+          "start": 746.84,
+          "end": 747.16
+        },
+        {
+          "text": "to",
+          "start": 747.16,
+          "end": 747.38
+        },
+        {
+          "text": "look",
+          "start": 747.38,
+          "end": 747.5
+        },
+        {
+          "text": "at",
+          "start": 747.5,
+          "end": 748.06
+        },
+        {
+          "text": "questions",
+          "start": 748.06,
+          "end": 748.06
+        },
+        {
+          "text": "21",
+          "start": 748.06,
+          "end": 748.68
+        },
+        {
+          "text": "to",
+          "start": 748.68,
+          "end": 748.94
+        },
+        {
+          "text": "26",
+          "start": 748.94,
+          "end": 749.54
+        },
+        {
+          "text": "on",
+          "start": 749.54,
+          "end": 750.22
+        },
+        {
+          "text": "page",
+          "start": 750.22,
+          "end": 750.44
+        },
+        {
+          "text": "6.",
+          "start": 750.44,
+          "end": 750.98
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 882,
+      "end": 892,
+      "reason": "Prepared next-batch contextual review",
+      "words": [
+        {
+          "text": "That's",
+          "start": 882,
+          "end": 882.16
+        },
+        {
+          "text": "when",
+          "start": 882.16,
+          "end": 882.28
+        },
+        {
+          "text": "we're",
+          "start": 882.28,
+          "end": 882.48
+        },
+        {
+          "text": "down",
+          "start": 882.48,
+          "end": 882.64
+        },
+        {
+          "text": "there.",
+          "start": 882.64,
+          "end": 882.94
+        },
+        {
+          "text": "I",
+          "start": 883.74,
+          "end": 884
+        },
+        {
+          "text": "think",
+          "start": 884,
+          "end": 884.48
+        },
+        {
+          "text": "we'll",
+          "start": 884.48,
+          "end": 884.74
+        },
+        {
+          "text": "have",
+          "start": 884.74,
+          "end": 884.84
+        },
+        {
+          "text": "to",
+          "start": 884.84,
+          "end": 885
+        },
+        {
+          "text": "fill",
+          "start": 885,
+          "end": 885.18
+        },
+        {
+          "text": "out",
+          "start": 885.18,
+          "end": 885.34
+        },
+        {
+          "text": "a",
+          "start": 885.34,
+          "end": 885.5
+        },
+        {
+          "text": "form",
+          "start": 885.5,
+          "end": 885.7
+        },
+        {
+          "text": "or",
+          "start": 885.7,
+          "end": 885.9
+        },
+        {
+          "text": "something.",
+          "start": 885.9,
+          "end": 886.24
+        },
+        {
+          "text": "Right,",
+          "start": 886.82,
+          "end": 887.06
+        },
+        {
+          "text": "Harry.",
+          "start": 887.26,
+          "end": 887.36
+        },
+        {
+          "text": "Now,",
+          "start": 888.04,
+          "end": 888.38
+        },
+        {
+          "text": "let's",
+          "start": 888.64,
+          "end": 889.48
+        },
+        {
+          "text": "work",
+          "start": 889.48,
+          "end": 889.7
+        },
+        {
+          "text": "out",
+          "start": 889.7,
+          "end": 889.96
+        },
+        {
+          "text": "who's",
+          "start": 889.96,
+          "end": 890.26
+        },
+        {
+          "text": "going",
+          "start": 890.26,
+          "end": 890.46
+        },
+        {
+          "text": "to",
+          "start": 890.46,
+          "end": 890.66
+        },
+        {
+          "text": "do",
+          "start": 890.66,
+          "end": 890.84
+        },
+        {
+          "text": "what",
+          "start": 890.84,
+          "end": 891.14
+        },
+        {
+          "text": "first.",
+          "start": 891.14,
+          "end": 891.6
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 1059,
+      "end": 1066,
+      "reason": "Prepared next-batch contextual review",
+      "words": [
+        {
+          "text": "You're",
+          "start": 1059,
+          "end": 1059.62
+        },
+        {
+          "text": "very",
+          "start": 1059.62,
+          "end": 1059.8
+        },
+        {
+          "text": "good",
+          "start": 1059.8,
+          "end": 1060
+        },
+        {
+          "text": "at",
+          "start": 1060,
+          "end": 1060.14
+        },
+        {
+          "text": "that.",
+          "start": 1060.14,
+          "end": 1060.46
+        },
+        {
+          "text": "Oh",
+          "start": 1061.02,
+          "end": 1061.02
+        },
+        {
+          "text": "yes.",
+          "start": 1061.02,
+          "end": 1061.44
+        },
+        {
+          "text": "Typical",
+          "start": 1062.12,
+          "end": 1062.58
+        },
+        {
+          "text": "that",
+          "start": 1062.58,
+          "end": 1062.98
+        },
+        {
+          "text": "I",
+          "start": 1062.98,
+          "end": 1063.16
+        },
+        {
+          "text": "get",
+          "start": 1063.16,
+          "end": 1063.3
+        },
+        {
+          "text": "landed",
+          "start": 1063.3,
+          "end": 1063.74
+        },
+        {
+          "text": "with",
+          "start": 1063.74,
+          "end": 1064
+        },
+        {
+          "text": "it",
+          "start": 1064,
+          "end": 1064.12
+        },
+        {
+          "text": "as",
+          "start": 1064.12,
+          "end": 1064.26
+        },
+        {
+          "text": "usual.",
+          "start": 1064.26,
+          "end": 1064.72
+        },
+        {
+          "text": "Actually...",
+          "start": 1065.7,
+          "end": 1065.98
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 1104,
+      "end": 1110,
+      "reason": "Prepared next-batch contextual review",
+      "words": [
+        {
+          "text": "They",
+          "start": 1104,
+          "end": 1104.26
+        },
+        {
+          "text": "would",
+          "start": 1104.26,
+          "end": 1104.5
+        },
+        {
+          "text": "be",
+          "start": 1104.5,
+          "end": 1104.72
+        },
+        {
+          "text": "uninformed.",
+          "start": 1104.72,
+          "end": 1105.54
+        },
+        {
+          "text": "I",
+          "start": 1106.04,
+          "end": 1106.08
+        },
+        {
+          "text": "don't",
+          "start": 1106.08,
+          "end": 1107
+        },
+        {
+          "text": "agree.",
+          "start": 1107,
+          "end": 1107.32
+        },
+        {
+          "text": "I",
+          "start": 1107.94,
+          "end": 1107.96
+        },
+        {
+          "text": "mean,",
+          "start": 1107.96,
+          "end": 1108.12
+        },
+        {
+          "text": "they've",
+          "start": 1108.34,
+          "end": 1108.5
+        },
+        {
+          "text": "all",
+          "start": 1108.5,
+          "end": 1108.62
+        },
+        {
+          "text": "worked",
+          "start": 1108.62,
+          "end": 1109.04
+        },
+        {
+          "text": "on",
+          "start": 1109.04,
+          "end": 1109.22
+        },
+        {
+          "text": "something",
+          "start": 1109.22,
+          "end": 1109.54
+        },
+        {
+          "text": "similar.",
+          "start": 1109.54,
+          "end": 1109.84
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 1145,
+      "end": 1158,
+      "reason": "Prepared next-batch contextual review",
+      "words": [
+        {
+          "text": "Then",
+          "start": 1145,
+          "end": 1145.44
+        },
+        {
+          "text": "we",
+          "start": 1145.44,
+          "end": 1145.74
+        },
+        {
+          "text": "should",
+          "start": 1145.74,
+          "end": 1145.96
+        },
+        {
+          "text": "do",
+          "start": 1145.96,
+          "end": 1146.14
+        },
+        {
+          "text": "well.",
+          "start": 1146.14,
+          "end": 1146.46
+        },
+        {
+          "text": "Right.",
+          "start": 1147.08,
+          "end": 1147.18
+        },
+        {
+          "text": "That",
+          "start": 1150.16,
+          "end": 1150.76
+        },
+        {
+          "text": "is",
+          "start": 1150.76,
+          "end": 1150.92
+        },
+        {
+          "text": "the",
+          "start": 1150.92,
+          "end": 1151.06
+        },
+        {
+          "text": "end",
+          "start": 1151.06,
+          "end": 1151.34
+        },
+        {
+          "text": "of",
+          "start": 1151.34,
+          "end": 1151.6
+        },
+        {
+          "text": "Section",
+          "start": 1151.6,
+          "end": 1151.82
+        },
+        {
+          "text": "3.",
+          "start": 1151.82,
+          "end": 1152.28
+        },
+        {
+          "text": "You",
+          "start": 1153.06,
+          "end": 1153.36
+        },
+        {
+          "text": "now",
+          "start": 1153.36,
+          "end": 1153.6
+        },
+        {
+          "text": "have",
+          "start": 1153.6,
+          "end": 1153.94
+        },
+        {
+          "text": "half",
+          "start": 1153.94,
+          "end": 1154.24
+        },
+        {
+          "text": "a",
+          "start": 1154.24,
+          "end": 1154.42
+        },
+        {
+          "text": "minute",
+          "start": 1154.42,
+          "end": 1154.58
+        },
+        {
+          "text": "to",
+          "start": 1154.58,
+          "end": 1154.88
+        },
+        {
+          "text": "check",
+          "start": 1154.88,
+          "end": 1155.08
+        },
+        {
+          "text": "your",
+          "start": 1155.08,
+          "end": 1155.34
+        },
+        {
+          "text": "answers.",
+          "start": 1155.34,
+          "end": 1155.7
+        }
+      ]
+    }
+  ],
+  "independentRecognition": [
+    {
+      "single": 13,
+      "start": 886,
+      "end": 892,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "thing.",
+          "start": 886,
+          "end": 886.2
+        },
+        {
+          "text": "Right",
+          "start": 886.48,
+          "end": 887
+        },
+        {
+          "text": "Harry,",
+          "start": 887,
+          "end": 887.24
+        },
+        {
+          "text": "now",
+          "start": 887.9,
+          "end": 888.34
+        },
+        {
+          "text": "let's",
+          "start": 888.34,
+          "end": 889.44
+        },
+        {
+          "text": "work",
+          "start": 889.44,
+          "end": 889.66
+        },
+        {
+          "text": "out",
+          "start": 889.66,
+          "end": 889.9
+        },
+        {
+          "text": "who's",
+          "start": 889.9,
+          "end": 890.22
+        },
+        {
+          "text": "going",
+          "start": 890.22,
+          "end": 890.4
+        },
+        {
+          "text": "to",
+          "start": 890.4,
+          "end": 890.62
+        },
+        {
+          "text": "do",
+          "start": 890.62,
+          "end": 890.78
+        },
+        {
+          "text": "what",
+          "start": 890.78,
+          "end": 891.06
+        },
+        {
+          "text": "first.",
+          "start": 891.06,
+          "end": 891.56
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 1060.5,
+      "end": 1066,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Oh",
+          "start": 1060.5,
+          "end": 1060.72
+        },
+        {
+          "text": "yes,",
+          "start": 1060.72,
+          "end": 1061.24
+        },
+        {
+          "text": "typical",
+          "start": 1062.02,
+          "end": 1062.54
+        },
+        {
+          "text": "that",
+          "start": 1062.54,
+          "end": 1062.94
+        },
+        {
+          "text": "I",
+          "start": 1062.94,
+          "end": 1063.1
+        },
+        {
+          "text": "get",
+          "start": 1063.1,
+          "end": 1063.26
+        },
+        {
+          "text": "landed",
+          "start": 1063.26,
+          "end": 1063.66
+        },
+        {
+          "text": "with",
+          "start": 1063.66,
+          "end": 1063.96
+        },
+        {
+          "text": "it",
+          "start": 1063.96,
+          "end": 1064.06
+        },
+        {
+          "text": "as",
+          "start": 1064.06,
+          "end": 1064.22
+        },
+        {
+          "text": "usual,",
+          "start": 1064.22,
+          "end": 1064.64
+        },
+        {
+          "text": "actually...",
+          "start": 1065.06,
+          "end": 1065.98
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 1105,
+      "end": 1111,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "formed.",
+          "start": 1105,
+          "end": 1105.32
+        },
+        {
+          "text": "I",
+          "start": 1105.96,
+          "end": 1105.96
+        },
+        {
+          "text": "don't",
+          "start": 1105.96,
+          "end": 1106.96
+        },
+        {
+          "text": "agree.",
+          "start": 1106.96,
+          "end": 1107.2
+        },
+        {
+          "text": "I",
+          "start": 1107.88,
+          "end": 1107.9
+        },
+        {
+          "text": "mean,",
+          "start": 1107.9,
+          "end": 1108.06
+        },
+        {
+          "text": "they've",
+          "start": 1108.26,
+          "end": 1108.48
+        },
+        {
+          "text": "all",
+          "start": 1108.48,
+          "end": 1108.58
+        },
+        {
+          "text": "worked",
+          "start": 1108.58,
+          "end": 1108.98
+        },
+        {
+          "text": "on",
+          "start": 1108.98,
+          "end": 1109.18
+        },
+        {
+          "text": "something",
+          "start": 1109.18,
+          "end": 1109.48
+        },
+        {
+          "text": "similar,",
+          "start": 1109.48,
+          "end": 1109.9
+        },
+        {
+          "text": "so",
+          "start": 1110.34,
+          "end": 1110.56
+        },
+        {
+          "text": "they",
+          "start": 1110.56,
+          "end": 1110.68
+        },
+        {
+          "text": "know",
+          "start": 1110.68,
+          "end": 1110.82
+        },
+        {
+          "text": "what",
+          "start": 1110.82,
+          "end": 1110.98
+        },
+        {
+          "text": "-",
+          "start": 1110.98,
+          "end": 1110.98
+        }
+      ]
+    },
+    {
+      "single": 13,
+      "start": 1149,
+      "end": 1158,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "That",
+          "start": 1150.26,
+          "end": 1150.74
+        },
+        {
+          "text": "is",
+          "start": 1150.74,
+          "end": 1150.9
+        },
+        {
+          "text": "the",
+          "start": 1150.9,
+          "end": 1151
+        },
+        {
+          "text": "end",
+          "start": 1151,
+          "end": 1151.3
+        },
+        {
+          "text": "of",
+          "start": 1151.3,
+          "end": 1151.5
+        },
+        {
+          "text": "section",
+          "start": 1151.5,
+          "end": 1151.68
+        },
+        {
+          "text": "3.",
+          "start": 1151.68,
+          "end": 1152.24
+        },
+        {
+          "text": "You",
+          "start": 1153.28,
+          "end": 1153.3
+        },
+        {
+          "text": "now",
+          "start": 1153.3,
+          "end": 1153.5
+        },
+        {
+          "text": "have",
+          "start": 1153.5,
+          "end": 1153.9
+        },
+        {
+          "text": "half",
+          "start": 1153.9,
+          "end": 1154.1
+        },
+        {
+          "text": "a",
+          "start": 1154.1,
+          "end": 1154.38
+        },
+        {
+          "text": "minute",
+          "start": 1154.38,
+          "end": 1154.56
+        },
+        {
+          "text": "to",
+          "start": 1154.56,
+          "end": 1154.82
+        },
+        {
+          "text": "check",
+          "start": 1154.82,
+          "end": 1155.02
+        },
+        {
+          "text": "your",
+          "start": 1155.02,
+          "end": 1155.26
+        },
+        {
+          "text": "answers.",
+          "start": 1155.26,
+          "end": 1155.6
+        }
+      ]
+    }
+  ],
+  "speechDetection": [
+    {
+      "crop": [
+        886,
+        888
+      ],
+      "speech": [
+        [
+          886.128,
+          886.32
+        ],
+        [
+          886.96,
+          888
+        ]
+      ]
+    },
+    {
+      "crop": [
+        1061.7,
+        1063.2
+      ],
+      "speech": [
+        [
+          1062.308,
+          1063.2
+        ]
+      ]
+    },
+    {
+      "crop": [
+        1149.5,
+        1152
+      ],
+      "speech": [
+        [
+          1150.62,
+          1152
+        ]
+      ]
+    }
+  ],
+  "sourceCacheSha256": "8459842352c2bc5fc5c439f4d0630fa9cf2b3246cd16d41cd5471dc63b115113",
+  "publishedCacheIndices": {
+    "start": 0,
+    "endExclusive": 1027
+  },
+  "removedCacheIndices": [],
+  "explanationCorrections": [],
+  "timingNotes": [
+    "Restore the navigation and both sets of reading instructions from the full recording cache. The supplied transcript omitted the closing narrator, which is retained through the checking instruction.",
+    "Right, Typical, I do not agree and the closing That is recover zero or overlapping clocks from targeted contextual recognition and bounded speech detection. Whole phrase cues avoid invented internal boundaries.",
+    "Katy follows the supplied spelling; cached Katie is the same pronounced name and is normalized to the supplied source.",
+    "The isolated 420 ms Hi Harry greeting is assigned the conversational role Katy from the supplied K label and the addressed name. Both classifiers instead narrowly choose Narrator on this isolated greeting; their original scores and an explicit role resolution are retained. No claim of distinct voice actors or exhaustive human verification is made.",
+    "The final short uninformed clause is checked in up to 4.5 seconds of uninterrupted Katy context; both models then identify Katy. Its initial isolated disagreements are preserved.",
+    "Both models identify the presentation proposal and its continuation as Harry; the initial semantic guess Katy is corrected without changing model scores."
+  ],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "start": 729.23,
+      "end": 785.43,
+      "text": "Now turn to section 3 on page 6. Section 3. You will hear two students called Katy and Harry discussing a project they are both working on. First you have some time to look at questions 21 to 26 on page 6. Now listen carefully and answer questions 21 to 26."
+    },
+    {
+      "speaker": "Katy",
+      "start": 789.03,
+      "end": 789.45,
+      "text": "Hi, Harry."
+    },
+    {
+      "speaker": "Harry",
+      "start": 790.11,
+      "end": 802.28,
+      "text": "Katy, hi. Look, let's sit down and work out what we've got to do for this next project we've got for the geography course. I'm glad we're doing it together. We should be able to split it between us so it's not too much work."
+    },
+    {
+      "speaker": "Katy",
+      "start": 803.02,
+      "end": 824.54,
+      "text": "Yes, Harry. I had quite a long chat about it with Dr Smith yesterday, so I've got quite a good idea of how we should be organising it. Now, he said we've got to move on from the general project we did on soil erosion and look specifically at coastal change. I think that'll be interesting, don't you?"
+    },
+    {
+      "speaker": "Harry",
+      "start": 824.74,
+      "end": 840.15,
+      "text": "Yeah. I was thinking about it last night because we'll have to make sure we pick our days to visit the beaches. It seems there's a reasonable train service to White Sands Bay, but the weather could stop us from getting all the samples we need. It could take us longer than we think."
+    },
+    {
+      "speaker": "Katy",
+      "start": 841.11,
+      "end": 861.52,
+      "text": "Yeah, but we could save ourselves some time if we try to get hold of any information that's already been collected. I know several postgraduates who have done stuff in White Sands Bay this year, though on other topics. We could check out what the Marine Biology Unit have got. They're bound to have something we could use."
+    },
+    {
+      "speaker": "Harry",
+      "start": 861.98,
+      "end": 886.24,
+      "text": "OK. Let's do that this week and arrange to go to the beach next week. I think we'll need about three days. If we book ahead, we can probably stay in the university lodge when we're down there. The other thing is, we must go to the Environment Agency and get permission to take the samples, just in case anyone challenges us when we're down there. I think we'll have to fill out a form or something."
+    },
+    {
+      "speaker": "Katy",
+      "start": 886.82,
+      "end": 898.72,
+      "text": "Right, Harry. Now, let's work out who's going to do what first, because we have to get it done by the end of this month. I think we ought to divide up the data collection between us."
+    },
+    {
+      "speaker": "Harry",
+      "start": 899.16,
+      "end": 902.04,
+      "text": "What? So only one of us goes to the beach, do you mean?"
+    },
+    {
+      "speaker": "Katy",
+      "start": 902.32,
+      "end": 919.46,
+      "text": "No, I think we both ought to get a picture of what's involved, but there's no need for us both to do everything. I mean, when we're at the beach you could go to both ends and make sure we have the set of shots we need to illustrate where erosion has taken place."
+    },
+    {
+      "speaker": "Harry",
+      "start": 920.1,
+      "end": 921.2,
+      "text": "OK, fine."
+    },
+    {
+      "speaker": "Katy",
+      "start": 921.93,
+      "end": 929.65,
+      "text": "And I'll move up the beach and pick up the different stones and put sand in bags. Does that seem fair to you?"
+    },
+    {
+      "speaker": "Harry",
+      "start": 929.97,
+      "end": 941.86,
+      "text": "Yeah, OK. Then what about the other stuff? Do you want me to go and do the questionnaires while you're on the beach? We'll get more people that way. Or is it better if we do them together?"
+    },
+    {
+      "speaker": "Katy",
+      "start": 942.7,
+      "end": 947.26,
+      "text": "I think that would be better. We could set aside a whole day for it."
+    },
+    {
+      "speaker": "Harry",
+      "start": 947.86,
+      "end": 951.32,
+      "text": "What about the lab work, looking at what we've collected and testing it?"
+    },
+    {
+      "speaker": "Katy",
+      "start": 951.68,
+      "end": 955.1,
+      "text": "I don't mind doing it, but I'm pretty slow."
+    },
+    {
+      "speaker": "Harry",
+      "start": 955.56,
+      "end": 957.4,
+      "text": "OK. You can leave that to me."
+    },
+    {
+      "speaker": "Katy",
+      "start": 957.88,
+      "end": 958.14,
+      "text": "Fine."
+    },
+    {
+      "speaker": "Narrator",
+      "start": 961.83,
+      "end": 968.19,
+      "text": "Before you hear the rest of the conversation, you have some time to look at questions 27 to 30 on page 7."
+    },
+    {
+      "speaker": "Narrator",
+      "start": 998.31,
+      "end": 1001.71,
+      "text": "Now listen and answer questions 27 to 30"
+    },
+    {
+      "speaker": "Harry",
+      "start": 1004.33,
+      "end": 1010.93,
+      "text": "Then that leaves us two weeks to write it up ready for the presentation to the class on the 29th"
+    },
+    {
+      "speaker": "Harry",
+      "start": 1010.93,
+      "end": 1015.39,
+      "text": "Should we do the presentation together like you do the first bit me the second?"
+    },
+    {
+      "speaker": "Harry",
+      "start": 1016.41,
+      "end": 1023.87,
+      "text": "Actually, no, I think that can be a bit muddling for the class I'd like to do the presentation if you don't mind"
+    },
+    {
+      "speaker": "Katy",
+      "start": 1023.87,
+      "end": 1024.97,
+      "text": "fine by me"
+    },
+    {
+      "speaker": "Harry",
+      "start": 1024.97,
+      "end": 1051.4,
+      "text": "It's just that it won't affect the marks that you get. I mean, it's not like I get more for actually doing it the tutor will judge it as a whole, but I think I remember them saying at the beginning of the year that we were expected to do three before the end of the year in order to get a satisfactory mark. And I'm one behind, whereas you've already done yours, haven't you? I can see why they put them into the course, because most interviews for jobs demand you do a presentation nowadays."
+    },
+    {
+      "speaker": "Katy",
+      "start": 1051.74,
+      "end": 1058.24,
+      "text": "Yeah. Does that mean I have to write it up? I think it'll be impossible to do that together."
+    },
+    {
+      "speaker": "Harry",
+      "start": 1058.6,
+      "end": 1060.42,
+      "text": "Yes. You're very good at that."
+    },
+    {
+      "speaker": "Katy",
+      "start": 1061,
+      "end": 1085.76,
+      "text": "Oh yes. Typical that I get landed with it as usual. Actually, I don't mind. I know we haven't got very long, but that's OK. Often I write better when I'm pushed for time. It focuses the mind. But I'll have to have a think about how we present the data, because that won't be straightforward like the rest. So I'd like a bit of help with that."
+    },
+    {
+      "speaker": "Harry",
+      "start": 1086.14,
+      "end": 1097.3,
+      "text": "Yeah, sure. Anyway. I was thinking, after we've done the presentation, I think it'd be a good idea if we asked our classmates to tell us what they think of our conclusions."
+    },
+    {
+      "speaker": "Katy",
+      "start": 1098.2,
+      "end": 1105.44,
+      "text": "Well, I don't know. They won't have done the research, so whatever they say would be uninformed."
+    },
+    {
+      "speaker": "Harry",
+      "start": 1106.04,
+      "end": 1126.18,
+      "text": "I don't agree. I mean, they've all worked on something similar, so they know what's involved, and it would be useful to see how they think ours stands up. We'll have to be sure of our ground. make sure we don't make any mistakes in our results or whatever. I don't mean I think they're going to tell us anything new, just give us their thoughts on the process."
+    },
+    {
+      "speaker": "Katy",
+      "start": 1126.82,
+      "end": 1146.44,
+      "text": "Okay. Then I'll deal with the questions at the end. Dr Smith said we would have to prepare thoroughly for this, and I'll probably get lots of background stuff in the process of writing up, so I'll be prepared for any surprises. If he's impressed by your presentation, then we should do well."
+    },
+    {
+      "speaker": "Harry",
+      "start": 1146.76,
+      "end": 1147.16,
+      "text": "Right."
+    },
+    {
+      "speaker": "Narrator",
+      "start": 1150.62,
+      "end": 1155.72,
+      "text": "That is the end of section 3. You now have half a minute to check your answers."
+    }
+  ],
+  "otherPartsSha256": "b8aa3e09c904789a4475b6bdb3d7331a9acebd834c4b0c41f3ff7ea9cc93bf75",
+  "questionsSha256": "3a17ee5e79071d4c7b9cd54a628123bebed173423c59bb13095dd688248125e1",
+  "initialVoiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          729.23,
+          732.15
+        ],
+        [
+          961.83,
+          968.19
+        ],
+        [
+          1150.62,
+          1155.72
+        ]
+      ],
+      "Harry": [
+        [
+          790.11,
+          796.67
+        ],
+        [
+          824.74,
+          830.79
+        ],
+        [
+          861.98,
+          868.86
+        ]
+      ],
+      "Katy": [
+        [
+          803.02,
+          810.02
+        ],
+        [
+          841.11,
+          847.73
+        ],
+        [
+          902.32,
+          909.04
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          729.23,
+          732.15
+        ],
+        "scores": {
+          "Narrator": 0.8196,
+          "Harry": 0.2289,
+          "Katy": 0.2412
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          961.83,
+          968.19
+        ],
+        "scores": {
+          "Narrator": 0.8661,
+          "Harry": 0.2188,
+          "Katy": 0.3041
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          1150.62,
+          1155.72
+        ],
+        "scores": {
+          "Narrator": 0.8703,
+          "Harry": 0.1939,
+          "Katy": 0.2977
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Harry",
+        "window": [
+          790.11,
+          796.67
+        ],
+        "scores": {
+          "Narrator": 0.2389,
+          "Harry": 0.7912,
+          "Katy": 0.1435
+        },
+        "chosen": "Harry"
+      },
+      {
+        "label": "Harry",
+        "window": [
+          824.74,
+          830.79
+        ],
+        "scores": {
+          "Narrator": 0.1688,
+          "Harry": 0.8323,
+          "Katy": 0.141
+        },
+        "chosen": "Harry"
+      },
+      {
+        "label": "Harry",
+        "window": [
+          861.98,
+          868.86
+        ],
+        "scores": {
+          "Narrator": 0.2227,
+          "Harry": 0.82,
+          "Katy": 0.1786
+        },
+        "chosen": "Harry"
+      },
+      {
+        "label": "Katy",
+        "window": [
+          803.02,
+          810.02
+        ],
+        "scores": {
+          "Narrator": 0.3088,
+          "Harry": 0.1832,
+          "Katy": 0.8394
+        },
+        "chosen": "Katy"
+      },
+      {
+        "label": "Katy",
+        "window": [
+          841.11,
+          847.73
+        ],
+        "scores": {
+          "Narrator": 0.2503,
+          "Harry": 0.1256,
+          "Katy": 0.8645
+        },
+        "chosen": "Katy"
+      },
+      {
+        "label": "Katy",
+        "window": [
+          902.32,
+          909.04
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Harry": 0.1608,
+          "Katy": 0.8288
+        },
+        "chosen": "Katy"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 0,
+        "speaker": "Narrator",
+        "start": 729.23,
+        "end": 732.15,
+        "voiceWindow": [
+          729.23,
+          732.15
+        ],
+        "scores": {
+          "Narrator": 0.9194,
+          "Harry": 0.2289,
+          "Katy": 0.2412
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 8,
+        "speaker": "Narrator",
+        "start": 737.36,
+        "end": 744.13,
+        "voiceWindow": [
+          737.36,
+          744.13
+        ],
+        "scores": {
+          "Narrator": 0.8638,
+          "Harry": 0.2045,
+          "Katy": 0.2106
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 25,
+        "speaker": "Narrator",
+        "start": 744.13,
+        "end": 750.98,
+        "voiceWindow": [
+          744.13,
+          750.98
+        ],
+        "scores": {
+          "Narrator": 0.8994,
+          "Harry": 0.2356,
+          "Katy": 0.2586
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 42,
+        "speaker": "Narrator",
+        "start": 781.29,
+        "end": 785.43,
+        "voiceWindow": [
+          781.29,
+          785.43
+        ],
+        "scores": {
+          "Narrator": 0.8822,
+          "Harry": 0.2381,
+          "Katy": 0.3223
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 51,
+        "speaker": "Katy",
+        "start": 789.03,
+        "end": 789.45,
+        "voiceWindow": [
+          789.03,
+          789.45
+        ],
+        "scores": {
+          "Narrator": 0.2214,
+          "Harry": 0.0495,
+          "Katy": 0.1789
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 2,
+        "index": 53,
+        "speaker": "Harry",
+        "start": 790.11,
+        "end": 796.67,
+        "voiceWindow": [
+          790.11,
+          796.67
+        ],
+        "scores": {
+          "Narrator": 0.2389,
+          "Harry": 0.9072,
+          "Katy": 0.1435
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 2,
+        "index": 77,
+        "speaker": "Harry",
+        "start": 797.37,
+        "end": 802.28,
+        "voiceWindow": [
+          797.37,
+          802.28
+        ],
+        "scores": {
+          "Narrator": 0.1521,
+          "Harry": 0.8655,
+          "Katy": 0.1565
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 3,
+        "index": 98,
+        "speaker": "Katy",
+        "start": 803.02,
+        "end": 810.02,
+        "voiceWindow": [
+          803.02,
+          810.02
+        ],
+        "scores": {
+          "Narrator": 0.3088,
+          "Harry": 0.1832,
+          "Katy": 0.9291
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 3,
+        "index": 114,
+        "speaker": "Katy",
+        "start": 810.02,
+        "end": 817,
+        "voiceWindow": [
+          810.02,
+          817
+        ],
+        "scores": {
+          "Narrator": 0.2513,
+          "Harry": 0.1739,
+          "Katy": 0.8564
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 3,
+        "index": 138,
+        "speaker": "Katy",
+        "start": 817,
+        "end": 823.74,
+        "voiceWindow": [
+          817,
+          823.74
+        ],
+        "scores": {
+          "Narrator": 0.3728,
+          "Harry": 0.1687,
+          "Katy": 0.8027
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 3,
+        "index": 154,
+        "speaker": "Katy",
+        "start": 824.1,
+        "end": 824.54,
+        "voiceWindow": [
+          824.1,
+          824.54
+        ],
+        "scores": {
+          "Narrator": 0.1253,
+          "Harry": -0.0115,
+          "Katy": 0.2787
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 4,
+        "index": 156,
+        "speaker": "Harry",
+        "start": 824.74,
+        "end": 830.79,
+        "voiceWindow": [
+          824.74,
+          830.79
+        ],
+        "scores": {
+          "Narrator": 0.1688,
+          "Harry": 0.9268,
+          "Katy": 0.141
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 4,
+        "index": 178,
+        "speaker": "Harry",
+        "start": 831.59,
+        "end": 838.19,
+        "voiceWindow": [
+          831.59,
+          838.19
+        ],
+        "scores": {
+          "Narrator": 0.1783,
+          "Harry": 0.821,
+          "Katy": 0.1726
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 4,
+        "index": 202,
+        "speaker": "Harry",
+        "start": 838.81,
+        "end": 840.15,
+        "voiceWindow": [
+          838.81,
+          840.15
+        ],
+        "scores": {
+          "Narrator": 0.1825,
+          "Harry": 0.7785,
+          "Katy": 0.2198
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 5,
+        "index": 210,
+        "speaker": "Katy",
+        "start": 841.11,
+        "end": 847.73,
+        "voiceWindow": [
+          841.11,
+          847.73
+        ],
+        "scores": {
+          "Narrator": 0.2503,
+          "Harry": 0.1256,
+          "Katy": 0.9408
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 5,
+        "index": 231,
+        "speaker": "Katy",
+        "start": 848.51,
+        "end": 854.59,
+        "voiceWindow": [
+          848.51,
+          854.59
+        ],
+        "scores": {
+          "Narrator": 0.3222,
+          "Harry": 0.1528,
+          "Katy": 0.8428
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 5,
+        "index": 250,
+        "speaker": "Katy",
+        "start": 855.3,
+        "end": 861.52,
+        "voiceWindow": [
+          855.3,
+          861.52
+        ],
+        "scores": {
+          "Narrator": 0.3121,
+          "Harry": 0.1493,
+          "Katy": 0.7719
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 6,
+        "index": 269,
+        "speaker": "Harry",
+        "start": 861.98,
+        "end": 868.86,
+        "voiceWindow": [
+          861.98,
+          868.86
+        ],
+        "scores": {
+          "Narrator": 0.2227,
+          "Harry": 0.921,
+          "Katy": 0.1786
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 6,
+        "index": 290,
+        "speaker": "Harry",
+        "start": 868.86,
+        "end": 875.76,
+        "voiceWindow": [
+          868.86,
+          875.76
+        ],
+        "scores": {
+          "Narrator": 0.2037,
+          "Harry": 0.874,
+          "Katy": 0.1823
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 6,
+        "index": 311,
+        "speaker": "Harry",
+        "start": 876.02,
+        "end": 882.9,
+        "voiceWindow": [
+          876.02,
+          882.9
+        ],
+        "scores": {
+          "Narrator": 0.1735,
+          "Harry": 0.7983,
+          "Katy": 0.2153
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 6,
+        "index": 335,
+        "speaker": "Harry",
+        "start": 883.74,
+        "end": 886.24,
+        "voiceWindow": [
+          883.74,
+          886.24
+        ],
+        "scores": {
+          "Narrator": 0.159,
+          "Harry": 0.6052,
+          "Katy": 0.1936
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 7,
+        "index": 346,
+        "speaker": "Katy",
+        "start": 886.82,
+        "end": 893.74,
+        "voiceWindow": [
+          886.82,
+          893.74
+        ],
+        "scores": {
+          "Narrator": 0.1569,
+          "Harry": 0.155,
+          "Katy": 0.8392
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 7,
+        "index": 367,
+        "speaker": "Katy",
+        "start": 893.74,
+        "end": 898.72,
+        "voiceWindow": [
+          893.74,
+          898.72
+        ],
+        "scores": {
+          "Narrator": 0.3106,
+          "Harry": 0.1604,
+          "Katy": 0.819
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 8,
+        "index": 383,
+        "speaker": "Harry",
+        "start": 899.16,
+        "end": 902.04,
+        "voiceWindow": [
+          899.16,
+          902.04
+        ],
+        "scores": {
+          "Narrator": 0.1613,
+          "Harry": 0.666,
+          "Katy": 0.1613
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 9,
+        "index": 396,
+        "speaker": "Katy",
+        "start": 902.32,
+        "end": 909.04,
+        "voiceWindow": [
+          902.32,
+          909.04
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Harry": 0.1608,
+          "Katy": 0.9241
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 9,
+        "index": 419,
+        "speaker": "Katy",
+        "start": 909.64,
+        "end": 916.6,
+        "voiceWindow": [
+          909.64,
+          916.6
+        ],
+        "scores": {
+          "Narrator": 0.3152,
+          "Harry": 0.1484,
+          "Katy": 0.8468
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 9,
+        "index": 443,
+        "speaker": "Katy",
+        "start": 916.6,
+        "end": 919.46,
+        "voiceWindow": [
+          916.6,
+          919.46
+        ],
+        "scores": {
+          "Narrator": 0.3037,
+          "Harry": 0.1732,
+          "Katy": 0.7732
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 10,
+        "index": 450,
+        "speaker": "Harry",
+        "start": 920.1,
+        "end": 921.2,
+        "voiceWindow": [
+          920.1,
+          921.2
+        ],
+        "scores": {
+          "Narrator": 0.2043,
+          "Harry": 0.5655,
+          "Katy": 0.0493
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 11,
+        "index": 452,
+        "speaker": "Katy",
+        "start": 921.93,
+        "end": 928.77,
+        "voiceWindow": [
+          921.93,
+          928.77
+        ],
+        "scores": {
+          "Narrator": 0.3496,
+          "Harry": 0.2282,
+          "Katy": 0.8438
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 11,
+        "index": 471,
+        "speaker": "Katy",
+        "start": 928.77,
+        "end": 929.65,
+        "voiceWindow": [
+          928.77,
+          929.65
+        ],
+        "scores": {
+          "Narrator": 0.3002,
+          "Harry": 0.1544,
+          "Katy": 0.5455
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 12,
+        "index": 475,
+        "speaker": "Harry",
+        "start": 929.97,
+        "end": 936.9,
+        "voiceWindow": [
+          929.97,
+          936.9
+        ],
+        "scores": {
+          "Narrator": 0.2,
+          "Harry": 0.7732,
+          "Katy": 0.113
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 12,
+        "index": 497,
+        "speaker": "Harry",
+        "start": 936.9,
+        "end": 941.86,
+        "voiceWindow": [
+          936.9,
+          941.86
+        ],
+        "scores": {
+          "Narrator": 0.1567,
+          "Harry": 0.8036,
+          "Katy": 0.1453
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 13,
+        "index": 513,
+        "speaker": "Katy",
+        "start": 942.7,
+        "end": 947.26,
+        "voiceWindow": [
+          942.7,
+          947.26
+        ],
+        "scores": {
+          "Narrator": 0.2671,
+          "Harry": 0.2097,
+          "Katy": 0.815
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 14,
+        "index": 528,
+        "speaker": "Harry",
+        "start": 947.86,
+        "end": 951.32,
+        "voiceWindow": [
+          947.86,
+          951.32
+        ],
+        "scores": {
+          "Narrator": 0.1854,
+          "Harry": 0.7323,
+          "Katy": 0.1355
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 15,
+        "index": 541,
+        "speaker": "Katy",
+        "start": 951.68,
+        "end": 955.1,
+        "voiceWindow": [
+          951.68,
+          955.1
+        ],
+        "scores": {
+          "Narrator": 0.3179,
+          "Harry": 0.2064,
+          "Katy": 0.6267
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 16,
+        "index": 550,
+        "speaker": "Harry",
+        "start": 955.56,
+        "end": 957.4,
+        "voiceWindow": [
+          955.56,
+          957.4
+        ],
+        "scores": {
+          "Narrator": 0.0967,
+          "Harry": 0.6469,
+          "Katy": 0.1441
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 17,
+        "index": 557,
+        "speaker": "Katy",
+        "start": 957.88,
+        "end": 958.14,
+        "voiceWindow": [
+          957.88,
+          958.14
+        ],
+        "scores": {
+          "Narrator": 0.1324,
+          "Harry": -0.0792,
+          "Katy": 0.2081
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 18,
+        "index": 558,
+        "speaker": "Narrator",
+        "start": 961.83,
+        "end": 968.19,
+        "voiceWindow": [
+          961.83,
+          968.19
+        ],
+        "scores": {
+          "Narrator": 0.9413,
+          "Harry": 0.2188,
+          "Katy": 0.3041
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 19,
+        "index": 580,
+        "speaker": "Narrator",
+        "start": 998.31,
+        "end": 1001.71,
+        "voiceWindow": [
+          998.31,
+          1001.71
+        ],
+        "scores": {
+          "Narrator": 0.8208,
+          "Harry": 0.2204,
+          "Katy": 0.252
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 20,
+        "index": 588,
+        "speaker": "Harry",
+        "start": 1004.33,
+        "end": 1010.93,
+        "voiceWindow": [
+          1004.33,
+          1010.93
+        ],
+        "scores": {
+          "Narrator": 0.1961,
+          "Harry": 0.8699,
+          "Katy": 0.18
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 21,
+        "index": 608,
+        "speaker": "Katy",
+        "start": 1010.93,
+        "end": 1015.39,
+        "voiceWindow": [
+          1010.93,
+          1015.39
+        ],
+        "scores": {
+          "Narrator": 0.1952,
+          "Harry": 0.803,
+          "Katy": 0.166
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 22,
+        "index": 623,
+        "speaker": "Harry",
+        "start": 1016.41,
+        "end": 1023.31,
+        "voiceWindow": [
+          1016.41,
+          1023.31
+        ],
+        "scores": {
+          "Narrator": 0.1038,
+          "Harry": 0.8026,
+          "Katy": 0.1669
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 22,
+        "index": 644,
+        "speaker": "Harry",
+        "start": 1023.31,
+        "end": 1023.87,
+        "voiceWindow": [
+          1023.31,
+          1023.87
+        ],
+        "scores": {
+          "Narrator": 0.066,
+          "Harry": 0.4625,
+          "Katy": 0.1237
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 23,
+        "index": 646,
+        "speaker": "Katy",
+        "start": 1023.87,
+        "end": 1024.97,
+        "voiceWindow": [
+          1023.87,
+          1024.97
+        ],
+        "scores": {
+          "Narrator": 0.292,
+          "Harry": 0.1571,
+          "Katy": 0.3779
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 24,
+        "index": 649,
+        "speaker": "Harry",
+        "start": 1024.97,
+        "end": 1031.95,
+        "voiceWindow": [
+          1024.97,
+          1031.95
+        ],
+        "scores": {
+          "Narrator": 0.1506,
+          "Harry": 0.8435,
+          "Katy": 0.1746
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 24,
+        "index": 676,
+        "speaker": "Harry",
+        "start": 1031.95,
+        "end": 1038.87,
+        "voiceWindow": [
+          1031.95,
+          1038.87
+        ],
+        "scores": {
+          "Narrator": 0.1937,
+          "Harry": 0.849,
+          "Katy": 0.1874
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 24,
+        "index": 705,
+        "speaker": "Harry",
+        "start": 1038.87,
+        "end": 1044.81,
+        "voiceWindow": [
+          1038.87,
+          1044.81
+        ],
+        "scores": {
+          "Narrator": 0.1443,
+          "Harry": 0.7842,
+          "Katy": 0.1497
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 24,
+        "index": 724,
+        "speaker": "Harry",
+        "start": 1045.54,
+        "end": 1051.4,
+        "voiceWindow": [
+          1045.54,
+          1051.4
+        ],
+        "scores": {
+          "Narrator": 0.1421,
+          "Harry": 0.8481,
+          "Katy": 0.151
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 25,
+        "index": 745,
+        "speaker": "Katy",
+        "start": 1051.74,
+        "end": 1058.24,
+        "voiceWindow": [
+          1051.74,
+          1058.24
+        ],
+        "scores": {
+          "Narrator": 0.2809,
+          "Harry": 0.1499,
+          "Katy": 0.8458
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 26,
+        "index": 764,
+        "speaker": "Harry",
+        "start": 1058.6,
+        "end": 1060.42,
+        "voiceWindow": [
+          1058.6,
+          1060.42
+        ],
+        "scores": {
+          "Narrator": 0.1715,
+          "Harry": 0.4084,
+          "Katy": 0.1679
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 27,
+        "index": 770,
+        "speaker": "Katy",
+        "start": 1061,
+        "end": 1067.2,
+        "voiceWindow": [
+          1061,
+          1067.2
+        ],
+        "scores": {
+          "Narrator": 0.1774,
+          "Harry": 0.1319,
+          "Katy": 0.7471
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 27,
+        "index": 785,
+        "speaker": "Katy",
+        "start": 1067.94,
+        "end": 1074.9,
+        "voiceWindow": [
+          1067.94,
+          1074.9
+        ],
+        "scores": {
+          "Narrator": 0.2224,
+          "Harry": 0.1701,
+          "Katy": 0.781
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 27,
+        "index": 807,
+        "speaker": "Katy",
+        "start": 1074.9,
+        "end": 1081.56,
+        "voiceWindow": [
+          1074.9,
+          1081.56
+        ],
+        "scores": {
+          "Narrator": 0.2174,
+          "Harry": 0.1433,
+          "Katy": 0.8204
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 27,
+        "index": 825,
+        "speaker": "Katy",
+        "start": 1081.56,
+        "end": 1085.76,
+        "voiceWindow": [
+          1081.56,
+          1085.76
+        ],
+        "scores": {
+          "Narrator": 0.3326,
+          "Harry": 0.2437,
+          "Katy": 0.8142
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 28,
+        "index": 838,
+        "speaker": "Harry",
+        "start": 1086.14,
+        "end": 1093.04,
+        "voiceWindow": [
+          1086.14,
+          1093.04
+        ],
+        "scores": {
+          "Narrator": 0.2212,
+          "Harry": 0.8751,
+          "Katy": 0.218
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 28,
+        "index": 855,
+        "speaker": "Harry",
+        "start": 1093.04,
+        "end": 1097.3,
+        "voiceWindow": [
+          1093.04,
+          1097.3
+        ],
+        "scores": {
+          "Narrator": 0.2027,
+          "Harry": 0.761,
+          "Katy": 0.2005
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 29,
+        "index": 870,
+        "speaker": "Katy",
+        "start": 1098.2,
+        "end": 1104.74,
+        "voiceWindow": [
+          1098.2,
+          1104.74
+        ],
+        "scores": {
+          "Narrator": 0.3237,
+          "Harry": 0.1372,
+          "Katy": 0.7387
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 29,
+        "index": 886,
+        "speaker": "Katy",
+        "start": 1104.74,
+        "end": 1105.44,
+        "voiceWindow": [
+          1104.74,
+          1105.44
+        ],
+        "scores": {
+          "Narrator": 0.2963,
+          "Harry": 0.0012,
+          "Katy": 0.2417
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 30,
+        "index": 887,
+        "speaker": "Harry",
+        "start": 1106.04,
+        "end": 1112.76,
+        "voiceWindow": [
+          1106.04,
+          1112.76
+        ],
+        "scores": {
+          "Narrator": 0.1462,
+          "Harry": 0.8399,
+          "Katy": 0.1296
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 30,
+        "index": 908,
+        "speaker": "Harry",
+        "start": 1112.76,
+        "end": 1119.74,
+        "voiceWindow": [
+          1112.76,
+          1119.74
+        ],
+        "scores": {
+          "Narrator": 0.1338,
+          "Harry": 0.8465,
+          "Katy": 0.187
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 30,
+        "index": 935,
+        "speaker": "Harry",
+        "start": 1119.74,
+        "end": 1126.18,
+        "voiceWindow": [
+          1119.74,
+          1126.18
+        ],
+        "scores": {
+          "Narrator": 0.2213,
+          "Harry": 0.8201,
+          "Katy": 0.2004
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 31,
+        "index": 956,
+        "speaker": "Katy",
+        "start": 1126.82,
+        "end": 1133.6,
+        "voiceWindow": [
+          1126.82,
+          1133.6
+        ],
+        "scores": {
+          "Narrator": 0.3274,
+          "Harry": 0.2063,
+          "Katy": 0.8705
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 31,
+        "index": 974,
+        "speaker": "Katy",
+        "start": 1133.6,
+        "end": 1140.58,
+        "voiceWindow": [
+          1133.6,
+          1140.58
+        ],
+        "scores": {
+          "Narrator": 0.2656,
+          "Harry": 0.1823,
+          "Katy": 0.7735
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 31,
+        "index": 994,
+        "speaker": "Katy",
+        "start": 1140.58,
+        "end": 1146.44,
+        "voiceWindow": [
+          1140.58,
+          1146.44
+        ],
+        "scores": {
+          "Narrator": 0.3413,
+          "Harry": 0.1472,
+          "Katy": 0.8422
+        },
+        "chosen": "Katy"
+      },
+      {
+        "paragraph": 32,
+        "index": 1009,
+        "speaker": "Harry",
+        "start": 1146.76,
+        "end": 1147.16,
+        "voiceWindow": [
+          1146.76,
+          1147.16
+        ],
+        "scores": {
+          "Narrator": 0.1641,
+          "Harry": 0.3524,
+          "Katy": 0.0768
+        },
+        "chosen": "Harry"
+      },
+      {
+        "paragraph": 33,
+        "index": 1010,
+        "speaker": "Narrator",
+        "start": 1150.62,
+        "end": 1155.72,
+        "voiceWindow": [
+          1150.62,
+          1155.72
+        ],
+        "scores": {
+          "Narrator": 0.9433,
+          "Harry": 0.1939,
+          "Katy": 0.2977
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "secondaryPhraseProbes": {
+    "model": "wespeaker-English",
+    "anchors": {
+      "Narrator": [
+        [
+          729.23,
+          732.15
+        ],
+        [
+          961.83,
+          968.19
+        ],
+        [
+          1150.62,
+          1155.72
+        ]
+      ],
+      "Harry": [
+        [
+          790.11,
+          796.67
+        ],
+        [
+          824.74,
+          830.79
+        ],
+        [
+          861.98,
+          868.86
+        ]
+      ],
+      "Katy": [
+        [
+          803.02,
+          810.02
+        ],
+        [
+          841.11,
+          847.73
+        ],
+        [
+          902.32,
+          909.04
+        ]
+      ]
+    },
+    "checks": [
+      {
+        "index": 51,
+        "start": 789.03,
+        "end": 789.45,
+        "scores": {
+          "Narrator": 0.6616,
+          "Harry": 0.5257,
+          "Katy": 0.6526
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "index": 608,
+        "start": 1010.93,
+        "end": 1015.39,
+        "scores": {
+          "Narrator": 0.4736,
+          "Harry": 0.9096,
+          "Katy": 0.4667
+        },
+        "chosen": "Harry"
+      },
+      {
+        "index": 623,
+        "start": 1016.41,
+        "end": 1017.85,
+        "scores": {
+          "Narrator": 0.4811,
+          "Harry": 0.7431,
+          "Katy": 0.4286
+        },
+        "chosen": "Harry"
+      },
+      {
+        "index": 625,
+        "start": 1017.87,
+        "end": 1020.23,
+        "scores": {
+          "Narrator": 0.5282,
+          "Harry": 0.82,
+          "Katy": 0.5449
+        },
+        "chosen": "Harry"
+      },
+      {
+        "index": 636,
+        "start": 1020.23,
+        "end": 1023.87,
+        "scores": {
+          "Narrator": 0.4367,
+          "Harry": 0.8176,
+          "Katy": 0.444
+        },
+        "chosen": "Harry"
+      },
+      {
+        "index": 886,
+        "start": 1104.74,
+        "end": 1105.44,
+        "scores": {
+          "Narrator": 0.7692,
+          "Harry": 0.4858,
+          "Katy": 0.9172
+        },
+        "chosen": "Katy",
+        "isolatedComparison": {
+          "window": [
+            1104.74,
+            1105.44
+          ],
+          "scores": {
+            "Narrator": 0.7158,
+            "Harry": 0.3851,
+            "Katy": 0.5898
+          },
+          "chosen": "Narrator"
+        },
+        "voiceWindow": [
+          1100.94,
+          1105.44
+        ],
+        "comparisonMethod": "extended-uninterrupted-same-speaker-context"
+      }
+    ]
+  },
+  "browserValidation": {
+    "test": 13,
+    "part": 3,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 130,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 127,
+        "outside55ms": 1
+      }
+    ],
+    "evidenceLinks": 10,
+    "explanationQuestions": 10,
+    "groupTranslations": false,
+    "pausedSpeakerSeeks": 31,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 21–26",
+      "Questions 27–30"
+    ],
+    "languages": [
+      "ru",
+      "en"
+    ]
+  },
+  "explanationQuestionsChecked": 10
+}

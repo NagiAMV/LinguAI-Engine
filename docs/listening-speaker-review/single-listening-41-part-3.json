@@ -1,0 +1,5312 @@
+{
+  "test": "single-listening-41",
+  "part": 3,
+  "audioSha256": "27ef5e9002ccc253ecb5be339f466294e052028bb679fe36782a34a75ac09b20",
+  "scope": {
+    "start": 15.32,
+    "end": 397.59
+  },
+  "originalScope": {
+    "start": 0,
+    "end": 432.35
+  },
+  "sourceScope": "Original recording-derived draft and exact-audio cached words segmented into worksheet-grounded conversational roles, checked with two acoustic models and bounded independent recognition. Original text, spelling evidence and disagreements retained. No exhaustive human auditory or verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:06]</small> <em><span data-speaker=\"Speaker 1\">[Unclear — check the recording] <span data-cue-start=\"6.00\" data-cue-end=\"6.46\">or</span> <span data-cue-start=\"6.46\" data-cue-end=\"6.78\">finish</span> <span data-cue-start=\"6.78\" data-cue-end=\"7.16\">by</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"7.16\" data-cue-end=\"7.74\">yourselves.</span> Recording <span data-cue-start=\"16.46\" data-cue-end=\"17.14\">41.</span> <span data-cue-start=\"18.33\" data-cue-end=\"18.49\">You</span> <span data-cue-start=\"18.49\" data-cue-end=\"18.65\">will</span> <span data-cue-start=\"18.65\" data-cue-end=\"18.87\">hear</span> <span data-cue-start=\"18.87\" data-cue-end=\"19.05\">a</span> <span data-cue-start=\"19.05\" data-cue-end=\"19.55\">conversation</span> <span data-cue-start=\"19.55\" data-cue-end=\"20.21\">between</span> <span data-cue-start=\"20.21\" data-cue-end=\"20.53\">an</span> <span data-cue-start=\"20.53\" data-cue-end=\"20.95\">admissions</span> <span data-cue-start=\"20.95\" data-cue-end=\"21.45\">officer</span> <span data-cue-start=\"21.45\" data-cue-end=\"21.99\">and</span> <span data-cue-start=\"21.99\" data-cue-end=\"22.13\">a</span> <span data-cue-start=\"22.13\" data-cue-end=\"22.45\">manager</span> <span data-cue-start=\"22.45\" data-cue-end=\"22.87\">from</span> <span data-cue-start=\"22.87\" data-cue-end=\"23.05\">the</span> <span data-cue-start=\"23.05\" data-cue-end=\"23.91\">university's</span> <span data-cue-start=\"23.91\" data-cue-end=\"24.33\">technologies</span> <span data-cue-start=\"24.33\" data-cue-end=\"24.97\">department.</span> <span data-cue-start=\"26.80\" data-cue-end=\"27.04\">First,</span> <span data-cue-start=\"27.16\" data-cue-end=\"27.28\">you</span> <span data-cue-start=\"27.28\" data-cue-end=\"27.42\">have</span> <span data-cue-start=\"27.42\" data-cue-end=\"27.62\">some</span> <span data-cue-start=\"27.62\" data-cue-end=\"27.94\">time</span> <span data-cue-start=\"27.94\" data-cue-end=\"28.34\">to</span> <span data-cue-start=\"28.34\" data-cue-end=\"28.48\">look</span> <span data-cue-start=\"28.48\" data-cue-end=\"28.62\">at</span> <span data-cue-start=\"28.62\" data-cue-end=\"28.96\">questions</span> <span data-cue-start=\"28.96\" data-cue-end=\"29.72\">21</span> <span data-cue-start=\"29.72\" data-cue-end=\"30.16\">to</span> <span data-cue-start=\"30.16\" data-cue-end=\"30.78\">26.</span> Hello, <span data-cue-start=\"61.64\" data-cue-end=\"62.04\">I'm</span> <span data-cue-start=\"62.04\" data-cue-end=\"62.36\">Randy</span> <span data-cue-start=\"62.36\" data-cue-end=\"62.88\">Agotra</span> <span data-cue-start=\"62.88\" data-cue-end=\"63.16\">from</span> <span data-cue-start=\"63.16\" data-cue-end=\"63.34\">the</span> <span data-cue-start=\"63.34\" data-cue-end=\"63.84\">technologies</span> <span data-cue-start=\"63.84\" data-cue-end=\"64.40\">department.</span> <span data-cue-start=\"65.02\" data-cue-end=\"65.24\">Ah,</span> <span data-cue-start=\"65.30\" data-cue-end=\"65.66\">yes,</span> <span data-cue-start=\"65.86\" data-cue-end=\"66.14\">good.</span> <span data-cue-start=\"66.70\" data-cue-end=\"67.02\">I'm</span> <span data-cue-start=\"67.02\" data-cue-end=\"67.28\">Dave</span> <span data-cue-start=\"67.28\" data-cue-end=\"67.78\">Hadley.</span> <span data-cue-start=\"68.28\" data-cue-end=\"68.54\">Thanks</span> <span data-cue-start=\"68.54\" data-cue-end=\"68.82\">for</span> <span data-cue-start=\"68.82\" data-cue-end=\"69.04\">coming</span> <span data-cue-start=\"69.04\" data-cue-end=\"69.28\">to</span> <span data-cue-start=\"69.28\" data-cue-end=\"69.58\">see</span> <span data-cue-start=\"69.58\" data-cue-end=\"69.92\">me.</span> <span data-cue-start=\"70.18\" data-cue-end=\"70.50\">That's</span> <span data-cue-start=\"70.50\" data-cue-end=\"70.78\">okay.</span></span></em></p>\n<p><small>[01:11]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"71.32\" data-cue-end=\"71.58\">I</span> <span data-cue-start=\"71.58\" data-cue-end=\"71.88\">believe</span> <span data-cue-start=\"71.88\" data-cue-end=\"72.10\">you</span> <span data-cue-start=\"72.10\" data-cue-end=\"72.28\">want</span> <span data-cue-start=\"72.28\" data-cue-end=\"72.50\">us</span> <span data-cue-start=\"72.50\" data-cue-end=\"72.64\">to</span> <span data-cue-start=\"72.64\" data-cue-end=\"72.80\">do</span> <span data-cue-start=\"72.80\" data-cue-end=\"73.02\">some</span> <span data-cue-start=\"73.02\" data-cue-end=\"73.30\">work</span> <span data-cue-start=\"73.30\" data-cue-end=\"73.58\">for</span> <span data-cue-start=\"73.58\" data-cue-end=\"73.84\">you.</span> <span data-cue-start=\"74.16\" data-cue-end=\"74.28\">Yes,</span> <span data-cue-start=\"74.40\" data-cue-end=\"74.88\">that's</span> <span data-cue-start=\"74.88\" data-cue-end=\"75.34\">right.</span> <span data-cue-start=\"76.36\" data-cue-end=\"76.94\">I'm</span> <span data-cue-start=\"76.94\" data-cue-end=\"77.42\">responsible</span> <span data-cue-start=\"77.42\" data-cue-end=\"77.98\">for</span> <span data-cue-start=\"77.98\" data-cue-end=\"78.50\">student</span> <span data-cue-start=\"78.50\" data-cue-end=\"79.22\">admissions</span> <span data-cue-start=\"79.22\" data-cue-end=\"79.72\">to</span> <span data-cue-start=\"79.72\" data-cue-end=\"79.90\">the</span> <span data-cue-start=\"79.90\" data-cue-end=\"80.30\">college</span> <span data-cue-start=\"80.30\" data-cue-end=\"81.20\">and</span> <span data-cue-start=\"81.20\" data-cue-end=\"81.48\">I</span> <span data-cue-start=\"81.48\" data-cue-end=\"81.76\">use</span> <span data-cue-start=\"81.76\" data-cue-end=\"81.94\">a</span> <span data-cue-start=\"81.94\" data-cue-end=\"82.36\">computer</span> <span data-cue-start=\"82.36\" data-cue-end=\"83.06\">system</span> <span data-cue-start=\"83.06\" data-cue-end=\"83.44\">to</span> <span data-cue-start=\"83.44\" data-cue-end=\"83.70\">help</span> <span data-cue-start=\"83.70\" data-cue-end=\"84.34\">process</span> <span data-cue-start=\"84.34\" data-cue-end=\"85.12\">student</span> <span data-cue-start=\"85.12\" data-cue-end=\"86.16\">enrolments</span> <span data-cue-start=\"86.16\" data-cue-end=\"86.84\">and</span> <span data-cue-start=\"86.84\" data-cue-end=\"87.04\">to</span> <span data-cue-start=\"87.04\" data-cue-end=\"87.22\">do</span> <span data-cue-start=\"87.22\" data-cue-end=\"87.38\">the</span> <span data-cue-start=\"87.38\" data-cue-end=\"88.18\">timetabling.</span> <span data-cue-start=\"89.26\" data-cue-end=\"89.32\">But</span> <span data-cue-start=\"89.32\" data-cue-end=\"90.06\">it</span> <span data-cue-start=\"90.06\" data-cue-end=\"90.32\">really</span> <span data-cue-start=\"90.32\" data-cue-end=\"90.90\">doesn't</span> <span data-cue-start=\"90.90\" data-cue-end=\"91.34\">suit</span> <span data-cue-start=\"91.34\" data-cue-end=\"91.56\">the</span> <span data-cue-start=\"91.56\" data-cue-end=\"91.74\">way</span> <span data-cue-start=\"91.74\" data-cue-end=\"91.96\">we</span> <span data-cue-start=\"91.96\" data-cue-end=\"92.44\">work</span> <span data-cue-start=\"92.44\" data-cue-end=\"92.78\">these</span> <span data-cue-start=\"92.78\" data-cue-end=\"93.24\">days.</span> <span data-cue-start=\"93.92\" data-cue-end=\"94.18\">It's</span> <span data-cue-start=\"94.18\" data-cue-end=\"94.46\">over</span> <span data-cue-start=\"94.46\" data-cue-end=\"94.84\">10</span> <span data-cue-start=\"94.84\" data-cue-end=\"95.20\">years</span> <span data-cue-start=\"95.20\" data-cue-end=\"95.80\">old</span> <span data-cue-start=\"95.80\" data-cue-end=\"96.40\">and</span> <span data-cue-start=\"96.40\" data-cue-end=\"96.92\">although</span> <span data-cue-start=\"96.92\" data-cue-end=\"97.14\">it</span> <span data-cue-start=\"97.14\" data-cue-end=\"97.36\">was</span> <span data-cue-start=\"97.36\" data-cue-end=\"97.88\">fine</span> <span data-cue-start=\"97.88\" data-cue-end=\"98.16\">when</span> <span data-cue-start=\"98.16\" data-cue-end=\"98.28\">it</span> <span data-cue-start=\"98.28\" data-cue-end=\"98.48\">was</span> <span data-cue-start=\"98.48\" data-cue-end=\"98.84\">first</span> <span data-cue-start=\"98.84\" data-cue-end=\"99.74\">introduced,</span></span></p>\n<p><small>[01:40]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"100.25\" data-cue-end=\"100.67\">It's</span> <span data-cue-start=\"100.67\" data-cue-end=\"100.89\">just</span> <span data-cue-start=\"100.89\" data-cue-end=\"101.15\">not</span> <span data-cue-start=\"101.15\" data-cue-end=\"101.43\">good</span> <span data-cue-start=\"101.43\" data-cue-end=\"101.69\">enough</span> <span data-cue-start=\"101.69\" data-cue-end=\"102.27\">now.</span> <span data-cue-start=\"102.85\" data-cue-end=\"103.13\">Okay,</span> <span data-cue-start=\"103.61\" data-cue-end=\"103.87\">what</span> <span data-cue-start=\"103.87\" data-cue-end=\"104.45\">problems</span> <span data-cue-start=\"104.45\" data-cue-end=\"104.73\">are</span> <span data-cue-start=\"104.73\" data-cue-end=\"104.85\">you</span> <span data-cue-start=\"104.85\" data-cue-end=\"105.43\">experiencing?</span> <span data-cue-start=\"106.35\" data-cue-end=\"106.63\">Well,</span> <span data-cue-start=\"106.85\" data-cue-end=\"107.25\">20</span> <span data-cue-start=\"107.25\" data-cue-end=\"107.59\">years</span> <span data-cue-start=\"107.59\" data-cue-end=\"107.99\">ago</span> <span data-cue-start=\"107.99\" data-cue-end=\"108.43\">the</span> <span data-cue-start=\"108.43\" data-cue-end=\"108.73\">college</span> <span data-cue-start=\"108.73\" data-cue-end=\"109.01\">was</span> <span data-cue-start=\"109.01\" data-cue-end=\"109.25\">quite</span> <span data-cue-start=\"109.25\" data-cue-end=\"109.93\">small</span> <span data-cue-start=\"109.93\" data-cue-end=\"110.57\">and</span> <span data-cue-start=\"110.57\" data-cue-end=\"110.83\">we</span> <span data-cue-start=\"110.83\" data-cue-end=\"111.09\">didn't</span> <span data-cue-start=\"111.09\" data-cue-end=\"111.35\">have</span> <span data-cue-start=\"111.35\" data-cue-end=\"111.55\">the</span> <span data-cue-start=\"111.55\" data-cue-end=\"111.79\">numbers</span> <span data-cue-start=\"111.79\" data-cue-end=\"112.13\">of</span> <span data-cue-start=\"112.13\" data-cue-end=\"112.83\">students</span> <span data-cue-start=\"112.83\" data-cue-end=\"113.25\">or</span> <span data-cue-start=\"113.25\" data-cue-end=\"113.99\">tutors</span> <span data-cue-start=\"113.99\" data-cue-end=\"114.31\">that</span> <span data-cue-start=\"114.31\" data-cue-end=\"114.47\">we</span> <span data-cue-start=\"114.47\" data-cue-end=\"114.69\">have</span> <span data-cue-start=\"114.69\" data-cue-end=\"115.17\">now.</span> <span data-cue-start=\"115.41\" data-cue-end=\"115.81\">So</span> <span data-cue-start=\"115.81\" data-cue-end=\"116.05\">the</span> <span data-cue-start=\"116.05\" data-cue-end=\"116.41\">system</span> <span data-cue-start=\"116.41\" data-cue-end=\"116.83\">can't</span> <span data-cue-start=\"116.83\" data-cue-end=\"117.17\">handle</span> <span data-cue-start=\"117.17\" data-cue-end=\"117.33\">the</span> <span data-cue-start=\"117.33\" data-cue-end=\"117.85\">increasing</span> <span data-cue-start=\"117.85\" data-cue-end=\"118.45\">volumes.</span> <span data-cue-start=\"119.03\" data-cue-end=\"119.31\">Well,</span> <span data-cue-start=\"119.53\" data-cue-end=\"119.73\">there's</span> <span data-cue-start=\"119.73\" data-cue-end=\"119.85\">a</span> <span data-cue-start=\"119.85\" data-cue-end=\"119.99\">lot</span> <span data-cue-start=\"119.99\" data-cue-end=\"120.25\">more</span> <span data-cue-start=\"120.25\" data-cue-end=\"120.61\">data</span> <span data-cue-start=\"120.61\" data-cue-end=\"121.27\">now.</span></span></p>\n<p><small>[02:01]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"121.66\" data-cue-end=\"122.02\">and</span> <span data-cue-start=\"122.02\" data-cue-end=\"122.22\">it</span> <span data-cue-start=\"122.22\" data-cue-end=\"122.68\">sometimes</span> <span data-cue-start=\"122.68\" data-cue-end=\"123.24\">seems</span> <span data-cue-start=\"123.24\" data-cue-end=\"123.58\">the</span> <span data-cue-start=\"123.58\" data-cue-end=\"123.92\">system</span> <span data-cue-start=\"123.92\" data-cue-end=\"124.14\">has</span> <span data-cue-start=\"124.14\" data-cue-end=\"124.86\">crashed,</span> <span data-cue-start=\"125.30\" data-cue-end=\"125.42\">but</span> <span data-cue-start=\"125.42\" data-cue-end=\"125.72\">in</span> <span data-cue-start=\"125.72\" data-cue-end=\"126.12\">fact,</span> <span data-cue-start=\"126.48\" data-cue-end=\"126.66\">it</span> <span data-cue-start=\"126.66\" data-cue-end=\"126.88\">just</span> <span data-cue-start=\"126.88\" data-cue-end=\"127.30\">takes</span> <span data-cue-start=\"127.30\" data-cue-end=\"127.66\">ages</span> <span data-cue-start=\"127.66\" data-cue-end=\"128.14\">to</span> <span data-cue-start=\"128.14\" data-cue-end=\"128.34\">go</span> <span data-cue-start=\"128.34\" data-cue-end=\"128.64\">from</span> <span data-cue-start=\"128.64\" data-cue-end=\"129.00\">one</span> <span data-cue-start=\"129.00\" data-cue-end=\"129.48\">screen</span> <span data-cue-start=\"129.48\" data-cue-end=\"129.78\">to</span> <span data-cue-start=\"129.78\" data-cue-end=\"129.92\">the</span> <span data-cue-start=\"129.92\" data-cue-end=\"130.36\">next.</span> <span data-cue-start=\"130.80\" data-cue-end=\"131.24\">Right,</span> <span data-cue-start=\"131.80\" data-cue-end=\"132.14\">is</span> <span data-cue-start=\"132.14\" data-cue-end=\"132.42\">that</span> <span data-cue-start=\"132.42\" data-cue-end=\"132.60\">the</span> <span data-cue-start=\"132.60\" data-cue-end=\"132.84\">only</span> <span data-cue-start=\"132.84\" data-cue-end=\"133.32\">problem?</span> <span data-cue-start=\"133.98\" data-cue-end=\"134.18\">Well,</span> <span data-cue-start=\"134.30\" data-cue-end=\"134.62\">that's</span> <span data-cue-start=\"134.62\" data-cue-end=\"134.74\">the</span> <span data-cue-start=\"134.74\" data-cue-end=\"135.02\">main</span> <span data-cue-start=\"135.02\" data-cue-end=\"135.44\">one,</span> <span data-cue-start=\"135.72\" data-cue-end=\"135.94\">but</span> <span data-cue-start=\"135.94\" data-cue-end=\"136.10\">there</span> <span data-cue-start=\"136.10\" data-cue-end=\"136.30\">are</span> <span data-cue-start=\"136.30\" data-cue-end=\"136.80\">others.</span> <span data-cue-start=\"137.66\" data-cue-end=\"137.98\">In</span> <span data-cue-start=\"137.98\" data-cue-end=\"138.12\">the</span> <span data-cue-start=\"138.12\" data-cue-end=\"138.60\">past,</span> <span data-cue-start=\"138.86\" data-cue-end=\"139.16\">doing</span> <span data-cue-start=\"139.16\" data-cue-end=\"139.38\">the</span> <span data-cue-start=\"139.38\" data-cue-end=\"140.10\">timetabling</span> <span data-cue-start=\"140.10\" data-cue-end=\"140.42\">was</span> <span data-cue-start=\"140.42\" data-cue-end=\"140.68\">quite</span> <span data-cue-start=\"140.68\" data-cue-end=\"141.26\">simple,</span> <span data-cue-start=\"141.62\" data-cue-end=\"141.86\">but</span> <span data-cue-start=\"141.86\" data-cue-end=\"142.26\">now</span> <span data-cue-start=\"142.26\" data-cue-end=\"142.56\">we</span> <span data-cue-start=\"142.56\" data-cue-end=\"142.74\">have</span> <span data-cue-start=\"142.74\" data-cue-end=\"142.86\">a</span> <span data-cue-start=\"142.86\" data-cue-end=\"143.16\">lot</span> <span data-cue-start=\"143.16\" data-cue-end=\"143.56\">more</span> <span data-cue-start=\"143.56\" data-cue-end=\"144.38\">courses,</span> <span data-cue-start=\"144.96\" data-cue-end=\"145.38\">and</span> <span data-cue-start=\"145.38\" data-cue-end=\"145.74\">what's</span> <span data-cue-start=\"145.74\" data-cue-end=\"145.94\">made</span> <span data-cue-start=\"145.94\" data-cue-end=\"146.12\">it</span> <span data-cue-start=\"146.12\" data-cue-end=\"146.82\">complicated</span> <span data-cue-start=\"146.82\" data-cue-end=\"147.62\">is</span> <span data-cue-start=\"147.62\" data-cue-end=\"147.82\">that</span> <span data-cue-start=\"147.82\" data-cue-end=\"148.20\">many</span> <span data-cue-start=\"148.20\" data-cue-end=\"148.40\">of</span> <span data-cue-start=\"148.40\" data-cue-end=\"148.62\">them</span> <span data-cue-start=\"148.62\" data-cue-end=\"148.90\">have</span> <span data-cue-start=\"148.90\" data-cue-end=\"149.46\">options.</span></span></p>\n<p><small>[02:29]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"149.96\" data-cue-end=\"150.64\">Right,</span> <span data-cue-start=\"150.84\" data-cue-end=\"151.00\">but</span> <span data-cue-start=\"151.00\" data-cue-end=\"151.24\">the</span> <span data-cue-start=\"151.24\" data-cue-end=\"151.58\">system</span> <span data-cue-start=\"151.58\" data-cue-end=\"151.96\">should</span> <span data-cue-start=\"151.96\" data-cue-end=\"152.28\">allow</span> <span data-cue-start=\"152.28\" data-cue-end=\"152.52\">you</span> <span data-cue-start=\"152.52\" data-cue-end=\"152.68\">to</span> <span data-cue-start=\"152.68\" data-cue-end=\"153.12\">include</span> <span data-cue-start=\"153.12\" data-cue-end=\"153.62\">those.</span> <span data-cue-start=\"154.02\" data-cue-end=\"154.32\">Well,</span> <span data-cue-start=\"154.42\" data-cue-end=\"154.84\">no,</span> <span data-cue-start=\"154.96\" data-cue-end=\"155.10\">it</span> <span data-cue-start=\"155.10\" data-cue-end=\"155.54\">doesn't.</span> <span data-cue-start=\"156.00\" data-cue-end=\"156.20\">It</span> <span data-cue-start=\"156.20\" data-cue-end=\"156.36\">was</span> <span data-cue-start=\"156.36\" data-cue-end=\"156.78\">supposed</span> <span data-cue-start=\"156.78\" data-cue-end=\"157.42\">to,</span> <span data-cue-start=\"157.80\" data-cue-end=\"158.26\">and</span> <span data-cue-start=\"158.26\" data-cue-end=\"158.40\">a</span> <span data-cue-start=\"158.40\" data-cue-end=\"158.62\">few</span> <span data-cue-start=\"158.62\" data-cue-end=\"158.96\">years</span> <span data-cue-start=\"158.96\" data-cue-end=\"159.38\">ago</span> <span data-cue-start=\"159.38\" data-cue-end=\"159.62\">we</span> <span data-cue-start=\"159.62\" data-cue-end=\"159.86\">did</span> <span data-cue-start=\"159.86\" data-cue-end=\"160.30\">ask</span> <span data-cue-start=\"160.30\" data-cue-end=\"160.82\">someone</span> <span data-cue-start=\"160.82\" data-cue-end=\"161.14\">from</span> <span data-cue-start=\"161.14\" data-cue-end=\"161.34\">the</span> <span data-cue-start=\"161.34\" data-cue-end=\"162.06\">technology's</span> <span data-cue-start=\"162.06\" data-cue-end=\"162.48\">department</span> <span data-cue-start=\"162.48\" data-cue-end=\"162.94\">to</span> <span data-cue-start=\"162.94\" data-cue-end=\"163.24\">fix</span> <span data-cue-start=\"163.24\" data-cue-end=\"163.76\">it,</span> <span data-cue-start=\"164.22\" data-cue-end=\"164.80\">but</span> <span data-cue-start=\"164.80\" data-cue-end=\"165.46\">they</span> <span data-cue-start=\"165.46\" data-cue-end=\"165.84\">never</span> <span data-cue-start=\"165.84\" data-cue-end=\"166.18\">seemed</span> <span data-cue-start=\"166.18\" data-cue-end=\"166.48\">to</span> <span data-cue-start=\"166.48\" data-cue-end=\"166.66\">have</span> <span data-cue-start=\"166.66\" data-cue-end=\"166.82\">the</span> <span data-cue-start=\"166.82\" data-cue-end=\"167.36\">time.</span> <span data-cue-start=\"167.74\" data-cue-end=\"168.04\">Hmm,</span> <span data-cue-start=\"168.72\" data-cue-end=\"168.96\">are</span> <span data-cue-start=\"168.96\" data-cue-end=\"169.16\">there</span> <span data-cue-start=\"169.16\" data-cue-end=\"169.38\">any</span> <span data-cue-start=\"169.38\" data-cue-end=\"169.66\">other</span> <span data-cue-start=\"169.66\" data-cue-end=\"170.02\">issues</span> <span data-cue-start=\"170.02\" data-cue-end=\"170.28\">with</span> <span data-cue-start=\"170.28\" data-cue-end=\"170.42\">the</span> <span data-cue-start=\"170.42\" data-cue-end=\"170.78\">system?</span> <span data-cue-start=\"171.44\" data-cue-end=\"171.66\">Well,</span> <span data-cue-start=\"172.00\" data-cue-end=\"172.40\">I've</span> <span data-cue-start=\"172.40\" data-cue-end=\"172.60\">been</span> <span data-cue-start=\"172.60\" data-cue-end=\"172.90\">given</span> <span data-cue-start=\"172.90\" data-cue-end=\"173.44\">extra</span> <span data-cue-start=\"173.44\" data-cue-end=\"174.62\">responsibilities,</span> <span data-cue-start=\"175.32\" data-cue-end=\"175.52\">and</span> <span data-cue-start=\"175.52\" data-cue-end=\"175.84\">so</span> <span data-cue-start=\"175.84\" data-cue-end=\"176.18\">I</span> <span data-cue-start=\"176.18\" data-cue-end=\"176.44\">have</span> <span data-cue-start=\"176.44\" data-cue-end=\"176.74\">even</span> <span data-cue-start=\"176.74\" data-cue-end=\"177.10\">less</span> <span data-cue-start=\"177.10\" data-cue-end=\"177.60\">time</span> <span data-cue-start=\"177.60\" data-cue-end=\"177.88\">to</span> <span data-cue-start=\"177.88\" data-cue-end=\"178.04\">do</span> <span data-cue-start=\"178.04\" data-cue-end=\"178.24\">the</span> <span data-cue-start=\"178.24\" data-cue-end=\"179.08\">timetabling.</span></span></p>\n<p><small>[02:59]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"179.79\" data-cue-end=\"180.25\">If</span> <span data-cue-start=\"180.25\" data-cue-end=\"180.39\">there</span> <span data-cue-start=\"180.39\" data-cue-end=\"180.53\">was</span> <span data-cue-start=\"180.53\" data-cue-end=\"180.97\">anything</span> <span data-cue-start=\"180.97\" data-cue-end=\"181.29\">you</span> <span data-cue-start=\"181.29\" data-cue-end=\"181.45\">could</span> <span data-cue-start=\"181.45\" data-cue-end=\"181.95\">do,</span> <span data-cue-start=\"182.05\" data-cue-end=\"182.49\">Rundia,</span> <span data-cue-start=\"182.67\" data-cue-end=\"182.83\">to</span> <span data-cue-start=\"182.83\" data-cue-end=\"183.09\">make</span> <span data-cue-start=\"183.09\" data-cue-end=\"183.31\">the</span> <span data-cue-start=\"183.31\" data-cue-end=\"183.77\">process</span> <span data-cue-start=\"183.77\" data-cue-end=\"184.11\">more</span> <span data-cue-start=\"184.11\" data-cue-end=\"184.79\">efficient,</span> <span data-cue-start=\"184.85\" data-cue-end=\"185.55\">that</span> <span data-cue-start=\"185.55\" data-cue-end=\"185.73\">would</span> <span data-cue-start=\"185.73\" data-cue-end=\"185.91\">be</span> <span data-cue-start=\"185.91\" data-cue-end=\"186.31\">really</span> <span data-cue-start=\"186.31\" data-cue-end=\"186.91\">helpful.</span> <span data-cue-start=\"187.41\" data-cue-end=\"187.69\">Well,</span> <span data-cue-start=\"187.83\" data-cue-end=\"188.03\">it</span> <span data-cue-start=\"188.03\" data-cue-end=\"188.45\">sounds</span> <span data-cue-start=\"188.45\" data-cue-end=\"188.83\">like</span> <span data-cue-start=\"188.83\" data-cue-end=\"189.07\">you</span> <span data-cue-start=\"189.07\" data-cue-end=\"189.25\">could</span> <span data-cue-start=\"189.25\" data-cue-end=\"189.45\">do</span> <span data-cue-start=\"189.45\" data-cue-end=\"189.63\">with</span> <span data-cue-start=\"189.63\" data-cue-end=\"189.83\">an</span> <span data-cue-start=\"189.83\" data-cue-end=\"190.29\">assistant,</span> <span data-cue-start=\"190.61\" data-cue-end=\"190.95\">but</span> <span data-cue-start=\"190.95\" data-cue-end=\"191.35\">that's</span> <span data-cue-start=\"191.35\" data-cue-end=\"191.77\">obviously</span> <span data-cue-start=\"191.77\" data-cue-end=\"192.09\">not</span> <span data-cue-start=\"192.09\" data-cue-end=\"192.69\">possible.</span> <span data-cue-start=\"193.29\" data-cue-end=\"193.51\">So,</span> <span data-cue-start=\"193.51\" data-cue-end=\"193.89\">what</span> <span data-cue-start=\"193.89\" data-cue-end=\"194.15\">about</span> <span data-cue-start=\"194.15\" data-cue-end=\"194.47\">having</span> <span data-cue-start=\"194.47\" data-cue-end=\"194.71\">an</span> <span data-cue-start=\"194.71\" data-cue-end=\"195.19\">online</span> <span data-cue-start=\"195.19\" data-cue-end=\"195.77\">system</span> <span data-cue-start=\"195.77\" data-cue-end=\"196.23\">that</span> <span data-cue-start=\"196.23\" data-cue-end=\"196.59\">students</span> <span data-cue-start=\"196.59\" data-cue-end=\"197.05\">can</span> <span data-cue-start=\"197.05\" data-cue-end=\"197.33\">use</span> <span data-cue-start=\"197.33\" data-cue-end=\"197.53\">to</span> <span data-cue-start=\"197.53\" data-cue-end=\"197.69\">do</span> <span data-cue-start=\"197.69\" data-cue-end=\"197.89\">their</span> <span data-cue-start=\"197.89\" data-cue-end=\"198.25\">scheduling?</span> <span data-cue-start=\"198.83\" data-cue-end=\"199.15\">How</span> <span data-cue-start=\"199.15\" data-cue-end=\"199.41\">would</span> <span data-cue-start=\"199.41\" data-cue-end=\"199.63\">that</span> <span data-cue-start=\"199.63\" data-cue-end=\"200.09\">work?</span> <span data-cue-start=\"200.83\" data-cue-end=\"201.21\">Well,</span> <span data-cue-start=\"201.47\" data-cue-end=\"201.83\">it</span> <span data-cue-start=\"201.83\" data-cue-end=\"202.15\">may</span> <span data-cue-start=\"202.15\" data-cue-end=\"202.45\">mean</span> <span data-cue-start=\"202.45\" data-cue-end=\"202.75\">less</span> <span data-cue-start=\"202.75\" data-cue-end=\"203.13\">choice</span> <span data-cue-start=\"203.13\" data-cue-end=\"203.41\">for</span> <span data-cue-start=\"203.41\" data-cue-end=\"203.99\">students,</span> <span data-cue-start=\"204.25\" data-cue-end=\"204.69\">but</span> <span data-cue-start=\"204.69\" data-cue-end=\"204.95\">we</span> <span data-cue-start=\"204.95\" data-cue-end=\"205.15\">could</span> <span data-cue-start=\"205.15\" data-cue-end=\"205.55\">create</span> <span data-cue-start=\"205.55\" data-cue-end=\"205.87\">a</span> <span data-cue-start=\"205.87\" data-cue-end=\"206.17\">fixed</span> <span data-cue-start=\"206.17\" data-cue-end=\"206.71\">schedule</span> <span data-cue-start=\"206.71\" data-cue-end=\"207.01\">of</span> <span data-cue-start=\"207.01\" data-cue-end=\"207.27\">all</span> <span data-cue-start=\"207.27\" data-cue-end=\"207.43\">the</span> <span data-cue-start=\"207.43\" data-cue-end=\"207.83\">courses</span> <span data-cue-start=\"207.83\" data-cue-end=\"208.17\">and</span> <span data-cue-start=\"208.17\" data-cue-end=\"208.69\">options</span></span></p>\n<p><small>[03:29]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"209.15\" data-cue-end=\"209.47\">And</span> <span data-cue-start=\"209.47\" data-cue-end=\"209.67\">they</span> <span data-cue-start=\"209.67\" data-cue-end=\"209.87\">could</span> <span data-cue-start=\"209.87\" data-cue-end=\"210.11\">then</span> <span data-cue-start=\"210.11\" data-cue-end=\"210.43\">view</span> <span data-cue-start=\"210.43\" data-cue-end=\"210.71\">what</span> <span data-cue-start=\"210.71\" data-cue-end=\"210.87\">was</span> <span data-cue-start=\"210.87\" data-cue-end=\"211.29\">available.</span> <span data-cue-start=\"211.93\" data-cue-end=\"212.11\">And</span> <span data-cue-start=\"212.11\" data-cue-end=\"212.59\">work</span> <span data-cue-start=\"212.59\" data-cue-end=\"212.79\">it</span> <span data-cue-start=\"212.79\" data-cue-end=\"213.03\">out</span> <span data-cue-start=\"213.03\" data-cue-end=\"213.21\">for</span> <span data-cue-start=\"213.21\" data-cue-end=\"213.71\">themselves.</span> <span data-cue-start=\"214.25\" data-cue-end=\"214.51\">That</span> <span data-cue-start=\"214.51\" data-cue-end=\"214.83\">sounds</span> <span data-cue-start=\"214.83\" data-cue-end=\"215.25\">great!</span> <span data-cue-start=\"215.79\" data-cue-end=\"216.13\">Okay,</span> <span data-cue-start=\"216.29\" data-cue-end=\"216.59\">so,</span> <span data-cue-start=\"217.11\" data-cue-end=\"217.37\">um,</span> <span data-cue-start=\"217.73\" data-cue-end=\"217.91\">we'll</span> <span data-cue-start=\"217.91\" data-cue-end=\"218.05\">need</span> <span data-cue-start=\"218.05\" data-cue-end=\"218.21\">to</span> <span data-cue-start=\"218.21\" data-cue-end=\"218.65\">decide</span> <span data-cue-start=\"218.65\" data-cue-end=\"218.97\">whether</span> <span data-cue-start=\"218.97\" data-cue-end=\"219.17\">or</span> <span data-cue-start=\"219.17\" data-cue-end=\"219.35\">not</span> <span data-cue-start=\"219.35\" data-cue-end=\"219.63\">to</span> <span data-cue-start=\"219.63\" data-cue-end=\"220.07\">improve</span> <span data-cue-start=\"220.07\" data-cue-end=\"220.39\">the</span> <span data-cue-start=\"220.39\" data-cue-end=\"220.83\">existing</span> <span data-cue-start=\"220.83\" data-cue-end=\"221.43\">system</span> <span data-cue-start=\"221.43\" data-cue-end=\"221.95\">or</span> <span data-cue-start=\"221.95\" data-cue-end=\"222.19\">to</span> <span data-cue-start=\"222.19\" data-cue-end=\"222.41\">build</span> <span data-cue-start=\"222.41\" data-cue-end=\"222.61\">a</span> <span data-cue-start=\"222.61\" data-cue-end=\"222.99\">completely</span> <span data-cue-start=\"222.99\" data-cue-end=\"223.45\">new</span> <span data-cue-start=\"223.45\" data-cue-end=\"223.95\">system.</span> <span data-cue-start=\"224.35\" data-cue-end=\"224.45\">Well,</span> <span data-cue-start=\"224.55\" data-cue-end=\"224.85\">I'd</span> <span data-cue-start=\"224.85\" data-cue-end=\"225.19\">much</span> <span data-cue-start=\"225.19\" data-cue-end=\"225.67\">prefer</span> <span data-cue-start=\"225.67\" data-cue-end=\"225.91\">to</span> <span data-cue-start=\"225.91\" data-cue-end=\"226.09\">have</span> <span data-cue-start=\"226.09\" data-cue-end=\"226.29\">a</span> <span data-cue-start=\"226.29\" data-cue-end=\"226.51\">new</span> <span data-cue-start=\"226.51\" data-cue-end=\"227.23\">system.</span> <span data-cue-start=\"227.99\" data-cue-end=\"228.19\">Quite</span> <span data-cue-start=\"228.19\" data-cue-end=\"228.59\">frankly,</span> <span data-cue-start=\"229.11\" data-cue-end=\"229.43\">I've</span> <span data-cue-start=\"229.43\" data-cue-end=\"229.55\">had</span> <span data-cue-start=\"229.55\" data-cue-end=\"229.85\">enough</span> <span data-cue-start=\"229.85\" data-cue-end=\"230.07\">of</span> <span data-cue-start=\"230.07\" data-cue-end=\"230.21\">the</span> <span data-cue-start=\"230.21\" data-cue-end=\"230.41\">old</span> <span data-cue-start=\"230.41\" data-cue-end=\"230.77\">one.</span> <span data-cue-start=\"231.19\" data-cue-end=\"231.59\">Okay,</span> <span data-cue-start=\"231.91\" data-cue-end=\"232.33\">that'll</span> <span data-cue-start=\"232.33\" data-cue-end=\"232.69\">probably</span> <span data-cue-start=\"232.69\" data-cue-end=\"233.05\">take</span> <span data-cue-start=\"233.05\" data-cue-end=\"233.67\">longer,</span> <span data-cue-start=\"233.81\" data-cue-end=\"234.15\">although</span> <span data-cue-start=\"234.15\" data-cue-end=\"234.31\">it</span> <span data-cue-start=\"234.31\" data-cue-end=\"234.49\">may</span> <span data-cue-start=\"234.49\" data-cue-end=\"234.79\">save</span> <span data-cue-start=\"234.79\" data-cue-end=\"234.99\">you</span> <span data-cue-start=\"234.99\" data-cue-end=\"235.21\">money</span> <span data-cue-start=\"235.21\" data-cue-end=\"235.43\">in</span> <span data-cue-start=\"235.43\" data-cue-end=\"235.57\">the</span> <span data-cue-start=\"235.57\" data-cue-end=\"235.81\">long</span> <span data-cue-start=\"235.81\" data-cue-end=\"236.05\">run.</span></span></p>\n<p><small>[03:56]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"236.60\" data-cue-end=\"237.06\">When</span> <span data-cue-start=\"237.06\" data-cue-end=\"237.24\">were</span> <span data-cue-start=\"237.24\" data-cue-end=\"237.38\">you</span> <span data-cue-start=\"237.38\" data-cue-end=\"237.66\">hoping</span> <span data-cue-start=\"237.66\" data-cue-end=\"237.88\">to</span> <span data-cue-start=\"237.88\" data-cue-end=\"238.06\">have</span> <span data-cue-start=\"238.06\" data-cue-end=\"238.28\">this</span> <span data-cue-start=\"238.28\" data-cue-end=\"238.48\">in</span> <span data-cue-start=\"238.48\" data-cue-end=\"238.86\">place?</span> <span data-cue-start=\"239.76\" data-cue-end=\"240.00\">Well,</span> <span data-cue-start=\"240.30\" data-cue-end=\"240.70\">it's</span> <span data-cue-start=\"240.70\" data-cue-end=\"241.06\">January</span> <span data-cue-start=\"241.06\" data-cue-end=\"241.78\">now</span> <span data-cue-start=\"241.78\" data-cue-end=\"242.58\">and</span> <span data-cue-start=\"242.58\" data-cue-end=\"242.74\">the</span> <span data-cue-start=\"242.74\" data-cue-end=\"243.00\">new</span> <span data-cue-start=\"243.00\" data-cue-end=\"243.42\">intake</span> <span data-cue-start=\"243.42\" data-cue-end=\"243.66\">of</span> <span data-cue-start=\"243.66\" data-cue-end=\"244.32\">students</span> <span data-cue-start=\"244.32\" data-cue-end=\"244.86\">will</span> <span data-cue-start=\"244.86\" data-cue-end=\"245.02\">be</span> <span data-cue-start=\"245.02\" data-cue-end=\"245.24\">in</span> <span data-cue-start=\"245.24\" data-cue-end=\"245.84\">September.</span> <span data-cue-start=\"246.90\" data-cue-end=\"247.18\">We</span> <span data-cue-start=\"247.18\" data-cue-end=\"247.38\">need</span> <span data-cue-start=\"247.38\" data-cue-end=\"247.58\">to</span> <span data-cue-start=\"247.58\" data-cue-end=\"248.00\">start</span> <span data-cue-start=\"248.00\" data-cue-end=\"248.80\">processing</span> <span data-cue-start=\"248.80\" data-cue-end=\"249.56\">admissions</span> <span data-cue-start=\"249.56\" data-cue-end=\"251.02\">in</span> <span data-cue-start=\"251.34\" data-cue-end=\"251.46\">the</span> <span data-cue-start=\"251.46\" data-cue-end=\"251.70\">next</span> <span data-cue-start=\"251.70\" data-cue-end=\"252.06\">few</span> <span data-cue-start=\"252.06\" data-cue-end=\"252.48\">weeks,</span> <span data-cue-start=\"252.54\" data-cue-end=\"252.88\">really.</span> <span data-cue-start=\"253.56\" data-cue-end=\"254.00\">Well,</span> <span data-cue-start=\"254.64\" data-cue-end=\"254.68\">it</span> <span data-cue-start=\"254.68\" data-cue-end=\"254.92\">will</span> <span data-cue-start=\"254.92\" data-cue-end=\"255.22\">take</span> <span data-cue-start=\"255.22\" data-cue-end=\"255.62\">more</span> <span data-cue-start=\"255.62\" data-cue-end=\"255.76\">than</span> <span data-cue-start=\"255.76\" data-cue-end=\"255.90\">a</span> <span data-cue-start=\"255.90\" data-cue-end=\"256.10\">few</span> <span data-cue-start=\"256.10\" data-cue-end=\"256.46\">weeks,</span> <span data-cue-start=\"256.64\" data-cue-end=\"256.74\">I'm</span> <span data-cue-start=\"256.74\" data-cue-end=\"257.08\">afraid.</span></span></p>\n<p><small>[04:17]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"257.69\" data-cue-end=\"258.01\">As</span> <span data-cue-start=\"258.01\" data-cue-end=\"258.17\">an</span> <span data-cue-start=\"258.17\" data-cue-end=\"258.63\">initial</span> <span data-cue-start=\"258.63\" data-cue-end=\"259.17\">estimate,</span> <span data-cue-start=\"259.69\" data-cue-end=\"259.71\">I</span> <span data-cue-start=\"259.71\" data-cue-end=\"260.05\">think</span> <span data-cue-start=\"260.05\" data-cue-end=\"260.33\">we'll</span> <span data-cue-start=\"260.33\" data-cue-end=\"260.49\">be</span> <span data-cue-start=\"260.49\" data-cue-end=\"260.77\">looking</span> <span data-cue-start=\"260.77\" data-cue-end=\"261.15\">at</span> <span data-cue-start=\"261.15\" data-cue-end=\"261.65\">April</span> <span data-cue-start=\"261.65\" data-cue-end=\"261.95\">or</span> <span data-cue-start=\"261.95\" data-cue-end=\"262.31\">May</span> <span data-cue-start=\"262.31\" data-cue-end=\"262.67\">to</span> <span data-cue-start=\"262.67\" data-cue-end=\"263.09\">improve</span> <span data-cue-start=\"263.09\" data-cue-end=\"263.31\">the</span> <span data-cue-start=\"263.31\" data-cue-end=\"263.75\">existing</span> <span data-cue-start=\"263.75\" data-cue-end=\"264.31\">system.</span> <span data-cue-start=\"264.95\" data-cue-end=\"265.03\">But</span> <span data-cue-start=\"265.03\" data-cue-end=\"265.27\">for</span> <span data-cue-start=\"265.27\" data-cue-end=\"265.43\">a</span> <span data-cue-start=\"265.43\" data-cue-end=\"265.69\">new</span> <span data-cue-start=\"265.69\" data-cue-end=\"266.17\">system,</span> <span data-cue-start=\"266.45\" data-cue-end=\"266.75\">it</span> <span data-cue-start=\"266.75\" data-cue-end=\"266.93\">would</span> <span data-cue-start=\"266.93\" data-cue-end=\"267.15\">take</span> <span data-cue-start=\"267.15\" data-cue-end=\"267.29\">at</span> <span data-cue-start=\"267.29\" data-cue-end=\"267.55\">least</span> <span data-cue-start=\"267.55\" data-cue-end=\"267.99\">nine</span> <span data-cue-start=\"267.99\" data-cue-end=\"268.45\">months.</span> <span data-cue-start=\"269.03\" data-cue-end=\"269.13\">That</span> <span data-cue-start=\"269.13\" data-cue-end=\"269.29\">would</span> <span data-cue-start=\"269.29\" data-cue-end=\"269.69\">be</span> <span data-cue-start=\"269.69\" data-cue-end=\"270.67\">October</span> <span data-cue-start=\"270.67\" data-cue-end=\"271.11\">at</span> <span data-cue-start=\"271.11\" data-cue-end=\"271.21\">the</span> <span data-cue-start=\"271.21\" data-cue-end=\"271.53\">earliest.</span> <span data-cue-start=\"291.94\" data-cue-end=\"291.96\">Now</span> <span data-cue-start=\"291.96\" data-cue-end=\"292.26\">listen</span> <span data-cue-start=\"292.26\" data-cue-end=\"292.70\">and</span> <span data-cue-start=\"292.70\" data-cue-end=\"293.06\">answer</span> <span data-cue-start=\"293.06\" data-cue-end=\"293.52\">questions</span> <span data-cue-start=\"293.52\" data-cue-end=\"294.16\">27</span> <span data-cue-start=\"294.16\" data-cue-end=\"294.78\">to</span> <span data-cue-start=\"294.78\" data-cue-end=\"295.22\">30.</span> <span data-cue-start=\"297.58\" data-cue-end=\"297.72\">What</span> <span data-cue-start=\"297.72\" data-cue-end=\"297.90\">are</span> <span data-cue-start=\"297.90\" data-cue-end=\"298.04\">the</span> <span data-cue-start=\"298.04\" data-cue-end=\"298.30\">next</span> <span data-cue-start=\"298.30\" data-cue-end=\"298.88\">steps</span> <span data-cue-start=\"298.88\" data-cue-end=\"299.48\">if</span> <span data-cue-start=\"299.48\" data-cue-end=\"299.76\">we</span> <span data-cue-start=\"299.76\" data-cue-end=\"299.94\">are</span> <span data-cue-start=\"299.94\" data-cue-end=\"300.10\">to</span> <span data-cue-start=\"300.10\" data-cue-end=\"300.32\">have</span> <span data-cue-start=\"300.32\" data-cue-end=\"300.50\">a</span> <span data-cue-start=\"300.50\" data-cue-end=\"300.78\">new</span> <span data-cue-start=\"300.78\" data-cue-end=\"301.34\">system?</span> <span data-cue-start=\"302.08\" data-cue-end=\"302.26\">Well,</span> <span data-cue-start=\"302.28\" data-cue-end=\"302.44\">the</span> <span data-cue-start=\"302.44\" data-cue-end=\"302.88\">first</span> <span data-cue-start=\"302.88\" data-cue-end=\"303.50\">question</span> <span data-cue-start=\"303.50\" data-cue-end=\"303.88\">is,</span> <span data-cue-start=\"304.14\" data-cue-end=\"304.26\">do</span> <span data-cue-start=\"304.26\" data-cue-end=\"304.46\">you</span> <span data-cue-start=\"304.46\" data-cue-end=\"304.68\">have</span> <span data-cue-start=\"304.68\" data-cue-end=\"305.16\">support</span> <span data-cue-start=\"305.16\" data-cue-end=\"305.40\">from</span> <span data-cue-start=\"305.40\" data-cue-end=\"305.58\">your</span> <span data-cue-start=\"305.58\" data-cue-end=\"305.96\">senior</span> <span data-cue-start=\"305.96\" data-cue-end=\"306.66\">management?</span></span></p>\n<p><small>[05:06]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"306.99\" data-cue-end=\"307.43\">Yes,</span> <span data-cue-start=\"307.63\" data-cue-end=\"307.95\">I've</span> <span data-cue-start=\"307.95\" data-cue-end=\"308.23\">already</span> <span data-cue-start=\"308.23\" data-cue-end=\"308.77\">discussed</span> <span data-cue-start=\"308.77\" data-cue-end=\"309.07\">it</span> <span data-cue-start=\"309.07\" data-cue-end=\"309.31\">with</span> <span data-cue-start=\"309.31\" data-cue-end=\"309.63\">them</span> <span data-cue-start=\"309.63\" data-cue-end=\"310.15\">and</span> <span data-cue-start=\"310.15\" data-cue-end=\"310.51\">they're</span> <span data-cue-start=\"310.51\" data-cue-end=\"310.89\">also</span> <span data-cue-start=\"310.89\" data-cue-end=\"311.27\">keen</span> <span data-cue-start=\"311.27\" data-cue-end=\"311.51\">to</span> <span data-cue-start=\"311.51\" data-cue-end=\"311.65\">get</span> <span data-cue-start=\"311.65\" data-cue-end=\"311.87\">this</span> <span data-cue-start=\"311.87\" data-cue-end=\"312.15\">work</span> <span data-cue-start=\"312.15\" data-cue-end=\"312.67\">done.</span> <span data-cue-start=\"313.13\" data-cue-end=\"313.51\">Okay,</span> <span data-cue-start=\"313.99\" data-cue-end=\"314.31\">because</span> <span data-cue-start=\"314.31\" data-cue-end=\"314.75\">I</span> <span data-cue-start=\"314.75\" data-cue-end=\"314.85\">was</span> <span data-cue-start=\"314.85\" data-cue-end=\"315.01\">going</span> <span data-cue-start=\"315.01\" data-cue-end=\"315.19\">to</span> <span data-cue-start=\"315.19\" data-cue-end=\"315.49\">say</span> <span data-cue-start=\"315.49\" data-cue-end=\"316.13\">that's</span> <span data-cue-start=\"316.13\" data-cue-end=\"316.25\">the</span> <span data-cue-start=\"316.25\" data-cue-end=\"316.53\">first</span> <span data-cue-start=\"316.53\" data-cue-end=\"316.89\">thing</span> <span data-cue-start=\"316.89\" data-cue-end=\"317.13\">you</span> <span data-cue-start=\"317.13\" data-cue-end=\"317.31\">need</span> <span data-cue-start=\"317.31\" data-cue-end=\"317.49\">to</span> <span data-cue-start=\"317.49\" data-cue-end=\"317.81\">do</span> <span data-cue-start=\"317.81\" data-cue-end=\"318.37\">and</span> <span data-cue-start=\"318.37\" data-cue-end=\"318.77\">without</span> <span data-cue-start=\"318.77\" data-cue-end=\"319.07\">that</span> <span data-cue-start=\"319.07\" data-cue-end=\"319.33\">we</span> <span data-cue-start=\"319.33\" data-cue-end=\"319.69\">can't</span> <span data-cue-start=\"319.69\" data-cue-end=\"319.87\">go</span> <span data-cue-start=\"319.87\" data-cue-end=\"320.23\">ahead.</span> <span data-cue-start=\"320.63\" data-cue-end=\"320.87\">Yes,</span> <span data-cue-start=\"321.05\" data-cue-end=\"321.43\">I've</span> <span data-cue-start=\"321.43\" data-cue-end=\"321.61\">done</span> <span data-cue-start=\"321.61\" data-cue-end=\"321.95\">that.</span> <span data-cue-start=\"322.37\" data-cue-end=\"322.71\">That's</span> <span data-cue-start=\"322.71\" data-cue-end=\"322.91\">good.</span> <span data-cue-start=\"323.61\" data-cue-end=\"323.95\">Actually,</span> <span data-cue-start=\"324.15\" data-cue-end=\"324.41\">they</span> <span data-cue-start=\"324.41\" data-cue-end=\"324.89\">mentioned</span> <span data-cue-start=\"324.89\" data-cue-end=\"325.31\">that</span> <span data-cue-start=\"325.31\" data-cue-end=\"325.71\">there's</span> <span data-cue-start=\"325.71\" data-cue-end=\"326.11\">probably</span> <span data-cue-start=\"326.11\" data-cue-end=\"326.41\">a</span> <span data-cue-start=\"326.41\" data-cue-end=\"326.83\">form</span> <span data-cue-start=\"326.83\" data-cue-end=\"327.13\">I</span> <span data-cue-start=\"327.13\" data-cue-end=\"327.33\">need</span> <span data-cue-start=\"327.33\" data-cue-end=\"327.53\">to</span> <span data-cue-start=\"327.53\" data-cue-end=\"328.19\">complete</span> <span data-cue-start=\"328.19\" data-cue-end=\"328.79\">to</span> <span data-cue-start=\"328.79\" data-cue-end=\"329.21\">formally</span> <span data-cue-start=\"329.21\" data-cue-end=\"329.73\">start</span> <span data-cue-start=\"329.73\" data-cue-end=\"330.05\">the</span> <span data-cue-start=\"330.05\" data-cue-end=\"330.53\">project.</span> <span data-cue-start=\"331.13\" data-cue-end=\"331.43\">Yes,</span> <span data-cue-start=\"331.61\" data-cue-end=\"332.03\">that's</span> <span data-cue-start=\"332.03\" data-cue-end=\"332.17\">the</span> <span data-cue-start=\"332.17\" data-cue-end=\"332.49\">next</span> <span data-cue-start=\"332.49\" data-cue-end=\"332.79\">thing</span> <span data-cue-start=\"332.79\" data-cue-end=\"333.01\">you</span> <span data-cue-start=\"333.01\" data-cue-end=\"333.19\">need</span> <span data-cue-start=\"333.19\" data-cue-end=\"333.37\">to</span> <span data-cue-start=\"333.37\" data-cue-end=\"333.71\">do.</span></span></p>\n<p><small>[05:34]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"334.11\" data-cue-end=\"334.59\">I'll</span> <span data-cue-start=\"334.59\" data-cue-end=\"334.81\">send</span> <span data-cue-start=\"334.81\" data-cue-end=\"335.01\">you</span> <span data-cue-start=\"335.01\" data-cue-end=\"335.13\">an</span> <span data-cue-start=\"335.13\" data-cue-end=\"335.53\">email</span> <span data-cue-start=\"335.53\" data-cue-end=\"335.83\">with</span> <span data-cue-start=\"335.83\" data-cue-end=\"335.97\">a</span> <span data-cue-start=\"335.97\" data-cue-end=\"336.17\">link</span> <span data-cue-start=\"336.17\" data-cue-end=\"336.53\">so</span> <span data-cue-start=\"336.53\" data-cue-end=\"336.71\">you</span> <span data-cue-start=\"336.71\" data-cue-end=\"336.85\">can</span> <span data-cue-start=\"336.85\" data-cue-end=\"337.11\">fill</span> <span data-cue-start=\"337.11\" data-cue-end=\"337.27\">it</span> <span data-cue-start=\"337.27\" data-cue-end=\"337.47\">in</span> <span data-cue-start=\"337.47\" data-cue-end=\"337.91\">online.</span> <span data-cue-start=\"338.53\" data-cue-end=\"338.77\">It's</span> <span data-cue-start=\"338.77\" data-cue-end=\"338.99\">called</span> <span data-cue-start=\"338.99\" data-cue-end=\"339.25\">a</span> <span data-cue-start=\"339.25\" data-cue-end=\"339.59\">project</span> <span data-cue-start=\"339.59\" data-cue-end=\"340.21\">request</span> <span data-cue-start=\"340.21\" data-cue-end=\"340.79\">form.</span> <span data-cue-start=\"341.11\" data-cue-end=\"341.43\">Okay,</span> <span data-cue-start=\"341.47\" data-cue-end=\"341.79\">great.</span> <span data-cue-start=\"342.71\" data-cue-end=\"343.01\">And</span> <span data-cue-start=\"343.01\" data-cue-end=\"343.25\">then</span> <span data-cue-start=\"343.25\" data-cue-end=\"343.51\">what</span> <span data-cue-start=\"343.51\" data-cue-end=\"343.89\">happens?</span> <span data-cue-start=\"344.59\" data-cue-end=\"344.93\">Well,</span> <span data-cue-start=\"345.07\" data-cue-end=\"345.29\">I</span> <span data-cue-start=\"345.29\" data-cue-end=\"345.53\">have</span> <span data-cue-start=\"345.53\" data-cue-end=\"345.67\">a</span> <span data-cue-start=\"345.67\" data-cue-end=\"345.79\">list</span> <span data-cue-start=\"345.79\" data-cue-end=\"346.01\">of</span> <span data-cue-start=\"346.01\" data-cue-end=\"346.49\">things,</span> <span data-cue-start=\"346.81\" data-cue-end=\"346.85\">but</span> <span data-cue-start=\"346.85\" data-cue-end=\"347.01\">I</span> <span data-cue-start=\"347.01\" data-cue-end=\"347.17\">think</span> <span data-cue-start=\"347.17\" data-cue-end=\"347.33\">the</span> <span data-cue-start=\"347.33\" data-cue-end=\"347.67\">third</span> <span data-cue-start=\"347.67\" data-cue-end=\"348.01\">thing</span> <span data-cue-start=\"348.01\" data-cue-end=\"348.21\">you</span> <span data-cue-start=\"348.21\" data-cue-end=\"348.39\">should</span> <span data-cue-start=\"348.39\" data-cue-end=\"348.67\">do</span> <span data-cue-start=\"348.67\" data-cue-end=\"348.81\">is</span> <span data-cue-start=\"348.81\" data-cue-end=\"349.09\">see</span> <span data-cue-start=\"349.09\" data-cue-end=\"349.63\">Samir.</span> <span data-cue-start=\"350.15\" data-cue-end=\"350.47\">He's</span> <span data-cue-start=\"350.47\" data-cue-end=\"350.69\">our</span> <span data-cue-start=\"350.69\" data-cue-end=\"351.11\">analyst</span> <span data-cue-start=\"351.11\" data-cue-end=\"351.49\">who</span> <span data-cue-start=\"351.49\" data-cue-end=\"351.63\">will</span> <span data-cue-start=\"351.63\" data-cue-end=\"351.81\">look</span> <span data-cue-start=\"351.81\" data-cue-end=\"351.97\">at</span> <span data-cue-start=\"351.97\" data-cue-end=\"352.11\">the</span> <span data-cue-start=\"352.11\" data-cue-end=\"352.49\">system</span> <span data-cue-start=\"352.49\" data-cue-end=\"352.95\">and</span> <span data-cue-start=\"352.95\" data-cue-end=\"353.49\">identify</span> <span data-cue-start=\"353.49\" data-cue-end=\"353.95\">what</span> <span data-cue-start=\"353.95\" data-cue-end=\"354.21\">needs</span> <span data-cue-start=\"354.21\" data-cue-end=\"354.41\">to</span> <span data-cue-start=\"354.41\" data-cue-end=\"354.53\">be</span> <span data-cue-start=\"354.53\" data-cue-end=\"354.85\">done.</span> <span data-cue-start=\"355.27\" data-cue-end=\"355.67\">Okay,</span> <span data-cue-start=\"356.05\" data-cue-end=\"356.21\">can</span> <span data-cue-start=\"356.21\" data-cue-end=\"356.45\">you</span> <span data-cue-start=\"356.45\" data-cue-end=\"356.75\">send</span> <span data-cue-start=\"356.75\" data-cue-end=\"357.03\">me</span> <span data-cue-start=\"357.03\" data-cue-end=\"357.27\">his</span> <span data-cue-start=\"357.27\" data-cue-end=\"357.75\">contact</span> <span data-cue-start=\"357.75\" data-cue-end=\"358.35\">details</span> <span data-cue-start=\"358.35\" data-cue-end=\"358.95\">and</span> <span data-cue-start=\"358.95\" data-cue-end=\"359.21\">I'll</span> <span data-cue-start=\"359.21\" data-cue-end=\"359.45\">set</span> <span data-cue-start=\"359.45\" data-cue-end=\"359.65\">up</span> <span data-cue-start=\"359.65\" data-cue-end=\"359.79\">a</span> <span data-cue-start=\"359.79\" data-cue-end=\"359.99\">meeting</span> <span data-cue-start=\"359.99\" data-cue-end=\"360.39\">with</span> <span data-cue-start=\"360.39\" data-cue-end=\"360.63\">him.</span></span></p>\n<p><small>[06:00]</small> <span data-speaker=\"Speaker 2\">Okay, <span data-cue-start=\"361.60\" data-cue-end=\"361.94\">that's</span> <span data-cue-start=\"361.94\" data-cue-end=\"362.12\">good,</span> <span data-cue-start=\"362.32\" data-cue-end=\"362.72\">so</span> <span data-cue-start=\"362.72\" data-cue-end=\"363.02\">we</span> <span data-cue-start=\"363.02\" data-cue-end=\"363.16\">should</span> <span data-cue-start=\"363.16\" data-cue-end=\"363.50\">soon</span> <span data-cue-start=\"363.50\" data-cue-end=\"363.70\">be</span> <span data-cue-start=\"363.70\" data-cue-end=\"363.86\">able</span> <span data-cue-start=\"363.86\" data-cue-end=\"364.00\">to</span> <span data-cue-start=\"364.00\" data-cue-end=\"364.12\">get</span> <span data-cue-start=\"364.12\" data-cue-end=\"364.26\">a</span> <span data-cue-start=\"364.26\" data-cue-end=\"364.48\">team</span> <span data-cue-start=\"364.48\" data-cue-end=\"364.96\">together</span> <span data-cue-start=\"364.96\" data-cue-end=\"365.18\">to</span> <span data-cue-start=\"365.18\" data-cue-end=\"365.50\">start</span> <span data-cue-start=\"365.50\" data-cue-end=\"365.68\">the</span> <span data-cue-start=\"365.68\" data-cue-end=\"366.02\">work.</span> <span data-cue-start=\"366.80\" data-cue-end=\"367.08\">Some</span> <span data-cue-start=\"367.08\" data-cue-end=\"367.36\">members</span> <span data-cue-start=\"367.36\" data-cue-end=\"367.60\">of</span> <span data-cue-start=\"367.60\" data-cue-end=\"367.80\">our</span> <span data-cue-start=\"367.80\" data-cue-end=\"368.14\">team</span> <span data-cue-start=\"368.14\" data-cue-end=\"368.46\">work</span> <span data-cue-start=\"368.46\" data-cue-end=\"368.72\">in</span> <span data-cue-start=\"368.72\" data-cue-end=\"369.08\">different</span> <span data-cue-start=\"369.08\" data-cue-end=\"369.80\">locations,</span> <span data-cue-start=\"370.26\" data-cue-end=\"370.62\">so</span> <span data-cue-start=\"370.62\" data-cue-end=\"370.92\">it's</span> <span data-cue-start=\"370.92\" data-cue-end=\"371.08\">not</span> <span data-cue-start=\"371.08\" data-cue-end=\"371.40\">easy</span> <span data-cue-start=\"371.40\" data-cue-end=\"371.78\">to</span> <span data-cue-start=\"371.78\" data-cue-end=\"372.02\">have</span> face-to-face <span data-cue-start=\"372.72\" data-cue-end=\"373.26\">meetings.</span> <span data-cue-start=\"373.68\" data-cue-end=\"374.08\">That's</span> okay. <span data-cue-start=\"375.04\" data-cue-end=\"375.48\">I'm</span> <span data-cue-start=\"375.48\" data-cue-end=\"375.72\">used</span> <span data-cue-start=\"375.72\" data-cue-end=\"376.00\">to</span> <span data-cue-start=\"376.00\" data-cue-end=\"376.26\">having</span> <span data-cue-start=\"376.26\" data-cue-end=\"376.80\">conference</span> <span data-cue-start=\"376.80\" data-cue-end=\"377.44\">calls,</span> <span data-cue-start=\"377.86\" data-cue-end=\"378.38\">providing</span> <span data-cue-start=\"378.38\" data-cue-end=\"379.04\">they're</span> <span data-cue-start=\"379.04\" data-cue-end=\"379.24\">not</span> <span data-cue-start=\"379.24\" data-cue-end=\"379.56\">late</span> <span data-cue-start=\"379.56\" data-cue-end=\"379.84\">at</span> <span data-cue-start=\"379.84\" data-cue-end=\"380.14\">night.</span> <span data-cue-start=\"380.82\" data-cue-end=\"381.02\">Right,</span> <span data-cue-start=\"381.34\" data-cue-end=\"381.76\">so</span> <span data-cue-start=\"381.76\" data-cue-end=\"382.22\">I'll</span> <span data-cue-start=\"382.22\" data-cue-end=\"382.42\">send</span> <span data-cue-start=\"382.42\" data-cue-end=\"382.64\">you</span> <span data-cue-start=\"382.64\" data-cue-end=\"383.06\">details</span> <span data-cue-start=\"383.06\" data-cue-end=\"383.32\">of</span> <span data-cue-start=\"383.32\" data-cue-end=\"383.50\">the</span> <span data-cue-start=\"383.50\" data-cue-end=\"383.82\">team,</span> <span data-cue-start=\"384.14\" data-cue-end=\"384.46\">and</span> <span data-cue-start=\"384.46\" data-cue-end=\"384.64\">if</span> <span data-cue-start=\"384.64\" data-cue-end=\"384.82\">you</span> <span data-cue-start=\"384.82\" data-cue-end=\"384.98\">could</span> <span data-cue-start=\"384.98\" data-cue-end=\"385.22\">set</span> <span data-cue-start=\"385.22\" data-cue-end=\"385.44\">up</span> <span data-cue-start=\"385.44\" data-cue-end=\"385.60\">a</span> <span data-cue-start=\"385.60\" data-cue-end=\"385.86\">call,</span> <span data-cue-start=\"386.18\" data-cue-end=\"386.38\">that</span> <span data-cue-start=\"386.38\" data-cue-end=\"386.52\">would</span> <span data-cue-start=\"386.52\" data-cue-end=\"386.68\">be</span> <span data-cue-start=\"386.68\" data-cue-end=\"386.96\">great.</span> Okay, <span data-cue-start=\"387.78\" data-cue-end=\"387.98\">I'll</span> <span data-cue-start=\"387.98\" data-cue-end=\"388.14\">do</span> <span data-cue-start=\"388.14\" data-cue-end=\"388.42\">that.</span> <span data-cue-start=\"388.76\" data-cue-end=\"389.04\">Thanks.</span></span></p>\n<p><small>[06:32]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"392.11\" data-cue-end=\"392.47\">That</span> <span data-cue-start=\"392.47\" data-cue-end=\"392.61\">is</span> <span data-cue-start=\"392.61\" data-cue-end=\"392.75\">the</span> <span data-cue-start=\"392.75\" data-cue-end=\"393.05\">end</span> <span data-cue-start=\"393.05\" data-cue-end=\"393.27\">of</span> <span data-cue-start=\"393.27\" data-cue-end=\"393.49\">section</span> <span data-cue-start=\"393.49\" data-cue-end=\"393.95\">3.</span> <span data-cue-start=\"395.07\" data-cue-end=\"395.29\">You</span> <span data-cue-start=\"395.29\" data-cue-end=\"395.51\">now</span> <span data-cue-start=\"395.51\" data-cue-end=\"395.75\">have</span> <span data-cue-start=\"395.75\" data-cue-end=\"396.01\">half</span> <span data-cue-start=\"396.01\" data-cue-end=\"396.19\">a</span> <span data-cue-start=\"396.19\" data-cue-end=\"396.43\">minute</span> <span data-cue-start=\"396.43\" data-cue-end=\"396.81\">to</span> <span data-cue-start=\"396.81\" data-cue-end=\"397.03\">check</span> <span data-cue-start=\"397.03\" data-cue-end=\"397.25\">your</span> <span data-cue-start=\"397.25\" data-cue-end=\"397.59\">answers.</span> <span data-cue-start=\"427.91\" data-cue-end=\"428.01\">Now</span> <span data-cue-start=\"428.01\" data-cue-end=\"428.29\">turn</span> <span data-cue-start=\"428.29\" data-cue-end=\"428.51\">to</span> <span data-cue-start=\"428.51\" data-cue-end=\"428.81\">section</span> <span data-cue-start=\"428.81\" data-cue-end=\"429.23\">4.</span></span></p>",
+  "originalPassageSha256": "fee2fdeda9ddb670018da316fbb80d86d22eed4a2d81a477d57a1b1029a217df",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "27ef5e9002ccc253ecb5be339f466294e052028bb679fe36782a34a75ac09b20",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 819,
+    "partWindow": {
+      "start": 15.32,
+      "end": 397.59
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 66 bounded acoustic windows. No exhaustive human auditory or verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 15.32,
+        "end": 397.59,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-41-part-3.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "27ef5e9002ccc253ecb5be339f466294e052028bb679fe36782a34a75ac09b20",
+    "matchedWords": 808,
+    "totalWords": 818
+  },
+  "publishedTurnCount": 42,
+  "wordClockCount": 803,
+  "spokenWordCount": 805,
+  "wordClocksSha256": "aa282da54a28ab7b0173df9f0181fcf54a5bb00bdb9c4a30da7c4c51feff1fd6",
+  "textChanges": [
+    {
+      "index": 37,
+      "from": "Randy",
+      "to": "Randhir"
+    },
+    {
+      "index": 48,
+      "from": "Hadley.",
+      "to": "Hedley."
+    },
+    {
+      "index": 267,
+      "from": "technology's",
+      "to": "technologies"
+    },
+    {
+      "index": 313,
+      "from": "Rundia,",
+      "to": "Randhir,"
+    },
+    {
+      "index": 750,
+      "from": "face -to -face",
+      "to": "face-to-face"
+    }
+  ],
+  "clockRepairs": [
+    {
+      "index": 4,
+      "from": [
+        16.46,
+        17.14
+      ],
+      "to": [
+        15.32,
+        17.14
+      ],
+      "text": "Recording 41."
+    },
+    {
+      "index": 35,
+      "from": [
+        61.32,
+        62.04
+      ],
+      "to": [
+        60.72,
+        62.04
+      ],
+      "text": "Hello, I'm"
+    },
+    {
+      "index": 535,
+      "from": [
+        291.94,
+        291.96
+      ],
+      "to": [
+        291.02,
+        291.86
+      ],
+      "text": "Now"
+    },
+    {
+      "index": 750,
+      "from": [
+        372.02,
+        372.72
+      ],
+      "to": [
+        372.02,
+        372.72
+      ],
+      "text": "face-to-face"
+    }
+  ],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          18.33,
+          24.97
+        ],
+        [
+          291.02,
+          295.22
+        ],
+        [
+          392.11,
+          397.59
+        ]
+      ],
+      "Randhir": [
+        [
+          187.41,
+          198.3
+        ],
+        [
+          200.83,
+          211.29
+        ],
+        [
+          331.13,
+          340.79
+        ]
+      ],
+      "Dave": [
+        [
+          76.36,
+          83.8
+        ],
+        [
+          133.98,
+          141.8
+        ],
+        [
+          224.35,
+          230.67
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          18.33,
+          24.97
+        ],
+        "scores": {
+          "Narrator": 0.8888,
+          "Randhir": 0.5807,
+          "Dave": 0.3684
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          291.02,
+          295.22
+        ],
+        "scores": {
+          "Narrator": 0.8588,
+          "Randhir": 0.521,
+          "Dave": 0.3247
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          392.11,
+          397.59
+        ],
+        "scores": {
+          "Narrator": 0.8743,
+          "Randhir": 0.5283,
+          "Dave": 0.2826
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          187.41,
+          198.3
+        ],
+        "scores": {
+          "Narrator": 0.5446,
+          "Randhir": 0.95,
+          "Dave": 0.5963
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          200.83,
+          211.29
+        ],
+        "scores": {
+          "Narrator": 0.5889,
+          "Randhir": 0.9387,
+          "Dave": 0.611
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          331.13,
+          340.79
+        ],
+        "scores": {
+          "Narrator": 0.5483,
+          "Randhir": 0.9379,
+          "Dave": 0.5763
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          76.36,
+          83.8
+        ],
+        "scores": {
+          "Narrator": 0.3534,
+          "Randhir": 0.6159,
+          "Dave": 0.8559
+        },
+        "chosen": "Dave"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          133.98,
+          141.8
+        ],
+        "scores": {
+          "Narrator": 0.317,
+          "Randhir": 0.6094,
+          "Dave": 0.8215
+        },
+        "chosen": "Dave"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          224.35,
+          230.67
+        ],
+        "scores": {
+          "Narrator": 0.2817,
+          "Randhir": 0.4617,
+          "Dave": 0.789
+        },
+        "chosen": "Dave"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 4,
+        "speaker": "Narrator",
+        "start": 15.32,
+        "end": 22.13,
+        "voiceWindow": [
+          15.32,
+          22.13
+        ],
+        "scores": {
+          "Narrator": 0.8864,
+          "Randhir": 0.4882,
+          "Dave": 0.2892
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 17,
+        "speaker": "Narrator",
+        "start": 22.13,
+        "end": 28.96,
+        "voiceWindow": [
+          22.13,
+          28.96
+        ],
+        "scores": {
+          "Narrator": 0.928,
+          "Randhir": 0.5162,
+          "Dave": 0.3184
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 32,
+        "speaker": "Narrator",
+        "start": 28.96,
+        "end": 30.78,
+        "voiceWindow": [
+          28.96,
+          30.78
+        ],
+        "scores": {
+          "Narrator": 0.8152,
+          "Randhir": 0.4474,
+          "Dave": 0.2805
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 35,
+        "speaker": "Randhir",
+        "start": 60.72,
+        "end": 64.4,
+        "voiceWindow": [
+          60.72,
+          64.4
+        ],
+        "scores": {
+          "Narrator": 0.4834,
+          "Randhir": 0.8316,
+          "Dave": 0.509
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 2,
+        "index": 43,
+        "speaker": "Dave",
+        "start": 65.02,
+        "end": 69.92,
+        "voiceWindow": [
+          65.02,
+          69.92
+        ],
+        "scores": {
+          "Narrator": 0.2913,
+          "Randhir": 0.5363,
+          "Dave": 0.8757
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 3,
+        "index": 55,
+        "speaker": "Randhir",
+        "start": 70.18,
+        "end": 73.84,
+        "voiceWindow": [
+          70.18,
+          73.84
+        ],
+        "scores": {
+          "Narrator": 0.4535,
+          "Randhir": 0.8074,
+          "Dave": 0.5696
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 4,
+        "index": 68,
+        "speaker": "Dave",
+        "start": 74.16,
+        "end": 80.3,
+        "voiceWindow": [
+          74.16,
+          80.3
+        ],
+        "scores": {
+          "Narrator": 0.3294,
+          "Randhir": 0.633,
+          "Dave": 0.9324
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 79,
+        "speaker": "Dave",
+        "start": 80.3,
+        "end": 87.22,
+        "voiceWindow": [
+          80.3,
+          87.22
+        ],
+        "scores": {
+          "Narrator": 0.3337,
+          "Randhir": 0.5514,
+          "Dave": 0.9136
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 93,
+        "speaker": "Dave",
+        "start": 87.22,
+        "end": 94.18,
+        "voiceWindow": [
+          87.22,
+          94.18
+        ],
+        "scores": {
+          "Narrator": 0.4231,
+          "Randhir": 0.6809,
+          "Dave": 0.7894
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 107,
+        "speaker": "Dave",
+        "start": 94.18,
+        "end": 101.15,
+        "voiceWindow": [
+          94.18,
+          101.15
+        ],
+        "scores": {
+          "Narrator": 0.3934,
+          "Randhir": 0.5713,
+          "Dave": 0.8588
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 124,
+        "speaker": "Dave",
+        "start": 101.15,
+        "end": 102.27,
+        "voiceWindow": [
+          101.15,
+          102.27
+        ],
+        "scores": {
+          "Narrator": 0.4157,
+          "Randhir": 0.5357,
+          "Dave": 0.5557
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 5,
+        "index": 127,
+        "speaker": "Randhir",
+        "start": 102.85,
+        "end": 105.43,
+        "voiceWindow": [
+          102.85,
+          105.43
+        ],
+        "scores": {
+          "Narrator": 0.393,
+          "Randhir": 0.8283,
+          "Dave": 0.5255
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 6,
+        "index": 133,
+        "speaker": "Dave",
+        "start": 106.35,
+        "end": 113.25,
+        "voiceWindow": [
+          106.35,
+          113.25
+        ],
+        "scores": {
+          "Narrator": 0.3222,
+          "Randhir": 0.5603,
+          "Dave": 0.8935
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 6,
+        "index": 151,
+        "speaker": "Dave",
+        "start": 113.25,
+        "end": 115.17,
+        "voiceWindow": [
+          113.25,
+          115.17
+        ],
+        "scores": {
+          "Narrator": 0.4309,
+          "Randhir": 0.6337,
+          "Dave": 0.7344
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 7,
+        "index": 156,
+        "speaker": "Randhir",
+        "start": 115.41,
+        "end": 118.45,
+        "voiceWindow": [
+          115.41,
+          118.45
+        ],
+        "scores": {
+          "Narrator": 0.419,
+          "Randhir": 0.7923,
+          "Dave": 0.4517
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 8,
+        "index": 164,
+        "speaker": "Dave",
+        "start": 119.03,
+        "end": 125.72,
+        "voiceWindow": [
+          119.03,
+          125.72
+        ],
+        "scores": {
+          "Narrator": 0.3921,
+          "Randhir": 0.5933,
+          "Dave": 0.8843
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 8,
+        "index": 181,
+        "speaker": "Dave",
+        "start": 125.72,
+        "end": 130.36,
+        "voiceWindow": [
+          125.72,
+          130.36
+        ],
+        "scores": {
+          "Narrator": 0.4052,
+          "Randhir": 0.5698,
+          "Dave": 0.8406
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 9,
+        "index": 194,
+        "speaker": "Randhir",
+        "start": 130.8,
+        "end": 133.32,
+        "voiceWindow": [
+          130.8,
+          133.32
+        ],
+        "scores": {
+          "Narrator": 0.5437,
+          "Randhir": 0.7975,
+          "Dave": 0.4804
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 10,
+        "index": 200,
+        "speaker": "Dave",
+        "start": 133.98,
+        "end": 140.68,
+        "voiceWindow": [
+          133.98,
+          140.68
+        ],
+        "scores": {
+          "Narrator": 0.3252,
+          "Randhir": 0.6121,
+          "Dave": 0.9235
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 10,
+        "index": 217,
+        "speaker": "Dave",
+        "start": 140.68,
+        "end": 147.62,
+        "voiceWindow": [
+          140.68,
+          147.62
+        ],
+        "scores": {
+          "Narrator": 0.415,
+          "Randhir": 0.6183,
+          "Dave": 0.8716
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 10,
+        "index": 232,
+        "speaker": "Dave",
+        "start": 147.62,
+        "end": 149.46,
+        "voiceWindow": [
+          147.62,
+          149.46
+        ],
+        "scores": {
+          "Narrator": 0.4001,
+          "Randhir": 0.43,
+          "Dave": 0.7375
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 11,
+        "index": 238,
+        "speaker": "Randhir",
+        "start": 149.96,
+        "end": 153.62,
+        "voiceWindow": [
+          149.96,
+          153.62
+        ],
+        "scores": {
+          "Narrator": 0.5342,
+          "Randhir": 0.7309,
+          "Dave": 0.3826
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 12,
+        "index": 248,
+        "speaker": "Dave",
+        "start": 154.02,
+        "end": 160.82,
+        "voiceWindow": [
+          154.02,
+          160.82
+        ],
+        "scores": {
+          "Narrator": 0.3494,
+          "Randhir": 0.6066,
+          "Dave": 0.8839
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 12,
+        "index": 265,
+        "speaker": "Dave",
+        "start": 160.82,
+        "end": 167.36,
+        "voiceWindow": [
+          160.82,
+          167.36
+        ],
+        "scores": {
+          "Narrator": 0.2898,
+          "Randhir": 0.4254,
+          "Dave": 0.83
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 13,
+        "index": 280,
+        "speaker": "Randhir",
+        "start": 167.74,
+        "end": 170.78,
+        "voiceWindow": [
+          167.74,
+          170.78
+        ],
+        "scores": {
+          "Narrator": 0.5232,
+          "Randhir": 0.8614,
+          "Dave": 0.5867
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 14,
+        "index": 289,
+        "speaker": "Dave",
+        "start": 171.44,
+        "end": 178.24,
+        "voiceWindow": [
+          171.44,
+          178.24
+        ],
+        "scores": {
+          "Narrator": 0.4188,
+          "Randhir": 0.6004,
+          "Dave": 0.8979
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 14,
+        "index": 305,
+        "speaker": "Dave",
+        "start": 178.24,
+        "end": 184.79,
+        "voiceWindow": [
+          178.24,
+          184.79
+        ],
+        "scores": {
+          "Narrator": 0.2745,
+          "Randhir": 0.6051,
+          "Dave": 0.8565
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 14,
+        "index": 320,
+        "speaker": "Dave",
+        "start": 184.85,
+        "end": 186.91,
+        "voiceWindow": [
+          184.85,
+          186.91
+        ],
+        "scores": {
+          "Narrator": 0.2287,
+          "Randhir": 0.4166,
+          "Dave": 0.7333
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 15,
+        "index": 325,
+        "speaker": "Randhir",
+        "start": 187.41,
+        "end": 194.15,
+        "voiceWindow": [
+          187.41,
+          194.15
+        ],
+        "scores": {
+          "Narrator": 0.5172,
+          "Randhir": 0.9168,
+          "Dave": 0.6294
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 15,
+        "index": 343,
+        "speaker": "Randhir",
+        "start": 194.15,
+        "end": 198.25,
+        "voiceWindow": [
+          194.15,
+          198.25
+        ],
+        "scores": {
+          "Narrator": 0.5247,
+          "Randhir": 0.9209,
+          "Dave": 0.5028
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 16,
+        "index": 355,
+        "speaker": "Dave",
+        "start": 198.83,
+        "end": 200.09,
+        "voiceWindow": [
+          198.83,
+          200.09
+        ],
+        "scores": {
+          "Narrator": 0.2808,
+          "Randhir": 0.3768,
+          "Dave": 0.4019
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 17,
+        "index": 359,
+        "speaker": "Randhir",
+        "start": 200.83,
+        "end": 207.83,
+        "voiceWindow": [
+          200.83,
+          207.83
+        ],
+        "scores": {
+          "Narrator": 0.5582,
+          "Randhir": 0.9205,
+          "Dave": 0.6062
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 17,
+        "index": 378,
+        "speaker": "Randhir",
+        "start": 207.83,
+        "end": 211.29,
+        "voiceWindow": [
+          207.83,
+          211.29
+        ],
+        "scores": {
+          "Narrator": 0.5707,
+          "Randhir": 0.9258,
+          "Dave": 0.5545
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 18,
+        "index": 388,
+        "speaker": "Dave",
+        "start": 211.93,
+        "end": 215.25,
+        "voiceWindow": [
+          211.93,
+          215.25
+        ],
+        "scores": {
+          "Narrator": 0.3078,
+          "Randhir": 0.5204,
+          "Dave": 0.7323
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 19,
+        "index": 397,
+        "speaker": "Randhir",
+        "start": 215.79,
+        "end": 222.61,
+        "voiceWindow": [
+          215.79,
+          222.61
+        ],
+        "scores": {
+          "Narrator": 0.511,
+          "Randhir": 0.8785,
+          "Dave": 0.61
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 19,
+        "index": 416,
+        "speaker": "Randhir",
+        "start": 222.61,
+        "end": 223.95,
+        "voiceWindow": [
+          222.61,
+          223.95
+        ],
+        "scores": {
+          "Narrator": 0.4902,
+          "Randhir": 0.6261,
+          "Dave": 0.4058
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 20,
+        "index": 419,
+        "speaker": "Dave",
+        "start": 224.35,
+        "end": 230.77,
+        "voiceWindow": [
+          224.35,
+          230.77
+        ],
+        "scores": {
+          "Narrator": 0.3063,
+          "Randhir": 0.4707,
+          "Dave": 0.9058
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 21,
+        "index": 437,
+        "speaker": "Randhir",
+        "start": 231.19,
+        "end": 238.06,
+        "voiceWindow": [
+          231.19,
+          238.06
+        ],
+        "scores": {
+          "Narrator": 0.492,
+          "Randhir": 0.8516,
+          "Dave": 0.4707
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 21,
+        "index": 458,
+        "speaker": "Randhir",
+        "start": 238.06,
+        "end": 238.86,
+        "voiceWindow": [
+          238.06,
+          238.86
+        ],
+        "scores": {
+          "Narrator": 0.5014,
+          "Randhir": 0.5046,
+          "Dave": 0.2787
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 22,
+        "index": 461,
+        "speaker": "Dave",
+        "start": 239.76,
+        "end": 245.84,
+        "voiceWindow": [
+          239.76,
+          245.84
+        ],
+        "scores": {
+          "Narrator": 0.3188,
+          "Randhir": 0.5763,
+          "Dave": 0.86
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 22,
+        "index": 475,
+        "speaker": "Dave",
+        "start": 246.9,
+        "end": 252.88,
+        "voiceWindow": [
+          246.9,
+          252.88
+        ],
+        "scores": {
+          "Narrator": 0.3442,
+          "Randhir": 0.6446,
+          "Dave": 0.8329
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 23,
+        "index": 487,
+        "speaker": "Randhir",
+        "start": 253.56,
+        "end": 260.49,
+        "voiceWindow": [
+          253.56,
+          260.49
+        ],
+        "scores": {
+          "Narrator": 0.5726,
+          "Randhir": 0.9153,
+          "Dave": 0.5868
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 23,
+        "index": 506,
+        "speaker": "Randhir",
+        "start": 260.49,
+        "end": 267.29,
+        "voiceWindow": [
+          260.49,
+          267.29
+        ],
+        "scores": {
+          "Narrator": 0.4861,
+          "Randhir": 0.9046,
+          "Dave": 0.5835
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 23,
+        "index": 525,
+        "speaker": "Randhir",
+        "start": 267.29,
+        "end": 271.53,
+        "voiceWindow": [
+          267.29,
+          271.53
+        ],
+        "scores": {
+          "Narrator": 0.4892,
+          "Randhir": 0.7774,
+          "Dave": 0.561
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 24,
+        "index": 535,
+        "speaker": "Narrator",
+        "start": 291.02,
+        "end": 295.22,
+        "voiceWindow": [
+          291.02,
+          295.22
+        ],
+        "scores": {
+          "Narrator": 0.9373,
+          "Randhir": 0.521,
+          "Dave": 0.3247
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 25,
+        "index": 543,
+        "speaker": "Dave",
+        "start": 297.58,
+        "end": 301.34,
+        "voiceWindow": [
+          297.58,
+          301.34
+        ],
+        "scores": {
+          "Narrator": 0.3671,
+          "Randhir": 0.6061,
+          "Dave": 0.8525
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 26,
+        "index": 556,
+        "speaker": "Randhir",
+        "start": 302.08,
+        "end": 306.66,
+        "voiceWindow": [
+          302.08,
+          306.66
+        ],
+        "scores": {
+          "Narrator": 0.4936,
+          "Randhir": 0.8832,
+          "Dave": 0.4931
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 27,
+        "index": 569,
+        "speaker": "Dave",
+        "start": 306.99,
+        "end": 312.67,
+        "voiceWindow": [
+          306.99,
+          312.67
+        ],
+        "scores": {
+          "Narrator": 0.3303,
+          "Randhir": 0.5048,
+          "Dave": 0.8668
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 28,
+        "index": 585,
+        "speaker": "Randhir",
+        "start": 313.13,
+        "end": 319.87,
+        "voiceWindow": [
+          313.13,
+          319.87
+        ],
+        "scores": {
+          "Narrator": 0.3965,
+          "Randhir": 0.8587,
+          "Dave": 0.5621
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 28,
+        "index": 606,
+        "speaker": "Randhir",
+        "start": 319.87,
+        "end": 320.23,
+        "voiceWindow": [
+          319.87,
+          320.23
+        ],
+        "scores": {
+          "Narrator": 0.0575,
+          "Randhir": 0.2328,
+          "Dave": 0.2118
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 29,
+        "index": 607,
+        "speaker": "Dave",
+        "start": 320.63,
+        "end": 321.95,
+        "voiceWindow": [
+          320.63,
+          321.95
+        ],
+        "scores": {
+          "Narrator": 0.2123,
+          "Randhir": 0.2315,
+          "Dave": 0.5773
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 30,
+        "index": 611,
+        "speaker": "Randhir",
+        "start": 322.37,
+        "end": 322.91,
+        "voiceWindow": [
+          322.37,
+          322.91
+        ],
+        "scores": {
+          "Narrator": 0.419,
+          "Randhir": 0.5786,
+          "Dave": 0.4179
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 31,
+        "index": 613,
+        "speaker": "Dave",
+        "start": 323.61,
+        "end": 330.53,
+        "voiceWindow": [
+          323.61,
+          330.53
+        ],
+        "scores": {
+          "Narrator": 0.3768,
+          "Randhir": 0.5487,
+          "Dave": 0.8491
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 32,
+        "index": 630,
+        "speaker": "Randhir",
+        "start": 331.13,
+        "end": 337.91,
+        "voiceWindow": [
+          331.13,
+          337.91
+        ],
+        "scores": {
+          "Narrator": 0.5063,
+          "Randhir": 0.954,
+          "Dave": 0.5238
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 32,
+        "index": 654,
+        "speaker": "Randhir",
+        "start": 338.53,
+        "end": 340.79,
+        "voiceWindow": [
+          338.53,
+          340.79
+        ],
+        "scores": {
+          "Narrator": 0.4611,
+          "Randhir": 0.7141,
+          "Dave": 0.5501
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 33,
+        "index": 660,
+        "speaker": "Dave",
+        "start": 341.11,
+        "end": 343.89,
+        "voiceWindow": [
+          341.11,
+          343.89
+        ],
+        "scores": {
+          "Narrator": 0.2467,
+          "Randhir": 0.4436,
+          "Dave": 0.7946
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 34,
+        "index": 666,
+        "speaker": "Randhir",
+        "start": 344.59,
+        "end": 351.49,
+        "voiceWindow": [
+          344.59,
+          351.49
+        ],
+        "scores": {
+          "Narrator": 0.4615,
+          "Randhir": 0.8771,
+          "Dave": 0.5818
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 34,
+        "index": 689,
+        "speaker": "Randhir",
+        "start": 351.49,
+        "end": 354.85,
+        "voiceWindow": [
+          351.49,
+          354.85
+        ],
+        "scores": {
+          "Narrator": 0.4656,
+          "Randhir": 0.8608,
+          "Dave": 0.5821
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 35,
+        "index": 701,
+        "speaker": "Dave",
+        "start": 355.27,
+        "end": 360.63,
+        "voiceWindow": [
+          355.27,
+          360.63
+        ],
+        "scores": {
+          "Narrator": 0.3417,
+          "Randhir": 0.5661,
+          "Dave": 0.8657
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 36,
+        "index": 717,
+        "speaker": "Randhir",
+        "start": 360.94,
+        "end": 367.8,
+        "voiceWindow": [
+          360.94,
+          367.8
+        ],
+        "scores": {
+          "Narrator": 0.4118,
+          "Randhir": 0.8613,
+          "Dave": 0.5839
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 36,
+        "index": 739,
+        "speaker": "Randhir",
+        "start": 367.8,
+        "end": 373.26,
+        "voiceWindow": [
+          367.8,
+          373.26
+        ],
+        "scores": {
+          "Narrator": 0.4361,
+          "Randhir": 0.8415,
+          "Dave": 0.5738
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 37,
+        "index": 754,
+        "speaker": "Dave",
+        "start": 373.68,
+        "end": 380.14,
+        "voiceWindow": [
+          373.68,
+          380.14
+        ],
+        "scores": {
+          "Narrator": 0.3276,
+          "Randhir": 0.5612,
+          "Dave": 0.863
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 38,
+        "index": 768,
+        "speaker": "Randhir",
+        "start": 380.82,
+        "end": 386.96,
+        "voiceWindow": [
+          380.82,
+          386.96
+        ],
+        "scores": {
+          "Narrator": 0.5583,
+          "Randhir": 0.876,
+          "Dave": 0.5288
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 39,
+        "index": 789,
+        "speaker": "Dave",
+        "start": 387.28,
+        "end": 388.42,
+        "voiceWindow": [
+          387.28,
+          388.42
+        ],
+        "scores": {
+          "Narrator": 0.1638,
+          "Randhir": 0.3176,
+          "Dave": 0.5758
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 40,
+        "index": 793,
+        "speaker": "Randhir",
+        "start": 388.76,
+        "end": 389.04,
+        "voiceWindow": [
+          388.76,
+          389.04
+        ],
+        "scores": {
+          "Narrator": 0.1236,
+          "Randhir": 0.3005,
+          "Dave": 0.0857
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 41,
+        "index": 794,
+        "speaker": "Narrator",
+        "start": 392.11,
+        "end": 397.59,
+        "voiceWindow": [
+          392.11,
+          397.59
+        ],
+        "scores": {
+          "Narrator": 0.9445,
+          "Randhir": 0.5283,
+          "Dave": 0.2826
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "secondaryVoiceComparison": {
+    "model": "wespeaker-English",
+    "modelTrainingLanguage": "English; recording-specific controls",
+    "anchors": {
+      "Narrator": [
+        [
+          18.33,
+          24.97
+        ],
+        [
+          291.02,
+          295.22
+        ],
+        [
+          392.11,
+          397.59
+        ]
+      ],
+      "Randhir": [
+        [
+          187.41,
+          198.3
+        ],
+        [
+          200.83,
+          211.29
+        ],
+        [
+          331.13,
+          340.79
+        ]
+      ],
+      "Dave": [
+        [
+          76.36,
+          83.8
+        ],
+        [
+          133.98,
+          141.8
+        ],
+        [
+          224.35,
+          230.67
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          18.33,
+          24.97
+        ],
+        "scores": {
+          "Narrator": 0.9194,
+          "Randhir": 0.9075,
+          "Dave": 0.8412
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          291.02,
+          295.22
+        ],
+        "scores": {
+          "Narrator": 0.9366,
+          "Randhir": 0.8654,
+          "Dave": 0.8116
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          392.11,
+          397.59
+        ],
+        "scores": {
+          "Narrator": 0.8805,
+          "Randhir": 0.8274,
+          "Dave": 0.8291
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          187.41,
+          198.3
+        ],
+        "scores": {
+          "Narrator": 0.8899,
+          "Randhir": 0.9794,
+          "Dave": 0.9431
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          200.83,
+          211.29
+        ],
+        "scores": {
+          "Narrator": 0.8654,
+          "Randhir": 0.9657,
+          "Dave": 0.9177
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          331.13,
+          340.79
+        ],
+        "scores": {
+          "Narrator": 0.917,
+          "Randhir": 0.9715,
+          "Dave": 0.9277
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          76.36,
+          83.8
+        ],
+        "scores": {
+          "Narrator": 0.853,
+          "Randhir": 0.936,
+          "Dave": 0.9531
+        },
+        "chosen": "Dave"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          133.98,
+          141.8
+        ],
+        "scores": {
+          "Narrator": 0.8306,
+          "Randhir": 0.9229,
+          "Dave": 0.9348
+        },
+        "chosen": "Dave"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          224.35,
+          230.67
+        ],
+        "scores": {
+          "Narrator": 0.8325,
+          "Randhir": 0.892,
+          "Dave": 0.9383
+        },
+        "chosen": "Dave"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 4,
+        "speaker": "Narrator",
+        "start": 15.32,
+        "end": 22.13,
+        "voiceWindow": [
+          15.32,
+          22.13
+        ],
+        "scores": {
+          "Narrator": 0.9569,
+          "Randhir": 0.8663,
+          "Dave": 0.8152
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 17,
+        "speaker": "Narrator",
+        "start": 22.13,
+        "end": 28.96,
+        "voiceWindow": [
+          22.13,
+          28.96
+        ],
+        "scores": {
+          "Narrator": 0.9513,
+          "Randhir": 0.8366,
+          "Dave": 0.8074
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 32,
+        "speaker": "Narrator",
+        "start": 28.96,
+        "end": 30.78,
+        "voiceWindow": [
+          28.96,
+          30.78
+        ],
+        "scores": {
+          "Narrator": 0.8747,
+          "Randhir": 0.7644,
+          "Dave": 0.716
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 35,
+        "speaker": "Randhir",
+        "start": 60.72,
+        "end": 64.4,
+        "voiceWindow": [
+          60.72,
+          64.4
+        ],
+        "scores": {
+          "Narrator": 0.8263,
+          "Randhir": 0.9298,
+          "Dave": 0.919
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 2,
+        "index": 43,
+        "speaker": "Dave",
+        "start": 65.02,
+        "end": 69.92,
+        "voiceWindow": [
+          65.02,
+          69.92
+        ],
+        "scores": {
+          "Narrator": 0.7809,
+          "Randhir": 0.8876,
+          "Dave": 0.9256
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 3,
+        "index": 55,
+        "speaker": "Randhir",
+        "start": 70.18,
+        "end": 73.84,
+        "voiceWindow": [
+          70.18,
+          73.84
+        ],
+        "scores": {
+          "Narrator": 0.8454,
+          "Randhir": 0.9177,
+          "Dave": 0.8606
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 4,
+        "index": 68,
+        "speaker": "Dave",
+        "start": 74.16,
+        "end": 80.3,
+        "voiceWindow": [
+          74.16,
+          80.3
+        ],
+        "scores": {
+          "Narrator": 0.8419,
+          "Randhir": 0.9218,
+          "Dave": 0.9744
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 79,
+        "speaker": "Dave",
+        "start": 80.3,
+        "end": 87.22,
+        "voiceWindow": [
+          80.3,
+          87.22
+        ],
+        "scores": {
+          "Narrator": 0.8305,
+          "Randhir": 0.9207,
+          "Dave": 0.9489
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 93,
+        "speaker": "Dave",
+        "start": 87.22,
+        "end": 94.18,
+        "voiceWindow": [
+          87.22,
+          94.18
+        ],
+        "scores": {
+          "Narrator": 0.8452,
+          "Randhir": 0.9017,
+          "Dave": 0.9101
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 107,
+        "speaker": "Dave",
+        "start": 94.18,
+        "end": 101.15,
+        "voiceWindow": [
+          94.18,
+          101.15
+        ],
+        "scores": {
+          "Narrator": 0.8141,
+          "Randhir": 0.887,
+          "Dave": 0.9449
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 124,
+        "speaker": "Dave",
+        "start": 101.15,
+        "end": 102.27,
+        "voiceWindow": [
+          95.77,
+          102.27
+        ],
+        "scores": {
+          "Narrator": 0.8081,
+          "Randhir": 0.8783,
+          "Dave": 0.9462
+        },
+        "chosen": "Dave",
+        "isolatedComparison": {
+          "voiceWindow": [
+            101.15,
+            102.27
+          ],
+          "scores": {
+            "Narrator": 0.821,
+            "Randhir": 0.8632,
+            "Dave": 0.8486
+          },
+          "chosen": "Randhir"
+        },
+        "comparisonMethod": "bounded-uninterrupted-same-speaker-context"
+      },
+      {
+        "paragraph": 5,
+        "index": 127,
+        "speaker": "Randhir",
+        "start": 102.85,
+        "end": 105.43,
+        "voiceWindow": [
+          102.85,
+          105.43
+        ],
+        "scores": {
+          "Narrator": 0.8474,
+          "Randhir": 0.9187,
+          "Dave": 0.9063
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 6,
+        "index": 133,
+        "speaker": "Dave",
+        "start": 106.35,
+        "end": 113.25,
+        "voiceWindow": [
+          106.35,
+          113.25
+        ],
+        "scores": {
+          "Narrator": 0.845,
+          "Randhir": 0.9262,
+          "Dave": 0.9735
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 6,
+        "index": 151,
+        "speaker": "Dave",
+        "start": 113.25,
+        "end": 115.17,
+        "voiceWindow": [
+          108.67,
+          115.17
+        ],
+        "scores": {
+          "Narrator": 0.8257,
+          "Randhir": 0.9088,
+          "Dave": 0.9543
+        },
+        "chosen": "Dave",
+        "isolatedComparison": {
+          "voiceWindow": [
+            113.25,
+            115.17
+          ],
+          "scores": {
+            "Narrator": 0.7899,
+            "Randhir": 0.88,
+            "Dave": 0.8768
+          },
+          "chosen": "Randhir"
+        },
+        "comparisonMethod": "bounded-uninterrupted-same-speaker-context"
+      },
+      {
+        "paragraph": 7,
+        "index": 156,
+        "speaker": "Randhir",
+        "start": 115.41,
+        "end": 118.45,
+        "voiceWindow": [
+          115.41,
+          118.45
+        ],
+        "scores": {
+          "Narrator": 0.8618,
+          "Randhir": 0.9565,
+          "Dave": 0.8944
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 8,
+        "index": 164,
+        "speaker": "Dave",
+        "start": 119.03,
+        "end": 125.72,
+        "voiceWindow": [
+          119.03,
+          125.72
+        ],
+        "scores": {
+          "Narrator": 0.8236,
+          "Randhir": 0.9159,
+          "Dave": 0.965
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 8,
+        "index": 181,
+        "speaker": "Dave",
+        "start": 125.72,
+        "end": 130.36,
+        "voiceWindow": [
+          125.72,
+          130.36
+        ],
+        "scores": {
+          "Narrator": 0.8284,
+          "Randhir": 0.922,
+          "Dave": 0.9518
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 9,
+        "index": 194,
+        "speaker": "Randhir",
+        "start": 130.8,
+        "end": 133.32,
+        "voiceWindow": [
+          130.8,
+          133.32
+        ],
+        "scores": {
+          "Narrator": 0.8875,
+          "Randhir": 0.9561,
+          "Dave": 0.9121
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 10,
+        "index": 200,
+        "speaker": "Dave",
+        "start": 133.98,
+        "end": 140.68,
+        "voiceWindow": [
+          133.98,
+          140.68
+        ],
+        "scores": {
+          "Narrator": 0.8319,
+          "Randhir": 0.9269,
+          "Dave": 0.9703
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 10,
+        "index": 217,
+        "speaker": "Dave",
+        "start": 140.68,
+        "end": 147.62,
+        "voiceWindow": [
+          140.68,
+          147.62
+        ],
+        "scores": {
+          "Narrator": 0.8241,
+          "Randhir": 0.9074,
+          "Dave": 0.9519
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 10,
+        "index": 232,
+        "speaker": "Dave",
+        "start": 147.62,
+        "end": 149.46,
+        "voiceWindow": [
+          147.62,
+          149.46
+        ],
+        "scores": {
+          "Narrator": 0.8359,
+          "Randhir": 0.92,
+          "Dave": 0.9368
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 11,
+        "index": 238,
+        "speaker": "Randhir",
+        "start": 149.96,
+        "end": 153.62,
+        "voiceWindow": [
+          149.96,
+          153.62
+        ],
+        "scores": {
+          "Narrator": 0.8567,
+          "Randhir": 0.9273,
+          "Dave": 0.8606
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 12,
+        "index": 248,
+        "speaker": "Dave",
+        "start": 154.02,
+        "end": 160.82,
+        "voiceWindow": [
+          154.02,
+          160.82
+        ],
+        "scores": {
+          "Narrator": 0.8377,
+          "Randhir": 0.9383,
+          "Dave": 0.9603
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 12,
+        "index": 265,
+        "speaker": "Dave",
+        "start": 160.82,
+        "end": 167.36,
+        "voiceWindow": [
+          160.82,
+          167.36
+        ],
+        "scores": {
+          "Narrator": 0.8521,
+          "Randhir": 0.9006,
+          "Dave": 0.9547
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 13,
+        "index": 280,
+        "speaker": "Randhir",
+        "start": 167.74,
+        "end": 170.78,
+        "voiceWindow": [
+          167.74,
+          170.78
+        ],
+        "scores": {
+          "Narrator": 0.8683,
+          "Randhir": 0.9198,
+          "Dave": 0.9041
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 14,
+        "index": 289,
+        "speaker": "Dave",
+        "start": 171.44,
+        "end": 178.24,
+        "voiceWindow": [
+          171.44,
+          178.24
+        ],
+        "scores": {
+          "Narrator": 0.824,
+          "Randhir": 0.9087,
+          "Dave": 0.9524
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 14,
+        "index": 305,
+        "speaker": "Dave",
+        "start": 178.24,
+        "end": 184.79,
+        "voiceWindow": [
+          178.24,
+          184.79
+        ],
+        "scores": {
+          "Narrator": 0.7912,
+          "Randhir": 0.8905,
+          "Dave": 0.9423
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 14,
+        "index": 320,
+        "speaker": "Dave",
+        "start": 184.85,
+        "end": 186.91,
+        "voiceWindow": [
+          184.85,
+          186.91
+        ],
+        "scores": {
+          "Narrator": 0.7231,
+          "Randhir": 0.834,
+          "Dave": 0.8927
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 15,
+        "index": 325,
+        "speaker": "Randhir",
+        "start": 187.41,
+        "end": 194.15,
+        "voiceWindow": [
+          187.41,
+          194.15
+        ],
+        "scores": {
+          "Narrator": 0.8694,
+          "Randhir": 0.979,
+          "Dave": 0.9394
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 15,
+        "index": 343,
+        "speaker": "Randhir",
+        "start": 194.15,
+        "end": 198.25,
+        "voiceWindow": [
+          194.15,
+          198.25
+        ],
+        "scores": {
+          "Narrator": 0.9157,
+          "Randhir": 0.9697,
+          "Dave": 0.9176
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 16,
+        "index": 355,
+        "speaker": "Dave",
+        "start": 198.83,
+        "end": 200.09,
+        "voiceWindow": [
+          198.83,
+          200.09
+        ],
+        "scores": {
+          "Narrator": 0.6064,
+          "Randhir": 0.7309,
+          "Dave": 0.7179
+        },
+        "chosen": "Randhir",
+        "roleResolution": {
+          "role": "Dave",
+          "method": "primary-acoustic-check-and-dialogue-context-with-secondary-disagreement-retained",
+          "primaryScores": {
+            "Narrator": 0.2808,
+            "Randhir": 0.3768,
+            "Dave": 0.4019
+          },
+          "basis": "The primary calibrated model identifies the role and the question/answer context agrees. This independent English model disagrees on a short phrase; its actual choice and scores remain unchanged. A standalone short question is not extended through the intervening other speaker."
+        }
+      },
+      {
+        "paragraph": 17,
+        "index": 359,
+        "speaker": "Randhir",
+        "start": 200.83,
+        "end": 207.83,
+        "voiceWindow": [
+          200.83,
+          207.83
+        ],
+        "scores": {
+          "Narrator": 0.8562,
+          "Randhir": 0.9709,
+          "Dave": 0.9088
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 17,
+        "index": 378,
+        "speaker": "Randhir",
+        "start": 207.83,
+        "end": 211.29,
+        "voiceWindow": [
+          207.83,
+          211.29
+        ],
+        "scores": {
+          "Narrator": 0.8724,
+          "Randhir": 0.9631,
+          "Dave": 0.9023
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 18,
+        "index": 388,
+        "speaker": "Dave",
+        "start": 211.93,
+        "end": 215.25,
+        "voiceWindow": [
+          211.93,
+          215.25
+        ],
+        "scores": {
+          "Narrator": 0.7759,
+          "Randhir": 0.8891,
+          "Dave": 0.9052
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 19,
+        "index": 397,
+        "speaker": "Randhir",
+        "start": 215.79,
+        "end": 222.61,
+        "voiceWindow": [
+          215.79,
+          222.61
+        ],
+        "scores": {
+          "Narrator": 0.8973,
+          "Randhir": 0.9716,
+          "Dave": 0.9146
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 19,
+        "index": 416,
+        "speaker": "Randhir",
+        "start": 222.61,
+        "end": 223.95,
+        "voiceWindow": [
+          217.45,
+          223.95
+        ],
+        "scores": {
+          "Narrator": 0.9082,
+          "Randhir": 0.9609,
+          "Dave": 0.888
+        },
+        "chosen": "Randhir",
+        "isolatedComparison": {
+          "voiceWindow": [
+            222.61,
+            223.95
+          ],
+          "scores": {
+            "Narrator": 0.8751,
+            "Randhir": 0.8618,
+            "Dave": 0.7806
+          },
+          "chosen": "Narrator"
+        },
+        "comparisonMethod": "bounded-uninterrupted-same-speaker-context"
+      },
+      {
+        "paragraph": 20,
+        "index": 419,
+        "speaker": "Dave",
+        "start": 224.35,
+        "end": 230.77,
+        "voiceWindow": [
+          224.35,
+          230.77
+        ],
+        "scores": {
+          "Narrator": 0.8346,
+          "Randhir": 0.8937,
+          "Dave": 0.9724
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 21,
+        "index": 437,
+        "speaker": "Randhir",
+        "start": 231.19,
+        "end": 238.06,
+        "voiceWindow": [
+          231.19,
+          238.06
+        ],
+        "scores": {
+          "Narrator": 0.8635,
+          "Randhir": 0.9641,
+          "Dave": 0.9302
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 21,
+        "index": 458,
+        "speaker": "Randhir",
+        "start": 238.06,
+        "end": 238.86,
+        "voiceWindow": [
+          238.06,
+          238.86
+        ],
+        "scores": {
+          "Narrator": 0.7297,
+          "Randhir": 0.8316,
+          "Dave": 0.7651
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 22,
+        "index": 461,
+        "speaker": "Dave",
+        "start": 239.76,
+        "end": 245.84,
+        "voiceWindow": [
+          239.76,
+          245.84
+        ],
+        "scores": {
+          "Narrator": 0.7941,
+          "Randhir": 0.9036,
+          "Dave": 0.944
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 22,
+        "index": 475,
+        "speaker": "Dave",
+        "start": 246.9,
+        "end": 252.88,
+        "voiceWindow": [
+          246.9,
+          252.88
+        ],
+        "scores": {
+          "Narrator": 0.844,
+          "Randhir": 0.9212,
+          "Dave": 0.9236
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 23,
+        "index": 487,
+        "speaker": "Randhir",
+        "start": 253.56,
+        "end": 260.49,
+        "voiceWindow": [
+          253.56,
+          260.49
+        ],
+        "scores": {
+          "Narrator": 0.8794,
+          "Randhir": 0.9653,
+          "Dave": 0.9214
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 23,
+        "index": 506,
+        "speaker": "Randhir",
+        "start": 260.49,
+        "end": 267.29,
+        "voiceWindow": [
+          260.49,
+          267.29
+        ],
+        "scores": {
+          "Narrator": 0.885,
+          "Randhir": 0.9712,
+          "Dave": 0.9171
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 23,
+        "index": 525,
+        "speaker": "Randhir",
+        "start": 267.29,
+        "end": 271.53,
+        "voiceWindow": [
+          267.29,
+          271.53
+        ],
+        "scores": {
+          "Narrator": 0.8999,
+          "Randhir": 0.9387,
+          "Dave": 0.9151
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 24,
+        "index": 535,
+        "speaker": "Narrator",
+        "start": 291.02,
+        "end": 295.22,
+        "voiceWindow": [
+          291.02,
+          295.22
+        ],
+        "scores": {
+          "Narrator": 0.9723,
+          "Randhir": 0.8654,
+          "Dave": 0.8116
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 25,
+        "index": 543,
+        "speaker": "Dave",
+        "start": 297.58,
+        "end": 301.34,
+        "voiceWindow": [
+          297.58,
+          301.34
+        ],
+        "scores": {
+          "Narrator": 0.855,
+          "Randhir": 0.9468,
+          "Dave": 0.9482
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 26,
+        "index": 556,
+        "speaker": "Randhir",
+        "start": 302.08,
+        "end": 306.66,
+        "voiceWindow": [
+          302.08,
+          306.66
+        ],
+        "scores": {
+          "Narrator": 0.8814,
+          "Randhir": 0.9673,
+          "Dave": 0.9299
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 27,
+        "index": 569,
+        "speaker": "Dave",
+        "start": 306.99,
+        "end": 312.67,
+        "voiceWindow": [
+          306.99,
+          312.67
+        ],
+        "scores": {
+          "Narrator": 0.7939,
+          "Randhir": 0.8978,
+          "Dave": 0.9476
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 28,
+        "index": 585,
+        "speaker": "Randhir",
+        "start": 313.13,
+        "end": 319.87,
+        "voiceWindow": [
+          313.13,
+          319.87
+        ],
+        "scores": {
+          "Narrator": 0.8723,
+          "Randhir": 0.956,
+          "Dave": 0.938
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 28,
+        "index": 606,
+        "speaker": "Randhir",
+        "start": 319.87,
+        "end": 320.23,
+        "voiceWindow": [
+          313.73,
+          320.23
+        ],
+        "scores": {
+          "Narrator": 0.8645,
+          "Randhir": 0.9508,
+          "Dave": 0.937
+        },
+        "chosen": "Randhir",
+        "isolatedComparison": {
+          "voiceWindow": [
+            319.87,
+            320.23
+          ],
+          "scores": {
+            "Narrator": 0.8255,
+            "Randhir": 0.7848,
+            "Dave": 0.7592
+          },
+          "chosen": "Narrator"
+        },
+        "comparisonMethod": "bounded-uninterrupted-same-speaker-context"
+      },
+      {
+        "paragraph": 29,
+        "index": 607,
+        "speaker": "Dave",
+        "start": 320.63,
+        "end": 321.95,
+        "voiceWindow": [
+          320.63,
+          321.95
+        ],
+        "scores": {
+          "Narrator": 0.7059,
+          "Randhir": 0.7755,
+          "Dave": 0.8609
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 30,
+        "index": 611,
+        "speaker": "Randhir",
+        "start": 322.37,
+        "end": 322.91,
+        "voiceWindow": [
+          322.37,
+          322.91
+        ],
+        "scores": {
+          "Narrator": 0.8192,
+          "Randhir": 0.8938,
+          "Dave": 0.8404
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 31,
+        "index": 613,
+        "speaker": "Dave",
+        "start": 323.61,
+        "end": 330.53,
+        "voiceWindow": [
+          323.61,
+          330.53
+        ],
+        "scores": {
+          "Narrator": 0.8537,
+          "Randhir": 0.9109,
+          "Dave": 0.9434
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 32,
+        "index": 630,
+        "speaker": "Randhir",
+        "start": 331.13,
+        "end": 337.91,
+        "voiceWindow": [
+          331.13,
+          337.91
+        ],
+        "scores": {
+          "Narrator": 0.9086,
+          "Randhir": 0.9799,
+          "Dave": 0.9127
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 32,
+        "index": 654,
+        "speaker": "Randhir",
+        "start": 338.53,
+        "end": 340.79,
+        "voiceWindow": [
+          338.53,
+          340.79
+        ],
+        "scores": {
+          "Narrator": 0.878,
+          "Randhir": 0.9323,
+          "Dave": 0.8837
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 33,
+        "index": 660,
+        "speaker": "Dave",
+        "start": 341.11,
+        "end": 343.89,
+        "voiceWindow": [
+          341.11,
+          343.89
+        ],
+        "scores": {
+          "Narrator": 0.8645,
+          "Randhir": 0.9163,
+          "Dave": 0.9168
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 34,
+        "index": 666,
+        "speaker": "Randhir",
+        "start": 344.59,
+        "end": 351.49,
+        "voiceWindow": [
+          344.59,
+          351.49
+        ],
+        "scores": {
+          "Narrator": 0.8881,
+          "Randhir": 0.9685,
+          "Dave": 0.9275
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 34,
+        "index": 689,
+        "speaker": "Randhir",
+        "start": 351.49,
+        "end": 354.85,
+        "voiceWindow": [
+          351.49,
+          354.85
+        ],
+        "scores": {
+          "Narrator": 0.8024,
+          "Randhir": 0.9128,
+          "Dave": 0.885
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 35,
+        "index": 701,
+        "speaker": "Dave",
+        "start": 355.27,
+        "end": 360.63,
+        "voiceWindow": [
+          355.27,
+          360.63
+        ],
+        "scores": {
+          "Narrator": 0.7797,
+          "Randhir": 0.8713,
+          "Dave": 0.9364
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 36,
+        "index": 717,
+        "speaker": "Randhir",
+        "start": 360.94,
+        "end": 367.8,
+        "voiceWindow": [
+          360.94,
+          367.8
+        ],
+        "scores": {
+          "Narrator": 0.8523,
+          "Randhir": 0.9623,
+          "Dave": 0.94
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 36,
+        "index": 739,
+        "speaker": "Randhir",
+        "start": 367.8,
+        "end": 373.26,
+        "voiceWindow": [
+          367.8,
+          373.26
+        ],
+        "scores": {
+          "Narrator": 0.8859,
+          "Randhir": 0.9636,
+          "Dave": 0.9271
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 37,
+        "index": 754,
+        "speaker": "Dave",
+        "start": 373.68,
+        "end": 380.14,
+        "voiceWindow": [
+          373.68,
+          380.14
+        ],
+        "scores": {
+          "Narrator": 0.8071,
+          "Randhir": 0.8747,
+          "Dave": 0.9386
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 38,
+        "index": 768,
+        "speaker": "Randhir",
+        "start": 380.82,
+        "end": 386.96,
+        "voiceWindow": [
+          380.82,
+          386.96
+        ],
+        "scores": {
+          "Narrator": 0.8843,
+          "Randhir": 0.9645,
+          "Dave": 0.9225
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 39,
+        "index": 789,
+        "speaker": "Dave",
+        "start": 387.28,
+        "end": 388.42,
+        "voiceWindow": [
+          387.28,
+          388.42
+        ],
+        "scores": {
+          "Narrator": 0.7721,
+          "Randhir": 0.875,
+          "Dave": 0.9059
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 40,
+        "index": 793,
+        "speaker": "Randhir",
+        "start": 388.76,
+        "end": 389.04,
+        "voiceWindow": [
+          388.76,
+          389.04
+        ],
+        "scores": {
+          "Narrator": 0.6992,
+          "Randhir": 0.7227,
+          "Dave": 0.6856
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 41,
+        "index": 794,
+        "speaker": "Narrator",
+        "start": 392.11,
+        "end": 397.59,
+        "voiceWindow": [
+          392.11,
+          397.59
+        ],
+        "scores": {
+          "Narrator": 0.9464,
+          "Randhir": 0.8274,
+          "Dave": 0.8291
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "independentRecognition": [
+    {
+      "single": 41,
+      "start": 12,
+      "end": 20,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "recording",
+          "start": 15.32,
+          "end": 16.3
+        },
+        {
+          "text": "41",
+          "start": 16.3,
+          "end": 17.08
+        },
+        {
+          "text": "you",
+          "start": 17.08,
+          "end": 18.44
+        },
+        {
+          "text": "will",
+          "start": 18.44,
+          "end": 18.6
+        },
+        {
+          "text": "hear",
+          "start": 18.6,
+          "end": 18.8
+        },
+        {
+          "text": "a",
+          "start": 18.8,
+          "end": 19
+        },
+        {
+          "text": "conversation",
+          "start": 19,
+          "end": 19.56
+        },
+        {
+          "text": "but",
+          "start": 19.56,
+          "end": 19.98
+        }
+      ]
+    },
+    {
+      "single": 41,
+      "start": 59,
+      "end": 76,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 60.72,
+          "end": 61.28
+        },
+        {
+          "text": "I'm",
+          "start": 61.64,
+          "end": 61.98
+        },
+        {
+          "text": "Randy",
+          "start": 61.98,
+          "end": 62.16
+        },
+        {
+          "text": "Agotra",
+          "start": 62.16,
+          "end": 62.8
+        },
+        {
+          "text": "from",
+          "start": 62.8,
+          "end": 63.12
+        },
+        {
+          "text": "the",
+          "start": 63.12,
+          "end": 63.26
+        },
+        {
+          "text": "Technologies",
+          "start": 63.26,
+          "end": 63.78
+        },
+        {
+          "text": "Department.",
+          "start": 63.78,
+          "end": 64.3
+        },
+        {
+          "text": "Ah,",
+          "start": 64.92,
+          "end": 65.12
+        },
+        {
+          "text": "yes,",
+          "start": 65.3,
+          "end": 65.56
+        },
+        {
+          "text": "good.",
+          "start": 65.98,
+          "end": 66.06
+        },
+        {
+          "text": "I'm",
+          "start": 66.78,
+          "end": 66.96
+        },
+        {
+          "text": "Dave",
+          "start": 66.96,
+          "end": 67.2
+        },
+        {
+          "text": "Hadley,",
+          "start": 67.2,
+          "end": 67.7
+        },
+        {
+          "text": "thanks",
+          "start": 68.16,
+          "end": 68.46
+        },
+        {
+          "text": "for",
+          "start": 68.46,
+          "end": 68.76
+        },
+        {
+          "text": "coming",
+          "start": 68.76,
+          "end": 69.04
+        },
+        {
+          "text": "to",
+          "start": 69.04,
+          "end": 69.24
+        },
+        {
+          "text": "see",
+          "start": 69.24,
+          "end": 69.48
+        },
+        {
+          "text": "me.",
+          "start": 69.48,
+          "end": 69.78
+        },
+        {
+          "text": "That's",
+          "start": 70.24,
+          "end": 70.46
+        },
+        {
+          "text": "okay.",
+          "start": 70.46,
+          "end": 70.7
+        },
+        {
+          "text": "I",
+          "start": 71.3,
+          "end": 71.54
+        },
+        {
+          "text": "believe",
+          "start": 71.54,
+          "end": 71.82
+        },
+        {
+          "text": "you",
+          "start": 71.82,
+          "end": 72.06
+        },
+        {
+          "text": "want",
+          "start": 72.06,
+          "end": 72.24
+        },
+        {
+          "text": "us",
+          "start": 72.24,
+          "end": 72.46
+        },
+        {
+          "text": "to",
+          "start": 72.46,
+          "end": 72.62
+        },
+        {
+          "text": "do",
+          "start": 72.62,
+          "end": 72.74
+        },
+        {
+          "text": "some",
+          "start": 72.74,
+          "end": 72.98
+        },
+        {
+          "text": "work",
+          "start": 72.98,
+          "end": 73.26
+        },
+        {
+          "text": "for",
+          "start": 73.26,
+          "end": 73.54
+        },
+        {
+          "text": "you.",
+          "start": 73.54,
+          "end": 73.74
+        },
+        {
+          "text": "Yes,",
+          "start": 73.92,
+          "end": 74.2
+        },
+        {
+          "text": "that's",
+          "start": 74.2,
+          "end": 74.84
+        },
+        {
+          "text": "right.",
+          "start": 74.84,
+          "end": 75.2
+        }
+      ]
+    },
+    {
+      "single": 41,
+      "start": 382,
+      "end": 400,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "I'll",
+          "start": 382,
+          "end": 382.16
+        },
+        {
+          "text": "send",
+          "start": 382.16,
+          "end": 382.4
+        },
+        {
+          "text": "you",
+          "start": 382.4,
+          "end": 382.56
+        },
+        {
+          "text": "details",
+          "start": 382.56,
+          "end": 382.9
+        },
+        {
+          "text": "of",
+          "start": 382.9,
+          "end": 383.28
+        },
+        {
+          "text": "the",
+          "start": 383.28,
+          "end": 383.42
+        },
+        {
+          "text": "team,",
+          "start": 383.42,
+          "end": 383.72
+        },
+        {
+          "text": "and",
+          "start": 384.26,
+          "end": 384.44
+        },
+        {
+          "text": "if",
+          "start": 384.44,
+          "end": 384.64
+        },
+        {
+          "text": "you",
+          "start": 384.64,
+          "end": 384.78
+        },
+        {
+          "text": "could",
+          "start": 384.78,
+          "end": 384.94
+        },
+        {
+          "text": "set",
+          "start": 384.94,
+          "end": 385.16
+        },
+        {
+          "text": "up",
+          "start": 385.16,
+          "end": 385.4
+        },
+        {
+          "text": "a",
+          "start": 385.4,
+          "end": 385.52
+        },
+        {
+          "text": "call,",
+          "start": 385.52,
+          "end": 385.72
+        },
+        {
+          "text": "that",
+          "start": 386.22,
+          "end": 386.34
+        },
+        {
+          "text": "would",
+          "start": 386.34,
+          "end": 386.48
+        },
+        {
+          "text": "be",
+          "start": 386.48,
+          "end": 386.62
+        },
+        {
+          "text": "great.",
+          "start": 386.62,
+          "end": 386.88
+        },
+        {
+          "text": "Okay,",
+          "start": 387.34,
+          "end": 387.42
+        },
+        {
+          "text": "I'll",
+          "start": 387.84,
+          "end": 387.94
+        },
+        {
+          "text": "do",
+          "start": 387.94,
+          "end": 388.1
+        },
+        {
+          "text": "that.",
+          "start": 388.1,
+          "end": 388.32
+        },
+        {
+          "text": "Thanks.",
+          "start": 388.78,
+          "end": 388.94
+        },
+        {
+          "text": "That",
+          "start": 392,
+          "end": 392.44
+        },
+        {
+          "text": "is",
+          "start": 392.44,
+          "end": 392.58
+        },
+        {
+          "text": "the",
+          "start": 392.58,
+          "end": 392.7
+        },
+        {
+          "text": "end",
+          "start": 392.7,
+          "end": 392.98
+        },
+        {
+          "text": "of",
+          "start": 392.98,
+          "end": 393.16
+        },
+        {
+          "text": "section",
+          "start": 393.16,
+          "end": 393.34
+        },
+        {
+          "text": "3.",
+          "start": 393.34,
+          "end": 393.9
+        },
+        {
+          "text": "You",
+          "start": 395.06,
+          "end": 395.24
+        },
+        {
+          "text": "now",
+          "start": 395.24,
+          "end": 395.42
+        },
+        {
+          "text": "have",
+          "start": 395.42,
+          "end": 395.72
+        },
+        {
+          "text": "half",
+          "start": 395.72,
+          "end": 395.94
+        },
+        {
+          "text": "a",
+          "start": 395.94,
+          "end": 396.14
+        },
+        {
+          "text": "minute",
+          "start": 396.14,
+          "end": 396.36
+        },
+        {
+          "text": "to",
+          "start": 396.36,
+          "end": 396.76
+        },
+        {
+          "text": "check",
+          "start": 396.76,
+          "end": 396.94
+        },
+        {
+          "text": "your",
+          "start": 396.94,
+          "end": 397.18
+        },
+        {
+          "text": "answers.",
+          "start": 397.18,
+          "end": 397.5
+        }
+      ]
+    }
+  ],
+  "nameRecognition": [
+    {
+      "single": 41,
+      "start": 59,
+      "end": 67,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Hello,",
+          "start": 60.52,
+          "end": 61.28
+        },
+        {
+          "text": "I'm",
+          "start": 61.66,
+          "end": 62.04
+        },
+        {
+          "text": "Randy",
+          "start": 62.04,
+          "end": 62.36
+        },
+        {
+          "text": "Agottra",
+          "start": 62.36,
+          "end": 62.9
+        },
+        {
+          "text": "from",
+          "start": 62.9,
+          "end": 63.16
+        },
+        {
+          "text": "the",
+          "start": 63.16,
+          "end": 63.34
+        },
+        {
+          "text": "Technologies",
+          "start": 63.34,
+          "end": 63.88
+        },
+        {
+          "text": "department.",
+          "start": 63.88,
+          "end": 64.48
+        },
+        {
+          "text": "Ah",
+          "start": 65.08,
+          "end": 65.24
+        },
+        {
+          "text": "yes,",
+          "start": 65.24,
+          "end": 65.64
+        },
+        {
+          "text": "good.",
+          "start": 65.94,
+          "end": 66.14
+        },
+        {
+          "text": "I'm...",
+          "start": 66.68,
+          "end": 66.98
+        }
+      ]
+    }
+  ],
+  "transitionRecognition": [
+    {
+      "single": 41,
+      "start": 289.5,
+      "end": 297,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Now",
+          "start": 291.02,
+          "end": 291.86
+        },
+        {
+          "text": "listen",
+          "start": 291.86,
+          "end": 292.22
+        },
+        {
+          "text": "and",
+          "start": 292.22,
+          "end": 292.64
+        },
+        {
+          "text": "answer",
+          "start": 292.64,
+          "end": 293
+        },
+        {
+          "text": "questions",
+          "start": 293,
+          "end": 293.34
+        },
+        {
+          "text": "27",
+          "start": 293.34,
+          "end": 294.34
+        },
+        {
+          "text": "to",
+          "start": 294.34,
+          "end": 294.74
+        },
+        {
+          "text": "30.",
+          "start": 294.74,
+          "end": 295.18
+        }
+      ]
+    }
+  ],
+  "shortReplyProbes": {
+    "embedding.onnx": [
+      {
+        "index": 388,
+        "label": "And work it out for themselves",
+        "start": 211.93,
+        "end": 213.71,
+        "scores": {
+          "Narrator": 0.1847,
+          "Randhir": 0.3733,
+          "Dave": 0.6675
+        },
+        "chosen": "Dave"
+      },
+      {
+        "index": 394,
+        "label": "That sounds great",
+        "start": 214.25,
+        "end": 215.25,
+        "scores": {
+          "Narrator": 0.2429,
+          "Randhir": 0.365,
+          "Dave": 0.4973
+        },
+        "chosen": "Dave"
+      },
+      {
+        "index": 611,
+        "label": "That is good",
+        "start": 322.37,
+        "end": 322.87,
+        "scores": {
+          "Narrator": 0.3846,
+          "Randhir": 0.5868,
+          "Dave": 0.4604
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "index": 793,
+        "label": "Thanks",
+        "start": 388.76,
+        "end": 389.04,
+        "scores": {
+          "Narrator": 0.1236,
+          "Randhir": 0.3005,
+          "Dave": 0.0857
+        },
+        "chosen": "Randhir"
+      }
+    ],
+    "wespeaker.onnx": [
+      {
+        "index": 388,
+        "label": "And work it out for themselves",
+        "start": 211.93,
+        "end": 213.71,
+        "scores": {
+          "Narrator": 0.7301,
+          "Randhir": 0.8489,
+          "Dave": 0.8752
+        },
+        "chosen": "Dave"
+      },
+      {
+        "index": 394,
+        "label": "That sounds great",
+        "start": 214.25,
+        "end": 215.25,
+        "scores": {
+          "Narrator": 0.6917,
+          "Randhir": 0.7878,
+          "Dave": 0.7973
+        },
+        "chosen": "Dave"
+      },
+      {
+        "index": 611,
+        "label": "That is good",
+        "start": 322.37,
+        "end": 322.87,
+        "scores": {
+          "Narrator": 0.7943,
+          "Randhir": 0.8537,
+          "Dave": 0.8015
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "index": 793,
+        "label": "Thanks",
+        "start": 388.76,
+        "end": 389.04,
+        "scores": {
+          "Narrator": 0.6992,
+          "Randhir": 0.7227,
+          "Dave": 0.6856
+        },
+        "chosen": "Randhir"
+      }
+    ]
+  },
+  "contextComparisons": [
+    {
+      "index": 124,
+      "speaker": "Dave",
+      "voiceWindow": [
+        95.77,
+        102.27
+      ],
+      "scores": {
+        "Narrator": 0.8081,
+        "Randhir": 0.8783,
+        "Dave": 0.9462
+      },
+      "chosen": "Dave"
+    },
+    {
+      "index": 151,
+      "speaker": "Dave",
+      "voiceWindow": [
+        108.67,
+        115.17
+      ],
+      "scores": {
+        "Narrator": 0.8257,
+        "Randhir": 0.9088,
+        "Dave": 0.9543
+      },
+      "chosen": "Dave"
+    },
+    {
+      "index": 416,
+      "speaker": "Randhir",
+      "voiceWindow": [
+        217.45,
+        223.95
+      ],
+      "scores": {
+        "Narrator": 0.9082,
+        "Randhir": 0.9609,
+        "Dave": 0.888
+      },
+      "chosen": "Randhir"
+    },
+    {
+      "index": 606,
+      "speaker": "Randhir",
+      "voiceWindow": [
+        313.73,
+        320.23
+      ],
+      "scores": {
+        "Narrator": 0.8645,
+        "Randhir": 0.9508,
+        "Dave": 0.937
+      },
+      "chosen": "Randhir"
+    }
+  ],
+  "speechDetection": [
+    {
+      "crop": [
+        15,
+        17.3
+      ],
+      "speech": [
+        [
+          16.152,
+          17.3
+        ]
+      ]
+    },
+    {
+      "crop": [
+        60,
+        61.5
+      ],
+      "speech": [
+        [
+          61.184,
+          61.5
+        ]
+      ]
+    }
+  ],
+  "sourceCacheSha256": "01301335898a6f93a37b180e700742618f823a01dfe04f6a3b7f449ecbd4ce58",
+  "publishedCacheIndices": {
+    "start": 4,
+    "endExclusive": 811
+  },
+  "removedCacheIndices": [
+    0,
+    1,
+    2,
+    3,
+    811,
+    812,
+    813,
+    814,
+    815
+  ],
+  "explanationCorrections": [
+    {
+      "question": 21,
+      "from": {
+        "en": "[01:11]",
+        "ru": "[01:11]"
+      },
+      "to": {
+        "en": "[01:33–01:43]",
+        "ru": "[01:33–01:43]"
+      },
+      "wordCueRange": {
+        "start": 93.92,
+        "end": 102.27
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 22,
+      "from": {
+        "en": "[02:01]",
+        "ru": "[02:01]"
+      },
+      "to": {
+        "en": "[02:06–02:11]",
+        "ru": "[02:06–02:11]"
+      },
+      "wordCueRange": {
+        "start": 126.48,
+        "end": 130.36
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 23,
+      "from": {
+        "en": "[02:01–02:29]",
+        "ru": "[02:01–02:29]"
+      },
+      "to": {
+        "en": "[02:27–02:36]",
+        "ru": "[02:27–02:36]"
+      },
+      "wordCueRange": {
+        "start": 147.82,
+        "end": 155.54
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 24,
+      "from": {
+        "en": "[02:59–03:29]",
+        "ru": "[02:59–03:29]"
+      },
+      "to": {
+        "en": "[03:16–03:34]",
+        "ru": "[03:16–03:34]"
+      },
+      "wordCueRange": {
+        "start": 196.23,
+        "end": 213.71
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 25,
+      "from": {
+        "en": "[03:29]",
+        "ru": "[03:29]"
+      },
+      "to": {
+        "en": "[03:54–03:57]",
+        "ru": "[03:54–03:57]"
+      },
+      "wordCueRange": {
+        "start": 234.15,
+        "end": 236.05
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 26,
+      "from": {
+        "en": "[04:17]",
+        "ru": "[04:17]"
+      },
+      "to": {
+        "en": "[04:21–04:25]",
+        "ru": "[04:21–04:25]"
+      },
+      "wordCueRange": {
+        "start": 261.15,
+        "end": 264.31
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 27,
+      "from": {
+        "en": "[04:17–05:06]",
+        "ru": "[04:17–05:06]"
+      },
+      "to": {
+        "en": "[05:04–05:07]",
+        "ru": "[05:04–05:07]"
+      },
+      "wordCueRange": {
+        "start": 304.14,
+        "end": 306.66
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 28,
+      "from": {
+        "en": "[05:06–05:34]",
+        "ru": "[05:06–05:34]"
+      },
+      "to": {
+        "en": "[05:38–05:41]",
+        "ru": "[05:38–05:41]"
+      },
+      "wordCueRange": {
+        "start": 338.53,
+        "end": 340.79
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 29,
+      "from": {
+        "en": "[05:34]",
+        "ru": "[05:34]"
+      },
+      "to": {
+        "en": "[05:58–06:01]",
+        "ru": "[05:58–06:01]"
+      },
+      "wordCueRange": {
+        "start": 358.95,
+        "end": 360.63
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 30,
+      "from": {
+        "en": "[06:00]",
+        "ru": "[06:00]"
+      },
+      "to": {
+        "en": "[06:15–06:18]",
+        "ru": "[06:15–06:18]"
+      },
+      "wordCueRange": {
+        "start": 375.04,
+        "end": 377.44
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    }
+  ],
+  "timingNotes": [
+    "Keep the standalone section recording’s own clocks. Exclude the clipped preceding instruction or finish by yourselves and the following Now turn to section 4; retain Recording 41, both question-reading intervals, the dialog and its closing narrator.",
+    "Randhir and Dave are identified by the worksheet and their self-introductions. Normalize Randy and Rundia to worksheet Randhir and Hadley to worksheet Hedley; retain Agotra from the source and independent phonetic recognition without claiming its orthographic verification. The departmental spelling technologies follows the introduction.",
+    "Recording 41 and Hello I am use bounded shared phrase cues because their first words had zero clocks. The near-zero Now at the second question group is corrected from independent recognition. Onset detection is retained as a cross-check rather than treated as a precise word boundary.",
+    "Both models check the dialog against recording-specific anchors with leave-one-out controls. Short replies And work it out for themselves, That sounds great, That is good and Thanks are probed separately. A few English-model clause tails use up to 6.5 seconds of uninterrupted same-speaker context, retaining initial scores and any remaining short-question disagreement.",
+    "All ten authored English and Russian explanations and quotes are retained. Their coarse legacy paragraph timestamp hints are aligned to their cited word-cue ranges; original locations and new ranges are recorded. Answer keys and question markup are unchanged.",
+    "Visible draft/source notices are removed as requested, while the original passage and recognition evidence remain in this audit. No exhaustive human auditory or verbatim verification is claimed."
+  ],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "start": 15.32,
+      "end": 30.78,
+      "text": "Recording 41. You will hear a conversation between an admissions officer and a manager from the university's technologies department. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 60.72,
+      "end": 64.4,
+      "text": "Hello, I'm Randhir Agotra from the technologies department."
+    },
+    {
+      "speaker": "Dave",
+      "start": 65.02,
+      "end": 69.92,
+      "text": "Ah, yes, good. I'm Dave Hedley. Thanks for coming to see me."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 70.18,
+      "end": 73.84,
+      "text": "That's okay. I believe you want us to do some work for you."
+    },
+    {
+      "speaker": "Dave",
+      "start": 74.16,
+      "end": 102.27,
+      "text": "Yes, that's right. I'm responsible for student admissions to the college and I use a computer system to help process student enrolments and to do the timetabling. But it really doesn't suit the way we work these days. It's over 10 years old and although it was fine when it was first introduced, It's just not good enough now."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 102.85,
+      "end": 105.43,
+      "text": "Okay, what problems are you experiencing?"
+    },
+    {
+      "speaker": "Dave",
+      "start": 106.35,
+      "end": 115.17,
+      "text": "Well, 20 years ago the college was quite small and we didn't have the numbers of students or tutors that we have now."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 115.41,
+      "end": 118.45,
+      "text": "So the system can't handle the increasing volumes."
+    },
+    {
+      "speaker": "Dave",
+      "start": 119.03,
+      "end": 130.36,
+      "text": "Well, there's a lot more data now. and it sometimes seems the system has crashed, but in fact, it just takes ages to go from one screen to the next."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 130.8,
+      "end": 133.32,
+      "text": "Right, is that the only problem?"
+    },
+    {
+      "speaker": "Dave",
+      "start": 133.98,
+      "end": 149.46,
+      "text": "Well, that's the main one, but there are others. In the past, doing the timetabling was quite simple, but now we have a lot more courses, and what's made it complicated is that many of them have options."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 149.96,
+      "end": 153.62,
+      "text": "Right, but the system should allow you to include those."
+    },
+    {
+      "speaker": "Dave",
+      "start": 154.02,
+      "end": 167.36,
+      "text": "Well, no, it doesn't. It was supposed to, and a few years ago we did ask someone from the technologies department to fix it, but they never seemed to have the time."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 167.74,
+      "end": 170.78,
+      "text": "Hmm, are there any other issues with the system?"
+    },
+    {
+      "speaker": "Dave",
+      "start": 171.44,
+      "end": 186.91,
+      "text": "Well, I've been given extra responsibilities, and so I have even less time to do the timetabling. If there was anything you could do, Randhir, to make the process more efficient, that would be really helpful."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 187.41,
+      "end": 198.25,
+      "text": "Well, it sounds like you could do with an assistant, but that's obviously not possible. So what about having an online system that students can use to do their scheduling?"
+    },
+    {
+      "speaker": "Dave",
+      "start": 198.83,
+      "end": 200.09,
+      "text": "How would that work?"
+    },
+    {
+      "speaker": "Randhir",
+      "start": 200.83,
+      "end": 211.29,
+      "text": "Well, it may mean less choice for students, but we could create a fixed schedule of all the courses and options And they could then view what was available."
+    },
+    {
+      "speaker": "Dave",
+      "start": 211.93,
+      "end": 215.25,
+      "text": "And work it out for themselves. That sounds great!"
+    },
+    {
+      "speaker": "Randhir",
+      "start": 215.79,
+      "end": 223.95,
+      "text": "Okay, so, um, we'll need to decide whether or not to improve the existing system or to build a completely new system."
+    },
+    {
+      "speaker": "Dave",
+      "start": 224.35,
+      "end": 230.77,
+      "text": "Well, I'd much prefer to have a new system. Quite frankly, I've had enough of the old one."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 231.19,
+      "end": 238.86,
+      "text": "Okay, that'll probably take longer, although it may save you money in the long run. When were you hoping to have this in place?"
+    },
+    {
+      "speaker": "Dave",
+      "start": 239.76,
+      "end": 252.88,
+      "text": "Well, it's January now and the new intake of students will be in September. We need to start processing admissions in the next few weeks, really."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 253.56,
+      "end": 271.53,
+      "text": "Well, it will take more than a few weeks, I'm afraid. As an initial estimate, I think we'll be looking at April or May to improve the existing system. But for a new system, it would take at least nine months. That would be October at the earliest."
+    },
+    {
+      "speaker": "Narrator",
+      "start": 291.02,
+      "end": 295.22,
+      "text": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "speaker": "Dave",
+      "start": 297.58,
+      "end": 301.34,
+      "text": "What are the next steps if we are to have a new system?"
+    },
+    {
+      "speaker": "Randhir",
+      "start": 302.08,
+      "end": 306.66,
+      "text": "Well, the first question is, do you have support from your senior management?"
+    },
+    {
+      "speaker": "Dave",
+      "start": 306.99,
+      "end": 312.67,
+      "text": "Yes, I've already discussed it with them and they're also keen to get this work done."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 313.13,
+      "end": 320.23,
+      "text": "Okay, because I was going to say that's the first thing you need to do and without that we can't go ahead."
+    },
+    {
+      "speaker": "Dave",
+      "start": 320.63,
+      "end": 321.95,
+      "text": "Yes, I've done that."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 322.37,
+      "end": 322.91,
+      "text": "That's good."
+    },
+    {
+      "speaker": "Dave",
+      "start": 323.61,
+      "end": 330.53,
+      "text": "Actually, they mentioned that there's probably a form I need to complete to formally start the project."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 331.13,
+      "end": 340.79,
+      "text": "Yes, that's the next thing you need to do. I'll send you an email with a link so you can fill it in online. It's called a project request form."
+    },
+    {
+      "speaker": "Dave",
+      "start": 341.11,
+      "end": 343.89,
+      "text": "Okay, great. And then what happens?"
+    },
+    {
+      "speaker": "Randhir",
+      "start": 344.59,
+      "end": 354.85,
+      "text": "Well, I have a list of things, but I think the third thing you should do is see Samir. He's our analyst who will look at the system and identify what needs to be done."
+    },
+    {
+      "speaker": "Dave",
+      "start": 355.27,
+      "end": 360.63,
+      "text": "Okay, can you send me his contact details and I'll set up a meeting with him."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 360.94,
+      "end": 373.26,
+      "text": "OK, that's good, so we should soon be able to get a team together to start the work. Some members of our team work in different locations, so it's not easy to have face-to-face meetings."
+    },
+    {
+      "speaker": "Dave",
+      "start": 373.68,
+      "end": 380.14,
+      "text": "That's OK. I'm used to having conference calls, providing they're not late at night."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 380.82,
+      "end": 386.96,
+      "text": "Right, so I'll send you details of the team, and if you could set up a call, that would be great."
+    },
+    {
+      "speaker": "Dave",
+      "start": 387.28,
+      "end": 388.42,
+      "text": "OK, I'll do that."
+    },
+    {
+      "speaker": "Randhir",
+      "start": 388.76,
+      "end": 389.04,
+      "text": "Thanks."
+    },
+    {
+      "speaker": "Narrator",
+      "start": 392.11,
+      "end": 397.59,
+      "text": "That is the end of section 3. You now have half a minute to check your answers."
+    }
+  ],
+  "otherPartsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "questionsSha256": "ef009758578df98631612ce29e6195389f8b5ac9195a8e639373e2a6f1aead3e",
+  "exercise": 1,
+  "section": 3,
+  "initialSecondaryVoiceComparison": {
+    "model": "wespeaker-English",
+    "modelTrainingLanguage": "English; recording-specific controls",
+    "anchors": {
+      "Narrator": [
+        [
+          18.33,
+          24.97
+        ],
+        [
+          291.02,
+          295.22
+        ],
+        [
+          392.11,
+          397.59
+        ]
+      ],
+      "Randhir": [
+        [
+          187.41,
+          198.3
+        ],
+        [
+          200.83,
+          211.29
+        ],
+        [
+          331.13,
+          340.79
+        ]
+      ],
+      "Dave": [
+        [
+          76.36,
+          83.8
+        ],
+        [
+          133.98,
+          141.8
+        ],
+        [
+          224.35,
+          230.67
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          18.33,
+          24.97
+        ],
+        "scores": {
+          "Narrator": 0.9194,
+          "Randhir": 0.9075,
+          "Dave": 0.8412
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          291.02,
+          295.22
+        ],
+        "scores": {
+          "Narrator": 0.9366,
+          "Randhir": 0.8654,
+          "Dave": 0.8116
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          392.11,
+          397.59
+        ],
+        "scores": {
+          "Narrator": 0.8805,
+          "Randhir": 0.8274,
+          "Dave": 0.8291
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          187.41,
+          198.3
+        ],
+        "scores": {
+          "Narrator": 0.8899,
+          "Randhir": 0.9794,
+          "Dave": 0.9431
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          200.83,
+          211.29
+        ],
+        "scores": {
+          "Narrator": 0.8654,
+          "Randhir": 0.9657,
+          "Dave": 0.9177
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Randhir",
+        "window": [
+          331.13,
+          340.79
+        ],
+        "scores": {
+          "Narrator": 0.917,
+          "Randhir": 0.9715,
+          "Dave": 0.9277
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          76.36,
+          83.8
+        ],
+        "scores": {
+          "Narrator": 0.853,
+          "Randhir": 0.936,
+          "Dave": 0.9531
+        },
+        "chosen": "Dave"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          133.98,
+          141.8
+        ],
+        "scores": {
+          "Narrator": 0.8306,
+          "Randhir": 0.9229,
+          "Dave": 0.9348
+        },
+        "chosen": "Dave"
+      },
+      {
+        "label": "Dave",
+        "window": [
+          224.35,
+          230.67
+        ],
+        "scores": {
+          "Narrator": 0.8325,
+          "Randhir": 0.892,
+          "Dave": 0.9383
+        },
+        "chosen": "Dave"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 4,
+        "speaker": "Narrator",
+        "start": 15.32,
+        "end": 22.13,
+        "voiceWindow": [
+          15.32,
+          22.13
+        ],
+        "scores": {
+          "Narrator": 0.9569,
+          "Randhir": 0.8663,
+          "Dave": 0.8152
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 17,
+        "speaker": "Narrator",
+        "start": 22.13,
+        "end": 28.96,
+        "voiceWindow": [
+          22.13,
+          28.96
+        ],
+        "scores": {
+          "Narrator": 0.9513,
+          "Randhir": 0.8366,
+          "Dave": 0.8074
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 32,
+        "speaker": "Narrator",
+        "start": 28.96,
+        "end": 30.78,
+        "voiceWindow": [
+          28.96,
+          30.78
+        ],
+        "scores": {
+          "Narrator": 0.8747,
+          "Randhir": 0.7644,
+          "Dave": 0.716
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 35,
+        "speaker": "Randhir",
+        "start": 60.72,
+        "end": 64.4,
+        "voiceWindow": [
+          60.72,
+          64.4
+        ],
+        "scores": {
+          "Narrator": 0.8263,
+          "Randhir": 0.9298,
+          "Dave": 0.919
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 2,
+        "index": 43,
+        "speaker": "Dave",
+        "start": 65.02,
+        "end": 69.92,
+        "voiceWindow": [
+          65.02,
+          69.92
+        ],
+        "scores": {
+          "Narrator": 0.7809,
+          "Randhir": 0.8876,
+          "Dave": 0.9256
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 3,
+        "index": 55,
+        "speaker": "Randhir",
+        "start": 70.18,
+        "end": 73.84,
+        "voiceWindow": [
+          70.18,
+          73.84
+        ],
+        "scores": {
+          "Narrator": 0.8454,
+          "Randhir": 0.9177,
+          "Dave": 0.8606
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 4,
+        "index": 68,
+        "speaker": "Dave",
+        "start": 74.16,
+        "end": 80.3,
+        "voiceWindow": [
+          74.16,
+          80.3
+        ],
+        "scores": {
+          "Narrator": 0.8419,
+          "Randhir": 0.9218,
+          "Dave": 0.9744
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 79,
+        "speaker": "Dave",
+        "start": 80.3,
+        "end": 87.22,
+        "voiceWindow": [
+          80.3,
+          87.22
+        ],
+        "scores": {
+          "Narrator": 0.8305,
+          "Randhir": 0.9207,
+          "Dave": 0.9489
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 93,
+        "speaker": "Dave",
+        "start": 87.22,
+        "end": 94.18,
+        "voiceWindow": [
+          87.22,
+          94.18
+        ],
+        "scores": {
+          "Narrator": 0.8452,
+          "Randhir": 0.9017,
+          "Dave": 0.9101
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 107,
+        "speaker": "Dave",
+        "start": 94.18,
+        "end": 101.15,
+        "voiceWindow": [
+          94.18,
+          101.15
+        ],
+        "scores": {
+          "Narrator": 0.8141,
+          "Randhir": 0.887,
+          "Dave": 0.9449
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 4,
+        "index": 124,
+        "speaker": "Dave",
+        "start": 101.15,
+        "end": 102.27,
+        "voiceWindow": [
+          101.15,
+          102.27
+        ],
+        "scores": {
+          "Narrator": 0.821,
+          "Randhir": 0.8632,
+          "Dave": 0.8486
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 5,
+        "index": 127,
+        "speaker": "Randhir",
+        "start": 102.85,
+        "end": 105.43,
+        "voiceWindow": [
+          102.85,
+          105.43
+        ],
+        "scores": {
+          "Narrator": 0.8474,
+          "Randhir": 0.9187,
+          "Dave": 0.9063
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 6,
+        "index": 133,
+        "speaker": "Dave",
+        "start": 106.35,
+        "end": 113.25,
+        "voiceWindow": [
+          106.35,
+          113.25
+        ],
+        "scores": {
+          "Narrator": 0.845,
+          "Randhir": 0.9262,
+          "Dave": 0.9735
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 6,
+        "index": 151,
+        "speaker": "Dave",
+        "start": 113.25,
+        "end": 115.17,
+        "voiceWindow": [
+          113.25,
+          115.17
+        ],
+        "scores": {
+          "Narrator": 0.7899,
+          "Randhir": 0.88,
+          "Dave": 0.8768
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 7,
+        "index": 156,
+        "speaker": "Randhir",
+        "start": 115.41,
+        "end": 118.45,
+        "voiceWindow": [
+          115.41,
+          118.45
+        ],
+        "scores": {
+          "Narrator": 0.8618,
+          "Randhir": 0.9565,
+          "Dave": 0.8944
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 8,
+        "index": 164,
+        "speaker": "Dave",
+        "start": 119.03,
+        "end": 125.72,
+        "voiceWindow": [
+          119.03,
+          125.72
+        ],
+        "scores": {
+          "Narrator": 0.8236,
+          "Randhir": 0.9159,
+          "Dave": 0.965
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 8,
+        "index": 181,
+        "speaker": "Dave",
+        "start": 125.72,
+        "end": 130.36,
+        "voiceWindow": [
+          125.72,
+          130.36
+        ],
+        "scores": {
+          "Narrator": 0.8284,
+          "Randhir": 0.922,
+          "Dave": 0.9518
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 9,
+        "index": 194,
+        "speaker": "Randhir",
+        "start": 130.8,
+        "end": 133.32,
+        "voiceWindow": [
+          130.8,
+          133.32
+        ],
+        "scores": {
+          "Narrator": 0.8875,
+          "Randhir": 0.9561,
+          "Dave": 0.9121
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 10,
+        "index": 200,
+        "speaker": "Dave",
+        "start": 133.98,
+        "end": 140.68,
+        "voiceWindow": [
+          133.98,
+          140.68
+        ],
+        "scores": {
+          "Narrator": 0.8319,
+          "Randhir": 0.9269,
+          "Dave": 0.9703
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 10,
+        "index": 217,
+        "speaker": "Dave",
+        "start": 140.68,
+        "end": 147.62,
+        "voiceWindow": [
+          140.68,
+          147.62
+        ],
+        "scores": {
+          "Narrator": 0.8241,
+          "Randhir": 0.9074,
+          "Dave": 0.9519
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 10,
+        "index": 232,
+        "speaker": "Dave",
+        "start": 147.62,
+        "end": 149.46,
+        "voiceWindow": [
+          147.62,
+          149.46
+        ],
+        "scores": {
+          "Narrator": 0.8359,
+          "Randhir": 0.92,
+          "Dave": 0.9368
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 11,
+        "index": 238,
+        "speaker": "Randhir",
+        "start": 149.96,
+        "end": 153.62,
+        "voiceWindow": [
+          149.96,
+          153.62
+        ],
+        "scores": {
+          "Narrator": 0.8567,
+          "Randhir": 0.9273,
+          "Dave": 0.8606
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 12,
+        "index": 248,
+        "speaker": "Dave",
+        "start": 154.02,
+        "end": 160.82,
+        "voiceWindow": [
+          154.02,
+          160.82
+        ],
+        "scores": {
+          "Narrator": 0.8377,
+          "Randhir": 0.9383,
+          "Dave": 0.9603
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 12,
+        "index": 265,
+        "speaker": "Dave",
+        "start": 160.82,
+        "end": 167.36,
+        "voiceWindow": [
+          160.82,
+          167.36
+        ],
+        "scores": {
+          "Narrator": 0.8521,
+          "Randhir": 0.9006,
+          "Dave": 0.9547
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 13,
+        "index": 280,
+        "speaker": "Randhir",
+        "start": 167.74,
+        "end": 170.78,
+        "voiceWindow": [
+          167.74,
+          170.78
+        ],
+        "scores": {
+          "Narrator": 0.8683,
+          "Randhir": 0.9198,
+          "Dave": 0.9041
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 14,
+        "index": 289,
+        "speaker": "Dave",
+        "start": 171.44,
+        "end": 178.24,
+        "voiceWindow": [
+          171.44,
+          178.24
+        ],
+        "scores": {
+          "Narrator": 0.824,
+          "Randhir": 0.9087,
+          "Dave": 0.9524
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 14,
+        "index": 305,
+        "speaker": "Dave",
+        "start": 178.24,
+        "end": 184.79,
+        "voiceWindow": [
+          178.24,
+          184.79
+        ],
+        "scores": {
+          "Narrator": 0.7912,
+          "Randhir": 0.8905,
+          "Dave": 0.9423
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 14,
+        "index": 320,
+        "speaker": "Dave",
+        "start": 184.85,
+        "end": 186.91,
+        "voiceWindow": [
+          184.85,
+          186.91
+        ],
+        "scores": {
+          "Narrator": 0.7231,
+          "Randhir": 0.834,
+          "Dave": 0.8927
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 15,
+        "index": 325,
+        "speaker": "Randhir",
+        "start": 187.41,
+        "end": 194.15,
+        "voiceWindow": [
+          187.41,
+          194.15
+        ],
+        "scores": {
+          "Narrator": 0.8694,
+          "Randhir": 0.979,
+          "Dave": 0.9394
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 15,
+        "index": 343,
+        "speaker": "Randhir",
+        "start": 194.15,
+        "end": 198.25,
+        "voiceWindow": [
+          194.15,
+          198.25
+        ],
+        "scores": {
+          "Narrator": 0.9157,
+          "Randhir": 0.9697,
+          "Dave": 0.9176
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 16,
+        "index": 355,
+        "speaker": "Dave",
+        "start": 198.83,
+        "end": 200.09,
+        "voiceWindow": [
+          198.83,
+          200.09
+        ],
+        "scores": {
+          "Narrator": 0.6064,
+          "Randhir": 0.7309,
+          "Dave": 0.7179
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 17,
+        "index": 359,
+        "speaker": "Randhir",
+        "start": 200.83,
+        "end": 207.83,
+        "voiceWindow": [
+          200.83,
+          207.83
+        ],
+        "scores": {
+          "Narrator": 0.8562,
+          "Randhir": 0.9709,
+          "Dave": 0.9088
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 17,
+        "index": 378,
+        "speaker": "Randhir",
+        "start": 207.83,
+        "end": 211.29,
+        "voiceWindow": [
+          207.83,
+          211.29
+        ],
+        "scores": {
+          "Narrator": 0.8724,
+          "Randhir": 0.9631,
+          "Dave": 0.9023
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 18,
+        "index": 388,
+        "speaker": "Dave",
+        "start": 211.93,
+        "end": 215.25,
+        "voiceWindow": [
+          211.93,
+          215.25
+        ],
+        "scores": {
+          "Narrator": 0.7759,
+          "Randhir": 0.8891,
+          "Dave": 0.9052
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 19,
+        "index": 397,
+        "speaker": "Randhir",
+        "start": 215.79,
+        "end": 222.61,
+        "voiceWindow": [
+          215.79,
+          222.61
+        ],
+        "scores": {
+          "Narrator": 0.8973,
+          "Randhir": 0.9716,
+          "Dave": 0.9146
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 19,
+        "index": 416,
+        "speaker": "Randhir",
+        "start": 222.61,
+        "end": 223.95,
+        "voiceWindow": [
+          222.61,
+          223.95
+        ],
+        "scores": {
+          "Narrator": 0.8751,
+          "Randhir": 0.8618,
+          "Dave": 0.7806
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 20,
+        "index": 419,
+        "speaker": "Dave",
+        "start": 224.35,
+        "end": 230.77,
+        "voiceWindow": [
+          224.35,
+          230.77
+        ],
+        "scores": {
+          "Narrator": 0.8346,
+          "Randhir": 0.8937,
+          "Dave": 0.9724
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 21,
+        "index": 437,
+        "speaker": "Randhir",
+        "start": 231.19,
+        "end": 238.06,
+        "voiceWindow": [
+          231.19,
+          238.06
+        ],
+        "scores": {
+          "Narrator": 0.8635,
+          "Randhir": 0.9641,
+          "Dave": 0.9302
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 21,
+        "index": 458,
+        "speaker": "Randhir",
+        "start": 238.06,
+        "end": 238.86,
+        "voiceWindow": [
+          238.06,
+          238.86
+        ],
+        "scores": {
+          "Narrator": 0.7297,
+          "Randhir": 0.8316,
+          "Dave": 0.7651
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 22,
+        "index": 461,
+        "speaker": "Dave",
+        "start": 239.76,
+        "end": 245.84,
+        "voiceWindow": [
+          239.76,
+          245.84
+        ],
+        "scores": {
+          "Narrator": 0.7941,
+          "Randhir": 0.9036,
+          "Dave": 0.944
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 22,
+        "index": 475,
+        "speaker": "Dave",
+        "start": 246.9,
+        "end": 252.88,
+        "voiceWindow": [
+          246.9,
+          252.88
+        ],
+        "scores": {
+          "Narrator": 0.844,
+          "Randhir": 0.9212,
+          "Dave": 0.9236
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 23,
+        "index": 487,
+        "speaker": "Randhir",
+        "start": 253.56,
+        "end": 260.49,
+        "voiceWindow": [
+          253.56,
+          260.49
+        ],
+        "scores": {
+          "Narrator": 0.8794,
+          "Randhir": 0.9653,
+          "Dave": 0.9214
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 23,
+        "index": 506,
+        "speaker": "Randhir",
+        "start": 260.49,
+        "end": 267.29,
+        "voiceWindow": [
+          260.49,
+          267.29
+        ],
+        "scores": {
+          "Narrator": 0.885,
+          "Randhir": 0.9712,
+          "Dave": 0.9171
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 23,
+        "index": 525,
+        "speaker": "Randhir",
+        "start": 267.29,
+        "end": 271.53,
+        "voiceWindow": [
+          267.29,
+          271.53
+        ],
+        "scores": {
+          "Narrator": 0.8999,
+          "Randhir": 0.9387,
+          "Dave": 0.9151
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 24,
+        "index": 535,
+        "speaker": "Narrator",
+        "start": 291.02,
+        "end": 295.22,
+        "voiceWindow": [
+          291.02,
+          295.22
+        ],
+        "scores": {
+          "Narrator": 0.9723,
+          "Randhir": 0.8654,
+          "Dave": 0.8116
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 25,
+        "index": 543,
+        "speaker": "Dave",
+        "start": 297.58,
+        "end": 301.34,
+        "voiceWindow": [
+          297.58,
+          301.34
+        ],
+        "scores": {
+          "Narrator": 0.855,
+          "Randhir": 0.9468,
+          "Dave": 0.9482
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 26,
+        "index": 556,
+        "speaker": "Randhir",
+        "start": 302.08,
+        "end": 306.66,
+        "voiceWindow": [
+          302.08,
+          306.66
+        ],
+        "scores": {
+          "Narrator": 0.8814,
+          "Randhir": 0.9673,
+          "Dave": 0.9299
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 27,
+        "index": 569,
+        "speaker": "Dave",
+        "start": 306.99,
+        "end": 312.67,
+        "voiceWindow": [
+          306.99,
+          312.67
+        ],
+        "scores": {
+          "Narrator": 0.7939,
+          "Randhir": 0.8978,
+          "Dave": 0.9476
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 28,
+        "index": 585,
+        "speaker": "Randhir",
+        "start": 313.13,
+        "end": 319.87,
+        "voiceWindow": [
+          313.13,
+          319.87
+        ],
+        "scores": {
+          "Narrator": 0.8723,
+          "Randhir": 0.956,
+          "Dave": 0.938
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 28,
+        "index": 606,
+        "speaker": "Randhir",
+        "start": 319.87,
+        "end": 320.23,
+        "voiceWindow": [
+          319.87,
+          320.23
+        ],
+        "scores": {
+          "Narrator": 0.8255,
+          "Randhir": 0.7848,
+          "Dave": 0.7592
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 29,
+        "index": 607,
+        "speaker": "Dave",
+        "start": 320.63,
+        "end": 321.95,
+        "voiceWindow": [
+          320.63,
+          321.95
+        ],
+        "scores": {
+          "Narrator": 0.7059,
+          "Randhir": 0.7755,
+          "Dave": 0.8609
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 30,
+        "index": 611,
+        "speaker": "Randhir",
+        "start": 322.37,
+        "end": 322.91,
+        "voiceWindow": [
+          322.37,
+          322.91
+        ],
+        "scores": {
+          "Narrator": 0.8192,
+          "Randhir": 0.8938,
+          "Dave": 0.8404
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 31,
+        "index": 613,
+        "speaker": "Dave",
+        "start": 323.61,
+        "end": 330.53,
+        "voiceWindow": [
+          323.61,
+          330.53
+        ],
+        "scores": {
+          "Narrator": 0.8537,
+          "Randhir": 0.9109,
+          "Dave": 0.9434
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 32,
+        "index": 630,
+        "speaker": "Randhir",
+        "start": 331.13,
+        "end": 337.91,
+        "voiceWindow": [
+          331.13,
+          337.91
+        ],
+        "scores": {
+          "Narrator": 0.9086,
+          "Randhir": 0.9799,
+          "Dave": 0.9127
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 32,
+        "index": 654,
+        "speaker": "Randhir",
+        "start": 338.53,
+        "end": 340.79,
+        "voiceWindow": [
+          338.53,
+          340.79
+        ],
+        "scores": {
+          "Narrator": 0.878,
+          "Randhir": 0.9323,
+          "Dave": 0.8837
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 33,
+        "index": 660,
+        "speaker": "Dave",
+        "start": 341.11,
+        "end": 343.89,
+        "voiceWindow": [
+          341.11,
+          343.89
+        ],
+        "scores": {
+          "Narrator": 0.8645,
+          "Randhir": 0.9163,
+          "Dave": 0.9168
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 34,
+        "index": 666,
+        "speaker": "Randhir",
+        "start": 344.59,
+        "end": 351.49,
+        "voiceWindow": [
+          344.59,
+          351.49
+        ],
+        "scores": {
+          "Narrator": 0.8881,
+          "Randhir": 0.9685,
+          "Dave": 0.9275
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 34,
+        "index": 689,
+        "speaker": "Randhir",
+        "start": 351.49,
+        "end": 354.85,
+        "voiceWindow": [
+          351.49,
+          354.85
+        ],
+        "scores": {
+          "Narrator": 0.8024,
+          "Randhir": 0.9128,
+          "Dave": 0.885
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 35,
+        "index": 701,
+        "speaker": "Dave",
+        "start": 355.27,
+        "end": 360.63,
+        "voiceWindow": [
+          355.27,
+          360.63
+        ],
+        "scores": {
+          "Narrator": 0.7797,
+          "Randhir": 0.8713,
+          "Dave": 0.9364
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 36,
+        "index": 717,
+        "speaker": "Randhir",
+        "start": 360.94,
+        "end": 367.8,
+        "voiceWindow": [
+          360.94,
+          367.8
+        ],
+        "scores": {
+          "Narrator": 0.8523,
+          "Randhir": 0.9623,
+          "Dave": 0.94
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 36,
+        "index": 739,
+        "speaker": "Randhir",
+        "start": 367.8,
+        "end": 373.26,
+        "voiceWindow": [
+          367.8,
+          373.26
+        ],
+        "scores": {
+          "Narrator": 0.8859,
+          "Randhir": 0.9636,
+          "Dave": 0.9271
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 37,
+        "index": 754,
+        "speaker": "Dave",
+        "start": 373.68,
+        "end": 380.14,
+        "voiceWindow": [
+          373.68,
+          380.14
+        ],
+        "scores": {
+          "Narrator": 0.8071,
+          "Randhir": 0.8747,
+          "Dave": 0.9386
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 38,
+        "index": 768,
+        "speaker": "Randhir",
+        "start": 380.82,
+        "end": 386.96,
+        "voiceWindow": [
+          380.82,
+          386.96
+        ],
+        "scores": {
+          "Narrator": 0.8843,
+          "Randhir": 0.9645,
+          "Dave": 0.9225
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 39,
+        "index": 789,
+        "speaker": "Dave",
+        "start": 387.28,
+        "end": 388.42,
+        "voiceWindow": [
+          387.28,
+          388.42
+        ],
+        "scores": {
+          "Narrator": 0.7721,
+          "Randhir": 0.875,
+          "Dave": 0.9059
+        },
+        "chosen": "Dave"
+      },
+      {
+        "paragraph": 40,
+        "index": 793,
+        "speaker": "Randhir",
+        "start": 388.76,
+        "end": 389.04,
+        "voiceWindow": [
+          388.76,
+          389.04
+        ],
+        "scores": {
+          "Narrator": 0.6992,
+          "Randhir": 0.7227,
+          "Dave": 0.6856
+        },
+        "chosen": "Randhir"
+      },
+      {
+        "paragraph": 41,
+        "index": 794,
+        "speaker": "Narrator",
+        "start": 392.11,
+        "end": 397.59,
+        "voiceWindow": [
+          392.11,
+          397.59
+        ],
+        "scores": {
+          "Narrator": 0.9464,
+          "Randhir": 0.8274,
+          "Dave": 0.8291
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "explanationWordingSha256": "745919403e87c6a0dc2d50710a0d832bba789405d5e75aa72108c0b42bac513c",
+  "browserValidation": {
+    "exercise": 1,
+    "single": 41,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 113,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 135,
+        "outside55ms": 0
+      }
+    ],
+    "evidenceLinks": 10,
+    "explanationQuestions": 10,
+    "groupTranslations": false,
+    "pausedSpeakerSeeks": 42,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 21–26",
+      "Questions 27–30"
+    ],
+    "section": 3,
+    "part": 3,
+    "languages": [
+      "ru",
+      "en"
+    ]
+  },
+  "explanationQuestionsChecked": 10
+}

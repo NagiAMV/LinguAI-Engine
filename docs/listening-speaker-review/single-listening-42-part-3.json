@@ -1,0 +1,5637 @@
+{
+  "test": "single-listening-42",
+  "part": 3,
+  "audioSha256": "e69414812a9fe04965b85d8253979b5ab0efff063360bf04043f150535ebaf70",
+  "scope": {
+    "start": 15.3,
+    "end": 420.61
+  },
+  "originalScope": {
+    "start": 0,
+    "end": 455.58
+  },
+  "sourceScope": "Original recording-derived draft and exact-audio cached words segmented into worksheet-grounded conversational roles, checked with two acoustic models and bounded independent recognition. Original text, spelling evidence and disagreements retained. No exhaustive human auditory or verbatim verification.",
+  "humanAuditoryReview": false,
+  "fullRecordingVerified": false,
+  "wordingVerified": false,
+  "textUnchanged": false,
+  "originalPassage": "<p class=\"transcript-source-note\"><strong>Audio transcript · draft</strong><br>Transcribed locally from this recording. This is not an official transcript and has not been fully checked by a person. Names, numbers and uncertain words may contain recognition errors. Times are relative to this section recording.</p>\n<p><small>[00:06]</small> <em><span data-speaker=\"Speaker 1\">[Unclear — check the recording] <span data-cue-start=\"6.00\" data-cue-end=\"6.46\">or</span> <span data-cue-start=\"6.46\" data-cue-end=\"6.78\">finish</span> <span data-cue-start=\"6.78\" data-cue-end=\"7.16\">by</span> <span data-cue-start=\"7.16\" data-cue-end=\"7.74\">yourselves.</span> <span data-cue-start=\"16.40\" data-cue-end=\"16.48\">Recording</span> <span data-cue-start=\"16.48\" data-cue-end=\"17.28\">45.</span> <span data-cue-start=\"18.58\" data-cue-end=\"18.66\">You</span> <span data-cue-start=\"18.66\" data-cue-end=\"18.80\">will</span> <span data-cue-start=\"18.80\" data-cue-end=\"19.02\">hear</span> <span data-cue-start=\"19.02\" data-cue-end=\"19.32\">two</span> <span data-cue-start=\"19.32\" data-cue-end=\"19.88\">students</span> <span data-cue-start=\"19.88\" data-cue-end=\"20.40\">talking</span> <span data-cue-start=\"20.40\" data-cue-end=\"20.74\">about</span> <span data-cue-start=\"20.74\" data-cue-end=\"21.00\">their</span> <span data-cue-start=\"21.00\" data-cue-end=\"21.66\">university</span> <span data-cue-start=\"21.66\" data-cue-end=\"22.16\">studies.</span> <span data-cue-start=\"23.29\" data-cue-end=\"23.65\">First,</span> <span data-cue-start=\"23.87\" data-cue-end=\"24.11\">you</span> <span data-cue-start=\"24.11\" data-cue-end=\"24.27\">have</span> <span data-cue-start=\"24.27\" data-cue-end=\"24.49\">some</span> <span data-cue-start=\"24.49\" data-cue-end=\"24.79\">time</span> <span data-cue-start=\"24.79\" data-cue-end=\"25.03\">to</span> <span data-cue-start=\"25.03\" data-cue-end=\"25.15\">look</span> <span data-cue-start=\"25.15\" data-cue-end=\"25.33\">at</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"25.33\" data-cue-end=\"25.73\">questions</span> <span data-cue-start=\"25.73\" data-cue-end=\"26.49\">21</span> <span data-cue-start=\"26.49\" data-cue-end=\"26.77\">to</span> <span data-cue-start=\"26.77\" data-cue-end=\"27.41\">26.</span> <span data-cue-start=\"58.11\" data-cue-end=\"58.35\">Hi</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"58.35\" data-cue-end=\"58.73\">George,</span> <span data-cue-start=\"59.27\" data-cue-end=\"59.59\">how's</span> <span data-cue-start=\"59.59\" data-cue-end=\"59.71\">it</span> <span data-cue-start=\"59.71\" data-cue-end=\"59.99\">going?</span> <span data-cue-start=\"60.31\" data-cue-end=\"60.49\">Hi</span> <span data-cue-start=\"60.49\" data-cue-end=\"60.97\">Martina,</span> <span data-cue-start=\"61.37\" data-cue-end=\"61.65\">it's</span> <span data-cue-start=\"61.65\" data-cue-end=\"61.83\">going</span> <span data-cue-start=\"61.83\" data-cue-end=\"62.27\">well.</span> <span data-cue-start=\"62.83\" data-cue-end=\"62.95\">How</span> <span data-cue-start=\"62.95\" data-cue-end=\"63.23\">about</span> <span data-cue-start=\"63.23\" data-cue-end=\"63.65\">you?</span> <span data-cue-start=\"64.09\" data-cue-end=\"64.39\">How</span> <span data-cue-start=\"64.39\" data-cue-end=\"64.53\">is</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"64.53\" data-cue-end=\"64.97\">university</span> <span data-cue-start=\"64.97\" data-cue-end=\"65.65\">life?</span> <span data-cue-start=\"66.25\" data-cue-end=\"66.55\">Well,</span> <span data-cue-start=\"66.71\" data-cue-end=\"67.05\">it's</span> <span data-cue-start=\"67.05\" data-cue-end=\"67.55\">great.</span> <span data-cue-start=\"68.31\" data-cue-end=\"68.69\">Apart</span> <span data-cue-start=\"68.69\" data-cue-end=\"69.01\">from</span> <span data-cue-start=\"69.01\" data-cue-end=\"69.17\">the</span> <span data-cue-start=\"69.17\" data-cue-end=\"69.65\">studying</span> <span data-cue-start=\"69.65\" data-cue-end=\"69.89\">of</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"69.89\" data-cue-end=\"70.19\">course.</span> <span data-cue-start=\"70.61\" data-cue-end=\"70.81\">Yeah,</span> <span data-cue-start=\"71.01\" data-cue-end=\"71.13\">me</span> <span data-cue-start=\"71.13\" data-cue-end=\"71.55\">too.</span></span></em></p>\n<p><small>[01:12]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"72.31\" data-cue-end=\"72.95\">What</span> <span data-cue-start=\"72.95\" data-cue-end=\"73.17\">are</span> <span data-cue-start=\"73.17\" data-cue-end=\"73.33\">you</span> <span data-cue-start=\"73.33\" data-cue-end=\"73.83\">studying?</span> <span data-cue-start=\"74.55\" data-cue-end=\"74.67\">I</span> <span data-cue-start=\"74.67\" data-cue-end=\"74.91\">seem</span> <span data-cue-start=\"74.91\" data-cue-end=\"75.13\">to</span> <span data-cue-start=\"75.13\" data-cue-end=\"75.55\">remember</span> <span data-cue-start=\"75.55\" data-cue-end=\"75.87\">that</span> <span data-cue-start=\"75.87\" data-cue-end=\"76.07\">you</span> <span data-cue-start=\"76.07\" data-cue-end=\"76.19\">were</span> <span data-cue-start=\"76.19\" data-cue-end=\"76.57\">going</span> <span data-cue-start=\"76.57\" data-cue-end=\"76.85\">to</span> <span data-cue-start=\"76.85\" data-cue-end=\"77.05\">do</span> <span data-cue-start=\"77.05\" data-cue-end=\"77.53\">art.</span> <span data-cue-start=\"78.17\" data-cue-end=\"78.43\">That</span> <span data-cue-start=\"78.43\" data-cue-end=\"78.63\">was</span> <span data-cue-start=\"78.63\" data-cue-end=\"78.89\">your</span> <span data-cue-start=\"78.89\" data-cue-end=\"79.21\">best</span> <span data-cue-start=\"79.21\" data-cue-end=\"79.83\">subject,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"80.03\" data-cue-end=\"80.21\">wasn't</span> <span data-cue-start=\"80.21\" data-cue-end=\"80.47\">it?</span> <span data-cue-start=\"80.85\" data-cue-end=\"81.29\">No,</span> <span data-cue-start=\"81.59\" data-cue-end=\"81.85\">not</span> <span data-cue-start=\"81.85\" data-cue-end=\"82.35\">really.</span> <span data-cue-start=\"82.97\" data-cue-end=\"83.37\">I</span> <span data-cue-start=\"83.37\" data-cue-end=\"83.61\">just</span> <span data-cue-start=\"83.61\" data-cue-end=\"83.95\">liked</span> <span data-cue-start=\"83.95\" data-cue-end=\"84.25\">the</span> <span data-cue-start=\"84.25\" data-cue-end=\"84.71\">teacher.</span> <span data-cue-start=\"85.31\" data-cue-end=\"85.57\">He</span> <span data-cue-start=\"85.57\" data-cue-end=\"85.81\">was</span> <span data-cue-start=\"85.81\" data-cue-end=\"86.25\">French</span> <span data-cue-start=\"86.25\" data-cue-end=\"86.55\">and</span> <span data-cue-start=\"86.55\" data-cue-end=\"86.73\">had</span> <span data-cue-start=\"86.73\" data-cue-end=\"86.87\">an</span> <span data-cue-start=\"86.87\" data-cue-end=\"87.45\">amazing</span> <span data-cue-start=\"87.45\" data-cue-end=\"88.11\">accent.</span> <span data-cue-start=\"89.07\" data-cue-end=\"89.27\">My</span> <span data-cue-start=\"89.27\" data-cue-end=\"89.77\">favourite</span> <span data-cue-start=\"89.77\" data-cue-end=\"90.29\">subject</span> <span data-cue-start=\"90.29\" data-cue-end=\"90.73\">was</span> <span data-cue-start=\"90.73\" data-cue-end=\"91.39\">history,</span> <span data-cue-start=\"91.83\" data-cue-end=\"92.29\">but</span> <span data-cue-start=\"92.29\" data-cue-end=\"92.71\">I</span> <span data-cue-start=\"92.71\" data-cue-end=\"92.97\">couldn't</span> <span data-cue-start=\"92.97\" data-cue-end=\"93.29\">see</span> <span data-cue-start=\"93.29\" data-cue-end=\"93.59\">what</span> <span data-cue-start=\"93.59\" data-cue-end=\"94.01\">career</span> <span data-cue-start=\"94.01\" data-cue-end=\"94.27\">that</span> <span data-cue-start=\"94.27\" data-cue-end=\"94.43\">would</span> <span data-cue-start=\"94.43\" data-cue-end=\"94.61\">give</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"94.61\" data-cue-end=\"94.93\">me.</span> <span data-cue-start=\"95.37\" data-cue-end=\"95.49\">Ah,</span> <span data-cue-start=\"95.57\" data-cue-end=\"95.99\">right.</span> <span data-cue-start=\"96.79\" data-cue-end=\"97.09\">So,</span> <span data-cue-start=\"97.11\" data-cue-end=\"97.53\">what</span> <span data-cue-start=\"97.53\" data-cue-end=\"97.75\">did</span> <span data-cue-start=\"97.75\" data-cue-end=\"97.95\">you</span> <span data-cue-start=\"97.95\" data-cue-end=\"98.27\">choose?</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"98.83\" data-cue-end=\"99.23\">Well...</span></span></p>\n<p><small>[01:39]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"99.23\" data-cue-end=\"99.41\">I</span> <span data-cue-start=\"99.41\" data-cue-end=\"99.71\">found</span> <span data-cue-start=\"99.71\" data-cue-end=\"99.91\">it</span> <span data-cue-start=\"99.91\" data-cue-end=\"100.31\">really</span> <span data-cue-start=\"100.31\" data-cue-end=\"100.87\">difficult</span> <span data-cue-start=\"100.87\" data-cue-end=\"101.23\">to</span> <span data-cue-start=\"101.23\" data-cue-end=\"101.75\">decide.</span> <span data-cue-start=\"102.55\" data-cue-end=\"102.79\">I</span> <span data-cue-start=\"102.79\" data-cue-end=\"102.95\">was</span> <span data-cue-start=\"102.95\" data-cue-end=\"103.39\">really</span> <span data-cue-start=\"103.39\" data-cue-end=\"103.61\">good</span> <span data-cue-start=\"103.61\" data-cue-end=\"103.83\">at</span> <span data-cue-start=\"103.83\" data-cue-end=\"104.33\">science,</span> <span data-cue-start=\"104.71\" data-cue-end=\"105.03\">but</span> <span data-cue-start=\"105.03\" data-cue-end=\"105.41\">I</span> <span data-cue-start=\"105.41\" data-cue-end=\"105.63\">must</span> <span data-cue-start=\"105.63\" data-cue-end=\"106.11\">admit,</span> <span data-cue-start=\"106.49\" data-cue-end=\"106.71\">I</span> <span data-cue-start=\"106.71\" data-cue-end=\"107.05\">never</span> <span data-cue-start=\"107.05\" data-cue-end=\"107.41\">really</span> <span data-cue-start=\"107.41\" data-cue-end=\"108.05\">enjoyed</span> <span data-cue-start=\"108.05\" data-cue-end=\"108.49\">studying</span> <span data-cue-start=\"108.49\" data-cue-end=\"108.95\">it.</span> <span data-cue-start=\"109.55\" data-cue-end=\"109.93\">So,</span> <span data-cue-start=\"110.25\" data-cue-end=\"110.53\">in</span> <span data-cue-start=\"110.53\" data-cue-end=\"110.69\">the</span> <span data-cue-start=\"110.69\" data-cue-end=\"110.99\">end,</span> <span data-cue-start=\"111.23\" data-cue-end=\"111.53\">I</span> <span data-cue-start=\"111.53\" data-cue-end=\"111.99\">decided</span> <span data-cue-start=\"111.99\" data-cue-end=\"112.37\">to</span> <span data-cue-start=\"112.37\" data-cue-end=\"112.59\">opt</span> <span data-cue-start=\"112.59\" data-cue-end=\"112.85\">for</span> <span data-cue-start=\"112.85\" data-cue-end=\"113.33\">English,</span> <span data-cue-start=\"113.79\" data-cue-end=\"114.03\">which</span> <span data-cue-start=\"114.03\" data-cue-end=\"114.35\">was</span> <span data-cue-start=\"114.35\" data-cue-end=\"114.67\">my</span> <span data-cue-start=\"114.67\" data-cue-end=\"115.15\">second</span> <span data-cue-start=\"115.15\" data-cue-end=\"115.65\">favourite</span> <span data-cue-start=\"115.65\" data-cue-end=\"116.23\">subject,</span> <span data-cue-start=\"116.79\" data-cue-end=\"117.25\">and</span> <span data-cue-start=\"117.25\" data-cue-end=\"117.59\">I</span> <span data-cue-start=\"117.59\" data-cue-end=\"117.81\">thought</span> <span data-cue-start=\"117.81\" data-cue-end=\"117.99\">it</span> <span data-cue-start=\"117.99\" data-cue-end=\"118.11\">would</span> <span data-cue-start=\"118.11\" data-cue-end=\"118.29\">be</span> <span data-cue-start=\"118.29\" data-cue-end=\"118.51\">more</span> <span data-cue-start=\"118.51\" data-cue-end=\"118.93\">useful</span> <span data-cue-start=\"118.93\" data-cue-end=\"119.29\">to</span> <span data-cue-start=\"119.29\" data-cue-end=\"119.53\">me</span> <span data-cue-start=\"119.53\" data-cue-end=\"119.81\">than</span> <span data-cue-start=\"119.81\" data-cue-end=\"120.33\">studying</span> <span data-cue-start=\"120.33\" data-cue-end=\"120.85\">anything</span> <span data-cue-start=\"120.85\" data-cue-end=\"121.25\">else.</span> <span data-cue-start=\"121.93\" data-cue-end=\"122.29\">So,</span> <span data-cue-start=\"122.43\" data-cue-end=\"123.01\">that's</span> <span data-cue-start=\"123.01\" data-cue-end=\"123.15\">what</span> <span data-cue-start=\"123.15\" data-cue-end=\"123.41\">I'm</span> <span data-cue-start=\"123.41\" data-cue-end=\"123.73\">doing.</span> <span data-cue-start=\"124.47\" data-cue-end=\"124.69\">And</span> <span data-cue-start=\"124.69\" data-cue-end=\"125.37\">how</span> <span data-cue-start=\"125.37\" data-cue-end=\"125.55\">are</span> <span data-cue-start=\"125.55\" data-cue-end=\"125.77\">you</span> <span data-cue-start=\"125.77\" data-cue-end=\"126.29\">finding</span> <span data-cue-start=\"126.29\" data-cue-end=\"126.89\">university?</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"127.77\" data-cue-end=\"128.49\">Well...</span></span></p>\n<p><small>[02:08]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"128.38\" data-cue-end=\"128.78\">It's</span> <span data-cue-start=\"128.78\" data-cue-end=\"128.90\">a</span> <span data-cue-start=\"128.90\" data-cue-end=\"129.14\">bit</span> <span data-cue-start=\"129.14\" data-cue-end=\"129.34\">of</span> <span data-cue-start=\"129.34\" data-cue-end=\"129.52\">a</span> <span data-cue-start=\"129.52\" data-cue-end=\"129.94\">challenge,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"130.20\" data-cue-end=\"130.36\">I</span> <span data-cue-start=\"130.36\" data-cue-end=\"130.90\">suppose.</span> <span data-cue-start=\"131.56\" data-cue-end=\"131.60\">Are</span> <span data-cue-start=\"131.60\" data-cue-end=\"131.80\">you</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"131.80\" data-cue-end=\"132.18\">finding</span> <span data-cue-start=\"132.18\" data-cue-end=\"132.52\">it</span> <span data-cue-start=\"132.52\" data-cue-end=\"132.92\">difficult?</span> <span data-cue-start=\"133.64\" data-cue-end=\"134.26\">Well,</span> <span data-cue-start=\"134.42\" data-cue-end=\"134.62\">some</span> <span data-cue-start=\"134.62\" data-cue-end=\"134.78\">of</span> <span data-cue-start=\"134.78\" data-cue-end=\"135.14\">it.</span> <span data-cue-start=\"135.74\" data-cue-end=\"136.12\">I'm</span> <span data-cue-start=\"136.12\" data-cue-end=\"136.44\">doing</span> <span data-cue-start=\"136.44\" data-cue-end=\"136.96\">mechanical</span> <span data-cue-start=\"136.96\" data-cue-end=\"137.78\">engineering,</span> <span data-cue-start=\"138.30\" data-cue-end=\"138.50\">which</span> <span data-cue-start=\"138.50\" data-cue-end=\"138.70\">is</span> <span data-cue-start=\"138.70\" data-cue-end=\"139.04\">really</span> <span data-cue-start=\"139.04\" data-cue-end=\"139.94\">interesting,</span> <span data-cue-start=\"140.46\" data-cue-end=\"140.88\">but</span> <span data-cue-start=\"140.88\" data-cue-end=\"141.14\">it</span> <span data-cue-start=\"141.14\" data-cue-end=\"141.58\">covers</span> <span data-cue-start=\"141.58\" data-cue-end=\"142.06\">quite</span> <span data-cue-start=\"142.06\" data-cue-end=\"142.32\">a</span> <span data-cue-start=\"142.32\" data-cue-end=\"142.48\">lot</span> <span data-cue-start=\"142.48\" data-cue-end=\"142.66\">of</span> <span data-cue-start=\"142.66\" data-cue-end=\"143.24\">areas,</span> <span data-cue-start=\"143.72\" data-cue-end=\"144.10\">like</span> <span data-cue-start=\"144.10\" data-cue-end=\"144.94\">materials</span> <span data-cue-start=\"144.94\" data-cue-end=\"145.66\">science,</span> <span data-cue-start=\"146.56\" data-cue-end=\"146.98\">machine</span> <span data-cue-start=\"146.98\" data-cue-end=\"147.60\">design,</span> <span data-cue-start=\"148.32\" data-cue-end=\"148.74\">physics,</span> <span data-cue-start=\"149.56\" data-cue-end=\"149.78\">and</span> <span data-cue-start=\"149.78\" data-cue-end=\"149.88\">of</span> <span data-cue-start=\"149.88\" data-cue-end=\"150.28\">course,</span> <span data-cue-start=\"150.28\" data-cue-end=\"150.92\">mechanics.</span> <span data-cue-start=\"151.62\" data-cue-end=\"151.80\">And</span> <span data-cue-start=\"151.80\" data-cue-end=\"152.24\">they're</span> <span data-cue-start=\"152.24\" data-cue-end=\"152.48\">all</span> <span data-cue-start=\"152.48\" data-cue-end=\"153.02\">fine,</span> <span data-cue-start=\"153.46\" data-cue-end=\"153.92\">but</span> <span data-cue-start=\"153.92\" data-cue-end=\"154.20\">it's</span> <span data-cue-start=\"154.20\" data-cue-end=\"154.66\">maths</span> <span data-cue-start=\"154.66\" data-cue-end=\"155.10\">that</span> <span data-cue-start=\"155.10\" data-cue-end=\"155.38\">I'm</span> <span data-cue-start=\"155.38\" data-cue-end=\"155.80\">struggling</span> <span data-cue-start=\"155.80\" data-cue-end=\"156.32\">with.</span></span></p>\n<p><small>[02:36]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"156.67\" data-cue-end=\"156.97\">It's</span> <span data-cue-start=\"156.97\" data-cue-end=\"157.07\">a</span> <span data-cue-start=\"157.07\" data-cue-end=\"157.35\">lot</span> <span data-cue-start=\"157.35\" data-cue-end=\"157.83\">harder</span> <span data-cue-start=\"157.83\" data-cue-end=\"158.19\">than</span> <span data-cue-start=\"158.19\" data-cue-end=\"158.29\">it</span> <span data-cue-start=\"158.29\" data-cue-end=\"158.53\">was</span> <span data-cue-start=\"158.53\" data-cue-end=\"158.71\">at</span> <span data-cue-start=\"158.71\" data-cue-end=\"159.09\">school.</span> <span data-cue-start=\"159.73\" data-cue-end=\"159.75\">I</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"159.75\" data-cue-end=\"159.97\">can</span> <span data-cue-start=\"159.97\" data-cue-end=\"160.41\">believe</span> <span data-cue-start=\"160.41\" data-cue-end=\"160.95\">it.</span> <span data-cue-start=\"161.39\" data-cue-end=\"161.71\">It</span> <span data-cue-start=\"161.71\" data-cue-end=\"161.97\">all</span> <span data-cue-start=\"161.97\" data-cue-end=\"162.45\">sounds</span> <span data-cue-start=\"162.45\" data-cue-end=\"162.75\">very</span> <span data-cue-start=\"162.75\" data-cue-end=\"163.19\">difficult</span> <span data-cue-start=\"163.19\" data-cue-end=\"163.49\">to</span> <span data-cue-start=\"163.49\" data-cue-end=\"163.81\">me.</span> <span data-cue-start=\"164.41\" data-cue-end=\"164.57\">But</span> <span data-cue-start=\"164.57\" data-cue-end=\"164.81\">then</span> <span data-cue-start=\"164.81\" data-cue-end=\"165.13\">I</span> <span data-cue-start=\"165.13\" data-cue-end=\"165.33\">never</span> <span data-cue-start=\"165.33\" data-cue-end=\"165.63\">was</span> <span data-cue-start=\"165.63\" data-cue-end=\"165.93\">very</span> <span data-cue-start=\"165.93\" data-cue-end=\"166.11\">good</span> <span data-cue-start=\"166.11\" data-cue-end=\"166.31\">at</span> <span data-cue-start=\"166.31\" data-cue-end=\"166.73\">mechanical</span> <span data-cue-start=\"166.73\" data-cue-end=\"167.45\">things.</span> <span data-cue-start=\"168.13\" data-cue-end=\"168.39\">I</span> <span data-cue-start=\"168.39\" data-cue-end=\"168.73\">suppose</span> <span data-cue-start=\"168.73\" data-cue-end=\"168.95\">it</span> <span data-cue-start=\"168.95\" data-cue-end=\"169.09\">must</span> <span data-cue-start=\"169.09\" data-cue-end=\"169.57\">involve</span> <span data-cue-start=\"169.57\" data-cue-end=\"170.01\">some</span> <span data-cue-start=\"170.01\" data-cue-end=\"170.49\">practical</span> <span data-cue-start=\"170.49\" data-cue-end=\"171.01\">work.</span> <span data-cue-start=\"171.37\" data-cue-end=\"171.63\">Well,</span> <span data-cue-start=\"171.69\" data-cue-end=\"171.91\">not</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"171.91\" data-cue-end=\"172.09\">at</span> <span data-cue-start=\"172.09\" data-cue-end=\"172.27\">the</span> <span data-cue-start=\"172.27\" data-cue-end=\"172.79\">moment.</span> <span data-cue-start=\"173.47\" data-cue-end=\"174.07\">Currently,</span> <span data-cue-start=\"174.49\" data-cue-end=\"174.77\">it's</span> <span data-cue-start=\"174.77\" data-cue-end=\"174.99\">nearly</span> <span data-cue-start=\"174.99\" data-cue-end=\"175.41\">all</span> <span data-cue-start=\"175.41\" data-cue-end=\"175.95\">theory.</span> <span data-cue-start=\"176.77\" data-cue-end=\"177.13\">So</span> <span data-cue-start=\"177.13\" data-cue-end=\"177.35\">it's</span> <span data-cue-start=\"177.35\" data-cue-end=\"177.43\">a</span> <span data-cue-start=\"177.43\" data-cue-end=\"177.57\">bit</span> <span data-cue-start=\"177.57\" data-cue-end=\"177.91\">heavy</span> <span data-cue-start=\"177.91\" data-cue-end=\"178.35\">going.</span> <span data-cue-start=\"179.07\" data-cue-end=\"179.31\">I</span> <span data-cue-start=\"179.31\" data-cue-end=\"179.45\">guess</span> <span data-cue-start=\"179.45\" data-cue-end=\"179.71\">you</span> <span data-cue-start=\"179.71\" data-cue-end=\"179.85\">need</span> <span data-cue-start=\"179.85\" data-cue-end=\"180.03\">to</span> <span data-cue-start=\"180.03\" data-cue-end=\"180.47\">start</span> <span data-cue-start=\"180.47\" data-cue-end=\"180.71\">with</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"180.71\" data-cue-end=\"181.07\">that</span> <span data-cue-start=\"181.07\" data-cue-end=\"181.45\">so</span> <span data-cue-start=\"181.45\" data-cue-end=\"181.63\">that</span> <span data-cue-start=\"181.63\" data-cue-end=\"181.79\">you</span> <span data-cue-start=\"181.79\" data-cue-end=\"181.95\">can</span> <span data-cue-start=\"181.95\" data-cue-end=\"182.15\">get</span> <span data-cue-start=\"182.15\" data-cue-end=\"182.31\">a</span> <span data-cue-start=\"182.31\" data-cue-end=\"182.73\">grasp</span> <span data-cue-start=\"182.73\" data-cue-end=\"183.03\">of</span> <span data-cue-start=\"183.03\" data-cue-end=\"183.23\">the</span> <span data-cue-start=\"183.23\" data-cue-end=\"183.69\">concept.</span></span></p>\n<p><small>[03:03]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"183.87\" data-cue-end=\"184.71\">and</span> <span data-cue-start=\"184.71\" data-cue-end=\"185.09\">learn</span> <span data-cue-start=\"185.09\" data-cue-end=\"185.29\">a</span> <span data-cue-start=\"185.29\" data-cue-end=\"185.53\">few</span> <span data-cue-start=\"185.53\" data-cue-end=\"186.01\">facts</span> <span data-cue-start=\"186.01\" data-cue-end=\"186.59\">before</span> <span data-cue-start=\"186.59\" data-cue-end=\"186.77\">you</span> <span data-cue-start=\"186.77\" data-cue-end=\"187.19\">start</span> <span data-cue-start=\"187.19\" data-cue-end=\"187.55\">putting</span> <span data-cue-start=\"187.55\" data-cue-end=\"187.77\">it</span> <span data-cue-start=\"187.77\" data-cue-end=\"188.03\">into</span> <span data-cue-start=\"188.03\" data-cue-end=\"188.57\">practice.</span> <span data-cue-start=\"189.31\" data-cue-end=\"189.59\">It</span> <span data-cue-start=\"189.59\" data-cue-end=\"189.75\">must</span> <span data-cue-start=\"189.75\" data-cue-end=\"189.97\">be</span> <span data-cue-start=\"189.97\" data-cue-end=\"190.09\">a</span> <span data-cue-start=\"190.09\" data-cue-end=\"190.29\">lot</span> <span data-cue-start=\"190.29\" data-cue-end=\"190.73\">different</span> <span data-cue-start=\"190.73\" data-cue-end=\"190.97\">to</span> <span data-cue-start=\"190.97\" data-cue-end=\"191.09\">the</span> <span data-cue-start=\"191.09\" data-cue-end=\"191.37\">course</span> <span data-cue-start=\"191.37\" data-cue-end=\"191.59\">that</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"191.59\" data-cue-end=\"191.99\">I'm</span> <span data-cue-start=\"191.99\" data-cue-end=\"192.41\">taking.</span> <span data-cue-start=\"193.07\" data-cue-end=\"193.25\">Yes,</span> <span data-cue-start=\"193.47\" data-cue-end=\"193.85\">but</span> <span data-cue-start=\"193.85\" data-cue-end=\"194.27\">in</span> <span data-cue-start=\"194.27\" data-cue-end=\"194.39\">a</span> <span data-cue-start=\"194.39\" data-cue-end=\"194.61\">few</span> <span data-cue-start=\"194.61\" data-cue-end=\"195.07\">weeks</span> <span data-cue-start=\"195.07\" data-cue-end=\"195.51\">we'll</span> <span data-cue-start=\"195.51\" data-cue-end=\"195.67\">be</span> <span data-cue-start=\"195.67\" data-cue-end=\"195.91\">having</span> <span data-cue-start=\"195.91\" data-cue-end=\"196.15\">a</span> <span data-cue-start=\"196.15\" data-cue-end=\"196.33\">lot</span> <span data-cue-start=\"196.33\" data-cue-end=\"196.61\">more</span> <span data-cue-start=\"196.61\" data-cue-end=\"197.25\">practical</span> <span data-cue-start=\"197.25\" data-cue-end=\"198.31\">experience.</span> <span data-cue-start=\"199.03\" data-cue-end=\"199.25\">In</span> <span data-cue-start=\"199.25\" data-cue-end=\"199.55\">fact,</span> <span data-cue-start=\"199.91\" data-cue-end=\"200.37\">I've</span> <span data-cue-start=\"200.37\" data-cue-end=\"200.57\">got</span> <span data-cue-start=\"200.57\" data-cue-end=\"200.79\">a</span> <span data-cue-start=\"200.79\" data-cue-end=\"201.19\">great</span> <span data-cue-start=\"201.19\" data-cue-end=\"201.89\">assignment</span> <span data-cue-start=\"201.89\" data-cue-end=\"202.21\">this</span> <span data-cue-start=\"202.21\" data-cue-end=\"202.73\">term,</span> <span data-cue-start=\"203.15\" data-cue-end=\"203.39\">working</span> <span data-cue-start=\"203.39\" data-cue-end=\"203.71\">on</span> <span data-cue-start=\"203.71\" data-cue-end=\"204.07\">jet</span> <span data-cue-start=\"204.07\" data-cue-end=\"204.67\">engines,</span> <span data-cue-start=\"205.21\" data-cue-end=\"205.49\">which</span> <span data-cue-start=\"205.49\" data-cue-end=\"205.83\">means</span> <span data-cue-start=\"205.83\" data-cue-end=\"206.13\">I'll</span> <span data-cue-start=\"206.13\" data-cue-end=\"206.29\">be</span> <span data-cue-start=\"206.29\" data-cue-end=\"206.51\">going</span> <span data-cue-start=\"206.51\" data-cue-end=\"206.75\">on</span> <span data-cue-start=\"206.75\" data-cue-end=\"206.91\">a</span> <span data-cue-start=\"206.91\" data-cue-end=\"207.13\">few</span> <span data-cue-start=\"207.13\" data-cue-end=\"207.61\">field</span> <span data-cue-start=\"207.61\" data-cue-end=\"208.03\">trips</span> <span data-cue-start=\"208.03\" data-cue-end=\"208.35\">to</span> <span data-cue-start=\"208.35\" data-cue-end=\"208.51\">a</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"208.51\" data-cue-end=\"208.85\">nearby</span> <span data-cue-start=\"208.85\" data-cue-end=\"209.41\">airport.</span> <span data-cue-start=\"209.83\" data-cue-end=\"210.19\">Oh,</span> <span data-cue-start=\"210.43\" data-cue-end=\"210.83\">that's</span> <span data-cue-start=\"210.83\" data-cue-end=\"211.31\">great!</span></span></p>\n<p><small>[03:32]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"212.03\" data-cue-end=\"212.33\">It</span> <span data-cue-start=\"212.33\" data-cue-end=\"212.71\">sounds</span> <span data-cue-start=\"212.71\" data-cue-end=\"212.99\">like</span> <span data-cue-start=\"212.99\" data-cue-end=\"213.23\">you're</span> <span data-cue-start=\"213.23\" data-cue-end=\"213.41\">going</span> <span data-cue-start=\"213.41\" data-cue-end=\"213.61\">to</span> <span data-cue-start=\"213.61\" data-cue-end=\"213.79\">be</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"213.79\" data-cue-end=\"214.09\">very</span> <span data-cue-start=\"214.09\" data-cue-end=\"214.51\">busy.</span> <span data-cue-start=\"215.03\" data-cue-end=\"215.29\">Yes,</span> <span data-cue-start=\"215.59\" data-cue-end=\"215.81\">I'm</span> <span data-cue-start=\"215.81\" data-cue-end=\"215.97\">not</span> <span data-cue-start=\"215.97\" data-cue-end=\"216.31\">sure</span> <span data-cue-start=\"216.31\" data-cue-end=\"216.63\">how</span> <span data-cue-start=\"216.63\" data-cue-end=\"216.83\">I'm</span> <span data-cue-start=\"216.83\" data-cue-end=\"217.01\">going</span> <span data-cue-start=\"217.01\" data-cue-end=\"217.23\">to</span> <span data-cue-start=\"217.23\" data-cue-end=\"217.51\">cope</span> <span data-cue-start=\"217.51\" data-cue-end=\"217.75\">with</span> <span data-cue-start=\"217.75\" data-cue-end=\"217.91\">the</span> <span data-cue-start=\"217.91\" data-cue-end=\"218.35\">work.</span> <span data-cue-start=\"219.31\" data-cue-end=\"219.47\">We</span> <span data-cue-start=\"219.47\" data-cue-end=\"219.63\">have</span> <span data-cue-start=\"219.63\" data-cue-end=\"219.77\">a</span> <span data-cue-start=\"219.77\" data-cue-end=\"219.99\">lot</span> <span data-cue-start=\"219.99\" data-cue-end=\"220.95\">of</span> lectures, <span data-cue-start=\"221.47\" data-cue-end=\"221.59\">and</span> <span data-cue-start=\"221.59\" data-cue-end=\"221.85\">that's</span> <span data-cue-start=\"221.85\" data-cue-end=\"222.23\">fine.</span> <span data-cue-start=\"222.87\" data-cue-end=\"223.01\">The</span> <span data-cue-start=\"223.01\" data-cue-end=\"223.53\">lecturers</span> <span data-cue-start=\"223.53\" data-cue-end=\"223.71\">are</span> <span data-cue-start=\"223.71\" data-cue-end=\"224.01\">very</span> <span data-cue-start=\"224.01\" data-cue-end=\"224.57\">knowledgeable,</span> <span data-cue-start=\"225.11\" data-cue-end=\"225.31\">and</span> <span data-cue-start=\"225.31\" data-cue-end=\"225.47\">I</span> <span data-cue-start=\"225.47\" data-cue-end=\"225.71\">learn</span> <span data-cue-start=\"225.71\" data-cue-end=\"225.89\">a</span> <span data-cue-start=\"225.89\" data-cue-end=\"226.05\">lot</span> <span data-cue-start=\"226.05\" data-cue-end=\"226.41\">from</span> <span data-cue-start=\"226.41\" data-cue-end=\"226.85\">them.</span> <span data-cue-start=\"227.47\" data-cue-end=\"227.71\">But</span> <span data-cue-start=\"227.71\" data-cue-end=\"227.89\">we</span> <span data-cue-start=\"227.89\" data-cue-end=\"228.21\">also</span> <span data-cue-start=\"228.21\" data-cue-end=\"228.55\">have</span> <span data-cue-start=\"228.55\" data-cue-end=\"228.69\">a</span> <span data-cue-start=\"228.69\" data-cue-end=\"228.85\">lot</span> <span data-cue-start=\"228.85\" data-cue-end=\"229.05\">of</span> <span data-cue-start=\"229.05\" data-cue-end=\"229.59\">seminars,</span> <span data-cue-start=\"230.07\" data-cue-end=\"230.61\">and</span> <span data-cue-start=\"230.61\" data-cue-end=\"230.79\">I</span> <span data-cue-start=\"230.79\" data-cue-end=\"231.19\">find,</span> <span data-cue-start=\"231.53\" data-cue-end=\"231.73\">with</span> <span data-cue-start=\"231.73\" data-cue-end=\"232.13\">so</span> <span data-cue-start=\"232.13\" data-cue-end=\"232.41\">many</span> <span data-cue-start=\"232.41\" data-cue-end=\"232.91\">people</span> <span data-cue-start=\"232.91\" data-cue-end=\"233.49\">expressing</span> <span data-cue-start=\"233.49\" data-cue-end=\"233.93\">their</span> <span data-cue-start=\"233.93\" data-cue-end=\"234.35\">views,</span> <span data-cue-start=\"234.81\" data-cue-end=\"235.07\">it</span> <span data-cue-start=\"235.07\" data-cue-end=\"235.35\">can</span> <span data-cue-start=\"235.35\" data-cue-end=\"235.65\">get</span> <span data-cue-start=\"235.65\" data-cue-end=\"235.91\">quite</span> <span data-cue-start=\"235.91\" data-cue-end=\"236.69\">frustrating.</span></span></p>\n<p><small>[03:57]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"237.58\" data-cue-end=\"238.00\">It</span> <span data-cue-start=\"238.00\" data-cue-end=\"238.16\">would</span> <span data-cue-start=\"238.16\" data-cue-end=\"238.34\">be</span> <span data-cue-start=\"238.34\" data-cue-end=\"238.70\">better</span> <span data-cue-start=\"238.70\" data-cue-end=\"239.02\">if</span> <span data-cue-start=\"239.02\" data-cue-end=\"239.24\">we</span> <span data-cue-start=\"239.24\" data-cue-end=\"239.60\">didn't</span> <span data-cue-start=\"239.60\" data-cue-end=\"239.88\">have</span> <span data-cue-start=\"239.88\" data-cue-end=\"240.20\">so</span> <span data-cue-start=\"240.20\" data-cue-end=\"240.54\">many</span> </span><span data-speaker=\"Speaker 4\"><span data-cue-start=\"240.54\" data-cue-end=\"240.76\">of</span> <span data-cue-start=\"240.76\" data-cue-end=\"241.20\">those.</span> <span data-cue-start=\"241.62\" data-cue-end=\"241.82\">Yes,</span> <span data-cue-start=\"242.10\" data-cue-end=\"242.42\">it's</span> <span data-cue-start=\"242.42\" data-cue-end=\"242.58\">the</span> <span data-cue-start=\"242.58\" data-cue-end=\"242.82\">same</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"242.82\" data-cue-end=\"243.10\">for</span> <span data-cue-start=\"243.10\" data-cue-end=\"243.48\">me.</span> <span data-cue-start=\"258.79\" data-cue-end=\"258.91\">Now</span> <span data-cue-start=\"258.91\" data-cue-end=\"259.29\">listen</span> <span data-cue-start=\"259.29\" data-cue-end=\"259.83\">and</span> <span data-cue-start=\"259.83\" data-cue-end=\"260.25\">answer</span> <span data-cue-start=\"260.25\" data-cue-end=\"260.75\">questions</span> <span data-cue-start=\"260.75\" data-cue-end=\"261.49\">27</span> <span data-cue-start=\"261.49\" data-cue-end=\"261.87\">to</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"261.87\" data-cue-end=\"262.33\">30.</span> <span data-cue-start=\"264.37\" data-cue-end=\"264.65\">How</span> <span data-cue-start=\"264.65\" data-cue-end=\"264.85\">are</span> <span data-cue-start=\"264.85\" data-cue-end=\"264.95\">the</span> <span data-cue-start=\"264.95\" data-cue-end=\"265.45\">students</span> <span data-cue-start=\"265.45\" data-cue-end=\"265.87\">at</span> <span data-cue-start=\"265.87\" data-cue-end=\"266.09\">your</span> <span data-cue-start=\"266.09\" data-cue-end=\"266.41\">place?</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"267.19\" data-cue-end=\"267.35\">Well,</span> <span data-cue-start=\"267.47\" data-cue-end=\"267.73\">I</span> <span data-cue-start=\"267.73\" data-cue-end=\"268.01\">haven't</span> <span data-cue-start=\"268.01\" data-cue-end=\"268.29\">really</span> <span data-cue-start=\"268.29\" data-cue-end=\"268.63\">met</span> <span data-cue-start=\"268.63\" data-cue-end=\"269.09\">anyone</span> <span data-cue-start=\"269.09\" data-cue-end=\"269.51\">yet.</span> <span data-cue-start=\"270.19\" data-cue-end=\"270.43\">They</span> <span data-cue-start=\"270.43\" data-cue-end=\"270.59\">all</span> <span data-cue-start=\"270.59\" data-cue-end=\"270.83\">seem</span> <span data-cue-start=\"270.83\" data-cue-end=\"270.93\">a</span> <span data-cue-start=\"270.93\" data-cue-end=\"271.07\">bit</span> <span data-cue-start=\"271.07\" data-cue-end=\"271.55\">quiet.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"272.31\" data-cue-end=\"272.51\">Perhaps</span> <span data-cue-start=\"272.51\" data-cue-end=\"272.85\">they're</span> <span data-cue-start=\"272.85\" data-cue-end=\"273.21\">working</span> <span data-cue-start=\"273.21\" data-cue-end=\"273.71\">hard.</span> <span data-cue-start=\"274.51\" data-cue-end=\"274.59\">They</span> <span data-cue-start=\"274.59\" data-cue-end=\"274.89\">don't</span> <span data-cue-start=\"274.89\" data-cue-end=\"275.19\">appear</span> <span data-cue-start=\"275.19\" data-cue-end=\"275.39\">to</span> <span data-cue-start=\"275.39\" data-cue-end=\"275.55\">be</span> <span data-cue-start=\"275.55\" data-cue-end=\"275.79\">very</span> <span data-cue-start=\"275.79\" data-cue-end=\"276.49\">studious</span> <span data-cue-start=\"276.49\" data-cue-end=\"276.95\">here,</span> <span data-cue-start=\"277.37\" data-cue-end=\"277.73\">but</span> <span data-cue-start=\"277.73\" data-cue-end=\"278.01\">they</span> <span data-cue-start=\"278.01\" data-cue-end=\"278.21\">are</span> <span data-cue-start=\"278.21\" data-cue-end=\"278.67\">very</span> <span data-cue-start=\"278.67\" data-cue-end=\"279.19\">friendly.</span></span></p>\n<p><small>[04:39]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"279.93\" data-cue-end=\"280.23\">I</span> <span data-cue-start=\"280.23\" data-cue-end=\"280.37\">must</span> <span data-cue-start=\"280.37\" data-cue-end=\"280.75\">say,</span> <span data-cue-start=\"281.07\" data-cue-end=\"281.31\">I've</span> <span data-cue-start=\"281.31\" data-cue-end=\"281.47\">been</span> <span data-cue-start=\"281.47\" data-cue-end=\"281.75\">doing</span> <span data-cue-start=\"281.75\" data-cue-end=\"281.99\">a</span> <span data-cue-start=\"281.99\" data-cue-end=\"282.23\">lot</span> <span data-cue-start=\"282.23\" data-cue-end=\"282.43\">of</span> <span data-cue-start=\"282.43\" data-cue-end=\"282.79\">sitting</span> <span data-cue-start=\"282.79\" data-cue-end=\"283.25\">around</span> <span data-cue-start=\"283.25\" data-cue-end=\"283.59\">and</span> <span data-cue-start=\"283.59\" data-cue-end=\"284.11\">chatting</span> <span data-cue-start=\"284.11\" data-cue-end=\"284.63\">over</span> <span data-cue-start=\"284.63\" data-cue-end=\"284.81\">the</span> <span data-cue-start=\"284.81\" data-cue-end=\"285.07\">last</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"285.07\" data-cue-end=\"285.35\">week</span> <span data-cue-start=\"285.35\" data-cue-end=\"285.53\">or</span> <span data-cue-start=\"285.53\" data-cue-end=\"285.89\">so.</span> <span data-cue-start=\"286.43\" data-cue-end=\"286.55\">Well,</span> <span data-cue-start=\"286.57\" data-cue-end=\"286.87\">that's</span> <span data-cue-start=\"286.87\" data-cue-end=\"287.17\">good.</span> <span data-cue-start=\"287.85\" data-cue-end=\"288.19\">The</span> <span data-cue-start=\"288.19\" data-cue-end=\"288.41\">only</span> <span data-cue-start=\"288.41\" data-cue-end=\"288.87\">person</span> <span data-cue-start=\"288.87\" data-cue-end=\"289.31\">I've</span> <span data-cue-start=\"289.31\" data-cue-end=\"289.65\">spoken</span> <span data-cue-start=\"289.65\" data-cue-end=\"290.15\">to</span> <span data-cue-start=\"290.15\" data-cue-end=\"290.57\">really</span> <span data-cue-start=\"290.57\" data-cue-end=\"290.99\">is</span> <span data-cue-start=\"290.99\" data-cue-end=\"291.23\">my</span> <span data-cue-start=\"291.23\" data-cue-end=\"291.61\">tutor.</span> <span data-cue-start=\"292.73\" data-cue-end=\"293.05\">He's</span> <span data-cue-start=\"293.05\" data-cue-end=\"293.31\">very</span> <span data-cue-start=\"293.31\" data-cue-end=\"294.15\">approachable</span> <span data-cue-start=\"294.15\" data-cue-end=\"294.91\">and</span> <span data-cue-start=\"294.91\" data-cue-end=\"295.19\">seems</span> <span data-cue-start=\"295.19\" data-cue-end=\"295.47\">to</span> <span data-cue-start=\"295.47\" data-cue-end=\"296.07\">understand</span> <span data-cue-start=\"296.07\" data-cue-end=\"296.51\">how</span> <span data-cue-start=\"296.51\" data-cue-end=\"296.87\">difficult</span> <span data-cue-start=\"296.87\" data-cue-end=\"297.31\">it</span> <span data-cue-start=\"297.31\" data-cue-end=\"297.57\">can</span> <span data-cue-start=\"297.57\" data-cue-end=\"297.89\">be</span> <span data-cue-start=\"297.89\" data-cue-end=\"298.47\">starting</span> <span data-cue-start=\"298.47\" data-cue-end=\"299.23\">university.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"300.17\" data-cue-end=\"300.61\">It's</span> <span data-cue-start=\"300.61\" data-cue-end=\"300.81\">good</span> <span data-cue-start=\"300.81\" data-cue-end=\"301.05\">to</span> <span data-cue-start=\"301.05\" data-cue-end=\"301.23\">have</span> <span data-cue-start=\"301.23\" data-cue-end=\"301.63\">someone</span> <span data-cue-start=\"301.63\" data-cue-end=\"301.87\">you</span> <span data-cue-start=\"301.87\" data-cue-end=\"302.05\">can</span> <span data-cue-start=\"302.05\" data-cue-end=\"302.33\">talk</span> <span data-cue-start=\"302.33\" data-cue-end=\"302.77\">to</span> <span data-cue-start=\"302.77\" data-cue-end=\"303.73\">and</span> <span data-cue-start=\"303.73\" data-cue-end=\"304.11\">he</span> <span data-cue-start=\"304.11\" data-cue-end=\"304.35\">may</span> <span data-cue-start=\"304.35\" data-cue-end=\"304.63\">help</span> <span data-cue-start=\"304.63\" data-cue-end=\"304.87\">you</span> <span data-cue-start=\"304.87\" data-cue-end=\"305.17\">meet</span> <span data-cue-start=\"305.17\" data-cue-end=\"305.41\">other</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"305.41\" data-cue-end=\"305.91\">students.</span> <span data-cue-start=\"306.55\" data-cue-end=\"306.97\">Actually,</span> <span data-cue-start=\"307.03\" data-cue-end=\"307.35\">that</span> <span data-cue-start=\"307.35\" data-cue-end=\"307.83\">doesn't</span> <span data-cue-start=\"307.83\" data-cue-end=\"308.03\">bother</span> <span data-cue-start=\"308.03\" data-cue-end=\"308.61\">me.</span></span></p>\n<p><small>[05:09]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"309.08\" data-cue-end=\"309.40\">I'm</span> <span data-cue-start=\"309.40\" data-cue-end=\"309.64\">bound</span> <span data-cue-start=\"309.64\" data-cue-end=\"309.96\">to</span> <span data-cue-start=\"309.96\" data-cue-end=\"310.12\">get</span> <span data-cue-start=\"310.12\" data-cue-end=\"310.36\">to</span> <span data-cue-start=\"310.36\" data-cue-end=\"310.56\">know</span> <span data-cue-start=\"310.56\" data-cue-end=\"310.88\">some</span> <span data-cue-start=\"310.88\" data-cue-end=\"311.30\">people</span> <span data-cue-start=\"311.30\" data-cue-end=\"311.68\">sooner</span> <span data-cue-start=\"311.68\" data-cue-end=\"312.02\">or</span> <span data-cue-start=\"312.02\" data-cue-end=\"312.60\">later.</span> <span data-cue-start=\"313.40\" data-cue-end=\"313.66\">It's</span> <span data-cue-start=\"313.66\" data-cue-end=\"313.92\">more</span> <span data-cue-start=\"313.92\" data-cue-end=\"314.14\">a</span> <span data-cue-start=\"314.14\" data-cue-end=\"314.52\">question</span> <span data-cue-start=\"314.52\" data-cue-end=\"315.04\">of</span> <span data-cue-start=\"315.04\" data-cue-end=\"315.42\">finding</span> <span data-cue-start=\"315.42\" data-cue-end=\"315.76\">out</span> <span data-cue-start=\"315.76\" data-cue-end=\"316.04\">what</span> <span data-cue-start=\"316.04\" data-cue-end=\"316.22\">I</span> <span data-cue-start=\"316.22\" data-cue-end=\"316.34\">need</span> <span data-cue-start=\"316.34\" data-cue-end=\"316.58\">to</span> <span data-cue-start=\"316.58\" data-cue-end=\"317.02\">do,</span> <span data-cue-start=\"317.20\" data-cue-end=\"317.40\">where</span> <span data-cue-start=\"317.40\" data-cue-end=\"317.58\">to</span> <span data-cue-start=\"317.58\" data-cue-end=\"317.96\">go</span> <span data-cue-start=\"317.96\" data-cue-end=\"318.18\">and</span> <span data-cue-start=\"318.18\" data-cue-end=\"318.46\">so</span> <span data-cue-start=\"318.46\" data-cue-end=\"318.76\">on.</span> <span data-cue-start=\"319.32\" data-cue-end=\"319.54\">I</span> <span data-cue-start=\"319.54\" data-cue-end=\"319.74\">hope</span> <span data-cue-start=\"319.74\" data-cue-end=\"319.98\">he</span> <span data-cue-start=\"319.98\" data-cue-end=\"320.16\">can</span> <span data-cue-start=\"320.16\" data-cue-end=\"320.38\">help</span> <span data-cue-start=\"320.38\" data-cue-end=\"320.52\">me</span> <span data-cue-start=\"320.52\" data-cue-end=\"320.72\">with</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"320.72\" data-cue-end=\"321.06\">that.</span> <span data-cue-start=\"321.38\" data-cue-end=\"321.68\">Oh,</span> <span data-cue-start=\"321.80\" data-cue-end=\"322.04\">I</span> <span data-cue-start=\"322.04\" data-cue-end=\"322.22\">would</span> <span data-cue-start=\"322.22\" data-cue-end=\"322.40\">have</span> <span data-cue-start=\"322.40\" data-cue-end=\"322.74\">thought</span> <span data-cue-start=\"322.74\" data-cue-end=\"323.26\">so.</span> <span data-cue-start=\"324.16\" data-cue-end=\"324.42\">Well,</span> <span data-cue-start=\"324.66\" data-cue-end=\"325.02\">we</span> <span data-cue-start=\"325.02\" data-cue-end=\"325.36\">certainly</span> <span data-cue-start=\"325.36\" data-cue-end=\"325.86\">have</span> <span data-cue-start=\"325.86\" data-cue-end=\"326.00\">a</span> <span data-cue-start=\"326.00\" data-cue-end=\"326.16\">lot</span> <span data-cue-start=\"326.16\" data-cue-end=\"326.36\">of</span> <span data-cue-start=\"326.36\" data-cue-end=\"326.68\">work</span> <span data-cue-start=\"326.68\" data-cue-end=\"326.92\">ahead</span> <span data-cue-start=\"326.92\" data-cue-end=\"327.08\">of</span> <span data-cue-start=\"327.08\" data-cue-end=\"327.46\">us.</span> <span data-cue-start=\"328.06\" data-cue-end=\"328.24\">It</span> <span data-cue-start=\"328.24\" data-cue-end=\"328.50\">seems</span> <span data-cue-start=\"328.50\" data-cue-end=\"328.76\">like</span> <span data-cue-start=\"328.76\" data-cue-end=\"328.92\">a</span> <span data-cue-start=\"328.92\" data-cue-end=\"329.12\">long</span> <span data-cue-start=\"329.12\" data-cue-end=\"329.56\">time,</span> <span data-cue-start=\"329.66\" data-cue-end=\"329.90\">doesn't</span> <span data-cue-start=\"329.90\" data-cue-end=\"330.24\">it?</span> <span data-cue-start=\"330.80\" data-cue-end=\"331.10\">Studying</span> <span data-cue-start=\"331.10\" data-cue-end=\"331.42\">for</span> <span data-cue-start=\"331.42\" data-cue-end=\"331.76\">three</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"331.76\" data-cue-end=\"332.20\">years.</span> <span data-cue-start=\"332.72\" data-cue-end=\"332.90\">Yes,</span> <span data-cue-start=\"333.00\" data-cue-end=\"333.16\">it</span> <span data-cue-start=\"333.16\" data-cue-end=\"333.52\">does.</span> <span data-cue-start=\"334.00\" data-cue-end=\"334.24\">But</span> <span data-cue-start=\"334.24\" data-cue-end=\"334.68\">I'm</span> <span data-cue-start=\"334.68\" data-cue-end=\"335.02\">sure</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"335.02\" data-cue-end=\"335.34\">it'll</span> <span data-cue-start=\"335.34\" data-cue-end=\"335.52\">go</span> <span data-cue-start=\"335.52\" data-cue-end=\"335.94\">quickly.</span></span></p>\n<p><small>[05:36]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"336.92\" data-cue-end=\"337.34\">You</span> <span data-cue-start=\"337.34\" data-cue-end=\"337.52\">know,</span> <span data-cue-start=\"337.72\" data-cue-end=\"338.04\">I'm</span> <span data-cue-start=\"338.04\" data-cue-end=\"338.44\">really</span> <span data-cue-start=\"338.44\" data-cue-end=\"339.08\">dreading</span> <span data-cue-start=\"339.08\" data-cue-end=\"339.24\">the</span> <span data-cue-start=\"339.24\" data-cue-end=\"339.62\">first</span> <span data-cue-start=\"339.62\" data-cue-end=\"340.28\">assessment.</span> <span data-cue-start=\"340.84\" data-cue-end=\"341.12\">Yes.</span> <span data-cue-start=\"341.86\" data-cue-end=\"342.08\">For</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"342.08\" data-cue-end=\"342.24\">the</span> <span data-cue-start=\"342.24\" data-cue-end=\"342.52\">course</span> <span data-cue-start=\"342.52\" data-cue-end=\"343.06\">I'm</span> <span data-cue-start=\"343.06\" data-cue-end=\"343.36\">doing,</span> <span data-cue-start=\"343.74\" data-cue-end=\"343.98\">we</span> <span data-cue-start=\"343.98\" data-cue-end=\"344.20\">have</span> <span data-cue-start=\"344.20\" data-cue-end=\"344.42\">to</span> <span data-cue-start=\"344.42\" data-cue-end=\"344.66\">hand</span> <span data-cue-start=\"344.66\" data-cue-end=\"344.90\">our</span> <span data-cue-start=\"344.90\" data-cue-end=\"345.32\">first</span> <span data-cue-start=\"345.32\" data-cue-end=\"345.60\">one</span> <span data-cue-start=\"345.60\" data-cue-end=\"345.82\">in</span> <span data-cue-start=\"345.82\" data-cue-end=\"346.02\">at</span> <span data-cue-start=\"346.02\" data-cue-end=\"346.14\">the</span> <span data-cue-start=\"346.14\" data-cue-end=\"346.30\">end</span> <span data-cue-start=\"346.30\" data-cue-end=\"346.46\">of</span> <span data-cue-start=\"346.46\" data-cue-end=\"346.76\">next</span> <span data-cue-start=\"346.76\" data-cue-end=\"347.20\">month.</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"347.58\" data-cue-end=\"347.88\">Really?</span> <span data-cue-start=\"348.64\" data-cue-end=\"349.02\">So,</span> <span data-cue-start=\"349.34\" data-cue-end=\"349.68\">have</span> <span data-cue-start=\"349.68\" data-cue-end=\"349.86\">you</span> <span data-cue-start=\"349.86\" data-cue-end=\"350.00\">got</span> <span data-cue-start=\"350.00\" data-cue-end=\"350.14\">the</span> <span data-cue-start=\"350.14\" data-cue-end=\"350.46\">topic</span> <span data-cue-start=\"350.46\" data-cue-end=\"350.82\">yet?</span> <span data-cue-start=\"351.06\" data-cue-end=\"351.50\">No,</span> <span data-cue-start=\"352.04\" data-cue-end=\"352.34\">but</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"352.34\" data-cue-end=\"352.78\">we'll</span> <span data-cue-start=\"352.78\" data-cue-end=\"352.92\">get</span> <span data-cue-start=\"352.92\" data-cue-end=\"353.14\">it</span> <span data-cue-start=\"353.14\" data-cue-end=\"353.58\">soon.</span> <span data-cue-start=\"354.24\" data-cue-end=\"354.50\">I'm</span> <span data-cue-start=\"354.50\" data-cue-end=\"354.68\">not</span> <span data-cue-start=\"354.68\" data-cue-end=\"355.02\">sure</span> <span data-cue-start=\"355.02\" data-cue-end=\"355.34\">how</span> <span data-cue-start=\"355.34\" data-cue-end=\"355.54\">much</span> <span data-cue-start=\"355.54\" data-cue-end=\"355.74\">we</span> <span data-cue-start=\"355.74\" data-cue-end=\"355.92\">have</span> <span data-cue-start=\"355.92\" data-cue-end=\"356.10\">to</span> <span data-cue-start=\"356.10\" data-cue-end=\"356.36\">write</span> <span data-cue-start=\"356.36\" data-cue-end=\"356.82\">yet.</span> <span data-cue-start=\"357.50\" data-cue-end=\"357.70\">Not</span> <span data-cue-start=\"357.70\" data-cue-end=\"358.00\">too</span> <span data-cue-start=\"358.00\" data-cue-end=\"358.30\">much,</span> <span data-cue-start=\"358.34\" data-cue-end=\"358.50\">I</span> <span data-cue-start=\"358.50\" data-cue-end=\"358.78\">hope.</span> <span data-cue-start=\"358.98\" data-cue-end=\"359.34\">I</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"359.34\" data-cue-end=\"359.52\">know</span> <span data-cue-start=\"359.52\" data-cue-end=\"359.68\">what</span> <span data-cue-start=\"359.68\" data-cue-end=\"359.82\">you</span> <span data-cue-start=\"359.82\" data-cue-end=\"360.18\">mean.</span> <span data-cue-start=\"361.00\" data-cue-end=\"361.26\">And</span> <span data-cue-start=\"361.26\" data-cue-end=\"361.50\">it's</span> <span data-cue-start=\"361.50\" data-cue-end=\"361.72\">hard</span> <span data-cue-start=\"361.72\" data-cue-end=\"361.96\">to</span> <span data-cue-start=\"361.96\" data-cue-end=\"362.52\">study,</span> <span data-cue-start=\"362.96\" data-cue-end=\"363.36\">especially</span> <span data-cue-start=\"363.36\" data-cue-end=\"363.84\">where</span> <span data-cue-start=\"363.84\" data-cue-end=\"364.08\">I</span> <span data-cue-start=\"364.08\" data-cue-end=\"364.28\">am</span> <span data-cue-start=\"364.28\" data-cue-end=\"364.66\">now.</span> <span data-cue-start=\"365.02\" data-cue-end=\"365.40\">Oh?</span></span></p>\n<p><small>[06:05]</small> <span data-speaker=\"Speaker 2\"><span data-cue-start=\"365.90\" data-cue-end=\"366.28\">Where</span> <span data-cue-start=\"366.28\" data-cue-end=\"366.44\">are</span> <span data-cue-start=\"366.44\" data-cue-end=\"366.56\">you</span> <span data-cue-start=\"366.56\" data-cue-end=\"366.88\">living?</span> <span data-cue-start=\"367.42\" data-cue-end=\"367.60\">I'm</span> <span data-cue-start=\"367.60\" data-cue-end=\"367.84\">living</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"367.84\" data-cue-end=\"368.10\">in</span> <span data-cue-start=\"368.10\" data-cue-end=\"368.22\">a</span> <span data-cue-start=\"368.22\" data-cue-end=\"368.44\">hall</span> <span data-cue-start=\"368.44\" data-cue-end=\"368.66\">of</span> <span data-cue-start=\"368.66\" data-cue-end=\"369.30\">residence.</span> I <span data-cue-start=\"370.24\" data-cue-end=\"370.56\">thought</span> <span data-cue-start=\"370.56\" data-cue-end=\"370.80\">that</span> <span data-cue-start=\"370.80\" data-cue-end=\"371.00\">would</span> <span data-cue-start=\"371.00\" data-cue-end=\"371.20\">be</span> <span data-cue-start=\"371.20\" data-cue-end=\"371.34\">a</span> <span data-cue-start=\"371.34\" data-cue-end=\"371.50\">good</span> <span data-cue-start=\"371.50\" data-cue-end=\"372.16\">idea,</span> <span data-cue-start=\"372.66\" data-cue-end=\"373.14\">as</span> <span data-cue-start=\"373.14\" data-cue-end=\"373.58\">there'd</span> <span data-cue-start=\"373.58\" data-cue-end=\"373.74\">be</span> <span data-cue-start=\"373.74\" data-cue-end=\"373.88\">a</span> <span data-cue-start=\"373.88\" data-cue-end=\"374.02\">lot</span> <span data-cue-start=\"374.02\" data-cue-end=\"374.24\">of</span> <span data-cue-start=\"374.24\" data-cue-end=\"374.54\">people</span> <span data-cue-start=\"374.54\" data-cue-end=\"375.04\">around,</span> <span data-cue-start=\"375.74\" data-cue-end=\"376.00\">but</span> <span data-cue-start=\"376.00\" data-cue-end=\"376.40\">I'm</span> <span data-cue-start=\"376.40\" data-cue-end=\"376.78\">finding</span> <span data-cue-start=\"376.78\" data-cue-end=\"377.04\">it</span> <span data-cue-start=\"377.04\" data-cue-end=\"377.14\">a</span> <span data-cue-start=\"377.14\" data-cue-end=\"377.30\">bit</span> <span data-cue-start=\"377.30\" data-cue-end=\"377.84\">noisy.</span> <span data-cue-start=\"378.70\" data-cue-end=\"378.96\">I</span> <span data-cue-start=\"378.96\" data-cue-end=\"379.12\">can</span> <span data-cue-start=\"379.12\" data-cue-end=\"379.38\">see</span> <span data-cue-start=\"379.38\" data-cue-end=\"379.58\">that</span> <span data-cue-start=\"379.58\" data-cue-end=\"379.84\">I'm</span> <span data-cue-start=\"379.84\" data-cue-end=\"380.04\">going</span> <span data-cue-start=\"380.04\" data-cue-end=\"380.28\">to</span> <span data-cue-start=\"380.28\" data-cue-end=\"380.48\">have</span> <span data-cue-start=\"380.48\" data-cue-end=\"381.10\">problems</span> <span data-cue-start=\"381.10\" data-cue-end=\"381.60\">when</span> <span data-cue-start=\"381.60\" data-cue-end=\"381.76\">I</span> <span data-cue-start=\"381.76\" data-cue-end=\"382.06\">really</span> <span data-cue-start=\"382.06\" data-cue-end=\"382.48\">need</span> <span data-cue-start=\"382.48\" data-cue-end=\"382.70\">to</span> <span data-cue-start=\"382.70\" data-cue-end=\"382.88\">get</span> <span data-cue-start=\"382.88\" data-cue-end=\"383.20\">down</span> <span data-cue-start=\"383.20\" data-cue-end=\"383.36\">to</span> <span data-cue-start=\"383.36\" data-cue-end=\"383.58\">some</span> <span data-cue-start=\"383.58\" data-cue-end=\"384.06\">work.</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"384.52\" data-cue-end=\"385.00\">So,</span> <span data-cue-start=\"385.00\" data-cue-end=\"385.52\">I</span> <span data-cue-start=\"385.52\" data-cue-end=\"385.70\">guess</span> <span data-cue-start=\"385.70\" data-cue-end=\"385.96\">you</span> <span data-cue-start=\"385.96\" data-cue-end=\"386.18\">need</span> <span data-cue-start=\"386.18\" data-cue-end=\"386.36\">to</span> <span data-cue-start=\"386.36\" data-cue-end=\"386.50\">be</span> <span data-cue-start=\"386.50\" data-cue-end=\"386.94\">somewhere</span> <span data-cue-start=\"386.94\" data-cue-end=\"387.32\">on</span> <span data-cue-start=\"387.32\" data-cue-end=\"387.52\">your</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"387.52\" data-cue-end=\"387.84\">own</span> <span data-cue-start=\"387.84\" data-cue-end=\"388.14\">then?</span> <span data-cue-start=\"388.46\" data-cue-end=\"388.82\">Yes.</span> <span data-cue-start=\"389.62\" data-cue-end=\"389.76\">Well,</span> <span data-cue-start=\"389.90\" data-cue-end=\"390.10\">I</span> <span data-cue-start=\"390.10\" data-cue-end=\"390.32\">do</span> <span data-cue-start=\"390.32\" data-cue-end=\"390.62\">like</span> <span data-cue-start=\"390.62\" data-cue-end=\"390.86\">to</span> <span data-cue-start=\"390.86\" data-cue-end=\"391.14\">have</span> <span data-cue-start=\"391.14\" data-cue-end=\"391.48\">some</span> <span data-cue-start=\"391.48\" data-cue-end=\"391.88\">people</span> <span data-cue-start=\"391.88\" data-cue-end=\"392.34\">around</span> <span data-cue-start=\"392.34\" data-cue-end=\"392.80\">me.</span></span></p>\n<p><small>[06:33]</small> <span data-speaker=\"Speaker 3\"><span data-cue-start=\"393.18\" data-cue-end=\"393.60\">So,</span> <span data-cue-start=\"393.84\" data-cue-end=\"394.04\">I'd</span> <span data-cue-start=\"394.04\" data-cue-end=\"394.36\">prefer</span> <span data-cue-start=\"394.36\" data-cue-end=\"394.68\">to</span> <span data-cue-start=\"394.68\" data-cue-end=\"394.86\">live</span> <span data-cue-start=\"394.86\" data-cue-end=\"395.08\">with</span> <span data-cue-start=\"395.08\" data-cue-end=\"395.26\">a</span> <span data-cue-start=\"395.26\" data-cue-end=\"395.66\">family</span> <span data-cue-start=\"395.66\" data-cue-end=\"396.46\">somewhere,</span> <span data-cue-start=\"396.76\" data-cue-end=\"396.96\">in</span> <span data-cue-start=\"396.96\" data-cue-end=\"397.10\">a</span> <span data-cue-start=\"397.10\" data-cue-end=\"397.54\">house</span> <span data-cue-start=\"397.54\" data-cue-end=\"397.98\">not</span> <span data-cue-start=\"397.98\" data-cue-end=\"398.24\">too</span> <span data-cue-start=\"398.24\" data-cue-end=\"398.60\">far</span> <span data-cue-start=\"398.60\" data-cue-end=\"398.86\">from</span> <span data-cue-start=\"398.86\" data-cue-end=\"399.00\">the</span> <span data-cue-start=\"399.00\" data-cue-end=\"399.56\">university.</span> <span data-cue-start=\"400.30\" data-cue-end=\"400.74\">Well,</span> </span><span data-speaker=\"Speaker 2\"><span data-cue-start=\"401.00\" data-cue-end=\"401.28\">good</span> <span data-cue-start=\"401.28\" data-cue-end=\"401.50\">luck</span> <span data-cue-start=\"401.50\" data-cue-end=\"401.74\">with</span> <span data-cue-start=\"401.74\" data-cue-end=\"401.98\">that.</span> </span><span data-speaker=\"Speaker 3\"><span data-cue-start=\"402.28\" data-cue-end=\"402.48\">Yes,</span> <span data-cue-start=\"402.66\" data-cue-end=\"402.90\">thanks.</span> <span data-cue-start=\"403.62\" data-cue-end=\"403.80\">And</span> <span data-cue-start=\"403.80\" data-cue-end=\"404.08\">good</span> <span data-cue-start=\"404.08\" data-cue-end=\"404.30\">luck</span> <span data-cue-start=\"404.30\" data-cue-end=\"404.54\">to</span> <span data-cue-start=\"404.54\" data-cue-end=\"404.76\">you</span> <span data-cue-start=\"404.76\" data-cue-end=\"404.92\">as</span> <span data-cue-start=\"404.92\" data-cue-end=\"405.30\">well.</span> <span data-cue-start=\"406.28\" data-cue-end=\"406.62\">I</span> <span data-cue-start=\"406.62\" data-cue-end=\"406.94\">have</span> <span data-cue-start=\"406.94\" data-cue-end=\"407.10\">to</span> <span data-cue-start=\"407.10\" data-cue-end=\"407.36\">dash</span> <span data-cue-start=\"407.36\" data-cue-end=\"407.78\">now.</span> <span data-cue-start=\"408.08\" data-cue-end=\"408.46\">I've</span> <span data-cue-start=\"408.46\" data-cue-end=\"408.80\">another</span> <span data-cue-start=\"408.80\" data-cue-end=\"409.26\">lecture</span> <span data-cue-start=\"409.26\" data-cue-end=\"409.52\">in</span> <span data-cue-start=\"409.52\" data-cue-end=\"409.80\">ten</span> <span data-cue-start=\"409.80\" data-cue-end=\"410.26\">minutes.</span> <span data-cue-start=\"410.70\" data-cue-end=\"410.92\">Bye</span> <span data-cue-start=\"410.92\" data-cue-end=\"411.12\">for</span> <span data-cue-start=\"411.12\" data-cue-end=\"411.40\">now.</span> <span data-cue-start=\"411.72\" data-cue-end=\"412.08\">Bye.</span> <span data-cue-start=\"415.45\" data-cue-end=\"415.67\">That</span> <span data-cue-start=\"415.67\" data-cue-end=\"415.85\">is</span> <span data-cue-start=\"415.85\" data-cue-end=\"415.99\">the</span> </span><span data-speaker=\"Speaker 1\"><span data-cue-start=\"415.99\" data-cue-end=\"416.29\">end</span> <span data-cue-start=\"416.29\" data-cue-end=\"416.59\">of</span> <span data-cue-start=\"416.59\" data-cue-end=\"416.79\">section</span> <span data-cue-start=\"416.79\" data-cue-end=\"417.29\">three.</span> <span data-cue-start=\"418.03\" data-cue-end=\"418.31\">You</span> <span data-cue-start=\"418.31\" data-cue-end=\"418.51\">now</span> <span data-cue-start=\"418.51\" data-cue-end=\"418.81\">have</span> <span data-cue-start=\"418.81\" data-cue-end=\"419.07\">half</span> <span data-cue-start=\"419.07\" data-cue-end=\"419.25\">a</span> <span data-cue-start=\"419.25\" data-cue-end=\"419.49\">minute</span> <span data-cue-start=\"419.49\" data-cue-end=\"419.79\">to</span> <span data-cue-start=\"419.79\" data-cue-end=\"420.03\">check</span> <span data-cue-start=\"420.03\" data-cue-end=\"420.27\">your</span> <span data-cue-start=\"420.27\" data-cue-end=\"420.61\">answers.</span> <span data-cue-start=\"450.87\" data-cue-end=\"451.09\">Now</span> <span data-cue-start=\"451.09\" data-cue-end=\"451.33\">turn</span> <span data-cue-start=\"451.33\" data-cue-end=\"451.61\">to</span> <span data-cue-start=\"451.61\" data-cue-end=\"451.89\">section</span> <span data-cue-start=\"451.89\" data-cue-end=\"452.39\">four.</span></span></p>",
+  "originalPassageSha256": "e3758ac7512bbd0c054d2304e874b653a90474b2fea408811ceb9b471be6c854",
+  "originalSpeakerProvenance": {
+    "method": "source-context-and-independent-acoustic-comparison",
+    "segmentation": "pyannote-segmentation-3.0-int8",
+    "embedding": "wespeaker-en-voxceleb-resnet34",
+    "audioSha256": "e69414812a9fe04965b85d8253979b5ab0efff063360bf04043f150535ebaf70",
+    "reviewed": true,
+    "alignment": "positive-word-or-phrase-clocks-with-acoustic-turn-checks",
+    "exactWordCount": 0,
+    "approximateWordCount": 871,
+    "partWindow": {
+      "start": 15.3,
+      "end": 420.61
+    },
+    "partWindowEstimated": false,
+    "note": "All published speech checked in 68 bounded acoustic windows. No exhaustive human auditory or verbatim verification.",
+    "humanAuditoryReview": false,
+    "fullTranscriptSpeakerReview": true,
+    "verifiedRanges": [
+      {
+        "start": 15.3,
+        "end": 420.61,
+        "method": "source-context-and-independent-acoustic-comparison",
+        "audit": "docs/listening-speaker-review/single-listening-42-part-3.json"
+      }
+    ]
+  },
+  "originalWordTiming": {
+    "source": "local-asr-match",
+    "audioSha256": "e69414812a9fe04965b85d8253979b5ab0efff063360bf04043f150535ebaf70",
+    "matchedWords": 864,
+    "totalWords": 870
+  },
+  "publishedTurnCount": 39,
+  "wordClockCount": 852,
+  "spokenWordCount": 858,
+  "wordClocksSha256": "039fef52b63ff8fc41cb655f8b5dffaacabb665071ae43d1b1565d19b700d00b",
+  "textChanges": [
+    {
+      "index": 829,
+      "from": "I have",
+      "to": "Uh, I have"
+    }
+  ],
+  "clockRepairs": [
+    {
+      "index": 4,
+      "from": [
+        16.4,
+        17.28
+      ],
+      "to": [
+        15.3,
+        17.28
+      ],
+      "text": "Recording 45."
+    },
+    {
+      "index": 182,
+      "from": [
+        127.77,
+        128.78
+      ],
+      "to": [
+        127.77,
+        128.78
+      ],
+      "text": "Well... It's"
+    },
+    {
+      "index": 191,
+      "from": [
+        131.56,
+        131.6
+      ],
+      "to": [
+        131.36,
+        131.6
+      ],
+      "text": "Are"
+    },
+    {
+      "index": 246,
+      "from": [
+        159.73,
+        159.75
+      ],
+      "to": [
+        159.44,
+        159.75
+      ],
+      "text": "I"
+    },
+    {
+      "index": 402,
+      "from": [
+        219.99,
+        220.95
+      ],
+      "to": [
+        219.99,
+        220.95
+      ],
+      "text": "of lectures,"
+    },
+    {
+      "index": 732,
+      "from": [
+        370.24,
+        370.56
+      ],
+      "to": [
+        370.2,
+        370.56
+      ],
+      "text": "I thought"
+    },
+    {
+      "index": 829,
+      "from": [
+        406.28,
+        406.94
+      ],
+      "to": [
+        406.18,
+        406.94
+      ],
+      "text": "Uh, I have"
+    }
+  ],
+  "voiceComparison": {
+    "model": "eres2net-zh-independent-check",
+    "modelTrainingLanguage": "Chinese; recording-specific controls used for English audio",
+    "anchors": {
+      "Narrator": [
+        [
+          18.58,
+          27.5
+        ],
+        [
+          258.79,
+          262.33
+        ],
+        [
+          415.45,
+          420.61
+        ]
+      ],
+      "George": [
+        [
+          135.74,
+          144.89
+        ],
+        [
+          215.03,
+          224.6
+        ],
+        [
+          286.43,
+          295.6
+        ]
+      ],
+      "Martina": [
+        [
+          80.85,
+          89.99
+        ],
+        [
+          98.83,
+          108.49
+        ],
+        [
+          159.44,
+          166.5
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          18.58,
+          27.5
+        ],
+        "scores": {
+          "Narrator": 0.8962,
+          "George": 0.5445,
+          "Martina": 0.0872
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          258.79,
+          262.33
+        ],
+        "scores": {
+          "Narrator": 0.8787,
+          "George": 0.6003,
+          "Martina": 0.0918
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          415.45,
+          420.61
+        ],
+        "scores": {
+          "Narrator": 0.8866,
+          "George": 0.563,
+          "Martina": 0.0619
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "George",
+        "window": [
+          135.74,
+          144.89
+        ],
+        "scores": {
+          "Narrator": 0.5578,
+          "George": 0.8724,
+          "Martina": 0.1973
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "George",
+        "window": [
+          215.03,
+          224.6
+        ],
+        "scores": {
+          "Narrator": 0.5212,
+          "George": 0.7793,
+          "Martina": 0.1829
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "George",
+        "window": [
+          286.43,
+          295.6
+        ],
+        "scores": {
+          "Narrator": 0.5827,
+          "George": 0.8362,
+          "Martina": 0.1727
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          80.85,
+          89.99
+        ],
+        "scores": {
+          "Narrator": 0.0619,
+          "George": 0.2162,
+          "Martina": 0.8847
+        },
+        "chosen": "Martina"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          98.83,
+          108.49
+        ],
+        "scores": {
+          "Narrator": 0.1183,
+          "George": 0.2001,
+          "Martina": 0.8664
+        },
+        "chosen": "Martina"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          159.44,
+          166.5
+        ],
+        "scores": {
+          "Narrator": 0.0594,
+          "George": 0.1488,
+          "Martina": 0.8742
+        },
+        "chosen": "Martina"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 4,
+        "speaker": "Narrator",
+        "start": 15.3,
+        "end": 22.16,
+        "voiceWindow": [
+          15.3,
+          22.16
+        ],
+        "scores": {
+          "Narrator": 0.7778,
+          "George": 0.4814,
+          "Martina": 0.0501
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 16,
+        "speaker": "Narrator",
+        "start": 23.29,
+        "end": 27.41,
+        "voiceWindow": [
+          23.29,
+          27.41
+        ],
+        "scores": {
+          "Narrator": 0.9343,
+          "George": 0.5118,
+          "Martina": 0.0892
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 28,
+        "speaker": "Martina",
+        "start": 58.11,
+        "end": 59.99,
+        "voiceWindow": [
+          58.11,
+          59.99
+        ],
+        "scores": {
+          "Narrator": 0.0376,
+          "George": 0.1263,
+          "Martina": 0.6412
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 2,
+        "index": 33,
+        "speaker": "George",
+        "start": 60.31,
+        "end": 65.65,
+        "voiceWindow": [
+          60.31,
+          65.65
+        ],
+        "scores": {
+          "Narrator": 0.3877,
+          "George": 0.72,
+          "Martina": 0.1288
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 3,
+        "index": 45,
+        "speaker": "Martina",
+        "start": 66.25,
+        "end": 70.19,
+        "voiceWindow": [
+          66.25,
+          70.19
+        ],
+        "scores": {
+          "Narrator": 0.0611,
+          "George": 0.1521,
+          "Martina": 0.7478
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 4,
+        "index": 54,
+        "speaker": "George",
+        "start": 70.61,
+        "end": 77.53,
+        "voiceWindow": [
+          70.61,
+          77.53
+        ],
+        "scores": {
+          "Narrator": 0.4821,
+          "George": 0.827,
+          "Martina": 0.1538
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 4,
+        "index": 72,
+        "speaker": "George",
+        "start": 78.17,
+        "end": 80.47,
+        "voiceWindow": [
+          78.17,
+          80.47
+        ],
+        "scores": {
+          "Narrator": 0.5145,
+          "George": 0.7794,
+          "Martina": 0.114
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 5,
+        "index": 79,
+        "speaker": "Martina",
+        "start": 80.85,
+        "end": 87.45,
+        "voiceWindow": [
+          80.85,
+          87.45
+        ],
+        "scores": {
+          "Narrator": 0.0696,
+          "George": 0.2116,
+          "Martina": 0.9199
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 5,
+        "index": 94,
+        "speaker": "Martina",
+        "start": 87.45,
+        "end": 94.43,
+        "voiceWindow": [
+          87.45,
+          94.43
+        ],
+        "scores": {
+          "Narrator": 0.1022,
+          "George": 0.2574,
+          "Martina": 0.8765
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 5,
+        "index": 108,
+        "speaker": "Martina",
+        "start": 94.43,
+        "end": 94.93,
+        "voiceWindow": [
+          94.43,
+          94.93
+        ],
+        "scores": {
+          "Narrator": 0.0478,
+          "George": 0.0088,
+          "Martina": 0.3747
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 6,
+        "index": 110,
+        "speaker": "George",
+        "start": 95.37,
+        "end": 98.27,
+        "voiceWindow": [
+          95.37,
+          98.27
+        ],
+        "scores": {
+          "Narrator": 0.5474,
+          "George": 0.7385,
+          "Martina": 0.1344
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 7,
+        "index": 117,
+        "speaker": "Martina",
+        "start": 98.83,
+        "end": 105.63,
+        "voiceWindow": [
+          98.83,
+          105.63
+        ],
+        "scores": {
+          "Narrator": 0.1073,
+          "George": 0.1736,
+          "Martina": 0.9186
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 134,
+        "speaker": "Martina",
+        "start": 105.63,
+        "end": 112.59,
+        "voiceWindow": [
+          105.63,
+          112.59
+        ],
+        "scores": {
+          "Narrator": 0.0951,
+          "George": 0.1942,
+          "Martina": 0.8989
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 149,
+        "speaker": "Martina",
+        "start": 112.59,
+        "end": 119.53,
+        "voiceWindow": [
+          112.59,
+          119.53
+        ],
+        "scores": {
+          "Narrator": 0.1314,
+          "George": 0.2691,
+          "Martina": 0.8804
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 167,
+        "speaker": "Martina",
+        "start": 119.53,
+        "end": 126.29,
+        "voiceWindow": [
+          119.53,
+          126.29
+        ],
+        "scores": {
+          "Narrator": 0.0456,
+          "George": 0.1612,
+          "Martina": 0.8989
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 181,
+        "speaker": "Martina",
+        "start": 126.29,
+        "end": 126.89,
+        "voiceWindow": [
+          126.29,
+          126.89
+        ],
+        "scores": {
+          "Narrator": 0.0314,
+          "George": 0.0013,
+          "Martina": 0.4329
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 8,
+        "index": 182,
+        "speaker": "George",
+        "start": 127.77,
+        "end": 130.9,
+        "voiceWindow": [
+          127.77,
+          130.9
+        ],
+        "scores": {
+          "Narrator": 0.3495,
+          "George": 0.6883,
+          "Martina": 0.1728
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 9,
+        "index": 191,
+        "speaker": "Martina",
+        "start": 131.36,
+        "end": 132.92,
+        "voiceWindow": [
+          131.36,
+          132.92
+        ],
+        "scores": {
+          "Narrator": 0.0034,
+          "George": 0.0079,
+          "Martina": 0.5877
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 10,
+        "index": 196,
+        "speaker": "George",
+        "start": 133.64,
+        "end": 139.94,
+        "voiceWindow": [
+          133.64,
+          139.94
+        ],
+        "scores": {
+          "Narrator": 0.5303,
+          "George": 0.8927,
+          "Martina": 0.198
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 208,
+        "speaker": "George",
+        "start": 140.46,
+        "end": 146.98,
+        "voiceWindow": [
+          140.46,
+          146.98
+        ],
+        "scores": {
+          "Narrator": 0.5492,
+          "George": 0.8965,
+          "Martina": 0.2073
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 220,
+        "speaker": "George",
+        "start": 146.98,
+        "end": 153.92,
+        "voiceWindow": [
+          146.98,
+          153.92
+        ],
+        "scores": {
+          "Narrator": 0.484,
+          "George": 0.8312,
+          "Martina": 0.1882
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 231,
+        "speaker": "George",
+        "start": 153.92,
+        "end": 159.09,
+        "voiceWindow": [
+          153.92,
+          159.09
+        ],
+        "scores": {
+          "Narrator": 0.4521,
+          "George": 0.7614,
+          "Martina": 0.1794
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 11,
+        "index": 246,
+        "speaker": "Martina",
+        "start": 159.44,
+        "end": 166.31,
+        "voiceWindow": [
+          159.44,
+          166.31
+        ],
+        "scores": {
+          "Narrator": 0.0584,
+          "George": 0.151,
+          "Martina": 0.9449
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 11,
+        "index": 265,
+        "speaker": "Martina",
+        "start": 166.31,
+        "end": 171.01,
+        "voiceWindow": [
+          166.31,
+          171.01
+        ],
+        "scores": {
+          "Narrator": 0.1609,
+          "George": 0.1595,
+          "Martina": 0.82
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 12,
+        "index": 275,
+        "speaker": "George",
+        "start": 171.37,
+        "end": 178.35,
+        "voiceWindow": [
+          171.37,
+          178.35
+        ],
+        "scores": {
+          "Narrator": 0.5281,
+          "George": 0.8365,
+          "Martina": 0.1471
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 13,
+        "index": 291,
+        "speaker": "Martina",
+        "start": 179.07,
+        "end": 186.01,
+        "voiceWindow": [
+          179.07,
+          186.01
+        ],
+        "scores": {
+          "Narrator": 0.0553,
+          "George": 0.1798,
+          "Martina": 0.8633
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 13,
+        "index": 314,
+        "speaker": "Martina",
+        "start": 186.01,
+        "end": 192.41,
+        "voiceWindow": [
+          186.01,
+          192.41
+        ],
+        "scores": {
+          "Narrator": 0.1291,
+          "George": 0.2071,
+          "Martina": 0.8746
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 14,
+        "index": 333,
+        "speaker": "George",
+        "start": 193.07,
+        "end": 199.55,
+        "voiceWindow": [
+          193.07,
+          199.55
+        ],
+        "scores": {
+          "Narrator": 0.4882,
+          "George": 0.8553,
+          "Martina": 0.1983
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 14,
+        "index": 349,
+        "speaker": "George",
+        "start": 199.91,
+        "end": 206.91,
+        "voiceWindow": [
+          199.91,
+          206.91
+        ],
+        "scores": {
+          "Narrator": 0.5998,
+          "George": 0.8958,
+          "Martina": 0.2236
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 14,
+        "index": 367,
+        "speaker": "George",
+        "start": 206.91,
+        "end": 209.41,
+        "voiceWindow": [
+          206.91,
+          209.41
+        ],
+        "scores": {
+          "Narrator": 0.4346,
+          "George": 0.7252,
+          "Martina": 0.1376
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 15,
+        "index": 374,
+        "speaker": "Martina",
+        "start": 209.83,
+        "end": 214.51,
+        "voiceWindow": [
+          209.83,
+          214.51
+        ],
+        "scores": {
+          "Narrator": 0.084,
+          "George": 0.206,
+          "Martina": 0.8005
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 16,
+        "index": 386,
+        "speaker": "George",
+        "start": 215.03,
+        "end": 221.85,
+        "voiceWindow": [
+          215.03,
+          221.85
+        ],
+        "scores": {
+          "Narrator": 0.5186,
+          "George": 0.8713,
+          "Martina": 0.1656
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 406,
+        "speaker": "George",
+        "start": 221.85,
+        "end": 228.85,
+        "voiceWindow": [
+          221.85,
+          228.85
+        ],
+        "scores": {
+          "Narrator": 0.4887,
+          "George": 0.8394,
+          "Martina": 0.1914
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 425,
+        "speaker": "George",
+        "start": 228.85,
+        "end": 235.65,
+        "voiceWindow": [
+          228.85,
+          235.65
+        ],
+        "scores": {
+          "Narrator": 0.4859,
+          "George": 0.8018,
+          "Martina": 0.2605
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 440,
+        "speaker": "George",
+        "start": 235.65,
+        "end": 241.2,
+        "voiceWindow": [
+          235.65,
+          241.2
+        ],
+        "scores": {
+          "Narrator": 0.5184,
+          "George": 0.8344,
+          "Martina": 0.2153
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 17,
+        "index": 454,
+        "speaker": "Martina",
+        "start": 241.62,
+        "end": 243.48,
+        "voiceWindow": [
+          241.62,
+          243.48
+        ],
+        "scores": {
+          "Narrator": 0.0797,
+          "George": 0.1855,
+          "Martina": 0.6119
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 18,
+        "index": 460,
+        "speaker": "Narrator",
+        "start": 258.79,
+        "end": 262.33,
+        "voiceWindow": [
+          258.79,
+          262.33
+        ],
+        "scores": {
+          "Narrator": 0.9463,
+          "George": 0.6003,
+          "Martina": 0.0918
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 19,
+        "index": 468,
+        "speaker": "Martina",
+        "start": 264.37,
+        "end": 266.41,
+        "voiceWindow": [
+          264.37,
+          266.41
+        ],
+        "scores": {
+          "Narrator": 0.1247,
+          "George": 0.189,
+          "Martina": 0.7061
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 20,
+        "index": 475,
+        "speaker": "George",
+        "start": 267.19,
+        "end": 271.55,
+        "voiceWindow": [
+          267.19,
+          271.55
+        ],
+        "scores": {
+          "Narrator": 0.4458,
+          "George": 0.7262,
+          "Martina": 0.1064
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 21,
+        "index": 488,
+        "speaker": "Martina",
+        "start": 272.31,
+        "end": 279.19,
+        "voiceWindow": [
+          272.31,
+          279.19
+        ],
+        "scores": {
+          "Narrator": 0.1206,
+          "George": 0.2476,
+          "Martina": 0.8421
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 21,
+        "index": 505,
+        "speaker": "Martina",
+        "start": 279.93,
+        "end": 285.89,
+        "voiceWindow": [
+          279.93,
+          285.89
+        ],
+        "scores": {
+          "Narrator": 0.1095,
+          "George": 0.1912,
+          "Martina": 0.8193
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 22,
+        "index": 524,
+        "speaker": "George",
+        "start": 286.43,
+        "end": 293.31,
+        "voiceWindow": [
+          286.43,
+          293.31
+        ],
+        "scores": {
+          "Narrator": 0.5734,
+          "George": 0.8865,
+          "Martina": 0.1601
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 22,
+        "index": 539,
+        "speaker": "George",
+        "start": 293.31,
+        "end": 299.23,
+        "voiceWindow": [
+          293.31,
+          299.23
+        ],
+        "scores": {
+          "Narrator": 0.4949,
+          "George": 0.8118,
+          "Martina": 0.1987
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 23,
+        "index": 551,
+        "speaker": "Martina",
+        "start": 300.17,
+        "end": 305.91,
+        "voiceWindow": [
+          300.17,
+          305.91
+        ],
+        "scores": {
+          "Narrator": 0.1333,
+          "George": 0.1667,
+          "Martina": 0.823
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 24,
+        "index": 568,
+        "speaker": "George",
+        "start": 306.55,
+        "end": 312.6,
+        "voiceWindow": [
+          306.55,
+          312.6
+        ],
+        "scores": {
+          "Narrator": 0.5181,
+          "George": 0.8584,
+          "Martina": 0.2045
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 24,
+        "index": 584,
+        "speaker": "George",
+        "start": 313.4,
+        "end": 320.38,
+        "voiceWindow": [
+          313.4,
+          320.38
+        ],
+        "scores": {
+          "Narrator": 0.5459,
+          "George": 0.8524,
+          "Martina": 0.1207
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 24,
+        "index": 607,
+        "speaker": "George",
+        "start": 320.38,
+        "end": 321.06,
+        "voiceWindow": [
+          320.38,
+          321.06
+        ],
+        "scores": {
+          "Narrator": 0.179,
+          "George": 0.513,
+          "Martina": 0.0187
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 25,
+        "index": 610,
+        "speaker": "Martina",
+        "start": 321.38,
+        "end": 328.24,
+        "voiceWindow": [
+          321.38,
+          328.24
+        ],
+        "scores": {
+          "Narrator": 0.0359,
+          "George": 0.1051,
+          "Martina": 0.8211
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 25,
+        "index": 628,
+        "speaker": "Martina",
+        "start": 328.24,
+        "end": 332.2,
+        "voiceWindow": [
+          328.24,
+          332.2
+        ],
+        "scores": {
+          "Narrator": 0.0844,
+          "George": 0.1679,
+          "Martina": 0.8212
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 26,
+        "index": 639,
+        "speaker": "George",
+        "start": 332.72,
+        "end": 339.62,
+        "voiceWindow": [
+          332.72,
+          339.62
+        ],
+        "scores": {
+          "Narrator": 0.6101,
+          "George": 0.8815,
+          "Martina": 0.22
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 26,
+        "index": 655,
+        "speaker": "George",
+        "start": 339.62,
+        "end": 340.28,
+        "voiceWindow": [
+          339.62,
+          340.28
+        ],
+        "scores": {
+          "Narrator": 0.3807,
+          "George": 0.4229,
+          "Martina": 0.1391
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 27,
+        "index": 656,
+        "speaker": "Martina",
+        "start": 340.84,
+        "end": 347.2,
+        "voiceWindow": [
+          340.84,
+          347.2
+        ],
+        "scores": {
+          "Narrator": 0.0485,
+          "George": 0.155,
+          "Martina": 0.8896
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 28,
+        "index": 676,
+        "speaker": "George",
+        "start": 347.58,
+        "end": 350.82,
+        "voiceWindow": [
+          347.58,
+          350.82
+        ],
+        "scores": {
+          "Narrator": 0.5514,
+          "George": 0.6905,
+          "Martina": 0.029
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 29,
+        "index": 684,
+        "speaker": "Martina",
+        "start": 351.06,
+        "end": 358,
+        "voiceWindow": [
+          351.06,
+          358
+        ],
+        "scores": {
+          "Narrator": 0.0545,
+          "George": 0.1549,
+          "Martina": 0.8491
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 29,
+        "index": 702,
+        "speaker": "Martina",
+        "start": 358,
+        "end": 358.78,
+        "voiceWindow": [
+          358,
+          358.78
+        ],
+        "scores": {
+          "Narrator": 0.1506,
+          "George": 0.1399,
+          "Martina": 0.5944
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 30,
+        "index": 705,
+        "speaker": "George",
+        "start": 358.98,
+        "end": 364.66,
+        "voiceWindow": [
+          358.98,
+          364.66
+        ],
+        "scores": {
+          "Narrator": 0.5331,
+          "George": 0.8174,
+          "Martina": 0.1558
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 31,
+        "index": 720,
+        "speaker": "Martina",
+        "start": 365.02,
+        "end": 366.88,
+        "voiceWindow": [
+          365.02,
+          366.88
+        ],
+        "scores": {
+          "Narrator": 0.0442,
+          "George": 0.1026,
+          "Martina": 0.5468
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 32,
+        "index": 725,
+        "speaker": "George",
+        "start": 367.42,
+        "end": 374.24,
+        "voiceWindow": [
+          367.42,
+          374.24
+        ],
+        "scores": {
+          "Narrator": 0.6255,
+          "George": 0.8246,
+          "Martina": 0.1511
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 32,
+        "index": 746,
+        "speaker": "George",
+        "start": 374.24,
+        "end": 381.1,
+        "voiceWindow": [
+          374.24,
+          381.1
+        ],
+        "scores": {
+          "Narrator": 0.516,
+          "George": 0.8536,
+          "Martina": 0.2228
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 32,
+        "index": 764,
+        "speaker": "George",
+        "start": 381.1,
+        "end": 384.06,
+        "voiceWindow": [
+          381.1,
+          384.06
+        ],
+        "scores": {
+          "Narrator": 0.4261,
+          "George": 0.7672,
+          "Martina": 0.1808
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 33,
+        "index": 774,
+        "speaker": "Martina",
+        "start": 384.52,
+        "end": 388.14,
+        "voiceWindow": [
+          384.52,
+          388.14
+        ],
+        "scores": {
+          "Narrator": 0.0222,
+          "George": 0.1947,
+          "Martina": 0.7769
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 34,
+        "index": 786,
+        "speaker": "George",
+        "start": 388.46,
+        "end": 395.26,
+        "voiceWindow": [
+          388.46,
+          395.26
+        ],
+        "scores": {
+          "Narrator": 0.5512,
+          "George": 0.8541,
+          "Martina": 0.1763
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 34,
+        "index": 804,
+        "speaker": "George",
+        "start": 395.26,
+        "end": 399.56,
+        "voiceWindow": [
+          395.26,
+          399.56
+        ],
+        "scores": {
+          "Narrator": 0.4819,
+          "George": 0.7834,
+          "Martina": 0.1785
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 35,
+        "index": 815,
+        "speaker": "Martina",
+        "start": 400.3,
+        "end": 401.98,
+        "voiceWindow": [
+          400.3,
+          401.98
+        ],
+        "scores": {
+          "Narrator": 0.0657,
+          "George": 0.1013,
+          "Martina": 0.7187
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 36,
+        "index": 820,
+        "speaker": "George",
+        "start": 402.28,
+        "end": 409.26,
+        "voiceWindow": [
+          402.28,
+          409.26
+        ],
+        "scores": {
+          "Narrator": 0.576,
+          "George": 0.8069,
+          "Martina": 0.1791
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 36,
+        "index": 837,
+        "speaker": "George",
+        "start": 409.26,
+        "end": 411.4,
+        "voiceWindow": [
+          409.26,
+          411.4
+        ],
+        "scores": {
+          "Narrator": 0.296,
+          "George": 0.6423,
+          "Martina": 0.2772
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 37,
+        "index": 843,
+        "speaker": "Martina",
+        "start": 411.72,
+        "end": 412.08,
+        "voiceWindow": [
+          411.72,
+          412.08
+        ],
+        "scores": {
+          "Narrator": -0.0579,
+          "George": 0.0718,
+          "Martina": 0.1551
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 38,
+        "index": 844,
+        "speaker": "Narrator",
+        "start": 415.45,
+        "end": 420.61,
+        "voiceWindow": [
+          415.45,
+          420.61
+        ],
+        "scores": {
+          "Narrator": 0.9499,
+          "George": 0.563,
+          "Martina": 0.0619
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "secondaryVoiceComparison": {
+    "model": "wespeaker-English",
+    "modelTrainingLanguage": "English; recording-specific controls",
+    "anchors": {
+      "Narrator": [
+        [
+          18.58,
+          27.5
+        ],
+        [
+          258.79,
+          262.33
+        ],
+        [
+          415.45,
+          420.61
+        ]
+      ],
+      "George": [
+        [
+          135.74,
+          144.89
+        ],
+        [
+          215.03,
+          224.6
+        ],
+        [
+          286.43,
+          295.6
+        ]
+      ],
+      "Martina": [
+        [
+          80.85,
+          89.99
+        ],
+        [
+          98.83,
+          108.49
+        ],
+        [
+          159.44,
+          166.5
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          18.58,
+          27.5
+        ],
+        "scores": {
+          "Narrator": 0.9718,
+          "George": 0.8703,
+          "Martina": 0.7257
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          258.79,
+          262.33
+        ],
+        "scores": {
+          "Narrator": 0.958,
+          "George": 0.8558,
+          "Martina": 0.7336
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          415.45,
+          420.61
+        ],
+        "scores": {
+          "Narrator": 0.9546,
+          "George": 0.8801,
+          "Martina": 0.7052
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "George",
+        "window": [
+          135.74,
+          144.89
+        ],
+        "scores": {
+          "Narrator": 0.8613,
+          "George": 0.9287,
+          "Martina": 0.7462
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "George",
+        "window": [
+          215.03,
+          224.6
+        ],
+        "scores": {
+          "Narrator": 0.8557,
+          "George": 0.9397,
+          "Martina": 0.6874
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "George",
+        "window": [
+          286.43,
+          295.6
+        ],
+        "scores": {
+          "Narrator": 0.8618,
+          "George": 0.9457,
+          "Martina": 0.6834
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          80.85,
+          89.99
+        ],
+        "scores": {
+          "Narrator": 0.7166,
+          "George": 0.6968,
+          "Martina": 0.9494
+        },
+        "chosen": "Martina"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          98.83,
+          108.49
+        ],
+        "scores": {
+          "Narrator": 0.7122,
+          "George": 0.7111,
+          "Martina": 0.9607
+        },
+        "chosen": "Martina"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          159.44,
+          166.5
+        ],
+        "scores": {
+          "Narrator": 0.7291,
+          "George": 0.7251,
+          "Martina": 0.9538
+        },
+        "chosen": "Martina"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 4,
+        "speaker": "Narrator",
+        "start": 15.3,
+        "end": 22.16,
+        "voiceWindow": [
+          15.3,
+          22.16
+        ],
+        "scores": {
+          "Narrator": 0.9427,
+          "George": 0.8631,
+          "Martina": 0.7389
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 16,
+        "speaker": "Narrator",
+        "start": 23.29,
+        "end": 27.41,
+        "voiceWindow": [
+          23.29,
+          27.41
+        ],
+        "scores": {
+          "Narrator": 0.9632,
+          "George": 0.8101,
+          "Martina": 0.6847
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 28,
+        "speaker": "Martina",
+        "start": 58.11,
+        "end": 59.99,
+        "voiceWindow": [
+          58.11,
+          59.99
+        ],
+        "scores": {
+          "Narrator": 0.6282,
+          "George": 0.6101,
+          "Martina": 0.8007
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 2,
+        "index": 33,
+        "speaker": "George",
+        "start": 60.31,
+        "end": 65.65,
+        "voiceWindow": [
+          60.31,
+          65.65
+        ],
+        "scores": {
+          "Narrator": 0.8956,
+          "George": 0.9413,
+          "Martina": 0.7482
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 3,
+        "index": 45,
+        "speaker": "Martina",
+        "start": 66.25,
+        "end": 70.19,
+        "voiceWindow": [
+          66.25,
+          70.19
+        ],
+        "scores": {
+          "Narrator": 0.7179,
+          "George": 0.6973,
+          "Martina": 0.9334
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 4,
+        "index": 54,
+        "speaker": "George",
+        "start": 70.61,
+        "end": 77.53,
+        "voiceWindow": [
+          70.61,
+          77.53
+        ],
+        "scores": {
+          "Narrator": 0.8762,
+          "George": 0.9543,
+          "Martina": 0.7588
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 4,
+        "index": 72,
+        "speaker": "George",
+        "start": 78.17,
+        "end": 80.47,
+        "voiceWindow": [
+          78.17,
+          80.47
+        ],
+        "scores": {
+          "Narrator": 0.7643,
+          "George": 0.8938,
+          "Martina": 0.6196
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 5,
+        "index": 79,
+        "speaker": "Martina",
+        "start": 80.85,
+        "end": 87.45,
+        "voiceWindow": [
+          80.85,
+          87.45
+        ],
+        "scores": {
+          "Narrator": 0.7487,
+          "George": 0.7242,
+          "Martina": 0.9779
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 5,
+        "index": 94,
+        "speaker": "Martina",
+        "start": 87.45,
+        "end": 94.43,
+        "voiceWindow": [
+          87.45,
+          94.43
+        ],
+        "scores": {
+          "Narrator": 0.6555,
+          "George": 0.67,
+          "Martina": 0.9546
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 5,
+        "index": 108,
+        "speaker": "Martina",
+        "start": 94.43,
+        "end": 94.93,
+        "voiceWindow": [
+          94.43,
+          94.93
+        ],
+        "scores": {
+          "Narrator": 0.5871,
+          "George": 0.549,
+          "Martina": 0.7315
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 6,
+        "index": 110,
+        "speaker": "George",
+        "start": 95.37,
+        "end": 98.27,
+        "voiceWindow": [
+          95.37,
+          98.27
+        ],
+        "scores": {
+          "Narrator": 0.9333,
+          "George": 0.9087,
+          "Martina": 0.7231
+        },
+        "chosen": "Narrator",
+        "roleResolution": {
+          "role": "George",
+          "method": "primary-acoustic-check-and-dialogue-context-with-secondary-disagreement-retained",
+          "primaryScores": {
+            "Narrator": 0.5474,
+            "George": 0.7385,
+            "Martina": 0.1344
+          },
+          "basis": "The primary calibrated model identifies the role and the question/answer context agrees. This independent English model disagrees on a short phrase; its actual choice and scores remain unchanged. A standalone short question is not extended through the intervening other speaker."
+        }
+      },
+      {
+        "paragraph": 7,
+        "index": 117,
+        "speaker": "Martina",
+        "start": 98.83,
+        "end": 105.63,
+        "voiceWindow": [
+          98.83,
+          105.63
+        ],
+        "scores": {
+          "Narrator": 0.7051,
+          "George": 0.7069,
+          "Martina": 0.972
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 134,
+        "speaker": "Martina",
+        "start": 105.63,
+        "end": 112.59,
+        "voiceWindow": [
+          105.63,
+          112.59
+        ],
+        "scores": {
+          "Narrator": 0.7163,
+          "George": 0.7118,
+          "Martina": 0.9732
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 149,
+        "speaker": "Martina",
+        "start": 112.59,
+        "end": 119.53,
+        "voiceWindow": [
+          112.59,
+          119.53
+        ],
+        "scores": {
+          "Narrator": 0.716,
+          "George": 0.6928,
+          "Martina": 0.9351
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 167,
+        "speaker": "Martina",
+        "start": 119.53,
+        "end": 126.29,
+        "voiceWindow": [
+          119.53,
+          126.29
+        ],
+        "scores": {
+          "Narrator": 0.7306,
+          "George": 0.7322,
+          "Martina": 0.9684
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 181,
+        "speaker": "Martina",
+        "start": 126.29,
+        "end": 126.89,
+        "voiceWindow": [
+          126.29,
+          126.89
+        ],
+        "scores": {
+          "Narrator": 0.7744,
+          "George": 0.7127,
+          "Martina": 0.8172
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 8,
+        "index": 182,
+        "speaker": "George",
+        "start": 127.77,
+        "end": 130.9,
+        "voiceWindow": [
+          127.77,
+          130.9
+        ],
+        "scores": {
+          "Narrator": 0.8696,
+          "George": 0.8994,
+          "Martina": 0.7627
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 9,
+        "index": 191,
+        "speaker": "Martina",
+        "start": 131.36,
+        "end": 132.92,
+        "voiceWindow": [
+          131.36,
+          132.92
+        ],
+        "scores": {
+          "Narrator": 0.6695,
+          "George": 0.6617,
+          "Martina": 0.8698
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 10,
+        "index": 196,
+        "speaker": "George",
+        "start": 133.64,
+        "end": 139.94,
+        "voiceWindow": [
+          133.64,
+          139.94
+        ],
+        "scores": {
+          "Narrator": 0.8645,
+          "George": 0.9374,
+          "Martina": 0.7497
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 208,
+        "speaker": "George",
+        "start": 140.46,
+        "end": 146.98,
+        "voiceWindow": [
+          140.46,
+          146.98
+        ],
+        "scores": {
+          "Narrator": 0.8579,
+          "George": 0.9404,
+          "Martina": 0.7309
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 220,
+        "speaker": "George",
+        "start": 146.98,
+        "end": 153.92,
+        "voiceWindow": [
+          146.98,
+          153.92
+        ],
+        "scores": {
+          "Narrator": 0.9045,
+          "George": 0.9252,
+          "Martina": 0.7102
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 231,
+        "speaker": "George",
+        "start": 153.92,
+        "end": 159.09,
+        "voiceWindow": [
+          153.92,
+          159.09
+        ],
+        "scores": {
+          "Narrator": 0.8458,
+          "George": 0.9122,
+          "Martina": 0.6578
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 11,
+        "index": 246,
+        "speaker": "Martina",
+        "start": 159.44,
+        "end": 166.31,
+        "voiceWindow": [
+          159.44,
+          166.31
+        ],
+        "scores": {
+          "Narrator": 0.7332,
+          "George": 0.7279,
+          "Martina": 0.9762
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 11,
+        "index": 265,
+        "speaker": "Martina",
+        "start": 166.31,
+        "end": 171.01,
+        "voiceWindow": [
+          166.31,
+          171.01
+        ],
+        "scores": {
+          "Narrator": 0.695,
+          "George": 0.6884,
+          "Martina": 0.9491
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 12,
+        "index": 275,
+        "speaker": "George",
+        "start": 171.37,
+        "end": 178.35,
+        "voiceWindow": [
+          171.37,
+          178.35
+        ],
+        "scores": {
+          "Narrator": 0.887,
+          "George": 0.9571,
+          "Martina": 0.7132
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 13,
+        "index": 291,
+        "speaker": "Martina",
+        "start": 179.07,
+        "end": 186.01,
+        "voiceWindow": [
+          179.07,
+          186.01
+        ],
+        "scores": {
+          "Narrator": 0.7314,
+          "George": 0.7242,
+          "Martina": 0.9451
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 13,
+        "index": 314,
+        "speaker": "Martina",
+        "start": 186.01,
+        "end": 192.41,
+        "voiceWindow": [
+          186.01,
+          192.41
+        ],
+        "scores": {
+          "Narrator": 0.7317,
+          "George": 0.6854,
+          "Martina": 0.9521
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 14,
+        "index": 333,
+        "speaker": "George",
+        "start": 193.07,
+        "end": 199.55,
+        "voiceWindow": [
+          193.07,
+          199.55
+        ],
+        "scores": {
+          "Narrator": 0.8425,
+          "George": 0.955,
+          "Martina": 0.6733
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 14,
+        "index": 349,
+        "speaker": "George",
+        "start": 199.91,
+        "end": 206.91,
+        "voiceWindow": [
+          199.91,
+          206.91
+        ],
+        "scores": {
+          "Narrator": 0.8493,
+          "George": 0.9516,
+          "Martina": 0.6611
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 14,
+        "index": 367,
+        "speaker": "George",
+        "start": 206.91,
+        "end": 209.41,
+        "voiceWindow": [
+          206.91,
+          209.41
+        ],
+        "scores": {
+          "Narrator": 0.8605,
+          "George": 0.9254,
+          "Martina": 0.7211
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 15,
+        "index": 374,
+        "speaker": "Martina",
+        "start": 209.83,
+        "end": 214.51,
+        "voiceWindow": [
+          209.83,
+          214.51
+        ],
+        "scores": {
+          "Narrator": 0.7269,
+          "George": 0.7271,
+          "Martina": 0.935
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 16,
+        "index": 386,
+        "speaker": "George",
+        "start": 215.03,
+        "end": 221.85,
+        "voiceWindow": [
+          215.03,
+          221.85
+        ],
+        "scores": {
+          "Narrator": 0.8776,
+          "George": 0.9652,
+          "Martina": 0.7008
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 406,
+        "speaker": "George",
+        "start": 221.85,
+        "end": 228.85,
+        "voiceWindow": [
+          221.85,
+          228.85
+        ],
+        "scores": {
+          "Narrator": 0.8416,
+          "George": 0.9528,
+          "Martina": 0.7001
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 425,
+        "speaker": "George",
+        "start": 228.85,
+        "end": 235.65,
+        "voiceWindow": [
+          228.85,
+          235.65
+        ],
+        "scores": {
+          "Narrator": 0.8698,
+          "George": 0.943,
+          "Martina": 0.7277
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 440,
+        "speaker": "George",
+        "start": 235.65,
+        "end": 241.2,
+        "voiceWindow": [
+          235.65,
+          241.2
+        ],
+        "scores": {
+          "Narrator": 0.8292,
+          "George": 0.9464,
+          "Martina": 0.6971
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 17,
+        "index": 454,
+        "speaker": "Martina",
+        "start": 241.62,
+        "end": 243.48,
+        "voiceWindow": [
+          241.62,
+          243.48
+        ],
+        "scores": {
+          "Narrator": 0.6989,
+          "George": 0.6192,
+          "Martina": 0.8224
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 18,
+        "index": 460,
+        "speaker": "Narrator",
+        "start": 258.79,
+        "end": 262.33,
+        "voiceWindow": [
+          258.79,
+          262.33
+        ],
+        "scores": {
+          "Narrator": 0.9813,
+          "George": 0.8558,
+          "Martina": 0.7336
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 19,
+        "index": 468,
+        "speaker": "Martina",
+        "start": 264.37,
+        "end": 266.41,
+        "voiceWindow": [
+          264.37,
+          266.41
+        ],
+        "scores": {
+          "Narrator": 0.6943,
+          "George": 0.6749,
+          "Martina": 0.8658
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 20,
+        "index": 475,
+        "speaker": "George",
+        "start": 267.19,
+        "end": 271.55,
+        "voiceWindow": [
+          267.19,
+          271.55
+        ],
+        "scores": {
+          "Narrator": 0.9016,
+          "George": 0.8745,
+          "Martina": 0.7649
+        },
+        "chosen": "Narrator",
+        "roleResolution": {
+          "role": "George",
+          "method": "primary-acoustic-check-and-dialogue-context-with-secondary-disagreement-retained",
+          "primaryScores": {
+            "Narrator": 0.4458,
+            "George": 0.7262,
+            "Martina": 0.1064
+          },
+          "basis": "The primary calibrated model identifies the role and the question/answer context agrees. This independent English model disagrees on a short phrase; its actual choice and scores remain unchanged. A standalone short question is not extended through the intervening other speaker."
+        }
+      },
+      {
+        "paragraph": 21,
+        "index": 488,
+        "speaker": "Martina",
+        "start": 272.31,
+        "end": 279.19,
+        "voiceWindow": [
+          272.31,
+          279.19
+        ],
+        "scores": {
+          "Narrator": 0.7109,
+          "George": 0.7221,
+          "Martina": 0.9411
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 21,
+        "index": 505,
+        "speaker": "Martina",
+        "start": 279.93,
+        "end": 285.89,
+        "voiceWindow": [
+          279.93,
+          285.89
+        ],
+        "scores": {
+          "Narrator": 0.7087,
+          "George": 0.7103,
+          "Martina": 0.9369
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 22,
+        "index": 524,
+        "speaker": "George",
+        "start": 286.43,
+        "end": 293.31,
+        "voiceWindow": [
+          286.43,
+          293.31
+        ],
+        "scores": {
+          "Narrator": 0.8619,
+          "George": 0.9516,
+          "Martina": 0.6863
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 22,
+        "index": 539,
+        "speaker": "George",
+        "start": 293.31,
+        "end": 299.23,
+        "voiceWindow": [
+          293.31,
+          299.23
+        ],
+        "scores": {
+          "Narrator": 0.8108,
+          "George": 0.9207,
+          "Martina": 0.6189
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 23,
+        "index": 551,
+        "speaker": "Martina",
+        "start": 300.17,
+        "end": 305.91,
+        "voiceWindow": [
+          300.17,
+          305.91
+        ],
+        "scores": {
+          "Narrator": 0.7397,
+          "George": 0.7106,
+          "Martina": 0.9484
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 24,
+        "index": 568,
+        "speaker": "George",
+        "start": 306.55,
+        "end": 312.6,
+        "voiceWindow": [
+          306.55,
+          312.6
+        ],
+        "scores": {
+          "Narrator": 0.8366,
+          "George": 0.9482,
+          "Martina": 0.6883
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 24,
+        "index": 584,
+        "speaker": "George",
+        "start": 313.4,
+        "end": 320.38,
+        "voiceWindow": [
+          313.4,
+          320.38
+        ],
+        "scores": {
+          "Narrator": 0.8221,
+          "George": 0.929,
+          "Martina": 0.6378
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 24,
+        "index": 607,
+        "speaker": "George",
+        "start": 320.38,
+        "end": 321.06,
+        "voiceWindow": [
+          320.38,
+          321.06
+        ],
+        "scores": {
+          "Narrator": 0.6888,
+          "George": 0.7786,
+          "Martina": 0.623
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 25,
+        "index": 610,
+        "speaker": "Martina",
+        "start": 321.38,
+        "end": 328.24,
+        "voiceWindow": [
+          321.38,
+          328.24
+        ],
+        "scores": {
+          "Narrator": 0.7123,
+          "George": 0.7077,
+          "Martina": 0.9276
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 25,
+        "index": 628,
+        "speaker": "Martina",
+        "start": 328.24,
+        "end": 332.2,
+        "voiceWindow": [
+          328.24,
+          332.2
+        ],
+        "scores": {
+          "Narrator": 0.7588,
+          "George": 0.7267,
+          "Martina": 0.9532
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 26,
+        "index": 639,
+        "speaker": "George",
+        "start": 332.72,
+        "end": 339.62,
+        "voiceWindow": [
+          332.72,
+          339.62
+        ],
+        "scores": {
+          "Narrator": 0.8769,
+          "George": 0.9681,
+          "Martina": 0.7001
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 26,
+        "index": 655,
+        "speaker": "George",
+        "start": 339.62,
+        "end": 340.28,
+        "voiceWindow": [
+          333.78,
+          340.28
+        ],
+        "scores": {
+          "Narrator": 0.8763,
+          "George": 0.9648,
+          "Martina": 0.6871
+        },
+        "chosen": "George",
+        "isolatedComparison": {
+          "voiceWindow": [
+            339.62,
+            340.28
+          ],
+          "scores": {
+            "Narrator": 0.5999,
+            "George": 0.4544,
+            "Martina": 0.4037
+          },
+          "chosen": "Narrator"
+        },
+        "comparisonMethod": "bounded-uninterrupted-same-speaker-context"
+      },
+      {
+        "paragraph": 27,
+        "index": 656,
+        "speaker": "Martina",
+        "start": 340.84,
+        "end": 347.2,
+        "voiceWindow": [
+          340.84,
+          347.2
+        ],
+        "scores": {
+          "Narrator": 0.7144,
+          "George": 0.6965,
+          "Martina": 0.9518
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 28,
+        "index": 676,
+        "speaker": "George",
+        "start": 347.58,
+        "end": 350.82,
+        "voiceWindow": [
+          347.58,
+          350.82
+        ],
+        "scores": {
+          "Narrator": 0.8626,
+          "George": 0.9348,
+          "Martina": 0.6837
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 29,
+        "index": 684,
+        "speaker": "Martina",
+        "start": 351.06,
+        "end": 358,
+        "voiceWindow": [
+          351.06,
+          358
+        ],
+        "scores": {
+          "Narrator": 0.717,
+          "George": 0.7086,
+          "Martina": 0.9553
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 29,
+        "index": 702,
+        "speaker": "Martina",
+        "start": 358,
+        "end": 358.78,
+        "voiceWindow": [
+          358,
+          358.78
+        ],
+        "scores": {
+          "Narrator": 0.5948,
+          "George": 0.5948,
+          "Martina": 0.8096
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 30,
+        "index": 705,
+        "speaker": "George",
+        "start": 358.98,
+        "end": 364.66,
+        "voiceWindow": [
+          358.98,
+          364.66
+        ],
+        "scores": {
+          "Narrator": 0.8384,
+          "George": 0.9324,
+          "Martina": 0.6756
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 31,
+        "index": 720,
+        "speaker": "Martina",
+        "start": 365.02,
+        "end": 366.88,
+        "voiceWindow": [
+          365.02,
+          366.88
+        ],
+        "scores": {
+          "Narrator": 0.7038,
+          "George": 0.7124,
+          "Martina": 0.888
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 32,
+        "index": 725,
+        "speaker": "George",
+        "start": 367.42,
+        "end": 374.24,
+        "voiceWindow": [
+          367.42,
+          374.24
+        ],
+        "scores": {
+          "Narrator": 0.8631,
+          "George": 0.9258,
+          "Martina": 0.6996
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 32,
+        "index": 746,
+        "speaker": "George",
+        "start": 374.24,
+        "end": 381.1,
+        "voiceWindow": [
+          374.24,
+          381.1
+        ],
+        "scores": {
+          "Narrator": 0.8632,
+          "George": 0.9533,
+          "Martina": 0.7092
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 32,
+        "index": 764,
+        "speaker": "George",
+        "start": 381.1,
+        "end": 384.06,
+        "voiceWindow": [
+          381.1,
+          384.06
+        ],
+        "scores": {
+          "Narrator": 0.793,
+          "George": 0.8955,
+          "Martina": 0.624
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 33,
+        "index": 774,
+        "speaker": "Martina",
+        "start": 384.52,
+        "end": 388.14,
+        "voiceWindow": [
+          384.52,
+          388.14
+        ],
+        "scores": {
+          "Narrator": 0.6803,
+          "George": 0.6716,
+          "Martina": 0.929
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 34,
+        "index": 786,
+        "speaker": "George",
+        "start": 388.46,
+        "end": 395.26,
+        "voiceWindow": [
+          388.46,
+          395.26
+        ],
+        "scores": {
+          "Narrator": 0.8431,
+          "George": 0.9491,
+          "Martina": 0.6726
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 34,
+        "index": 804,
+        "speaker": "George",
+        "start": 395.26,
+        "end": 399.56,
+        "voiceWindow": [
+          395.26,
+          399.56
+        ],
+        "scores": {
+          "Narrator": 0.8116,
+          "George": 0.9256,
+          "Martina": 0.6546
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 35,
+        "index": 815,
+        "speaker": "Martina",
+        "start": 400.3,
+        "end": 401.98,
+        "voiceWindow": [
+          400.3,
+          401.98
+        ],
+        "scores": {
+          "Narrator": 0.6598,
+          "George": 0.7046,
+          "Martina": 0.8998
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 36,
+        "index": 820,
+        "speaker": "George",
+        "start": 402.28,
+        "end": 409.26,
+        "voiceWindow": [
+          402.28,
+          409.26
+        ],
+        "scores": {
+          "Narrator": 0.8509,
+          "George": 0.9489,
+          "Martina": 0.6858
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 36,
+        "index": 837,
+        "speaker": "George",
+        "start": 409.26,
+        "end": 411.4,
+        "voiceWindow": [
+          409.26,
+          411.4
+        ],
+        "scores": {
+          "Narrator": 0.7517,
+          "George": 0.8635,
+          "Martina": 0.64
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 37,
+        "index": 843,
+        "speaker": "Martina",
+        "start": 411.72,
+        "end": 412.08,
+        "voiceWindow": [
+          411.72,
+          412.08
+        ],
+        "scores": {
+          "Narrator": 0.57,
+          "George": 0.5224,
+          "Martina": 0.633
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 38,
+        "index": 844,
+        "speaker": "Narrator",
+        "start": 415.45,
+        "end": 420.61,
+        "voiceWindow": [
+          415.45,
+          420.61
+        ],
+        "scores": {
+          "Narrator": 0.9798,
+          "George": 0.8801,
+          "Martina": 0.7052
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "independentRecognition": [
+    {
+      "single": 42,
+      "start": 12,
+      "end": 20,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "recording",
+          "start": 15.3,
+          "end": 16.3
+        },
+        {
+          "text": "45",
+          "start": 16.3,
+          "end": 17.18
+        },
+        {
+          "text": "you",
+          "start": 17.18,
+          "end": 18.64
+        },
+        {
+          "text": "will",
+          "start": 18.64,
+          "end": 18.78
+        },
+        {
+          "text": "hear",
+          "start": 18.78,
+          "end": 18.98
+        },
+        {
+          "text": "two",
+          "start": 18.98,
+          "end": 19.28
+        },
+        {
+          "text": "students",
+          "start": 19.28,
+          "end": 19.78
+        }
+      ]
+    },
+    {
+      "single": 42,
+      "start": 215,
+      "end": 225,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Yes,",
+          "start": 215,
+          "end": 215.26
+        },
+        {
+          "text": "I'm",
+          "start": 215.56,
+          "end": 215.78
+        },
+        {
+          "text": "not",
+          "start": 215.78,
+          "end": 215.92
+        },
+        {
+          "text": "sure",
+          "start": 215.92,
+          "end": 216.26
+        },
+        {
+          "text": "how",
+          "start": 216.26,
+          "end": 216.56
+        },
+        {
+          "text": "I'm",
+          "start": 216.56,
+          "end": 216.74
+        },
+        {
+          "text": "going",
+          "start": 216.74,
+          "end": 216.98
+        },
+        {
+          "text": "to",
+          "start": 216.98,
+          "end": 217.18
+        },
+        {
+          "text": "cope",
+          "start": 217.18,
+          "end": 217.4
+        },
+        {
+          "text": "with",
+          "start": 217.4,
+          "end": 217.72
+        },
+        {
+          "text": "the",
+          "start": 217.72,
+          "end": 217.86
+        },
+        {
+          "text": "work.",
+          "start": 217.86,
+          "end": 218.3
+        },
+        {
+          "text": "We",
+          "start": 219.24,
+          "end": 219.44
+        },
+        {
+          "text": "have",
+          "start": 219.44,
+          "end": 219.6
+        },
+        {
+          "text": "a",
+          "start": 219.6,
+          "end": 219.68
+        },
+        {
+          "text": "lot",
+          "start": 219.68,
+          "end": 219.92
+        },
+        {
+          "text": "of",
+          "start": 219.92,
+          "end": 220.22
+        },
+        {
+          "text": "lectures,",
+          "start": 220.22,
+          "end": 220.82
+        },
+        {
+          "text": "and",
+          "start": 221.46,
+          "end": 221.56
+        },
+        {
+          "text": "that's",
+          "start": 221.56,
+          "end": 221.8
+        },
+        {
+          "text": "fine.",
+          "start": 221.8,
+          "end": 222.14
+        },
+        {
+          "text": "The",
+          "start": 222.9,
+          "end": 222.96
+        },
+        {
+          "text": "lecturers",
+          "start": 222.96,
+          "end": 223.42
+        },
+        {
+          "text": "are",
+          "start": 223.42,
+          "end": 223.68
+        },
+        {
+          "text": "very",
+          "start": 223.68,
+          "end": 223.9
+        },
+        {
+          "text": "knowledgeable.",
+          "start": 223.9,
+          "end": 224.38
+        }
+      ]
+    },
+    {
+      "single": 42,
+      "start": 367,
+      "end": 375,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "I'm",
+          "start": 367,
+          "end": 367.54
+        },
+        {
+          "text": "living",
+          "start": 367.54,
+          "end": 367.7
+        },
+        {
+          "text": "in",
+          "start": 367.7,
+          "end": 368.04
+        },
+        {
+          "text": "a",
+          "start": 368.04,
+          "end": 368.14
+        },
+        {
+          "text": "hall",
+          "start": 368.14,
+          "end": 368.42
+        },
+        {
+          "text": "of",
+          "start": 368.42,
+          "end": 368.58
+        },
+        {
+          "text": "residence.",
+          "start": 368.58,
+          "end": 368.88
+        },
+        {
+          "text": "I",
+          "start": 370.2,
+          "end": 370.22
+        },
+        {
+          "text": "thought",
+          "start": 370.22,
+          "end": 370.48
+        },
+        {
+          "text": "that",
+          "start": 370.48,
+          "end": 370.76
+        },
+        {
+          "text": "would",
+          "start": 370.76,
+          "end": 370.96
+        },
+        {
+          "text": "be",
+          "start": 370.96,
+          "end": 371.16
+        },
+        {
+          "text": "a",
+          "start": 371.16,
+          "end": 371.28
+        },
+        {
+          "text": "good",
+          "start": 371.28,
+          "end": 371.46
+        },
+        {
+          "text": "idea,",
+          "start": 371.46,
+          "end": 372.08
+        },
+        {
+          "text": "as",
+          "start": 372.66,
+          "end": 372.92
+        },
+        {
+          "text": "there'd",
+          "start": 372.92,
+          "end": 373.54
+        },
+        {
+          "text": "be",
+          "start": 373.54,
+          "end": 373.7
+        },
+        {
+          "text": "a",
+          "start": 373.7,
+          "end": 373.82
+        },
+        {
+          "text": "lot",
+          "start": 373.82,
+          "end": 373.98
+        },
+        {
+          "text": "of",
+          "start": 373.98,
+          "end": 374.16
+        },
+        {
+          "text": "people",
+          "start": 374.16,
+          "end": 374.54
+        },
+        {
+          "text": "around.",
+          "start": 374.54,
+          "end": 374.86
+        }
+      ]
+    },
+    {
+      "single": 42,
+      "start": 400,
+      "end": 423,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Well,",
+          "start": 400,
+          "end": 400.7
+        },
+        {
+          "text": "good",
+          "start": 401.02,
+          "end": 401.24
+        },
+        {
+          "text": "luck",
+          "start": 401.24,
+          "end": 401.46
+        },
+        {
+          "text": "with",
+          "start": 401.46,
+          "end": 401.66
+        },
+        {
+          "text": "that.",
+          "start": 401.66,
+          "end": 401.98
+        },
+        {
+          "text": "Yes,",
+          "start": 402.2,
+          "end": 402.4
+        },
+        {
+          "text": "thanks.",
+          "start": 402.54,
+          "end": 402.82
+        },
+        {
+          "text": "And",
+          "start": 403.7,
+          "end": 403.7
+        },
+        {
+          "text": "good",
+          "start": 403.7,
+          "end": 404.04
+        },
+        {
+          "text": "luck",
+          "start": 404.04,
+          "end": 404.24
+        },
+        {
+          "text": "to",
+          "start": 404.24,
+          "end": 404.48
+        },
+        {
+          "text": "you",
+          "start": 404.48,
+          "end": 404.7
+        },
+        {
+          "text": "as",
+          "start": 404.7,
+          "end": 404.9
+        },
+        {
+          "text": "well.",
+          "start": 404.9,
+          "end": 405.14
+        },
+        {
+          "text": "Oh,",
+          "start": 406.16,
+          "end": 406.5
+        },
+        {
+          "text": "I",
+          "start": 406.64,
+          "end": 406.78
+        },
+        {
+          "text": "have",
+          "start": 406.78,
+          "end": 406.92
+        },
+        {
+          "text": "to",
+          "start": 406.92,
+          "end": 407.06
+        },
+        {
+          "text": "dash",
+          "start": 407.06,
+          "end": 407.24
+        },
+        {
+          "text": "now.",
+          "start": 407.24,
+          "end": 407.68
+        },
+        {
+          "text": "I",
+          "start": 408.16,
+          "end": 408.28
+        },
+        {
+          "text": "have",
+          "start": 408.28,
+          "end": 408.44
+        },
+        {
+          "text": "another",
+          "start": 408.44,
+          "end": 408.58
+        },
+        {
+          "text": "lecture",
+          "start": 408.58,
+          "end": 409.24
+        },
+        {
+          "text": "in",
+          "start": 409.24,
+          "end": 409.46
+        },
+        {
+          "text": "ten",
+          "start": 409.46,
+          "end": 409.74
+        },
+        {
+          "text": "minutes.",
+          "start": 409.74,
+          "end": 410.08
+        },
+        {
+          "text": "Bye",
+          "start": 410.66,
+          "end": 410.86
+        },
+        {
+          "text": "for",
+          "start": 410.86,
+          "end": 411.06
+        },
+        {
+          "text": "now.",
+          "start": 411.06,
+          "end": 411.34
+        },
+        {
+          "text": "Bye.",
+          "start": 411.68,
+          "end": 411.96
+        },
+        {
+          "text": "That",
+          "start": 415.06,
+          "end": 415.54
+        },
+        {
+          "text": "is",
+          "start": 415.54,
+          "end": 415.82
+        },
+        {
+          "text": "the",
+          "start": 415.82,
+          "end": 415.96
+        },
+        {
+          "text": "end",
+          "start": 415.96,
+          "end": 416.24
+        },
+        {
+          "text": "of",
+          "start": 416.24,
+          "end": 416.44
+        },
+        {
+          "text": "section",
+          "start": 416.44,
+          "end": 416.66
+        },
+        {
+          "text": "three.",
+          "start": 416.66,
+          "end": 417.24
+        },
+        {
+          "text": "You",
+          "start": 418.04,
+          "end": 418.26
+        },
+        {
+          "text": "now",
+          "start": 418.26,
+          "end": 418.46
+        },
+        {
+          "text": "have",
+          "start": 418.46,
+          "end": 418.74
+        },
+        {
+          "text": "half",
+          "start": 418.74,
+          "end": 419
+        },
+        {
+          "text": "a",
+          "start": 419,
+          "end": 419.2
+        },
+        {
+          "text": "minute",
+          "start": 419.2,
+          "end": 419.4
+        },
+        {
+          "text": "to",
+          "start": 419.4,
+          "end": 419.76
+        },
+        {
+          "text": "check",
+          "start": 419.76,
+          "end": 419.92
+        },
+        {
+          "text": "your",
+          "start": 419.92,
+          "end": 420.2
+        },
+        {
+          "text": "answers.",
+          "start": 420.2,
+          "end": 420.52
+        }
+      ]
+    }
+  ],
+  "extraRecognition": [
+    {
+      "single": 42,
+      "start": 130.5,
+      "end": 134.5,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "I",
+          "start": 130.5,
+          "end": 130.74
+        },
+        {
+          "text": "suppose.",
+          "start": 130.74,
+          "end": 130.84
+        },
+        {
+          "text": "Are",
+          "start": 131.36,
+          "end": 131.58
+        },
+        {
+          "text": "you",
+          "start": 131.58,
+          "end": 131.72
+        },
+        {
+          "text": "finding",
+          "start": 131.72,
+          "end": 132.04
+        },
+        {
+          "text": "it",
+          "start": 132.04,
+          "end": 132.44
+        },
+        {
+          "text": "difficult?",
+          "start": 132.44,
+          "end": 132.78
+        },
+        {
+          "text": "Hmm,",
+          "start": 133.52,
+          "end": 133.82
+        },
+        {
+          "text": "whilst...",
+          "start": 134.12,
+          "end": 134.48
+        }
+      ]
+    },
+    {
+      "single": 42,
+      "start": 158.8,
+      "end": 163,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "Ghoul.",
+          "start": 158.8,
+          "end": 159.18
+        },
+        {
+          "text": "I",
+          "start": 159.44,
+          "end": 159.7
+        },
+        {
+          "text": "can",
+          "start": 159.7,
+          "end": 159.9
+        },
+        {
+          "text": "believe",
+          "start": 159.9,
+          "end": 160.2
+        },
+        {
+          "text": "it.",
+          "start": 160.2,
+          "end": 160.84
+        },
+        {
+          "text": "It",
+          "start": 161.24,
+          "end": 161.66
+        },
+        {
+          "text": "all",
+          "start": 161.66,
+          "end": 161.88
+        },
+        {
+          "text": "sounds",
+          "start": 161.88,
+          "end": 162.32
+        },
+        {
+          "text": "very",
+          "start": 162.32,
+          "end": 162.72
+        },
+        {
+          "text": "d",
+          "start": 162.72,
+          "end": 162.9
+        },
+        {
+          "text": "-",
+          "start": 162.9,
+          "end": 162.98
+        }
+      ]
+    }
+  ],
+  "endingRecognition": [
+    {
+      "single": 42,
+      "start": 404.5,
+      "end": 412.5,
+      "reason": "Part 3 contextual source check",
+      "words": [
+        {
+          "text": "you",
+          "start": 404.5,
+          "end": 404.72
+        },
+        {
+          "text": "as",
+          "start": 404.72,
+          "end": 404.94
+        },
+        {
+          "text": "well",
+          "start": 404.94,
+          "end": 405.38
+        },
+        {
+          "text": "uh...",
+          "start": 406.18,
+          "end": 406.78
+        },
+        {
+          "text": "i",
+          "start": 406.78,
+          "end": 406.8
+        },
+        {
+          "text": "have",
+          "start": 406.8,
+          "end": 406.96
+        },
+        {
+          "text": "to",
+          "start": 406.96,
+          "end": 407.08
+        },
+        {
+          "text": "dash",
+          "start": 407.08,
+          "end": 407.38
+        },
+        {
+          "text": "now",
+          "start": 407.38,
+          "end": 407.84
+        },
+        {
+          "text": "i",
+          "start": 407.84,
+          "end": 408.34
+        },
+        {
+          "text": "have",
+          "start": 408.34,
+          "end": 408.48
+        },
+        {
+          "text": "another",
+          "start": 408.48,
+          "end": 408.78
+        },
+        {
+          "text": "lecture",
+          "start": 408.78,
+          "end": 409.3
+        },
+        {
+          "text": "in",
+          "start": 409.3,
+          "end": 409.52
+        },
+        {
+          "text": "ten",
+          "start": 409.52,
+          "end": 409.8
+        },
+        {
+          "text": "minutes",
+          "start": 409.8,
+          "end": 410.36
+        },
+        {
+          "text": "bye",
+          "start": 410.36,
+          "end": 410.92
+        },
+        {
+          "text": "for",
+          "start": 410.92,
+          "end": 411.12
+        },
+        {
+          "text": "now",
+          "start": 411.12,
+          "end": 411.54
+        },
+        {
+          "text": "bye",
+          "start": 411.54,
+          "end": 412.06
+        }
+      ]
+    }
+  ],
+  "shortReplyProbes": {
+    "embedding.onnx": [
+      {
+        "index": 176,
+        "label": "And how are you finding university",
+        "start": 124.47,
+        "end": 126.89,
+        "scores": {
+          "Narrator": 0.0365,
+          "George": 0.094,
+          "Martina": 0.6943
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 488,
+        "label": "Perhaps they are working hard",
+        "start": 272.31,
+        "end": 273.71,
+        "scores": {
+          "Narrator": 0.0796,
+          "George": 0.2327,
+          "Martina": 0.6934
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 648,
+        "label": "Dreading the first assessment",
+        "start": 336.92,
+        "end": 340.28,
+        "scores": {
+          "Narrator": 0.4953,
+          "George": 0.7075,
+          "Martina": 0.1535
+        },
+        "chosen": "George"
+      },
+      {
+        "index": 656,
+        "label": "Yes",
+        "start": 340.84,
+        "end": 341.12,
+        "scores": {
+          "Narrator": -0.1145,
+          "George": -0.0324,
+          "Martina": 0.0555
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 815,
+        "label": "Good luck with that",
+        "start": 400.3,
+        "end": 401.98,
+        "scores": {
+          "Narrator": 0.0657,
+          "George": 0.1013,
+          "Martina": 0.7187
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 829,
+        "label": "I have to dash; another lecture",
+        "start": 406.28,
+        "end": 410.26,
+        "scores": {
+          "Narrator": 0.4838,
+          "George": 0.7204,
+          "Martina": 0.1651
+        },
+        "chosen": "George"
+      },
+      {
+        "index": 840,
+        "label": "Bye for now",
+        "start": 410.7,
+        "end": 411.4,
+        "scores": {
+          "Narrator": 0.1329,
+          "George": 0.4454,
+          "Martina": 0.1317
+        },
+        "chosen": "George"
+      },
+      {
+        "index": 843,
+        "label": "Bye",
+        "start": 411.72,
+        "end": 412.08,
+        "scores": {
+          "Narrator": -0.0579,
+          "George": 0.0718,
+          "Martina": 0.1551
+        },
+        "chosen": "Martina"
+      }
+    ],
+    "wespeaker.onnx": [
+      {
+        "index": 176,
+        "label": "And how are you finding university",
+        "start": 124.47,
+        "end": 126.89,
+        "scores": {
+          "Narrator": 0.7331,
+          "George": 0.7164,
+          "Martina": 0.94
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 488,
+        "label": "Perhaps they are working hard",
+        "start": 272.31,
+        "end": 273.71,
+        "scores": {
+          "Narrator": 0.6604,
+          "George": 0.665,
+          "Martina": 0.8777
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 648,
+        "label": "Dreading the first assessment",
+        "start": 336.92,
+        "end": 340.28,
+        "scores": {
+          "Narrator": 0.8817,
+          "George": 0.9122,
+          "Martina": 0.693
+        },
+        "chosen": "George"
+      },
+      {
+        "index": 656,
+        "label": "Yes",
+        "start": 340.84,
+        "end": 341.12,
+        "scores": {
+          "Narrator": 0.6212,
+          "George": 0.5684,
+          "Martina": 0.6475
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 815,
+        "label": "Good luck with that",
+        "start": 400.3,
+        "end": 401.98,
+        "scores": {
+          "Narrator": 0.6598,
+          "George": 0.7046,
+          "Martina": 0.8998
+        },
+        "chosen": "Martina"
+      },
+      {
+        "index": 829,
+        "label": "I have to dash; another lecture",
+        "start": 406.28,
+        "end": 410.26,
+        "scores": {
+          "Narrator": 0.799,
+          "George": 0.9183,
+          "Martina": 0.6621
+        },
+        "chosen": "George"
+      },
+      {
+        "index": 840,
+        "label": "Bye for now",
+        "start": 410.7,
+        "end": 411.4,
+        "scores": {
+          "Narrator": 0.7016,
+          "George": 0.7864,
+          "Martina": 0.6444
+        },
+        "chosen": "George"
+      },
+      {
+        "index": 843,
+        "label": "Bye",
+        "start": 411.72,
+        "end": 412.08,
+        "scores": {
+          "Narrator": 0.57,
+          "George": 0.5224,
+          "Martina": 0.633
+        },
+        "chosen": "Martina"
+      }
+    ]
+  },
+  "contextComparisons": [
+    {
+      "index": 655,
+      "speaker": "George",
+      "voiceWindow": [
+        333.78,
+        340.28
+      ],
+      "scores": {
+        "Narrator": 0.8763,
+        "George": 0.9648,
+        "Martina": 0.6871
+      },
+      "chosen": "George"
+    }
+  ],
+  "sourceCacheSha256": "075fcfd6f1629b9625ec7b5fcaff102473d9eba291b653c4cd26aafa467b454f",
+  "publishedCacheIndices": {
+    "start": 4,
+    "endExclusive": 861
+  },
+  "removedCacheIndices": [
+    0,
+    1,
+    2,
+    3,
+    861,
+    862,
+    863,
+    864,
+    865
+  ],
+  "explanationCorrections": [
+    {
+      "question": 21,
+      "from": {
+        "en": "[01:12]",
+        "ru": "[01:12]"
+      },
+      "to": {
+        "en": "[01:29–01:32]",
+        "ru": "[01:29–01:32]"
+      },
+      "wordCueRange": {
+        "start": 89.07,
+        "end": 91.39
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 22,
+      "from": {
+        "en": "[01:39]",
+        "ru": "[01:39]"
+      },
+      "to": {
+        "en": "[01:51–01:57]",
+        "ru": "[01:51–01:57]"
+      },
+      "wordCueRange": {
+        "start": 111.23,
+        "end": 116.23
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 23,
+      "from": {
+        "en": "[02:08]",
+        "ru": "[02:08]"
+      },
+      "to": {
+        "en": "[02:33–02:37]",
+        "ru": "[02:33–02:37]"
+      },
+      "wordCueRange": {
+        "start": 153.92,
+        "end": 156.32
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 24,
+      "from": {
+        "en": "[02:36]",
+        "ru": "[02:36]"
+      },
+      "to": {
+        "en": "[02:53–02:56]",
+        "ru": "[02:53–02:56]"
+      },
+      "wordCueRange": {
+        "start": 173.47,
+        "end": 175.95
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 25,
+      "from": {
+        "en": "[03:03]",
+        "ru": "[03:03]"
+      },
+      "to": {
+        "en": "[03:21–03:25]",
+        "ru": "[03:21–03:25]"
+      },
+      "wordCueRange": {
+        "start": 201.19,
+        "end": 204.67
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 26,
+      "from": {
+        "en": "[03:32]",
+        "ru": "[03:32]"
+      },
+      "to": {
+        "en": "[03:47–04:01]",
+        "ru": "[03:47–04:01]"
+      },
+      "wordCueRange": {
+        "start": 227.71,
+        "end": 240.54
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 27,
+      "from": {
+        "en": "[03:57–04:39]",
+        "ru": "[03:57–04:39]"
+      },
+      "to": {
+        "en": "[04:37–04:45]",
+        "ru": "[04:37–04:45]"
+      },
+      "wordCueRange": {
+        "start": 277.73,
+        "end": 284.11
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 28,
+      "from": {
+        "en": "[05:09]",
+        "ru": "[05:09]"
+      },
+      "to": {
+        "en": "[05:15–05:18]",
+        "ru": "[05:15–05:18]"
+      },
+      "wordCueRange": {
+        "start": 315.04,
+        "end": 317.96
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 29,
+      "from": {
+        "en": "[05:36]",
+        "ru": "[05:36]"
+      },
+      "to": {
+        "en": "[05:43–05:48]",
+        "ru": "[05:43–05:48]"
+      },
+      "wordCueRange": {
+        "start": 343.74,
+        "end": 347.2
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    },
+    {
+      "question": 30,
+      "from": {
+        "en": "[06:05–06:33]",
+        "ru": "[06:05–06:33]"
+      },
+      "to": {
+        "en": "[06:33–06:40]",
+        "ru": "[06:33–06:40]"
+      },
+      "wordCueRange": {
+        "start": 393.84,
+        "end": 399.56
+      },
+      "reason": "Replace a coarse draft paragraph timestamp with the actual cited word-cue range; explanation wording and answer remain unchanged."
+    }
+  ],
+  "timingNotes": [
+    "Keep the standalone recording’s own clocks. Recording 45 is the number actually spoken in the source track, distinct from collection Section 3 Exercise 2. Exclude the clipped preceding instruction (indices 0–3) and following Section 4 navigation (861–865); retain both reading intervals and the closing narrator.",
+    "George and Martina are identified by their exchanged names and worksheet roles. Check their conversational turns against two recording-specific acoustic comparisons and leave-one-out controls, including separate probes of the assessment comment, short Yes, and farewell.",
+    "Zero-duration lectures and I use shared of lectures and I thought cues. The Well / It is overlap is represented by a whole Well It is phrase without invented internal boundaries. Near-zero Are and I can believe receive independent contextual clocks; the recording header also uses a bounded phrase cue.",
+    "Restore the hesitation before I have to dash from two independent contextual recognition passes (base.en renders Oh; small.en renders uh). A shared Uh I have cue avoids assigning unsupported internal boundaries.",
+    "All cached words in the retained section are accounted for, and reading silences remain untimed. The primary acoustic comparison matches every published window. The English model’s short clause tail uses bounded uninterrupted context; disagreements on two standalone conversational George phrases are retained and resolved from the primary comparison plus dialog context, without rewriting its model choices.",
+    "Retain all ten explanation wordings and quotes, including both members of the unordered History/English pair 21–22. Align their old paragraph timestamp hints to the cited word-cue ranges; retain original and new hints in the audit. No answer-key or question-markup changes.",
+    "Remove the visible draft/source notice as requested, while preserving the original passage, source hash and recognition evidence here. No exhaustive human auditory or verbatim verification is claimed."
+  ],
+  "renderedTurns": [
+    {
+      "speaker": "Narrator",
+      "start": 15.3,
+      "end": 27.41,
+      "text": "Recording 45. You will hear two students talking about their university studies. First, you have some time to look at questions 21 to 26."
+    },
+    {
+      "speaker": "Martina",
+      "start": 58.11,
+      "end": 59.99,
+      "text": "Hi George, how's it going?"
+    },
+    {
+      "speaker": "George",
+      "start": 60.31,
+      "end": 65.65,
+      "text": "Hi Martina, it's going well. How about you? How is university life?"
+    },
+    {
+      "speaker": "Martina",
+      "start": 66.25,
+      "end": 70.19,
+      "text": "Well, it's great. Apart from the studying of course."
+    },
+    {
+      "speaker": "George",
+      "start": 70.61,
+      "end": 80.47,
+      "text": "Yeah, me too. What are you studying? I seem to remember that you were going to do art. That was your best subject, wasn't it?"
+    },
+    {
+      "speaker": "Martina",
+      "start": 80.85,
+      "end": 94.93,
+      "text": "No, not really. I just liked the teacher. He was French and had an amazing accent. My favourite subject was history, but I couldn't see what career that would give me."
+    },
+    {
+      "speaker": "George",
+      "start": 95.37,
+      "end": 98.27,
+      "text": "Ah, right. So, what did you choose?"
+    },
+    {
+      "speaker": "Martina",
+      "start": 98.83,
+      "end": 126.89,
+      "text": "Well... I found it really difficult to decide. I was really good at science, but I must admit, I never really enjoyed studying it. So, in the end, I decided to opt for English, which was my second favourite subject, and I thought it would be more useful to me than studying anything else. So, that's what I'm doing. And how are you finding university?"
+    },
+    {
+      "speaker": "George",
+      "start": 127.77,
+      "end": 130.9,
+      "text": "Well... It's a bit of a challenge, I suppose."
+    },
+    {
+      "speaker": "Martina",
+      "start": 131.36,
+      "end": 132.92,
+      "text": "Are you finding it difficult?"
+    },
+    {
+      "speaker": "George",
+      "start": 133.64,
+      "end": 159.09,
+      "text": "Well, some of it. I'm doing mechanical engineering, which is really interesting, but it covers quite a lot of areas, like materials science, machine design, physics, and of course mechanics. And they're all fine, but it's maths that I'm struggling with. It's a lot harder than it was at school."
+    },
+    {
+      "speaker": "Martina",
+      "start": 159.44,
+      "end": 171.01,
+      "text": "I can believe it. It all sounds very difficult to me. But then I never was very good at mechanical things. I suppose it must involve some practical work."
+    },
+    {
+      "speaker": "George",
+      "start": 171.37,
+      "end": 178.35,
+      "text": "Well, not at the moment. Currently, it's nearly all theory. So it's a bit heavy going."
+    },
+    {
+      "speaker": "Martina",
+      "start": 179.07,
+      "end": 192.41,
+      "text": "I guess you need to start with that so that you can get a grasp of the concept. and learn a few facts before you start putting it into practice. It must be a lot different to the course that I'm taking."
+    },
+    {
+      "speaker": "George",
+      "start": 193.07,
+      "end": 209.41,
+      "text": "Yes, but in a few weeks we'll be having a lot more practical experience. In fact, I've got a great assignment this term, working on jet engines, which means I'll be going on a few field trips to a nearby airport."
+    },
+    {
+      "speaker": "Martina",
+      "start": 209.83,
+      "end": 214.51,
+      "text": "Oh, that's great! It sounds like you're going to be very busy."
+    },
+    {
+      "speaker": "George",
+      "start": 215.03,
+      "end": 241.2,
+      "text": "Yes, I'm not sure how I'm going to cope with the work. We have a lot of lectures, and that's fine. The lecturers are very knowledgeable, and I learn a lot from them. But we also have a lot of seminars, and I find, with so many people expressing their views, it can get quite frustrating. It would be better if we didn't have so many of those."
+    },
+    {
+      "speaker": "Martina",
+      "start": 241.62,
+      "end": 243.48,
+      "text": "Yes, it's the same for me."
+    },
+    {
+      "speaker": "Narrator",
+      "start": 258.79,
+      "end": 262.33,
+      "text": "Now listen and answer questions 27 to 30."
+    },
+    {
+      "speaker": "Martina",
+      "start": 264.37,
+      "end": 266.41,
+      "text": "How are the students at your place?"
+    },
+    {
+      "speaker": "George",
+      "start": 267.19,
+      "end": 271.55,
+      "text": "Well, I haven't really met anyone yet. They all seem a bit quiet."
+    },
+    {
+      "speaker": "Martina",
+      "start": 272.31,
+      "end": 285.89,
+      "text": "Perhaps they're working hard. They don't appear to be very studious here, but they are very friendly. I must say, I've been doing a lot of sitting around and chatting over the last week or so."
+    },
+    {
+      "speaker": "George",
+      "start": 286.43,
+      "end": 299.23,
+      "text": "Well, that's good. The only person I've spoken to really is my tutor. He's very approachable and seems to understand how difficult it can be starting university."
+    },
+    {
+      "speaker": "Martina",
+      "start": 300.17,
+      "end": 305.91,
+      "text": "It's good to have someone you can talk to and he may help you meet other students."
+    },
+    {
+      "speaker": "George",
+      "start": 306.55,
+      "end": 321.06,
+      "text": "Actually, that doesn't bother me. I'm bound to get to know some people sooner or later. It's more a question of finding out what I need to do, where to go and so on. I hope he can help me with that."
+    },
+    {
+      "speaker": "Martina",
+      "start": 321.38,
+      "end": 332.2,
+      "text": "Oh, I would have thought so. Well, we certainly have a lot of work ahead of us. It seems like a long time, doesn't it? Studying for three years."
+    },
+    {
+      "speaker": "George",
+      "start": 332.72,
+      "end": 340.28,
+      "text": "Yes, it does. But I'm sure it'll go quickly. You know, I'm really dreading the first assessment."
+    },
+    {
+      "speaker": "Martina",
+      "start": 340.84,
+      "end": 347.2,
+      "text": "Yes. For the course I'm doing, we have to hand our first one in at the end of next month."
+    },
+    {
+      "speaker": "George",
+      "start": 347.58,
+      "end": 350.82,
+      "text": "Really? So, have you got the topic yet?"
+    },
+    {
+      "speaker": "Martina",
+      "start": 351.06,
+      "end": 358.78,
+      "text": "No, but we'll get it soon. I'm not sure how much we have to write yet. Not too much, I hope."
+    },
+    {
+      "speaker": "George",
+      "start": 358.98,
+      "end": 364.66,
+      "text": "I know what you mean. And it's hard to study, especially where I am now."
+    },
+    {
+      "speaker": "Martina",
+      "start": 365.02,
+      "end": 366.88,
+      "text": "Oh? Where are you living?"
+    },
+    {
+      "speaker": "George",
+      "start": 367.42,
+      "end": 384.06,
+      "text": "I'm living in a hall of residence. I thought that would be a good idea, as there'd be a lot of people around. But I'm finding it a bit noisy. I can see that I'm going to have problems when I really need to get down to some work."
+    },
+    {
+      "speaker": "Martina",
+      "start": 384.52,
+      "end": 388.14,
+      "text": "So I guess you need to be somewhere on your own then?"
+    },
+    {
+      "speaker": "George",
+      "start": 388.46,
+      "end": 399.56,
+      "text": "Yes. Well, I do like to have some people around me. So, I'd prefer to live with a family somewhere, in a house not too far from the university."
+    },
+    {
+      "speaker": "Martina",
+      "start": 400.3,
+      "end": 401.98,
+      "text": "Well, good luck with that."
+    },
+    {
+      "speaker": "George",
+      "start": 402.28,
+      "end": 411.4,
+      "text": "Yes, thanks. And good luck to you as well. Uh, I have to dash now. I've another lecture in ten minutes. Bye for now."
+    },
+    {
+      "speaker": "Martina",
+      "start": 411.72,
+      "end": 412.08,
+      "text": "Bye!"
+    },
+    {
+      "speaker": "Narrator",
+      "start": 415.45,
+      "end": 420.61,
+      "text": "That is the end of section three. You now have half a minute to check your answers."
+    }
+  ],
+  "otherPartsSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "questionsSha256": "6d7734ee1273353a867fae11e0af9a4c4bd2351a4660190597563c2a0fcec33d",
+  "exercise": 2,
+  "section": 3,
+  "explanationWordingSha256": "f11b750186fe7375d3903b9ba19e1551b1bb76f1fb10a0c22a2efa3df0c745db",
+  "initialSecondaryVoiceComparison": {
+    "model": "wespeaker-English",
+    "modelTrainingLanguage": "English; recording-specific controls",
+    "anchors": {
+      "Narrator": [
+        [
+          18.58,
+          27.5
+        ],
+        [
+          258.79,
+          262.33
+        ],
+        [
+          415.45,
+          420.61
+        ]
+      ],
+      "George": [
+        [
+          135.74,
+          144.89
+        ],
+        [
+          215.03,
+          224.6
+        ],
+        [
+          286.43,
+          295.6
+        ]
+      ],
+      "Martina": [
+        [
+          80.85,
+          89.99
+        ],
+        [
+          98.83,
+          108.49
+        ],
+        [
+          159.44,
+          166.5
+        ]
+      ]
+    },
+    "leaveOneOutControls": [
+      {
+        "label": "Narrator",
+        "window": [
+          18.58,
+          27.5
+        ],
+        "scores": {
+          "Narrator": 0.9718,
+          "George": 0.8703,
+          "Martina": 0.7257
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          258.79,
+          262.33
+        ],
+        "scores": {
+          "Narrator": 0.958,
+          "George": 0.8558,
+          "Martina": 0.7336
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "Narrator",
+        "window": [
+          415.45,
+          420.61
+        ],
+        "scores": {
+          "Narrator": 0.9546,
+          "George": 0.8801,
+          "Martina": 0.7052
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "label": "George",
+        "window": [
+          135.74,
+          144.89
+        ],
+        "scores": {
+          "Narrator": 0.8613,
+          "George": 0.9287,
+          "Martina": 0.7462
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "George",
+        "window": [
+          215.03,
+          224.6
+        ],
+        "scores": {
+          "Narrator": 0.8557,
+          "George": 0.9397,
+          "Martina": 0.6874
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "George",
+        "window": [
+          286.43,
+          295.6
+        ],
+        "scores": {
+          "Narrator": 0.8618,
+          "George": 0.9457,
+          "Martina": 0.6834
+        },
+        "chosen": "George"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          80.85,
+          89.99
+        ],
+        "scores": {
+          "Narrator": 0.7166,
+          "George": 0.6968,
+          "Martina": 0.9494
+        },
+        "chosen": "Martina"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          98.83,
+          108.49
+        ],
+        "scores": {
+          "Narrator": 0.7122,
+          "George": 0.7111,
+          "Martina": 0.9607
+        },
+        "chosen": "Martina"
+      },
+      {
+        "label": "Martina",
+        "window": [
+          159.44,
+          166.5
+        ],
+        "scores": {
+          "Narrator": 0.7291,
+          "George": 0.7251,
+          "Martina": 0.9538
+        },
+        "chosen": "Martina"
+      }
+    ],
+    "checks": [
+      {
+        "paragraph": 0,
+        "index": 4,
+        "speaker": "Narrator",
+        "start": 15.3,
+        "end": 22.16,
+        "voiceWindow": [
+          15.3,
+          22.16
+        ],
+        "scores": {
+          "Narrator": 0.9427,
+          "George": 0.8631,
+          "Martina": 0.7389
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 0,
+        "index": 16,
+        "speaker": "Narrator",
+        "start": 23.29,
+        "end": 27.41,
+        "voiceWindow": [
+          23.29,
+          27.41
+        ],
+        "scores": {
+          "Narrator": 0.9632,
+          "George": 0.8101,
+          "Martina": 0.6847
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 1,
+        "index": 28,
+        "speaker": "Martina",
+        "start": 58.11,
+        "end": 59.99,
+        "voiceWindow": [
+          58.11,
+          59.99
+        ],
+        "scores": {
+          "Narrator": 0.6282,
+          "George": 0.6101,
+          "Martina": 0.8007
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 2,
+        "index": 33,
+        "speaker": "George",
+        "start": 60.31,
+        "end": 65.65,
+        "voiceWindow": [
+          60.31,
+          65.65
+        ],
+        "scores": {
+          "Narrator": 0.8956,
+          "George": 0.9413,
+          "Martina": 0.7482
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 3,
+        "index": 45,
+        "speaker": "Martina",
+        "start": 66.25,
+        "end": 70.19,
+        "voiceWindow": [
+          66.25,
+          70.19
+        ],
+        "scores": {
+          "Narrator": 0.7179,
+          "George": 0.6973,
+          "Martina": 0.9334
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 4,
+        "index": 54,
+        "speaker": "George",
+        "start": 70.61,
+        "end": 77.53,
+        "voiceWindow": [
+          70.61,
+          77.53
+        ],
+        "scores": {
+          "Narrator": 0.8762,
+          "George": 0.9543,
+          "Martina": 0.7588
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 4,
+        "index": 72,
+        "speaker": "George",
+        "start": 78.17,
+        "end": 80.47,
+        "voiceWindow": [
+          78.17,
+          80.47
+        ],
+        "scores": {
+          "Narrator": 0.7643,
+          "George": 0.8938,
+          "Martina": 0.6196
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 5,
+        "index": 79,
+        "speaker": "Martina",
+        "start": 80.85,
+        "end": 87.45,
+        "voiceWindow": [
+          80.85,
+          87.45
+        ],
+        "scores": {
+          "Narrator": 0.7487,
+          "George": 0.7242,
+          "Martina": 0.9779
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 5,
+        "index": 94,
+        "speaker": "Martina",
+        "start": 87.45,
+        "end": 94.43,
+        "voiceWindow": [
+          87.45,
+          94.43
+        ],
+        "scores": {
+          "Narrator": 0.6555,
+          "George": 0.67,
+          "Martina": 0.9546
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 5,
+        "index": 108,
+        "speaker": "Martina",
+        "start": 94.43,
+        "end": 94.93,
+        "voiceWindow": [
+          94.43,
+          94.93
+        ],
+        "scores": {
+          "Narrator": 0.5871,
+          "George": 0.549,
+          "Martina": 0.7315
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 6,
+        "index": 110,
+        "speaker": "George",
+        "start": 95.37,
+        "end": 98.27,
+        "voiceWindow": [
+          95.37,
+          98.27
+        ],
+        "scores": {
+          "Narrator": 0.9333,
+          "George": 0.9087,
+          "Martina": 0.7231
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 7,
+        "index": 117,
+        "speaker": "Martina",
+        "start": 98.83,
+        "end": 105.63,
+        "voiceWindow": [
+          98.83,
+          105.63
+        ],
+        "scores": {
+          "Narrator": 0.7051,
+          "George": 0.7069,
+          "Martina": 0.972
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 134,
+        "speaker": "Martina",
+        "start": 105.63,
+        "end": 112.59,
+        "voiceWindow": [
+          105.63,
+          112.59
+        ],
+        "scores": {
+          "Narrator": 0.7163,
+          "George": 0.7118,
+          "Martina": 0.9732
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 149,
+        "speaker": "Martina",
+        "start": 112.59,
+        "end": 119.53,
+        "voiceWindow": [
+          112.59,
+          119.53
+        ],
+        "scores": {
+          "Narrator": 0.716,
+          "George": 0.6928,
+          "Martina": 0.9351
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 167,
+        "speaker": "Martina",
+        "start": 119.53,
+        "end": 126.29,
+        "voiceWindow": [
+          119.53,
+          126.29
+        ],
+        "scores": {
+          "Narrator": 0.7306,
+          "George": 0.7322,
+          "Martina": 0.9684
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 7,
+        "index": 181,
+        "speaker": "Martina",
+        "start": 126.29,
+        "end": 126.89,
+        "voiceWindow": [
+          126.29,
+          126.89
+        ],
+        "scores": {
+          "Narrator": 0.7744,
+          "George": 0.7127,
+          "Martina": 0.8172
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 8,
+        "index": 182,
+        "speaker": "George",
+        "start": 127.77,
+        "end": 130.9,
+        "voiceWindow": [
+          127.77,
+          130.9
+        ],
+        "scores": {
+          "Narrator": 0.8696,
+          "George": 0.8994,
+          "Martina": 0.7627
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 9,
+        "index": 191,
+        "speaker": "Martina",
+        "start": 131.36,
+        "end": 132.92,
+        "voiceWindow": [
+          131.36,
+          132.92
+        ],
+        "scores": {
+          "Narrator": 0.6695,
+          "George": 0.6617,
+          "Martina": 0.8698
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 10,
+        "index": 196,
+        "speaker": "George",
+        "start": 133.64,
+        "end": 139.94,
+        "voiceWindow": [
+          133.64,
+          139.94
+        ],
+        "scores": {
+          "Narrator": 0.8645,
+          "George": 0.9374,
+          "Martina": 0.7497
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 208,
+        "speaker": "George",
+        "start": 140.46,
+        "end": 146.98,
+        "voiceWindow": [
+          140.46,
+          146.98
+        ],
+        "scores": {
+          "Narrator": 0.8579,
+          "George": 0.9404,
+          "Martina": 0.7309
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 220,
+        "speaker": "George",
+        "start": 146.98,
+        "end": 153.92,
+        "voiceWindow": [
+          146.98,
+          153.92
+        ],
+        "scores": {
+          "Narrator": 0.9045,
+          "George": 0.9252,
+          "Martina": 0.7102
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 10,
+        "index": 231,
+        "speaker": "George",
+        "start": 153.92,
+        "end": 159.09,
+        "voiceWindow": [
+          153.92,
+          159.09
+        ],
+        "scores": {
+          "Narrator": 0.8458,
+          "George": 0.9122,
+          "Martina": 0.6578
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 11,
+        "index": 246,
+        "speaker": "Martina",
+        "start": 159.44,
+        "end": 166.31,
+        "voiceWindow": [
+          159.44,
+          166.31
+        ],
+        "scores": {
+          "Narrator": 0.7332,
+          "George": 0.7279,
+          "Martina": 0.9762
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 11,
+        "index": 265,
+        "speaker": "Martina",
+        "start": 166.31,
+        "end": 171.01,
+        "voiceWindow": [
+          166.31,
+          171.01
+        ],
+        "scores": {
+          "Narrator": 0.695,
+          "George": 0.6884,
+          "Martina": 0.9491
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 12,
+        "index": 275,
+        "speaker": "George",
+        "start": 171.37,
+        "end": 178.35,
+        "voiceWindow": [
+          171.37,
+          178.35
+        ],
+        "scores": {
+          "Narrator": 0.887,
+          "George": 0.9571,
+          "Martina": 0.7132
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 13,
+        "index": 291,
+        "speaker": "Martina",
+        "start": 179.07,
+        "end": 186.01,
+        "voiceWindow": [
+          179.07,
+          186.01
+        ],
+        "scores": {
+          "Narrator": 0.7314,
+          "George": 0.7242,
+          "Martina": 0.9451
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 13,
+        "index": 314,
+        "speaker": "Martina",
+        "start": 186.01,
+        "end": 192.41,
+        "voiceWindow": [
+          186.01,
+          192.41
+        ],
+        "scores": {
+          "Narrator": 0.7317,
+          "George": 0.6854,
+          "Martina": 0.9521
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 14,
+        "index": 333,
+        "speaker": "George",
+        "start": 193.07,
+        "end": 199.55,
+        "voiceWindow": [
+          193.07,
+          199.55
+        ],
+        "scores": {
+          "Narrator": 0.8425,
+          "George": 0.955,
+          "Martina": 0.6733
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 14,
+        "index": 349,
+        "speaker": "George",
+        "start": 199.91,
+        "end": 206.91,
+        "voiceWindow": [
+          199.91,
+          206.91
+        ],
+        "scores": {
+          "Narrator": 0.8493,
+          "George": 0.9516,
+          "Martina": 0.6611
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 14,
+        "index": 367,
+        "speaker": "George",
+        "start": 206.91,
+        "end": 209.41,
+        "voiceWindow": [
+          206.91,
+          209.41
+        ],
+        "scores": {
+          "Narrator": 0.8605,
+          "George": 0.9254,
+          "Martina": 0.7211
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 15,
+        "index": 374,
+        "speaker": "Martina",
+        "start": 209.83,
+        "end": 214.51,
+        "voiceWindow": [
+          209.83,
+          214.51
+        ],
+        "scores": {
+          "Narrator": 0.7269,
+          "George": 0.7271,
+          "Martina": 0.935
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 16,
+        "index": 386,
+        "speaker": "George",
+        "start": 215.03,
+        "end": 221.85,
+        "voiceWindow": [
+          215.03,
+          221.85
+        ],
+        "scores": {
+          "Narrator": 0.8776,
+          "George": 0.9652,
+          "Martina": 0.7008
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 406,
+        "speaker": "George",
+        "start": 221.85,
+        "end": 228.85,
+        "voiceWindow": [
+          221.85,
+          228.85
+        ],
+        "scores": {
+          "Narrator": 0.8416,
+          "George": 0.9528,
+          "Martina": 0.7001
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 425,
+        "speaker": "George",
+        "start": 228.85,
+        "end": 235.65,
+        "voiceWindow": [
+          228.85,
+          235.65
+        ],
+        "scores": {
+          "Narrator": 0.8698,
+          "George": 0.943,
+          "Martina": 0.7277
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 16,
+        "index": 440,
+        "speaker": "George",
+        "start": 235.65,
+        "end": 241.2,
+        "voiceWindow": [
+          235.65,
+          241.2
+        ],
+        "scores": {
+          "Narrator": 0.8292,
+          "George": 0.9464,
+          "Martina": 0.6971
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 17,
+        "index": 454,
+        "speaker": "Martina",
+        "start": 241.62,
+        "end": 243.48,
+        "voiceWindow": [
+          241.62,
+          243.48
+        ],
+        "scores": {
+          "Narrator": 0.6989,
+          "George": 0.6192,
+          "Martina": 0.8224
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 18,
+        "index": 460,
+        "speaker": "Narrator",
+        "start": 258.79,
+        "end": 262.33,
+        "voiceWindow": [
+          258.79,
+          262.33
+        ],
+        "scores": {
+          "Narrator": 0.9813,
+          "George": 0.8558,
+          "Martina": 0.7336
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 19,
+        "index": 468,
+        "speaker": "Martina",
+        "start": 264.37,
+        "end": 266.41,
+        "voiceWindow": [
+          264.37,
+          266.41
+        ],
+        "scores": {
+          "Narrator": 0.6943,
+          "George": 0.6749,
+          "Martina": 0.8658
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 20,
+        "index": 475,
+        "speaker": "George",
+        "start": 267.19,
+        "end": 271.55,
+        "voiceWindow": [
+          267.19,
+          271.55
+        ],
+        "scores": {
+          "Narrator": 0.9016,
+          "George": 0.8745,
+          "Martina": 0.7649
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 21,
+        "index": 488,
+        "speaker": "Martina",
+        "start": 272.31,
+        "end": 279.19,
+        "voiceWindow": [
+          272.31,
+          279.19
+        ],
+        "scores": {
+          "Narrator": 0.7109,
+          "George": 0.7221,
+          "Martina": 0.9411
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 21,
+        "index": 505,
+        "speaker": "Martina",
+        "start": 279.93,
+        "end": 285.89,
+        "voiceWindow": [
+          279.93,
+          285.89
+        ],
+        "scores": {
+          "Narrator": 0.7087,
+          "George": 0.7103,
+          "Martina": 0.9369
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 22,
+        "index": 524,
+        "speaker": "George",
+        "start": 286.43,
+        "end": 293.31,
+        "voiceWindow": [
+          286.43,
+          293.31
+        ],
+        "scores": {
+          "Narrator": 0.8619,
+          "George": 0.9516,
+          "Martina": 0.6863
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 22,
+        "index": 539,
+        "speaker": "George",
+        "start": 293.31,
+        "end": 299.23,
+        "voiceWindow": [
+          293.31,
+          299.23
+        ],
+        "scores": {
+          "Narrator": 0.8108,
+          "George": 0.9207,
+          "Martina": 0.6189
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 23,
+        "index": 551,
+        "speaker": "Martina",
+        "start": 300.17,
+        "end": 305.91,
+        "voiceWindow": [
+          300.17,
+          305.91
+        ],
+        "scores": {
+          "Narrator": 0.7397,
+          "George": 0.7106,
+          "Martina": 0.9484
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 24,
+        "index": 568,
+        "speaker": "George",
+        "start": 306.55,
+        "end": 312.6,
+        "voiceWindow": [
+          306.55,
+          312.6
+        ],
+        "scores": {
+          "Narrator": 0.8366,
+          "George": 0.9482,
+          "Martina": 0.6883
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 24,
+        "index": 584,
+        "speaker": "George",
+        "start": 313.4,
+        "end": 320.38,
+        "voiceWindow": [
+          313.4,
+          320.38
+        ],
+        "scores": {
+          "Narrator": 0.8221,
+          "George": 0.929,
+          "Martina": 0.6378
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 24,
+        "index": 607,
+        "speaker": "George",
+        "start": 320.38,
+        "end": 321.06,
+        "voiceWindow": [
+          320.38,
+          321.06
+        ],
+        "scores": {
+          "Narrator": 0.6888,
+          "George": 0.7786,
+          "Martina": 0.623
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 25,
+        "index": 610,
+        "speaker": "Martina",
+        "start": 321.38,
+        "end": 328.24,
+        "voiceWindow": [
+          321.38,
+          328.24
+        ],
+        "scores": {
+          "Narrator": 0.7123,
+          "George": 0.7077,
+          "Martina": 0.9276
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 25,
+        "index": 628,
+        "speaker": "Martina",
+        "start": 328.24,
+        "end": 332.2,
+        "voiceWindow": [
+          328.24,
+          332.2
+        ],
+        "scores": {
+          "Narrator": 0.7588,
+          "George": 0.7267,
+          "Martina": 0.9532
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 26,
+        "index": 639,
+        "speaker": "George",
+        "start": 332.72,
+        "end": 339.62,
+        "voiceWindow": [
+          332.72,
+          339.62
+        ],
+        "scores": {
+          "Narrator": 0.8769,
+          "George": 0.9681,
+          "Martina": 0.7001
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 26,
+        "index": 655,
+        "speaker": "George",
+        "start": 339.62,
+        "end": 340.28,
+        "voiceWindow": [
+          339.62,
+          340.28
+        ],
+        "scores": {
+          "Narrator": 0.5999,
+          "George": 0.4544,
+          "Martina": 0.4037
+        },
+        "chosen": "Narrator"
+      },
+      {
+        "paragraph": 27,
+        "index": 656,
+        "speaker": "Martina",
+        "start": 340.84,
+        "end": 347.2,
+        "voiceWindow": [
+          340.84,
+          347.2
+        ],
+        "scores": {
+          "Narrator": 0.7144,
+          "George": 0.6965,
+          "Martina": 0.9518
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 28,
+        "index": 676,
+        "speaker": "George",
+        "start": 347.58,
+        "end": 350.82,
+        "voiceWindow": [
+          347.58,
+          350.82
+        ],
+        "scores": {
+          "Narrator": 0.8626,
+          "George": 0.9348,
+          "Martina": 0.6837
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 29,
+        "index": 684,
+        "speaker": "Martina",
+        "start": 351.06,
+        "end": 358,
+        "voiceWindow": [
+          351.06,
+          358
+        ],
+        "scores": {
+          "Narrator": 0.717,
+          "George": 0.7086,
+          "Martina": 0.9553
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 29,
+        "index": 702,
+        "speaker": "Martina",
+        "start": 358,
+        "end": 358.78,
+        "voiceWindow": [
+          358,
+          358.78
+        ],
+        "scores": {
+          "Narrator": 0.5948,
+          "George": 0.5948,
+          "Martina": 0.8096
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 30,
+        "index": 705,
+        "speaker": "George",
+        "start": 358.98,
+        "end": 364.66,
+        "voiceWindow": [
+          358.98,
+          364.66
+        ],
+        "scores": {
+          "Narrator": 0.8384,
+          "George": 0.9324,
+          "Martina": 0.6756
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 31,
+        "index": 720,
+        "speaker": "Martina",
+        "start": 365.02,
+        "end": 366.88,
+        "voiceWindow": [
+          365.02,
+          366.88
+        ],
+        "scores": {
+          "Narrator": 0.7038,
+          "George": 0.7124,
+          "Martina": 0.888
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 32,
+        "index": 725,
+        "speaker": "George",
+        "start": 367.42,
+        "end": 374.24,
+        "voiceWindow": [
+          367.42,
+          374.24
+        ],
+        "scores": {
+          "Narrator": 0.8631,
+          "George": 0.9258,
+          "Martina": 0.6996
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 32,
+        "index": 746,
+        "speaker": "George",
+        "start": 374.24,
+        "end": 381.1,
+        "voiceWindow": [
+          374.24,
+          381.1
+        ],
+        "scores": {
+          "Narrator": 0.8632,
+          "George": 0.9533,
+          "Martina": 0.7092
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 32,
+        "index": 764,
+        "speaker": "George",
+        "start": 381.1,
+        "end": 384.06,
+        "voiceWindow": [
+          381.1,
+          384.06
+        ],
+        "scores": {
+          "Narrator": 0.793,
+          "George": 0.8955,
+          "Martina": 0.624
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 33,
+        "index": 774,
+        "speaker": "Martina",
+        "start": 384.52,
+        "end": 388.14,
+        "voiceWindow": [
+          384.52,
+          388.14
+        ],
+        "scores": {
+          "Narrator": 0.6803,
+          "George": 0.6716,
+          "Martina": 0.929
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 34,
+        "index": 786,
+        "speaker": "George",
+        "start": 388.46,
+        "end": 395.26,
+        "voiceWindow": [
+          388.46,
+          395.26
+        ],
+        "scores": {
+          "Narrator": 0.8431,
+          "George": 0.9491,
+          "Martina": 0.6726
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 34,
+        "index": 804,
+        "speaker": "George",
+        "start": 395.26,
+        "end": 399.56,
+        "voiceWindow": [
+          395.26,
+          399.56
+        ],
+        "scores": {
+          "Narrator": 0.8116,
+          "George": 0.9256,
+          "Martina": 0.6546
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 35,
+        "index": 815,
+        "speaker": "Martina",
+        "start": 400.3,
+        "end": 401.98,
+        "voiceWindow": [
+          400.3,
+          401.98
+        ],
+        "scores": {
+          "Narrator": 0.6598,
+          "George": 0.7046,
+          "Martina": 0.8998
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 36,
+        "index": 820,
+        "speaker": "George",
+        "start": 402.28,
+        "end": 409.26,
+        "voiceWindow": [
+          402.28,
+          409.26
+        ],
+        "scores": {
+          "Narrator": 0.8509,
+          "George": 0.9489,
+          "Martina": 0.6858
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 36,
+        "index": 837,
+        "speaker": "George",
+        "start": 409.26,
+        "end": 411.4,
+        "voiceWindow": [
+          409.26,
+          411.4
+        ],
+        "scores": {
+          "Narrator": 0.7517,
+          "George": 0.8635,
+          "Martina": 0.64
+        },
+        "chosen": "George"
+      },
+      {
+        "paragraph": 37,
+        "index": 843,
+        "speaker": "Martina",
+        "start": 411.72,
+        "end": 412.08,
+        "voiceWindow": [
+          411.72,
+          412.08
+        ],
+        "scores": {
+          "Narrator": 0.57,
+          "George": 0.5224,
+          "Martina": 0.633
+        },
+        "chosen": "Martina"
+      },
+      {
+        "paragraph": 38,
+        "index": 844,
+        "speaker": "Narrator",
+        "start": 415.45,
+        "end": 420.61,
+        "voiceWindow": [
+          415.45,
+          420.61
+        ],
+        "scores": {
+          "Narrator": 0.9798,
+          "George": 0.8801,
+          "Martina": 0.7052
+        },
+        "chosen": "Narrator"
+      }
+    ],
+    "humanAuditoryReview": false,
+    "scoresAreProbabilities": false,
+    "tailChecks": []
+  },
+  "browserValidation": {
+    "exercise": 2,
+    "single": 42,
+    "rates": [
+      {
+        "rate": 1,
+        "samples": 97,
+        "outside55ms": 0
+      },
+      {
+        "rate": 1.5,
+        "samples": 78,
+        "outside55ms": 2
+      }
+    ],
+    "groupEvidenceRanges": 2,
+    "evidenceLinks": 9,
+    "explanationQuestions": 10,
+    "groupTranslations": true,
+    "pausedSpeakerSeeks": 39,
+    "silentGaps": 2,
+    "timestampPlayback": true,
+    "dividers": [
+      "Questions 21–26",
+      "Questions 27–30"
+    ],
+    "section": 3,
+    "part": 3,
+    "languages": [
+      "ru",
+      "en"
+    ]
+  },
+  "explanationQuestionsChecked": 10,
+  "groupedQuestionsChecked": [
+    {
+      "questions": [
+        21,
+        22
+      ],
+      "evidenceRanges": 2,
+      "languages": [
+        "ru",
+        "en"
+      ]
+    }
+  ]
+}
