@@ -1,4 +1,3 @@
-import base64
 import json
 import re
 from pathlib import Path
@@ -107,8 +106,14 @@ group(38,40,'Complete the summary using the list of words, A–H, below. Write t
 "MONA has huge appeal for visitors to Hobart, just as Gehry’s Guggenheim Museum has for Bilbao. While MONA may lack the 38 ____ effect of the Guggenheim, David Walsh explains that MONA’s architect had a different objective when designing MONA: unlike the architectural showcasing of the Guggenheim, with MONA there was a major 39 ____ that needed to be dealt with; the gallery was set beneath the ground. In any case, both galleries have transformed their cities, just as successful public buildings have for thousands of years. It remains to be seen how the 40 ____ of David Walsh will be expanded upon in Tasmania."
 ])
 data=json.dumps(dict(passages=passages,groups=groups),ensure_ascii=False).replace('</','<\\/')
+marking=json.loads((ROOT/'scripts/reading-mock-key.json').read_text(encoding='utf-8'))
+assert len(marking['answers']) == len(marking['explanations']) == 40
 template=(ROOT/'scripts/reading-mock-template.html').read_text(encoding='utf-8')
-html=template.replace('__TEST_DATA__',data).replace('__PDF_BASE64__',base64.b64encode(SOURCE.read_bytes()).decode())
+html=(template.replace('__TEST_DATA__',data)
+      .replace('__MARKING_DATA__',json.dumps(marking,ensure_ascii=False).replace('</','<\\/'))
+      .replace('__GRADING_CODE__',(ROOT/'scripts/reading-mock-grading.js').read_text(encoding='utf-8'))
+      .replace('__PARAGRAPH_MATCHING__',(ROOT/'scripts/reading-paragraph-matching.js').read_text(encoding='utf-8'))
+      .replace('__IMAGE_EXPORT_CODE__',(ROOT/'scripts/reading-result-image.js').read_text(encoding='utf-8')))
 (OUT/'IELTS-Reading-Mock.html').write_text(html,encoding='utf-8')
 assert [q['number'] for g in groups for q in g['questions']]==list(range(1,41))
 assert len(passages[1]['paragraphs'])==7
